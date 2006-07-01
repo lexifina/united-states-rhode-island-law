@@ -1,133 +1,65 @@
-# Chapter 9: Airport And Landing Fields
+# Chapter 9: Pharmaceutical Assistance To The Elderly
 
-Chapter 06-009
+ARTICLE 9 SUBSTITUTE A
 
-2006 -- S 2464 AS AMENDED
+RELATING TO PHARMACEUTICAL ASSISTANCE TO THE ELDERLY
 
-Enacted 03/24/06
+SECTION 1 . Sections 42-66.2-3 and 42-66.2-6 of the General Laws in Chapter 42-66.2 entitled "Pharmaceutical Assistance to the Elderly Act" are hereby amended to read as follows:
 
-A N A C T
+42-66.2-3. Definitions. -- As used in this chapter, unless the context requires otherwise:
 
-RELATING TO AIRPORT AND LANDING FIELDS
+(1) "Consumer" means any full-time resident of the state who fulfills the eligibility requirements set forth in section 42-66.2-5. Residence for purposes of this chapter shall be in accordance with the definitions and evidence standards set forth in section 17-1-3.1.
 
-Introduced By: Senator Dennis L. Algiere
+(2) "Contractor" means a third party or private vendor capable of administering a program of reimbursement for prescription drugs, and drug program eligibility administrative support as required by the director, the vendor to be determined through a competitive bid process in which the director awards a three (3) year contract for services.
 
-Date Introduced: February 09, 2006
+(3) "Department" means the department of elderly affairs.
 
-It is enacted by the General Assembly as follows:
+(4) "Director" means the director of the department of elderly affairs.
 
-SECTION 1. Chapter 1-2 of the General Laws entitled "Airports and Landing Fields" is
+(5) (i) "Eligible drugs" means insulin , injectable drugs for multiple sclerosis, and shall mean noninjectable drugs which require a physician's prescription according to federal law and which are contained in the following American Hospital Formulary Service pharmacologic-therapeutic classifications categories that have not been determined by the federal "Drug Efficacy and Safety Implementation (DESI) Commission" to lack substantial evidence of effectiveness. Eligible drugs are limited to the following classification categories: cardiac drugs, hypotensive drugs, diuretics, anti-diabetic agents, insulin, disposable insulin syringes, vasodilators (cardiac indications only), anticoagulants, hemorreolgic agents, glaucoma drugs, drugs for the treatment of Parkinson's disease, antilipemic drugs and oral antineoplastic drugs and drugs for the treatment of asthma and other chronic respiratory diseases and prescription vitamin and mineral supplements for renal patients, and drugs approved for the treatment of alzheimer's disease, drugs used for the treatment of depression, those drugs approved for the treatment of urinary incontinence, anti infectives, drugs used for the treatment of arthritis, drugs approved for the treatment of osteoporosis, and neuraminidase inhibiting drugs indicated for the treatment of influenza A and B.
 
-hereby amended by adding thereto the following section:
+(ii) "Additional drugs" means noninjectable drugs which require a physician's prescription according to federal law and which are contained in the American Hospital Formulary Service pharmacologic-therapeutic classifications categories that have not been determined by the federal "Drug Efficacy and Safety Implementation (DESI) Commission" to lack substantial evidence of effectiveness, which are not included in the definition of drugs as defined in this subdivision. However, this shall not include prescription drugs used for cosmetic purposes.
 
-1-2-7.1. Relating to airport and landing fields. – (a) The Rhode Island Airport
+(6) "Income" for the purposes of this chapter means the sum of federal adjusted gross income as defined in the Internal Revenue Code of the United States [26 U.S.C. section 1 et seq.] and all nontaxable income including but not limited to, the amount of capital gains excluded from adjusted gross income, alimony, support money, nontaxable strike benefits, cash public assistance and relief (not including relief granted under this chapter), the gross amount of any pension or annuity (including Railroad Retirement Act benefits [45 U.S.C. section 231 et seq.] all payments received under the federal Social Security Act [42 U.S.C. section 301 et seq.] state unemployment insurance laws, and veterans' disability pensions), nontaxable interest received from the federal government or any of its instrumentalities, workers' compensation, and the gross amount of "loss of time" insurance. It does not include gifts from nongovernmental sources, or surplus foods or other relief in kind supplied by a public or private agency.
 
-corporation has jurisdiction over the state airports and airport facilities, and the general assembly
+(7) "Pharmaceutical manufacturer" means any entity holding legal title to or possession of a national drug code number issued by the federal food and drug administration.
 
-recognizes that the safe and efficient operation of the airports and airport facilities is of
+(8) "Pharmacy" means a pharmacy licensed by the state of Rhode Island.
 
-paramount importance to the citizens of the state of Rhode Island. The general assembly has
+(9) "Pilot program contractor" means Blue Cross and Blue Shield of Rhode Island.
 
-found and hereby declares that it is in the public interest and essential to the welfare and well-
+42-66.2-6. Responsibilities of department of elderly affairs. -- (a) Determination of eligibility. - The department shall adopt regulations relating to the determination of eligibility of prospective consumers and the determination and elimination of program abuse. The department has the power to declare ineligible any consumer who abuses or misuses the established prescription plan. The department has the power to investigate cases of suspected provider or consumer fraud.
 
-being of the citizens of the state for the Rhode Island Airport Corporation to lease or grant
+(b) Rebates for expenses prohibited. - (1) A system of rebates or reimbursements to the consumer for pharmaceutical expenses shall be prohibited.
 
-concessions of real property not necessary from time to time for airport use to state or municipal
+(2) Subdivision (1) shall not be interpreted to exclude other consumers not participating in the pharmaceutical assistance to the elderly program from receiving financial offers or redeemable coupons that are available to only those who have paid for the service or product through direct cash payment, insurance premiums, or cost sharing with an employer.
 
-governmental authorities to enable such governmental authorities to carry out their governmental
+(c) Program criteria. - The program includes the following criteria:
 
-functions and purposes.
+(1) Collection of the co-payment by pharmacies is mandatory;
 
-(b) The Rhode Island Airport Corporation together with the Rhode Island department of
+(2) Senior citizens participating in the program are not required to maintain records of each transaction but shall sign a receipt for eligible and additional drugs;
 
-transportation is hereby authorized to lease to the town of Westerly that certain parcel of real
+(3) (i) A system of rebates or reimbursements to the consumer for pharmaceutical expenses is prohibited;
 
-property located at the Westerly Airport, consisting of approximately one hundred and twenty-
+(ii) This subdivision shall not be interpreted to exclude other consumers from receiving financial offers or redeemable coupons that are available to only those who have paid for the service or product through direct cash payment, insurance premiums, or cost sharing with an employer.
 
-two thousand nine hundred and sixty-four (122,964) square feet situated easterly of Airport Road
+(4) Prescription benefits for any single prescription may be dispensed in the amounts authorized by the physician, and agreed to by the consumer, up to a maximum of a one hundred (100) day supply or two hundred (200) doses, whichever is less and/or a one hundred (100) day supply or one quart of liquid, whichever is less; provided, however, that disposable insulin syringes are dispersed in a quantity of one hundred (100);
 
-in the town of Westerly, county of Washington, state of Rhode Island, and described as follows:
+(5) Experimental drugs are excluded from the program;
 
-Beginning at a railroad spike set on a point of tangency a bearing of S 77 degrees 49 minutes 49
+(6) A system of mail order delivery for prescriptions is allowed under this program; and
 
-seconds E and a radial distance of two hundred ten and forty hundredths (210.40) feet from
+(7) Eligible and additional drugs must be dispensed within one year of the original prescription order.
 
-Station 44-25.15 as shown on Rhode Island State Highway Plat No. 1159 at the northwesterly
+(d) The director shall issue an eligibility card containing a program ID number and the time period for which the card is valid.
 
-corner of the herein-described parcel;
+(e) The director shall institute and conduct an educational outreach program and shall provide a mechanism, within the department, to handle all public inquiries concerning the program.
 
-thence N 88 degrees 20 minutes 30 seconds E along a line forty (40) feet southerly and
+(f) The director shall establish a process, in accordance with the Administrative Procedures Act, chapter 35 of this title, to provide an appeals hearing on the determination of eligibility.
 
-parallel with the northerly Westerly Airport property line of an access road leading to the
+(g) The director shall forward to the contractor a list of all eligible consumers.
 
-Westerly Airport terminal a distance of six hundred ninety-four and seventeen hundredths
+(h) Expenditures for multiple sclerosis drugs shall not exceed thirty thousand dollars ($30,000).
 
-(694.17) feet to an iron pin with cap set at a point of curvature;
-
-thence proceeding easterly bearing southerly along a curve with a radius of fifteen and
-
-zero hundredths (15.00) feet with a central angle of 144 degrees 45 minutes 45 seconds, with a
-
-chord bearing of S 19 degrees 16 minutes 38 seconds E and a chord distance of twenty-eight and
-
-fifty-nine hundredths (28.59) feet, an arc length of thirty-seven and ninety hundredths (37.90) feet
-
-to an iron pin with cap set at a point of tangency;
-
-thence S 53 degrees 06 minutes 15 seconds W along access road a distance of three
-
-hundred thirty-nine and seventy-one hundredths (339.71) feet to an iron pin with cap set at a point
-
-of curvature;
-
-thence proceeding southwesterly bearing westerly along said access road along a curve
-
-with a radius of two hundred twenty and zero hundredths (220.00) feet, a central angle of 81
-
-degrees 40 minutes 24 seconds, with a chord bearing of N 86 degrees 03 minutes 33 seconds W
-
-and a chord distance of two hundred eighty-seven and seventy two hundredths (287.72) feet, an
-
-arc distance of three hundred thirteen and sixty hundredths (313.60) feet to an iron pin with cap
-
-set at a point of tangency;
-
-thence N 45 degrees 13 minutes 21 seconds W along said access road a distance of two
-
-hundred twenty-two and seventy-four hundredths (222.74) feet to an iron pin with a cap set at a
-
-point of curvature;
-
-thence proceeding northwesterly bearing northerly along a curve with a radius of twenty
-
-and zero hundredths (20.00) feet, a central angle of 133 degrees 33 minutes 51 seconds, a chord
-
-bearing of N 21 degrees 33 minutes 34 seconds E and a chord distance of thirty-six and seventy-
-
-six hundredths (36.76) feet, an arc distance of forty-six and sixty-two hundredths (46.62) feet to
-
-the point and place of beginning.
-
-The herein described New Lot A contains 122,964 square feet of land or 2.823 acres be
-
-the same, more or less.
-
-The herein-described New Lot A is shown on that plan entitled "Minor Subdivision,
-
-Proposed Westerly Police Station, out of AP 108, Lot 19, Westerly Airport, Westerly, Rhode
-
-Island, scale 1"=40", dated 5/21/05, prepared for the Rhode Island Airport Corporation by Bryant
-
-Associates, Inc., Engineers and Surveyors, Thomas D. Drury, Jr., PLS together with all structures
-
-and improvements located and/or to be built thereon, for the purpose of constructing and
-
-maintaining a police station, for a period not in excess of ninety-nine (99) years.
-
-SECTION 2. This act shall take effect upon passage .
-
-=======
-
-LC01870
-
-=======
+SECTION 2 . This article shall take effect on July 1, 2006.
