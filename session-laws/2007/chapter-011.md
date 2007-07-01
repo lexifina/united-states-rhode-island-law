@@ -1,307 +1,147 @@
-# 2007 R.I. Pub. Laws ch. 11
+# Chapter 11: Hospital Facilities And Other Medical Facilities And Service S
 
-Chapter 011
+ARTICLE 11 SUBSTITUTE A AS AMENDE D
 
-2007 -- S 0135
+RELATING TO HOSPITAL FACILITIES and other medical facilities and service s
 
-Enacted 04/11/07
+SECTION 1. Section 23-17-38.1 of the General Laws in Chapter 23-17 entitled “Licensing of Health Care Facilities” is hereby amended as follows:
 
-A N A C T
+23-17-38.1. Hospitals – Licensing fee. -- (a) There is imposed a hospital licensing fee at the rate of three and fifty-six hundredths percent (3.56%) upon the net patient services revenue of every hospital for the hospital's first fiscal year ending on or after January 1, 2004. This licensing fee shall be administered and collected by the tax administrator, division of taxation within the department of administration, and all the administration, collection and other provisions of chapter 50 and 51 of title 44 shall apply. Every hospital shall pay the licensing fee to the tax administrator on or before July 16, 2007 and payments shall be made by electronic transfer of monies to the general treasurer and deposited to the general fund in accordance with § 44-50-11. Every hospital shall, on or before June 15, 2007, make a return to the tax administrator containing the correct computation of net patient services revenue for the hospital fiscal year ending September 30, 2004, and the licensing fee due upon that amount. All returns shall be signed by the hospital's authorized representative, subject to the pains and penalties of perjury.
 
-AUTHORIZING THE TOWN OF CHARLESTOWN TO FINANCE AFFORDABLE HOUSING INITIATIVES IN THE TOWN CONSISTENT WITH THE APPROVED CHARLESTOWN AFFORDABLE HOUSING PLAN BY THE ISSUANCE OF NOT MORE THAN $1,000,000 BONDS AND/OR NOTES THEREFOR
+(b) There is imposed a hospital licensing fee at the rate of three and forty-eight hundredths percent (3.48%) upon the net patient services revenue of every hospital for the hospital's first fiscal year ending on or after January 1, 2006. This licensing fee shall be administered and collected by the tax administrator, division of taxation within the department of administration, and all the administration, collection and other provisions of chapter 50 and 51 of title 14 shall apply. Every hospital shall pay the licensing fee to the tax administrator on or before July 14, 2008 and payments shall be made by electronic transfer of monies to the general treasurer and deposited to the general fund in accordance with section 44-50-11. Every hospital shall, on or before June 16, 2008, make a return to the tax administrator containing the correct computation of net patient services revenue for the hospital fiscal year ending September 30, 2006, and the licensing fee due upon that amount. All returns shall be signed by the hospital's authorized representative, subject to the pains and penalties of perjury.
 
-Introduced By: Senators Algiere, and Breene
+(b) (c) For purposes of this section the following words and phrases have the following meanings:
 
-Date Introduced: January 24, 2007
+(1) "Hospital" means a person or governmental unit duly licensed in accordance with this chapter to establish, maintain, and operate a hospital, except a hospital whose primary service and primary bed inventory are psychiatric.
 
-It is enacted by the General Assembly as follows:
+(2) "Gross patient services revenue" means the gross revenue related to patient care services.
 
-SECTION 1. The town of Charlestown is hereby empowered, in addition to authority
+(3) "Net patient services revenue" means the charges related to patient care services less (i) charges attributable to charity care, (ii) bad debt expenses, and (iii) contractual allowances.
 
-previously granted, to issue general obligation bonds and notes to an amount not exceeding one
+(c) (d) The tax administrator shall make and promulgate any rules, regulations, and procedures not inconsistent with state law and fiscal procedures that he or she deems necessary for the proper administration of this section and to carry out the provisions, policy and purposes of this section.
 
-million dollars ($1,000,000) from time to time under its corporate name and seal. The bonds of
+(d) (e) The licensing fee imposed by this section shall be in addition to the inspection fee imposed by § 23-17-38 and to any licensing fees previously imposed in accordance with § 23-17-38.1.
 
-each issue may be issued in the form of serial bonds or term bonds or a combination thereof and
+SECTION 2. Title 44 of the General Laws entitled “Taxation” is hereby amended by adding thereto the following chapter:
 
-shall be payable either by maturity of principal in the case of serial bonds or by mandatory serial
+CHAPTER 64
 
-redemption in the case of term bonds, in annual installments of principal, the first installment to
+THE OUTPATIENT HEALTH CARE
 
-be not later than five (5) years and the last installment not later than thirty (30) years after the date
+FACILITY SURCHARGE
 
-of the bonds. All such bonds of a particular issue may be issued in the form of zero coupon
+44-64-1. Short title. -- This chapter shall be known as "The Outpatient Health Care Facility Surcharge Act."
 
-bonds, capital appreciation bonds, serial bonds or term bonds or a combination thereof. Annual
+44-64-2. Definitions. -- T he following words and phrases as used in this chapter have the following meaning:
 
-installments of principal may be provided for by maturity of principal in the case of serial bonds
+(1) "Administrator" means the tax administrator within the department of revenue.
 
-or by mandatory serial redemption in the case of term bonds. The amount of principal
+(2) "Gross patient revenue" means the gross amount received on a cash basis by the provider from all patient care and other gross operating income. However, charitable contributions, fund raising proceeds, and endowment support shall not be considered “gross patient revenue."
 
-appreciation each year on any bonds, after the date of original issuance, shall not be considered to
+(3) "Net patient services revenue" means the charges related to patient care services less (i) charges attributable to charity care, (ii) bad debt expenses, and (iii) contractual allowances.
 
-be principal indebtedness for the purposes of any constitutional or statutory debt limit or any
+(4) "Person" means any individual, corporation, company, association, partnership, joint stock association, and the legal successor thereof.
 
-other limitation. The appreciation of principal after the date of original issue shall be considered
+(5) "Provider" means a licensed facility or operator, including a government facility or operator, subject to a surcharge under this chapter.
 
-interest. Only the original principal amount shall be counted in determining the principal amount
+(6) "Surcharge" means the assessment that is imposed upon net patient revenue pursuant to this chapter.
 
-so issued and any interest component shall be disregarded.
+44-64-3. Imposition of surcharge – Outpatient health care facility. -- (a) For the purposes of this section, an "outpatient health care facility" means a person or governmental unit that is licensed to establish, maintain, and operate a free-standing ambulatory surgery center or a physician ambulatory surgery center or a podiatry ambulatory surgery center, in accordance with chapter 17 of title 23.
 
-SECTION 2. The bonds shall be signed by the manual or facsimile signatures of the town
+(b) A surcharge at a rate of two percent (2.0%) shall be imposed upon the net patient services revenue received each month by every outpatient health care facility. Every provider shall pay the monthly surcharge no later than the twenty-fifth (25th) day of the month following the month that the gross patient revenue is received. This surcharge shall be in addition to any other authorized fees that have been assessed upon outpatient facilities.
 
-treasurer and the president of the town council and shall be issued and sold in such amounts as the
+44-64-4. Returns. -- (a) Every provider shall, on or before the twenty-fifth (25th) day of the month following the month that the gross patient revenue is received, make a return to the tax administrator.
 
-town council may authorize. The manner of sale, denominations, maturities, interest rates and
+(b) The tax administrator is authorized to adopt rules relative to the form of the return and the data it must contain for the correct computation of gross patient revenue and the surcharge. All returns shall be signed by the provider or its authorized representative, subject to the penalties of perjury. If a return shows an overpayment of the surcharge due, the tax administrator shall refund or credit the overpayment to the provider.
 
-other terms, conditions and details of any bonds or notes issued under this act may be fixed by the
+(c) The tax administrator, for good cause shown, may extend the time within which a provider is required to file a return. If the return is filed during the period of extension, no penalty or late filing charge may be imposed for failure to file the return at the time required by this chapter, but the provider shall be liable for any interest as prescribed in this chapter. Failure to file the return during the period for the extension shall make the extension null and void.
 
-proceedings of the town council authorizing the issue or by separate resolution of the town
+44-64-5. Set-off for delinquent payment of surcharge. -- If a provider shall fail to pay a surcharge within thirty (30) days of its due date, the tax administrator may request any agency of state government to set off the amount of the delinquency against any payment they might be due the provider from the agency and to remit any such payment to the tax administrator. Upon receipt of a request for set-off from the tax administrator, any agency of state government is authorized and empowered to set off the amount of any delinquency against any payment that is due the provider. The amount of set-off shall be credited against the surcharge due from the provider.
 
-council or, to the extent provisions for these matters are not so made, they may be fixed by the
+44-64-6. Surcharge on available information. – Interest on delinquencies – Penalties – Collection powers. -- If any provider shall fail, within the time required by this chapter, to file a return, or shall file an insufficient or incorrect return, or shall not pay the surcharge imposed by this chapter when it is due, the tax administrator shall make an assessment based upon information that may be available, which assessment shall be payable upon demand and shall bear interest from the date when the surcharge should have been paid at the annual rate set forth in section 44-1-7 of the Rhode Island general laws, as amended. If any part of the surcharge is caused by the negligence or intentional disregard of the provisions of this chapter, a penalty of ten percent (10%) of the amount of the determination shall be added to the surcharge. The tax administrator shall collect the surcharge with interest in the same manner and with the same powers as are prescribed for collection of taxes in this title.
 
-officers authorized to sign the bonds or notes. The proceeds derived from the sale of the bonds
+44-64-7. Claims for refund – Hearing upon denial. -- (a) Any provider, subject to the provisions of this chapter, may file a claim for refund with the tax administrator at any time within two (2) years after the surcharge has been paid. If the tax administrator shall determine that the surcharge has been overpaid, the tax administrator shall make a refund with interest from the date of overpayment.
 
-shall be delivered to the town treasurer, and such proceeds, exclusive of premiums and accrued
+(b) Any provider aggrieved by an action of the tax administrator in determining the amount of any surcharge or penalty imposed under the provisions of this chapter may, within thirty (30) days after the notice of the action was mailed, apply to the tax administrator, for a hearing relative to the surcharge or penalty. The tax administrator shall fix a time and place for the hearing and shall so notify the provider.
 
-interest, shall be expended (a) to finance affordable housing initiatives in the town consistent with
+44-64-8. Hearing by tax administrator on application. -- Following hearing, if the tax administrator upholds the assessment of the surcharge, the amount owed shall be assessed together with any penalty or interest thereon.
 
-the approved Charlestown affordable housing plan, (b) in payment of the principal of and/or
+44-64-9. Appeals. -- Appeals from administrative orders or decisions made pursuant to any provisions of this chapter shall be to the sixth division district court pursuant to chapter 8 of title 8 of the Rhode Island general laws, as amended. The provider's right to appeal under this section shall be expressly made conditional upon prepayment of all surcharges, interest, and penalties, unless the provider moves for and is granted an exemption from the prepayment requirement, pursuant to section 8-8-26 of the Rhode Island general laws, as amended. Following the appeal, if the court determines that the provider is entitled to a refund, the provider shall also be paid interest on the refund at the rate provided in section 44-1-7.1 of the Rhode Island general laws, as amended.
 
-interest on temporary notes issued under Section 3 of this act, (c) in repayment of advances made
+44-64-10. Provider records. -- Every provider shall:
 
-pursuant to Section 4 of this act and/or (d) in payment of costs of issuance associated with the
+(1) keep records as may be necessary to determine the amount of its liability under this chapter;
 
-issuance of bonds or notes hereunder. No purchaser of any bonds or notes under this act shall be
+(2) preserve those records for the period of three (3) years following the date of filing of any return required by this chapter, or until any litigation or prosecution under this chapter has been completed; and
 
-in any way responsible for the proper application of the proceeds derived from the sale thereof.
+(3) make those records available for inspection upon demand by the tax administrator or his authorized agents at reasonable times during regular business hours.
 
-The project shall be carried out and all contracts made therefor on behalf of the town by the town
+44-64-11. Method of payment and deposit of surcharge. -- (a) Payments required by this chapter may be made by electronic transfer of monies to the general treasurer for deposit in the general fund.
 
-council. The proceeds of bonds or notes issued under this act, any applicable federal or state
+(b) The general treasurer is authorized to establish necessary accounts and to take all steps necessary to facilitate the electronic transfer of monies. The general treasurer shall provide the tax administrator a record of any such monies transferred and deposited.
 
-assistance and the other moneys referred to in Section 6 and 9 of this act, shall be deemed
+44-64-12. Rules and regulations. -- The tax administrator is authorized to promulgate all necessary rules, regulations, and procedures, not inconsistent with state law and fiscal procedures, for the proper administration of this chapter and in order to carry out the provisions, policy, and purposes of this chapter.
 
-appropriated for the purpose of this act without further action than that required by this act. The
+44-64-13. Severability. -- If any provision of this chapter or the application of this chapter to any person or circumstances is held invalid, that invalidity shall not affect other provisions or applications of the chapter that can be given effect without the invalid provision or application, and to this end the provisions of this chapter are declared to be severable.
 
-bonds authorized by this act may be consolidated for the purpose of issuance and sale with any
+SECTION 3 . Title 44 of the General Laws entitled "TAXATION" is hereby amended by adding thereto the following chapter:
 
-other bonds of the town heretofore or hereafter authorized, provided that, notwithstanding any
+CHAPTER 65
 
-such consolidation, the proceeds from the sale of the bonds authorized by this act shall be
+IMAGING SERVICES SURCHARGE
 
-expended for the purposes set forth above. The town treasurer and the president of the town
+44-65-1. Short title. -- This chapter shall be known as "The Imaging Services Surcharge Act."
 
-council, on behalf of the town, are hereby authorized to execute such instruments, documents or
+44-65-2. Definitions. -- The following words and phrases as used in this chapter have the following meaning:
 
-other papers as either of them deem necessary or desirable to carry out the intent of this act and
+(1) "Administrator" means the tax administrator within the department of administration.
 
-are also authorized to take all actions and execute all documents or agreements necessary to
+(2) "Gross patient revenue" means the gross amount received on a cash basis by a provider from all income derived from the provision of imaging services to patients. Charitable contributions, fundraising proceeds, and endowment support shall not be considered as "gross patient revenue."
 
-comply with federal tax and securities laws, which documents or agreements may have a term
+(3) "Net patient services revenue" means the charges related to patient care services less (i) charges attributable to charity care, (ii) bad debt expenses, and (iii) contractual allowances.
 
-coextensive with the maturity of the bonds authorized hereby, including Rule 15c2-12 of the
+(4) "Imaging services" means and includes all the professional and technical components of x-ray, ultrasound (including echocardiography), computed tomography (CT), magnetic resonance imaging (MRI), positron emission tomography (PET), positron emission tomography/computed tomography (PET/CT), general nuclear medicine, and bone densitometry procedures.
 
-Securities and Exchange Commission and to execute and deliver a continuing disclosure
+(5) "Person" means any individual, corporation, company, association, partnership, joint stock association, and the legal successor thereof.
 
-agreement or certificate in connection with the bonds or notes.
+(6) "Provider" means any person who furnishes imaging services for the purposes of patient diagnosis, assessment or treatment, excluding any person licensed as a hospital or a rehabilitation hospital center or a not-for-profit organization ambulatory care facility, pursuant to the provisions of chapter 17 of title 23 of the Rhode Island general laws, as amended or not performing more than two hundred (200) radiological procedures per month. Further, the term "provider" shall not apply to any person subject to the provisions of chapter 64 of title 44 or to any person licensed in the state of Rhode Island as a dentist or a podiatrist or a veterinarian.
 
-SECTION 3. The town council may by resolution authorize the issue from time to time of
+(7) "Surcharge" means the assessment imposed upon net patient revenue pursuant to this chapter.
 
-interest bearing or discounted notes in anticipation of the issue of bonds or in anticipation of the
+44-65-3. Imposition of surcharge. -- A surcharge shall be imposed upon the net patient revenue received by every provider in each month at a rate of two percent (2.0%). Every provider shall pay the monthly surcharge no later than the twenty-fifty (25 th ) day of each month following the month of receipt of net patient services revenue. This surcharge shall be in addition to any other fees or assessments upon the provider allowable by law.
 
-receipt of federal or state aid for the purposes of this act. The amount of original notes issued in
+44-65-4. Returns. -- (a) Every provider shall on or before the twenty-fifty (25 th ) day of the month following the month of receipt of gross patient revenue make a return to the tax administrator.
 
-anticipation of bonds may not exceed the amount of bonds which may be issued under this act
+(b) The tax administrator is authorized to adopt rules, pursuant to this chapter, relative to the form of the return and the data that it must contain for the correct computation of gross patient revenue and the surcharge upon the amount. All returns shall be signed by the provider or by its authorized representative, subject to the pains and penalties of perjury. If a return shows an overpayment of the surcharge due, the tax administrator shall refund or credit the overpayment to the provider.
 
-and the amount of original notes issued in anticipation of federal or state aid may not exceed the
+(c) The tax administrator, for good cause shown, may extend the time within which a provider is required to file a return, and if the return is filed during the period of extension no penalty or late filing charge may be imposed for failure to file the return at the time required by this chapter, but the provider shall be liable for interest as prescribed in this chapter. Failure to file the return during the period for the extension shall void the extension.
 
-amount of available federal or state aid as estimated by the town treasurer. Temporary notes
+44-65-5. Set-off for delinquent payment of surcharge. -- If a provider shall fail to pay a surcharge within thirty (30) days of its due date, the tax administrator may request any agency of state government making payments to the provider to set-off the amount of the delinquency against any payment due the provider from the agency of state government and remit the sum to the tax administrator. Upon receipt of the set-off request from the tax administrator, any agency of state government is authorized and empowered to set-off the amount of the delinquency against any payment or amounts due the provider. The amount of set-off shall be credited against the surcharge due from the provider.
 
-issued hereunder shall be signed by the town treasurer and the president of the town council and
+44-65-6. Surcharge on available information -- Interest on delinquencies -- Penalties -- Collection powers. -- If any provider shall fail to file a return within the time required by this chapter, or shall file an insufficient or incorrect return, or shall not pay the surcharge imposed by this chapter when it is due, the tax administrator shall assess upon the information as may be available, which shall be payable upon demand and shall bear interest at the annual rate provided by section 44-1-7 of the Rhode Island general laws, as amended, from the date when the surcharge should have been paid. If any part of the surcharge made is due to negligence or intentional disregard of the provisions of this chapter, a penalty of ten percent (10%) of the amount of the determination shall be added to the tax. The tax administrator shall collect the surcharge with interest in the same manner and with the same powers as are prescribed for collection of taxes in this title.
 
-shall be payable within five (5) years from their respective dates, but the principal of and interest
+44-65-7. Claims for refund -- Hearing upon denial. -- (a) Any provider, subject to the provisions of this chapter, may file a claim for refund with the tax administrator at any time within two (2) years after the surcharge has been paid. If the tax administrator shall determine that the surcharge has been overpaid, he or she shall make a refund with interest from the date of overpayment.
 
-on notes issued for a shorter period may be renewed or paid from time to time by the issue of
+(b) Any provider whose claim for refund has been denied may, within thirty (30) days from the date of the mailing by the administrator of the notice of the decision, request a hearing and the administrator shall, as soon as practicable, set a time and place for the hearing and shall notify the provider.
 
-other notes hereunder, provided the period from the date of an original notes to the maturity of
+44-65-8. Hearing by tax administrator on application. -- Any provider aggrieved by the action of the tax administrator in determining the amount of any surcharge or penalty imposed under the provisions of this chapter may apply to the tax administrator, within thirty (30) days after the notice of the action is mailed to it, for a hearing relative to the surcharge or penalty. The tax administrator shall fix a time and place for the hearing and shall so notify the provider. Upon the hearing the tax administrator shall correct manifest errors, if any, disclosed at the hearing and thereupon assess and collect the amount lawfully due together with any penalty or interest thereon.
 
-any note issued to renew or pay the same debt or the interest thereon shall not exceed five (5)
+44-65-9. Appeals. -- Appeals from administrative orders or decisions made pursuant to any provisions of this chapter shall be to the sixth division district court pursuant to chapter 8 of title 8 of the Rhode Island general laws, as amended. The provider's right to appeal under this section shall be expressly made conditional upon prepayment of all surcharges, interest, and penalties unless the provider moves for and is granted an exemption from the prepayment requirement pursuant to section 8-8-26 of the Rhode Island general laws, as amended. If the court, after appeal, holds that the provider is entitled to a refund, the provider shall also be paid interest on the amount at the rate provided in section 44-1-7.1 of the Rhode Island general laws, as amended.
 
-years. Any temporary notes in anticipation of bonds issued under this section may be refunded
+44-65-10. Provider records. -- Every provider shall:
 
-prior to the maturity of the notes by the issuance of additional temporary notes, provided that no
+(1) Keep records as may be necessary to determine the amount of its liability under this chapter.
 
-such refunding shall result in any amount of such temporary notes outstanding at any one time in
+(2) Preserve those records for the period of three (3) years following the date of filing of any return required by this chapter, or until any litigation or prosecution under this chapter is finally determined.
 
-excess of two hundred percent (200%) of the amount of bonds which may issued under this act,
+(3) Make those records available for inspection by the administrator or his/her authorized agents, upon demand, at reasonable times during regular business hours.
 
-and provided further that if the issuance of any such refunding notes results in any amount of
+44-65-11. Method of payment and deposit of surcharge. -- (a) The payments required by this chapter may be made by electronic transfer of monies to the general treasurer and deposited to the general fund.
 
-such temporary notes outstanding at any one time in excess of the amount of bonds which may
+(b) The general treasurer is authorized to establish an account or accounts and to take all steps necessary to facilitate the electronic transfer of monies. The general treasurer shall provide the tax administrator a record of any monies transferred and deposited.
 
-issued under this act, the proceeds of such refunding notes shall be deposited in a separate fund
+44-65-12. Rules and regulations. -- The tax administrator is authorized to make and promulgate rules, regulations, and procedures not inconsistent with state law and fiscal procedures as he or she deems necessary for the proper administration of this chapter and to carry out the provisions, policies, and purposes of this chapter.
 
-established with the bank which is paying agent for the notes being refunded. Pending their use to
+44-65-13. Severability. -- If any provision of this chapter or the application of this chapter to any person or circumstances is held invalid, that invalidity shall not affect other provisions or applications of the chapter that can be given effect without the invalid provision or application, and to this end the provisions of this chapter are declared to be severable.
 
-pay the notes being refunded, moneys in the fund shall be invested for the benefit of the town by
-
-the paying agent at the direction of the town treasurer in any investment permitted under section
-
-five. The moneys in the fund and any investments held as apart of the fund shall be held in trust
-
-and shall be applied by the paying agent solely to the payment or prepayment of the principal of
-
-and interest on the notes being refunded. Upon payment of all principal of and interest on the
-
-notes, any excess moneys in the fund shall be distributed to the town. The town may pay the
-
-principal of and interest on notes in full from other than the issuance of refunding notes prior to
-
-the issuance of bonds pursuant to Section 1 hereof. In such case, the town's authority to issue
-
-bonds or notes in anticipation of bonds under this act shall continue provided that (1) the town
-
-council passes a resolution evidencing the town's intent to pay off the notes without extinguishing
-
-the authority to issue bonds or notes and (2) that the period from the date of an original note to the
-
-maturity date of any other note shall not exceed five (5) years.
-
-SECTION 4. Pending any authorization or issue of bonds hereunder or pending or in lieu
-
-of any authorization or issue of notes hereunder, the town treasurer, with the approval of the town
-
-council, may, to the extent that bonds or notes may be issued hereunder, apply funds in the
-
-treasury of the town to the purposes specified in section two, such advances to be repaid without
-
-interest from the proceeds of bonds or notes subsequently issued or from the proceeds of
-
-applicable federal or state assistance or from other available funds.
-
-SECTION 5. Any proceeds of bonds or notes issued hereunder or of any applicable
-
-federal or state assistance, pending their expenditure, may be deposited or invested by the town
-
-treasurer in demand deposits, time deposits or savings deposits in banks which are members of
-
-the Federal Deposit Insurance Corporation or in obligations issued or guaranteed by the United
-
-States of America or by any agency or instrumentality thereof or as may be provided in any other
-
-applicable law of the state of Rhode Island or resolution of the town council or pursuant to an
-
-investment policy of the town.
-
-SECTION 6. Any accrued interest received upon the sale of bonds or notes hereunder
-
-shall be applied to the payment of the first interest due thereon. Any premiums arising from the
-
-sale of bonds or notes hereunder shall, in the discretion of the town treasurer, be applied to the
-
-cost of preparing, issuing and marketing bonds or notes hereunder to the extent not otherwise
-
-provided, to the payment of the cost of the project, to the payment of the principal of or interest
-
-on bonds or notes issued hereunder or to any one or more of the foregoing. The cost of preparing,
-
-issuing and marketing bonds or notes issued hereunder may also, in the discretion of the town
-
-treasurer, be met from bond or note proceeds exclusive of accrued interest or from other moneys
-
-available therefor. Any balance of bond or notes proceeds remaining after payment of the cost of
-
-the project and the cost of preparing, issuing and marketing bonds or notes hereunder shall be
-
-applied to the payment of the principal of or interest on bonds or notes issued hereunder. To the
-
-extent permitted by applicable federal laws, any earnings or net profit realized from the deposit or
-
-investment of funds hereunder may, upon receipt, be added to and dealt with as part of the
-
-revenues of the town from property taxes. In exercising any discretion under this Section, the
-
-town treasurer shall be governed by any instructions adopted by resolution of the town council.
-
-SECTION 7. All bonds and notes issued under this act and the debts evidenced thereby
-
-shall be obligatory on the town in the same manner and to the same extent as other debts lawfully
-
-contracted by it and shall be excepted from the operation of section 45-12-2 of the Rhode Island
-
-general laws. No such obligation shall at any time be included in the debt of the town for the
-
-purpose of ascertaining its borrowing capacity. The town shall annually appropriate a sum
-
-sufficient to pay the principal and interest coming due within the year on bonds and notes issued
-
-hereunder to the extent that moneys therefor are not otherwise provided. If such sum is not
-
-appropriated, it shall nevertheless be added to the annual tax levy. In order to provide such sum in
-
-each year and notwithstanding any provision of law to the contrary, all taxable property in the
-
-town shall be subject to ad valorem taxation by the town without limitation as to rate or amount.
-
-SECTION 8. Any bonds or notes issued under the provisions of this act, if properly
-
-executed by officers of the town in office on the date of execution, shall be valid and binding
-
-according to their terms notwithstanding that before the delivery thereof and payment therefor
-
-any or all of such officers shall for any reason have ceased to hold office.
-
-SECTION 9. The town, acting by resolution of its town council, is authorized to apply
-
-for, contract for and expend any federal or state advances or other grants or assistance which may
-
-be available for the purposes of this act, and any such expenditures may be in addition to other
-
-moneys provided in this act. To the extent of any inconsistency between any law of this state and
-
-any applicable federal law or regulation, the latter shall prevail. Federal and state advances, with
-
-interest where applicable, whether contracted for prior to or after the effective date of this act,
-
-may be repaid as project costs under Section 2 of this act.
-
-SECTION 10. Bonds and notes may be issued under this act without obtaining the
-
-approval of any governmental agency or the taking of any proceedings or the happening of any
-
-conditions except as specifically required by this act for such issue. In carrying out any project
-
-financed in whole or in part under this act, including where applicable the condemnation of any
-
-land or interest in land, and in the levy and collection of assessments or other charges permitted
-
-by law on account of any such project, all action shall be taken which is necessary to meet
-
-constitutional requirements whether or not such action is otherwise required by statute; but the
-
-validity of bonds and notes issued hereunder shall in no way depend upon the validity or
-
-occurrence of such action.
-
-SECTION 11. All or any portion of the authorized but unissued authority to issue bonds
-
-and notes under this act may be extinguished by ordinance of the town council, without further
-
-action by the general assembly, seven (7) years after the effective date of this act.
-
-SECTION 12. The borrowing authorized by this act has been approved by the
-
-Charlestown electorate at a local referendum conducted at the November general election in 2006
-
-and this act shall become effective without further vote of the Charlestown electorate or financial
-
-town meeting.
-
-SECTION 13. This act shall take effect upon passage.
-
-=======
-
-LC00166
-
-=======
+SECTION 4. Section 1 shall take effect on July 1, 2007 and shall apply to hospitals, as defined in Section 1, which are duly licensed on July 1, 2007. The licensing fee imposed by Section 1 shall be in addition to the inspection fee imposed by § 23-17-38 and to any licensing fees previously imposed in accordance with § 23-17-38.1. The remainder of the article shall take effect upon passage.
