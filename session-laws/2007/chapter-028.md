@@ -1,173 +1,45 @@
-# Chapter 28: Commercial Law -- General Regulatory Provisions -- The Rhode Island Fair Dealership Act
+# Chapter 28: Excess Insurer Profits And Administrative Cost S
 
-Chapter 028
+ARTICLE 28 SUBSTITUTE A AS AMENDE D
 
-2007 -- S 0540 SUBSTITUTE A
+RELATING TO EXCESS INSURER PROFITS AND ADMINISTRATIVE COST S
 
-Enacted 06/14/07
+SECTION 1. Section 27-19-2 of the General Laws in Chapter 27-19 entitled “Nonprofit Hospital Service Corporations” is hereby amended to read as follows:
 
-A N A C T
+27-19-2. Organization as charitable corporation – Insurance laws inapplicable. – Each nonprofit hospital service corporation shall be incorporated as a charitable corporation under the provisions of chapter 6 of title 7, and shall be subject to that chapter and to this chapter. The laws of this state relative to insurance companies or to the business insurance shall not apply to any nonprofit hospital service corporation unless expressly provided in those laws. Each nonprofit hospital service corporation shall be deemed to be an insurer, for the purposes of compliance with chapter 44-17.
 
-RELATING TO COMMERCIAL LAW -- GENERAL REGULATORY PROVISIONS -- THE RHODE ISLAND FAIR DEALERSHIP ACT
+SECTION 2. Section 27-20-2 of the General Laws in Chapter 27-20 entitled “Nonprofit Medical Service Corporations” is hereby amended to read as follows:
 
-Introduced By: Senators Maselli, Tassoni, Issa, Doyle, and Moura
+27-20-2. Organization as charitable corporation – Insurance laws inapplicable. – Each nonprofit medical service corporation shall be incorporated as a charitable corporation under the provisions of chapter 6 of title 7, and shall be subject to that chapter and to this chapter. The laws of this state relative to insurance companies or to the business of insurance, and acts in amendment or in addition to those laws, shall not apply to any nonprofit medical service corporation unless expressly provided in those laws. Each nonprofit medical service corporation shall be deemed to be an insurer, for the purposes of compliance with chapter 44-17.
 
-Date Introduced: February 15, 2007
+SECTION 3. Section 27-41-22 of the General Laws in Chapter 27-41 entitled “Health Maintenance Organizations” is hereby amended to read as follows:
 
-It is enacted by the General Assembly as follows:
+27-41-22. Statutory construction and relationship to other laws. – (a) Except as otherwise provided in this chapter , provisions of the insurance law and provisions of chapters 19, 20, 20.1, and 20.2 of this title shall not be applicable to any health maintenance organization granted a license under this chapter. This provision shall not apply to an insurer or hospital or medical service corporation licensed and regulated pursuant to the insurance laws or the hospital or medical service corporation laws of this state except with respect to its health maintenance organization activities authorized and regulated pursuant to this chapter.
 
-SECTION 1. Title 6 of the General Laws entitled "COMMERCIAL LAW – GENERAL
+(b) Solicitation of enrollees by a health maintenance organization granted a license, or its representatives, shall not be construed to violate any provision of law relating to solicitation or advertising by health professionals.
 
-REGULATORY PROVISIONS" is hereby amended by adding thereto the following chapter:
+(c) Any health maintenance organization authorized under this chapter shall not be deemed to be practicing a profession, and may employ, or contract with, any licensed health professional to deliver professional services.
 
-CHAPTER 50
+(d) No section of chapter 15 of title 23, the Health Care Certificate of Need Act, shall be abridged by this chapter.
 
-THE RHODE ISLAND FAIR DEALERSHIP ACT
+(e) All information relating to a subscriber's health care history, diagnosis, condition, treatment, or evaluation shall be considered confidential health care information and shall not be released or transferred except under the safeguards established by chapter 37.3 of title 5, the Confidentiality of Health Care Information Act.
 
-6-50-1. Short title. – This chapter shall be known as the "Rhode Island Fair Dealership
+(f) The provisions of chapter 19.1 of this title, relating to extended medical benefits, shall be construed to apply to enrollees of health maintenance organizations.
 
-Act."
+(g) Any health maintenance organization authorized under this chapter shall be deemed to be an insurer, for the purposes of compliance with chapter 44-17.
 
-6-50-2. Definitions. – In this chapter:
+SECTION 4. Section 44-17-1 of the General Laws in Chapter 47-17 entitled “Taxation of Insurance Companies” is hereby amended to read as follows:
 
-(1) "Community of interest" means a continuing financial interest between the grantor
+44-17-1. Companies required to file – Payment of tax – Retaliatory rates. – (a) Every domestic, foreign, or alien insurance company, mutual association, organization, or other insurer , including any health maintenance organization, as defined in § 27-41-1 and any nonprofit hospital or medical service corporation, as defined in chapters 27-19 and 27-20, except companies mentioned in section 44-17-6 and organizations defined in section 27-25-1, transacting business in this state, shall, on or before March 1 in each year, file with the tax administrator, in the form that he or she may prescribe, a return under oath or affirmation signed by a duly authorized officer or agent of the company, containing information that may be deemed necessary for the determination of the tax imposed by this chapter, and shall at the same time pay an annual tax to the tax administrator of two percent (2%) of the gross premiums on contracts of insurance , except:
 
-and the grantee in either the operation of the dealership business or the marketing of such goods
+(1) Entities subject to chapters 27-19 and 27-20, shall pay the following: one and one-tenth percent (1.1%) of the gross premiums on contracts of insurance, excluding any business related to the administration of programs under Title XIX of the Social Security Act, 42 U.S.C. ; provided, further, notwithstanding any provision of the law to the contrary, installment payments shall equal at least ninety percent (90%) of estimated liability in the first year ; or
 
-or services.
+(2) health maintenance organizations as defined in § 27-41-1, shall pay the following: one and one-tenth percent (1.1%) of the gross premiums on contracts of insurance, excluding any business related to the administration of programs under Title XIX of the Social Security Act, 42 U.S.C.; provided, further, notwithstanding any provision of the law to the contrary, installment payments shall equal at least ninety percent (90%) of estimated liability in the first year ; or
 
-(2) "Dealer" means a person who is a grantee of a dealership situated in this state.
+(3) ocean marine insurance, as referred to in § 44-17-6, covering property and risks within the state, written during the calendar year ending December 31st next preceding, but in the case of foreign or alien companies, except as provided in § 27-2-17(d) the tax is not less in amount than is imposed by the laws of the state or country under which the companies are organized upon like companies incorporated in this state or upon its agents, if doing business to the same extent in the state or country.
 
-(3) "Dealership" means any of the following:
+SECTION 5. Section 44-17-2 of the General Laws in Chapter 44-17 entitled “Taxation of Insurance Companies” is hereby amended to read as follows:
 
-(i) A contract or agreement, either expressed or implied, whether oral or written, between
+44-17-2. Amounts included as gross premiums. – Except where such a charge would be inconsistent with federal law, Gross gross premiums include all premiums and premium deposits and assessments on all policies, certificates, and renewals, written during the year, covering property and risks within the state, policies subsequently cancelled, and reinsurance assumed, whether the premiums and premium deposits and assessments are in the form of money, notes, credits, or other substitute for money, after deducting from the gross premiums the amount of return premiums on the contracts covering property and risks within this state and the amount of premiums for reinsurance assumed, of the property and risks. Mutual companies and companies which transact business on the mutual plan are also allowed to deduct from their premiums and premium deposits and assessments, the so-called dividends or unused or unabsorbed portion of the premiums and premium deposits and assessments applied in part payment of the premiums and premium deposits and assessments or returned to policyholders in cash or credited to policy holders during the year for which the tax is computed. Every domestic company, mutual association, organization, or other insurer, shall include for taxation in like manner and with like deductions premiums and premium deposits and assessments written, procured, or received in this state on business covering property or risks in any other state on which the company has not paid and is not liable to pay a tax to the other state.
 
-two (2) or more persons, by which a person is granted the right to sell or distribute goods or
-
-services, or use a trade name, trademark, service mark, logotype, advertising or other commercial
-
-symbol, in which there is a community of interest in the business of offering, selling or
-
-distributing goods or services at wholesale, retail, by lease, agreement or otherwise.
-
-(4) "Good cause" means:
-
-(i) Failure by a dealer to comply substantially with essential and reasonable requirements
-
-imposed upon the dealer by the grantor, or sought to be imposed by the grantor, which
-
-requirements are not discriminatory as compared with requirements imposed on other similarly
-
-situated dealers either by their terms or in the manner of their enforcement; or
-
-(ii) Bad faith by the dealer in carrying out the terms of the dealership.
-
-(5) "Grantor" means a person who grants a dealership.
-
-(6) "Person" means a natural person, partnership, joint venture, corporation or other
-
-entity.
-
-6-50-3. Purposes; rules of construction; variation by contract. – (a) This chapter shall
-
-be liberally construed and applied to promote its underlying remedial purposes and policies.
-
-(b) The underlying purposes and policies of this chapter are:
-
-(1) To promote the compelling interest of the public in fair business relations between
-
-dealers and grantors, and in the continuation of dealerships on a fair basis;
-
-(2) To protect dealers against unfair treatment by grantors, who inherently have superior
-
-economic power and superior bargaining power in the negotiation of dealerships;
-
-(3) To provide dealers with rights and remedies in addition to those existing by contract
-
-or common law; and
-
-(4) To govern dealerships, including any renewals or amendments, to the full extent
-
-consistent with the constitutions of this state and the United States.
-
-(c) The effect of this chapter may not be varied by contract or agreement. Any contract or
-
-agreement purporting to do so is void and unenforceable to that extent only.
-
-6-50-4. Notice of termination or change in dealership. – Except as provided in this
-
-section, a grantor shall provide a dealer at least ninety (90) days' prior written notice of
-
-termination, cancellation, nonrenewal or substantial change in competitive circumstances. The
-
-notice shall state all the reasons for termination, cancellation, nonrenewal or substantial change in
-
-competitive circumstances and shall provide that the dealer has sixty (60) days in which to rectify
-
-any claimed deficiency. If the deficiency is rectified within sixty (60) days the notice shall be
-
-void. The notice provisions of this section shall not apply if the reason for termination,
-
-cancellation or nonrenewal is insolvency, the occurrence of an assignment for the benefit of
-
-creditors or bankruptcy. If the reason for termination, cancellation, nonrenewal or substantial
-
-change in competitive circumstances is nonpayment of sums due under the dealership, the dealers
-
-shall be entitled to written notice of such default, and shall have ten (10) days in which to remedy
-
-such default from the date of delivery or posting of such notice.
-
-6-50-5. Repurchase of inventories. – If a dealership is terminated by the grantor, the
-
-grantor, at the option of the dealer, shall repurchase all inventories sold by the grantor to the
-
-dealer for resale under the dealership agreement at the fair wholesale market value. This section
-
-applies only to merchandise with a name, trademark, label or other mark on it which identifies the
-
-grantor.
-
-6-50-6. Application to arbitration agreements. -- This chapter shall not apply to
-
-provisions for the binding arbitration of disputes contained in a dealership agreement, if the
-
-criteria for determining whether good cause existed for a termination, cancellation, nonrenewal or
-
-substantial change of competitive circumstances, and the relief provided is no less than that
-
-provided for in this chapter.
-
-6-50-7. Action for damages and injunctive relief. – If any grantor violates this chapter,
-
-a dealer may bring an action against such grantor in any court of competent jurisdiction for
-
-damages sustained by the dealer as a consequence of the grantor's violation, together with the
-
-actual costs of the action, including reasonable actual attorneys' fees, and the dealer also may be
-
-granted injunctive relief against unlawful termination, cancellation, nonrenewal or substantial
-
-change of competitive circumstances.
-
-6-50-8. Temporary injunctions. – In any action brought by a dealer against a grantor
-
-under this chapter, any violation of this chapter by the grantor is deemed an irreparable injury to
-
-the dealer in determining if temporary injunctions should issue.
-
-6-50-9. Nonapplicability. – This chapter shall not apply to intoxicating liquor
-
-dealerships, motor vehicle dealerships, insurance agency relationships, any relationship relating
-
-to the sale or administration of insurance or any similar contract with an entity organized under
-
-chapters 19 or 20 of title 27, fuel distribution dealerships, and door to door sales dealerships.
-
-SECTION 2. This act shall take effect upon passage.
-
-=======
-
-LC02096/SUB A
-
-=======
+SECTION 6. This article shall take effect on January 1, 2008.
