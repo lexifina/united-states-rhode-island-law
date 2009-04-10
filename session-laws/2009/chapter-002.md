@@ -1,275 +1,159 @@
-# Chapter 2: Public Officers And Employees - Retirement System - Contribution And Benefits
+# Chapter 2: Borrowing In Anticipation Of Receipts From Taxes And
 
-Chapter 002
+ARTICLE 2 SUBSTITUTE A
 
-2009 -- S 0094
+RELATING TO BORROWING IN ANTICIPATION OF RECEIPTS FROM TAXES AND
 
-Enacted 01/28/09
+INTERFUND BORROWING
 
-A N A C T
+SECTION 1. (a) The State of Rhode Island is hereby authorized to borrow during its
 
-RELATING TO PUBLIC OFFICERS AND EMPLOYEES - RETIREMENT SYSTEM - CONTRIBUTION AND BENEFITS
+fiscal year ending June 30, 2010, in anticipation of receipts from taxes such sum or sums, at such
 
-Introduced By: Senators C Levesque, DeVall , and Gallo
+time or times and upon such terms and conditions not inconsistent with the provisions and
 
-Date Introduced: January 27, 2009
+limitations of Section 17 of Article VI of the constitution of Rhode Island , as the general
 
-It is enacted by the General Assembly as follows:
+treasurer , with the advise of the Governor, shall deem for the best interests of the state, provided
 
-SECTION 1. Legislative findings.
+that the amounts so borrowed shall not exceed three hundred and fifty million dollars
 
-The general assembly finds that an unacceptable backlog of unemployment security
+($350,000,000), at any time outstanding. The state is hereby further authorized to give its
 
-claims has occurred during this period of unusually high unemployment. As of January 20, the
+promissory note or notes signed by the general treasurer and counter-signed by the secretary of
 
-department of labor and training had over ten thousand (10,000) Internet filed claims to be
+state for the payment of any sum so borrowed. Any such proceeds shall be invested by the
 
-processed , one thousand two hundred (1, 200) individuals waiting for return phone calls and one
+general treasurer until such time as they are needed. The interest income earned from such
 
-thousand twenty-seven (1,027) emails to answer from individuals inquiring on claims or
+investments shall be used to pay the interest on the promissory note or notes, or other forms of
 
-payments ; and
+obligations , and any expense of issuing the promissory note or notes, or other forms of
 
-That the unemployment insurance service center is not adequately staffed to handle the
+obligations , with the balance remaining at the end of said fiscal year, if any, shall be used toward
 
-volume of calls and Internet claims being filed on a daily basis; and
+the payment of long-term debt service of the state, unless prohibited by federal law or regulation.
 
-That all claimants cannot access the phone lines to certify for payments on Sundays.
+(b) Notwithstanding any other authority to the contrary, duly authorized bonds or notes of
 
-Although approximately twenty thousand (20,000) claimants are successful in authorizing
+the state issued during the fiscal year ending June 30, 2010 may be issued in the form of
 
-payments on Sundays, ten thousand (10,000) are not due to busy signals and disconnects; and
+commercial paper, so-called. In connection herewith, the state, acting through the general
 
-That the department receives over three thousand (3,000) paper payment certification
+treasurer , may enter into agreements with banks, trust companies or other financial institutions
 
-forms for customers that have filed initial claims and are serving a waiting period, have pending
+within or outside the state, whether in the form of letters or lines of credit, liquidity facilities,
 
-issues , or are behind in receiving payments; and
+insurance or other support arrangements. Any notes issued as commercial paper shall be in such
 
-That customers cannot currently file for the extended benefits programs on the Internet,
+amounts and bear such terms as the general treasurer, with the advice of the governor, shall
 
-but rather must contact the unemployment insurance service center by telephone or in person, and
+determine , which may include provisions for prepayment at any time with or without premium at
 
-that Internet claims for regular employment insurance benefits requires manual processing; and
+the option of the state. Such notes may be sold at a premium or discount, and may bear interest or
 
-That the federal government will provide over ninety-five (95%) percent of the funding
+not and, if interest bearing, may bear interest at such rate or rates variable from time to time as
 
-for additional staffing during this period of high state and national unemployment; and
+determined by the Federal Reserve Bank Composite Index of Commercial Paper, or the
 
-As a result of these findings, the general assembly hereby amends section 39-10-36 to
+Municipal Market Data General Market Index or other similar commercial paper offerings, or
 
-authorize the department to hire retirees with experience as unemployment insurance claims
+other method specified in any agreement with brokers for the placement or marketing of any such
 
-interviewers from the passage of this legislation through March 1, without loss of current pension
+notes issued as commercial paper, or other like agreements. Any such agreement may also
 
-benefits ; and
+include such other covenants and provisions for protecting the rights, security and remedies of the
 
-Directs the department to utilize federal funding to hire sufficient additional employment
+lenders as may, in the discretion of the general treasurer, be reasonable, legal and proper. The
 
-and training interviewers as necessary to eliminate backlogs and provide payments to qualified
+general treasurer may also enter into agreements with brokers for the placement or marketing of
 
-claimants as rapidly as allowable under state and federal laws and regulation and to expand
+any such notes of the state issued as commercial paper. Any notes to the state issued as
 
-business hours to allow more opportunities for claimants to contact the unemployment insurance
+commercial paper in anticipation of receipts from taxes in any fiscal year must also be issued in
 
-service center; and
+accordance with the provisions of Section 17 of Article VI of the constitution of Rhode Island and
 
-Directs the department to increase the number of phone lines and upgrade current Internet
+within the limitations set forth in Subsection (a) of Section 1 of this Article.
 
-applications to allow weekly certification by Internet and telephone, increase use of the Internet
+(c) Notwithstanding any other authority to the contrary, other forms of obligations of the
 
-and decrease phone contacts, and eliminate to the maximum extent possible manual mailing and
+state not to exceed twenty million dollars ($20,000,000) of the three hundred fifty million dollar
 
-processing .
+($350,000,000) amount authorized in Section 1 may be issued during the fiscal year ending June
 
-SECTION 2. Section 36-10-36 of the General Laws in Chapter 36-10 entitled
+30, 2010 in the form of a commercial or business credit account, at any time outstanding, with
 
-"Retirement System-Contributions and Benefits" is hereby amended to read as follows:
+banks , trust companies or other financial institutions within or outside the state in order to finance
 
-36-10-36. Post retirement employment. -- (a) On and after July 7, 1994, no member
+a payables incentive program for the state with its vendors. Any such forms of obligations entered
 
-who has retired under the provisions of titles 16, 36, or 45 may be employed or reemployed by
+into pursuant to this subsection shall be in such amounts and bear such terms as the general
 
-any state agency or department unless any and all retirement benefits to which he or she may be
+treasurer , with the advice of the governor, shall determine, which may include provisions for
 
-entitled by virtue of the provisions of titles 16, 36 or 45 are suspended for the duration of any
+prepayment at any time with or without premium at the option of the state. Any such forms of
 
-employment or reemployment. No additional service credits shall be granted for any post-
+obligations entered into pursuant to this subsection may also include such other covenants and
 
-retirement employment or reemployment and no deductions shall be taken from an individual's
+provisions for protecting the rights, security and remedies of the lenders as may, in the discretion
 
-salary for retirement contribution. Notice of any such post-retirement employment or
+of the general treasurer, be reasonable, legal and proper. Any such forms of obligations entered
 
-reemployment shall be sent monthly to the retirement board by the employing agency or
+into pursuant to this subsection must also be issued in accordance with the provisions of Section
 
-department and by the retired member.
+17 of Article VI of the Constitution of Rhode Island and within the limitations set forth in
 
-(b) Any member who has retired under the provisions of titles 16, 36, or 45 may be
+Subsection (a) of Section 1 of this Article.
 
-employed or reemployed by any municipality within the state, which municipality has accepted
+SECTION 2. Section 35-3-23 of the General Laws in Chapter 35-3 entitled “State
 
-the provisions of chapter 21 of title 45 and which participates in the municipal employees'
+Budget” is hereby amended to read as follows:
 
-retirement system for a period of not more than seventy-five (75) working days or one hundred
+35-3-23. Interfund transfers. -- (a) The governor may make an interfund transfer to the
 
-fifty (150) half days with half day pay in any one calendar year without any forfeiture of or
+general fund . Prior to making an interfund transfer the governor shall give five (5) days written
 
-reduction of any retirement benefits and allowances the member is receiving or may receive as a
+notification of the proposed interfund transfer to the speaker of the house, the president of the
 
-retired member. Pension payments shall be suspended whenever this period is exceeded. No
+senate , the chairperson of the house finance committee, the chairperson of the senate finance
 
-additional contributions shall be taken and no additional service credits shall be granted for this
+committee , the minority leader of the senate, and the minority leader of the house.
 
-service . Notice of this employment or re-employment shall be sent monthly to the retirement
+An interfund transfer must comply with this section. An interfund transfer can be made
 
-board by the employer and by the retired member.
+under the following circumstances and on the following conditions:
 
-(c) Any member who has retired under the provisions of title 16, 36, or 45 may be
+(1) The governor must make the findings that:
 
-employed or re-employed by any municipality within the state which has not accepted the
+( i ) All cash in the general fund, including the payroll clearing account, has been or is
 
-provisions of chapter 21 of title 45 and which does not participate in the municipal employees'
+about to be exhausted;
 
-retirement system.
+(ii) The anticipated cash expenditures exceed the anticipated cash available.
 
-(d) Notwithstanding the provisions of this section:
+(2) The governor may make an interfund transfer to the general fund from the:
 
-(1) Any retired member of the system shall be permitted to serve as an elected mayor,
+( i ) Temporary disability fund created in § 28-39-4; and/or
 
-the town administrator, the city administrator, the town manager, the city manager, the chief
+(ii) Intermodal surface transportation fund created in § 35-4-11 . ; and/or
 
-administrative officer or the chief executive officer of any city or town, city or town council
+(iii) Tobacco settlement financing trust fund created in § 42-133-9.
 
-member , school committee member, or unpaid member of any part-time state board or
+(3) Once in each fiscal quarter from each fund the governor may make an interfund
 
-commission or member of any part-time municipal board or commission, and shall continue to be
+transfer . The fund(s) from which money is transferred must be made whole by June 30th in the
 
-eligible for and receive the retirement allowance for service other than that as a mayor,
+same fiscal year as the transfer is made. September 30th of the following fiscal year. A subsequent
 
-administrator , council member, school committee member, or member of any state board or
+transfer from a fund shall not be made until at least six (6) months after the fund has been made
 
-commission or member of any part-time municipal board or commission; provided, however, that
+whole from the previous transfer.
 
-no additional service credits shall be granted for any service under this subsection;
+(4) The interfund transfer may be made notwithstanding the provisions of §§ 28-37-3 and
 
-(2) Any retired member who retired from service at any state college, university, state
+28-39-4.
 
-school , or who retired from service as a teacher under the provisions of title 16, or who retired
+SECTION 3. Section 1 of this article shall take effect upon passage. Section 2 of this
 
-from service under title 36 or title 45, may be employed or reemployed, on a part-time basis, by
-
-any state college, university or state school for the purpose of providing classroom instruction,
-
-academic advising of students and/or coaching. Compensation shall be provided at a level not to
-
-exceed the salary provided to other faculty members employed under a collective bargaining
-
-agreement at the institution. In no event shall "part-time" mean gross pay of more than fifteen
-
-thousand dollars ($15,000) in any one calendar year. Any retired member who provides such
-
-instruction or service shall do so without forfeiture or reduction of any retirement benefit or
-
-allowance ; and provided, however, that no additional service credits shall be granted for any
-
-service under this subsection;
-
-(3) Any retired member who retired from service as a teacher under the provisions of
-
-title 16, or as a state employee who while an active state employee was certified to teach driver
-
-education by the department of elementary and secondary education or by the board of governors
-
-for higher education, may be employed or reemployed, on a part-time basis, by the department of
-
-elementary and secondary education or by the board of governors for higher education for the
-
-purpose of providing classroom instruction in driver education courses in accordance with section
-
-31-10-19 and/or motorcycle driver education courses in accordance with section 31-10.1-1.1. In
-
-no event shall "part-time" mean gross pay of more than fifteen thousand dollars ($15,000) in any
-
-one calendar year. Any retired teacher who provides that instruction shall do so without forfeiture
-
-or reduction of any retirement benefit or allowance the retired teacher is receiving as a retired
-
-teacher ; provided, however, that no additional service credits shall be granted for any service
-
-under this subsection; and
-
-(4) Any retired member who retired from service as a registered nurse may be employed
-
-or reemployed, on a per diem basis, for the purpose of providing professional nursing care and/or
-
-services at a state operated facility in Rhode Island . In no event shall "part-time" mean gross pay
-
-of more than twelve thousand dollars ($12,000) in any one calendar year. Any retired nurse who
-
-provides such care and/or services shall do so without forfeiture or reduction of any retirement
-
-benefit or allowance the retired nurse is receiving as a retired nurse; provided, however, that no
-
-additional service credits shall be granted for any service under this subsection.
-
-(5)(a) Any retired member who retired from service with the department of labor and
-
-training , is proficient in the processing of unemployment insurance claims, as established by the
-
-department , and has extensive experience working in the administration of the unemployment
-
-insurance program may be employed or reemployed by the department for the purpose processing
-
-unemployment insurance claims between January 27, 2009 and March 1, 2009 without any
-
-forfeiture of or reduction of any retirement benefits and allowances that he or she is receiving or
-
-may receive. Compensation shall be provided at a level not to exceed the salary provided to
-
-others employed under the collective bargaining agreement. Pension payments shall be suspended
-
-whenever this period is exceeded. No additional contributions shall be taken and no additional
-
-service credits shall be granted for this service. Notice of this employment or re-employment
-
-shall be sent monthly to the retirement board by the employer and by the retired member.
-
-(b) The provisions of subsection 36-10-36 (d) (5) (a) shall expire on March 2, 2009.
-
-SECTION 3. Reporting date.
-
-(a) One day after the effective date of this act, and each week thereafter for the
-
-remainder of the period during which claimants are eligible for any extended benefit programs,
-
-the department shall report to the chairperson of the house finance committee and the chairperson
-
-of the senate finance committee with copies to the house and senate fiscal advisors for the day
-
-prior to submission of the reports, which report shall contain:
-
-(1) The number of individuals receiving unemployment compensation, by category of
-
-benefits ;
-
-(2) The number of individuals certified as eligible in the waiting period;
-
-(3) The number of Internet claims waiting to be processed;
-
-(4) The number of phone claims waiting for return phone calls;
-
-(5) The number of emails awaiting response;
-
-(6) The number of unemployment insurance claims interviewers by category of full-time,
-
-retired , and part time; and
-
-(7) Business hours.
-
-SECTION 4. This act shall take effect upon passage.
-
-=======
-
-LC00830
-
-=======
+article shall take effect on April 10, 2009.
