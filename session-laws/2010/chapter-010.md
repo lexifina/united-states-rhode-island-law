@@ -1,397 +1,241 @@
-# Chapter 10: State Retirement System
+# Chapter 10: Rhode Island Resource Recovery Corporation
 
-Chapter 010
+ARTICLE 10 SUBSTITUTE A
 
-2010 -- S 2818
+RELATING TO RHODE ISLAND RESOURCE RECOVERY CORPORATION
 
-Enacted 05/01/10
+SECTION 1. Section 23-18.8-2 of the General Laws in Chapter 23-18.8 entitled “Waste
 
-A N A C T
+Recycling” is hereby amended to read as follows:
 
-RELATING TO STATE RETIREMENT SYSTEM
+23-18.8-2. Legislative findings. -- The general assembly recognizes and declares that:
 
-Introduced By: Senator Daniel DaPonte
+(1) Any environmentally and economically sound solid waste management system must
 
-Date Introduced: April 28, 2010
+incorporate recycling;
 
-It is enacted by the General Assembly as follows:
+(2) A sound recycling program will be best achieved by cooperation of the Rhode
 
-SECTION 1. Section 36-10-2 of the General Laws in Chapter 36-10 entitled "Retirement
+Island resource recovery corporation , the department of administration, the department of
 
-System-Contributions and Benefits" is hereby amended to read as follows:
+environmental management and the cities and towns of the state;
 
-36-10-2. State contributions. -- (a) The State of Rhode Island shall make its contribution
+(3) All solid waste capable of being recycled should be recycled, as a target, no less
 
-for the maintenance of the system, including the proper and timely payment of benefits in
+than thirty-five percent (35%) of the solid waste generated in the state should be disposed of
 
-accordance with the provisions of this chapter and chapters 8, 16, 28, 31 and 42 of this title, by
+through recycling; every effort should be made to exceed this target;
 
-annually appropriating an amount equal to a percentage of the total compensation paid to the
+(4) A recycling facility should be operational at the central landfill;
 
-active membership. The percentage shall be computed by the actuary employed by the retirement
+(5) Upon full implementation of the recycling program, all solid waste management,
 
-system and shall be certified by the retirement board to the director of administration on or before
+both from cities and towns, and from commercial establishments, will be separated into
 
-the fifteenth day of October in each year. In arriving at the yearly employer contribution the
+recyclable and nonrecyclable components;
 
-actuary shall determine the value of:
+(6) Recycling operations should begin at resource recovery plants upon initiation of
 
-(1) The contributions made by the members;
+plant operations;
 
-(2) Income on investments; and
+(7) In order to develop a workable implementation schedule the department of
 
-(3) Other income of the system.
+environmental management should develop schedules for the entry of cities and towns into the
 
-(b) The Actuary shall thereupon compute the yearly employer contribution that will:
+source separation system;
 
-(1) Pay the actuarial estimate of the normal cost for the next succeeding fiscal year;
+(8) Private contractor arrangements for recovery of recyclables at the point of origin or
 
-(2) Amortize the unfunded liability of the system as of June 30, 1999 utilizing a time
+at the municipal level should be encouraged and not interfered with;
 
-period not to exceed thirty (30) years.
+(9) Recyclable materials recovered at recycling facilities are to be made available to
 
-(3) Provided, that the employer contribution shall be deferred from the effective date of
+private industry in the first instance, and where cost effective, operation of recycling facilities
 
-this act until June 15, 2010. The amounts that would have been contributed shall be deposited in a
+should be by the private sector;
 
-special fund and not used for any purpose.
+(10) The corporation should provide, for a period of three (3) years, the reasonable
 
-(c) The State of Rhode Island shall remit to the general treasurer the employer's share of
+additional allowable costs for implementing this program for the cities and towns;
 
-the contribution for state employees, state police, and judges on a payroll frequency basis, and for
+(11) The definition of recyclable materials should be the responsibility of the
 
-teachers in a manner pursuant to section 16-16-22.
+department of environmental management; provided, that the definition shall include, but not be
 
-(d) (1) In accordance with the intent of section 36-8-20 that the retirement system satisfy
+limited to, plastic materials that contain the plastic resins used to produce labeled (1) through (7)
 
-the requirements of section 401(a) of the Internal Revenue Code of 1986, the state shall pay to the
+with the numbers clearly marked on the product and contained in a triangle formed by chasing
 
-retirement system:
+arrows . The products shall be generated as part of daily, municipal, non-municipal residential, or
 
-( i ) By June 30, 1995, an amount equal to the sum of the benefits paid to state legislators
+commercial activities , . and the The corporation shall accept these materials plastic materials
 
-pursuant to section 36-10-10.1 in excess of ten thousand dollars ($10,000) per member (plus
+labeled (3) through (7) for recycling no later than January 1, 2011 June 30, 2013. Plastic resin
 
-accrued interest on such amount at eight percent (8%)) for all fiscal years beginning July 1, 1991,
+by-products , or products produced for industrial use, shall not be required to be accepted at the
 
-and ending June 30, 1995, but this amount shall be paid only if section 36-10-10.1(e) becomes
+recycling facility, unless deemed appropriate for processing by the corporation. The definition
 
-effective January 1, 1995; and
+should be changed from time to time depending upon new technologies, economic conditions,
 
-(ii) By December 31, 1994, twenty million seven hundred eighty eight thousand eight
+waste stream characteristics, environmental effects, or other factors;
 
-hundred twelve dollars and nineteen cents ($20,788,812.19) plus accrued interest on that amount
+(12) Telephone directories, five hundred thousand (500,000) of which, at an average
 
-at eight percent (8%) compounded monthly beginning March 1, 1991, and ending on the date this
+weight of five and one-quarter (5.25) pounds, are distributed yearly in the state, contribute
 
-payment is completed (reduced by amortized amounts already repaid to the retirement system
+significantly to the solid waste stream, which would be greatly reduced if directories were printed
 
-with respect to the amounts withdrawn by the state during the fiscal year July 1, 1990 -- June 30,
+on recyclable paper and bound with a binder which will not interfere with recyclability.
 
-1991); and
+(13) Any person who generates commercial solid waste and employs fifty (50) or more
 
-(iii) By June 30, 1995, the sum of the amounts paid by the retirement system for retiree
+employees , shall contract for recycling services as part of any agreement between a private waste
 
-health benefits described in section 36-12-4 for all fiscal years beginning July 1, 1989, and ending
+hauler and the commercial establishment for the disposal of solid waste. A commercial
 
-June 30, 1994, to the extent that the amounts were not paid from the restricted fund described in
+establishment of any size may work with the city or town where it is located to consider options
 
-subsection (c).
+that would allow the city or town to collect the commercial recyclables generated by the
 
-(2) Any and all amounts paid to the retirement system under this subsection shall not
+commercial establishment.
 
-increase the amount otherwise payable to the system by the state of Rhode Island under
+SECTION 2. Section 23-19-31 of the General Laws in Chapter 23-19 entitled “Health
 
-subsection (a) for the applicable fiscal year. The actuary shall make such adjustments in the
+and Safety” is hereby amended to read as follows:
 
-amortization bases and other accounts of the retirement system as he or she deems appropriate to
+23-19-31. Recycling facility at central landfill. -- The Rhode Island resource recovery
 
-carry out the provisions and intent of this subsection.
+corporation shall construct a recycling facility at the state's central landfill. This facility will
 
-(e) In addition to the contributions provided for in subsection (a) through (c) and in order
+receive separated recyclable waste as defined by the department of environmental management;
 
-to provide supplemental employer contributions to the retirement system, commencing in fiscal
+provided , that the definition shall include, but not be limited to, plastic materials that contain the
 
-year 2006, and each year thereafter:
+plastic resins used to produce products labeled (1) through (7) with the numbers clearly marked
 
-(1) For each fiscal year in which the actuarially determined state contribution rate for
+on the product and contained in a triangle formed by chasing arrows. The products shall be
 
-state employees is lower than that for the prior fiscal year, the governor shall include an
+generated as part of daily, municipal, non-municipal residential, or commercial activities , . and the
 
-appropriation to that system equivalent to twenty percent (20%) of the rate reduction for the
+The corporation shall accept these materials plastic materials labeled (3) through (7) for recycling
 
-state's contribution rate for state employees to be applied to the actuarial accrued liability of the
+no later than January 1, 2011 June 30, 2013 . Plastic resin by-products, or products produced for
 
-state employees' retirement system for state employees for each fiscal year;
+industrial use, shall not be required to be accepted at the recycling facility, unless deemed
 
-(2) For each fiscal year in which the actuarially determined state contribution rate for
+appropriate for processing by the corporation. The corporation shall use its reasonable efforts to
 
-teachers is lower than that for the prior fiscal year, the governor shall include an appropriation to
+market the recyclable materials to local commercial users of the material, including
 
-that system equivalent to twenty percent (20%) of the rate reduction for the state's share of the
+owners/tenants located in any industrial/business park developed pursuant to § 23-19-35.1(c),
 
-contribution rate for teachers to be applied to the actuarial accrued liability of the state employees'
+consistent with receiving optimum prices. The corporation shall also use its reasonable efforts to
 
-retirement system for teachers for each fiscal year;
+market finished goods made from recyclable materials to local commercial users of those goods,
 
-(3) The amounts to be appropriated shall be included in the annual appropriation bill and
+and shall offer these goods for sale through a quarterly competitive bid process consistent with
 
-shall be paid by the general treasurer into the retirement system.
+industry practices. No bid contract shall exceed one calendar year. The corporation shall provide
 
-(f) While the retirement system's actuary shall not adjust the computation of the annual
+a thirty (30) calendar day prior public notice for any bid contract which would exceed one month.
 
-required contribution for the year in which supplemental contributions are received, such
+Neither the corporation nor any private concern operating the recycling facility pursuant to §§ 23-
 
-contributions once made may be treated as reducing the actuarial liability remaining for
+19-3(10) and 23-19-9(a )( 6) shall purchase recyclable materials from the facility or for processing
 
-amortization in the next following actuarial valuation to be performed.
+at that facility. The corporation will provide this service at no tipping cost to the cities and towns
 
-SECTION 2. Section 16-16-22 of the General Laws in Chapter 16-16 entitled "Teachers'
+for materials delivered to the recycling facility.
 
-Retirement" is hereby amended to read as follows:
+SECTION 3. Section 39-3-11.2 of the General Laws in Chapter 39-3 entitled "Regulatory
 
-16-16-22. Contributions to state system. -- (a) Each member shall contribute into the
+Powers of Administration" is hereby repealed.
 
-system nine and one-half percent (9.5%) of compensation as his or her share of the cost of
+39-3-11.2. Interim rates. -- Notwithstanding the provisions of titles 23 and 39, the
 
-annuities , benefits, and allowances. The employer contribution on behalf of teacher members of
+municipal tipping fee charged by the resource recovery corporation shall be as follows:
 
-the system shall be in an amount that will pay a rate percent of the compensation paid to the
+(1) Thirty-two dollars ($32.00) per ton from July 1, 2009 to June 30, 2010, for any
 
-members , according to the method of financing prescribed in the State Retirement Act in chapters
+municipality that recycles between zero percent (0%) and twenty-three and ninety-nine
 
-8 -- 10 of title 36. This amount shall be paid by the state, and sixty percent (60%) by the city,
+hundredths percent (23.99%) of its solid waste at the corporation's material recycling facility
 
-town , local educational agency, or any formalized commissioner approved cooperative service
+("MRF") in Johnston .
 
-arrangement by whom the teacher members are employed, with the exception of teachers who
+(2) Thirty-one dollars ($31.00) per ton from July 1, 2009 to June 30, 2010, for any
 
-work in federally funded projects. Provided, however, that the rate percent paid shall be rounded
+municipality that recycles between twenty-four percent (24%) and twenty-nine and ninety-nine
 
-to the nearest hundredth of one percent (.01%).
+hundredths percent (29.99%) of its solid waste at the Corporation's ("MRF") in Johnston .
 
-(b) The employer contribution on behalf of teacher members of the system who work in
+(3) Thirty dollars ($30.00) per ton from July 1, 2009 to June 30, 2010, for any
 
-fully or partially federally funded programs shall be prorated in accordance with the share of the
+municipality that recycles between thirty percent (30%) and thirty-four and ninety-nine
 
-contribution paid from the funds of the federal, city, town, or local educational agency, or any
+hundredths percent (34.99%) of its solid waste at the Corporation's ("MRF") in Johnston .
 
-formalized commissioner approved cooperative service arrangement by whom the teacher
+(4) Twenty-nine dollars ($29.00) per ton from July 1, 2009 to June 30, 2010, for any
 
-members are approved.
+municipality that recycles thirty-five percent (35%) or more of its solid waste at the Corporation's
 
-(c) In case of the failure of any city, town, or local educational agency, or any formalized
+("MRF") in Johnston .
 
-commissioner approved cooperative service arrangement to pay to the state retirement system the
+(5) The corporation shall issue a rebate not later than September 1, 2010 to those
 
-amounts due from it under this section within the time prescribed, the general treasurer is
+municipalities qualifying for a year end tipping fee adjustment according to the municipality's
 
-authorized to deduct the amount from any money due the city, town, or local educational agency
+actual recorded tonnage delivered to the MRF in Johnston , and in accordance with the provisions
 
-from the state.
+of the municipality's current-year signed solid waste and recycling services agreement with the
 
-(d) The employer's contribution shared by the state shall be paid in the amounts
+corporation .
 
-prescribed in this section for the city, town, or local educational agency and under the same
+SECTION 4. Chapter 23-19 of the General Laws entitled "Rhode Island Resource
 
-payment schedule. Notwithstanding any other provisions of this chapter, the city, town, or local
+Recovery Corporation" is hereby amended by adding thereto the following section:
 
-educational agency or any formalized commissioner approved cooperative service arrangement
+23-19-13.5. Interim rates. – The municipal tipping fee charged by the resource recovery
 
-shall remit to the general treasurer of the state the local employer's share of the teacher's
+corporation shall be as follows:
 
-retirement payments on a monthly basis, payable by the fifteenth (15th) of the following month ,
+(1) Thirty-two dollars ($32.00) per ton from July 1, 2010 to June 30, 2011, for any
 
-provided that the employer contribution shall be deferred from the effective date of this act until
+municipality that recycles between zero percent (0%) and twenty-three and ninety-nine
 
-June 15, 2010 . The amounts that would have been contributed shall be deposited by the state in a
+hundredths percent (23.99%) of its solid waste at the Corporation's material recycling facility
 
-special fund and not used for any purpose. The general treasurer, upon receipt of the local
+("MRF") in Johnston .
 
-employer's share, shall effect transfer of a matching amount of money from the state funds
+(2) Thirty-one dollars ($31.00) per ton from July 1, 2010 to June 30, 2011, for any
 
-appropriated for this purpose by the general assembly into the retirement fund , provided that for
+municipality that recycles between twenty-four percent (24%) and twenty-nine and ninety-nine
 
-the period from the effective date of this act until June 15, 2010, the general treasurer shall not
+hundredths percent (29.99%) of its solid waste at the Corporation's ("MRF") in Johnston .
 
-make such transfer .
+(3) Thirty dollars ($30.00) per ton from July 1, 2010 to June 30, 2011, for any
 
-Upon reconciliation of the final amount owed to the retirement fund for the employer
+municipality that recycles between thirty percent (30%) and thirty-four and ninety-nine
 
-share , the state shall ensure that any local education aid reduction assumed for the FY 2010
+hundredths percent (34.99%) of its solid waste at the Corporation's ("MRF") in Johnston .
 
-revised budget in excess of the actual savings is restored to the respective local entities.
+(4) Twenty-nine dollars ($29.00) per ton from July 1, 2010 to June 30, 2011, for any
 
-(e) This section is not subject to sections 45-13-7 through 45-13-10.
+municipality that recycles thirty-five percent (35%) or more of its solid waste at the Corporation’s
 
-SECTION 3. Section 8-3-17 of the General Laws in Chapter 8-3 entitled "Justices of
+(“MRF”) in Johnston .
 
-Supreme, Superior , and Family Courts" is hereby amended to read as follows:
+(5) The Corporation shall issue a rebate not later than September 1, 2011 to those
 
-8-3-17. State contributions. -- The state of Rhode Island shall make its contribution for
+municipalities qualifying for a year-end tipping fee adjustment according to the municipality’s
 
-the maintaining of the system established by section 8-3-16 and providing the annuities, benefits,
+actual recorded tonnage delivered to the MRF in Johnston , and in accordance with the provisions
 
-and retirement allowances in accordance with the provisions of this chapter by annually
+of the municipality’s current-year signed solid waste and recycling services agreement with the
 
-appropriating an amount which will pay a rate percent of the compensation paid after December
+corporation .
 
-31, 1989 to judges engaged after December 31, 1989. Such rate percent shall be computed and
+SECTION 5. Sections 1 and 2 shall take effect upon passage. Sections 3 and 4 shall take
 
-certified in accordance with the procedures set forth in sections 36-8-13 and 36-10-2 under rules
-
-and regulations promulgated by the retirement board pursuant to section 36-8-3. Provided, that
-
-the employer contribution shall be deferred from the effective date of this act until June 15, 2010.
-
-The amounts that would have been contributed shall be deposited in a special fund and not used
-
-for any purpose.
-
-SECTION 4. Section 42-28-22.2 of the General Laws in Chapter 42-28 entitled "State
-
-Police" is hereby amended to read as follows:
-
-42-28-22.2. State contributions. -- The state of Rhode Island shall make its contribution
-
-for the maintaining of the system established by section 42-28-22.1 and providing the annuities,
-
-benefits , and retirement allowances in accordance with the provisions of this chapter by annually
-
-appropriating an amount which will pay a rate percent of the compensation paid after July 1, 1989
-
-to members of the state police hired after July 1, 1987. This rate percent shall be computed and
-
-certified in accordance with the procedures set forth in sections 36-8-13 and 36-10-2 under rules
-
-and regulations promulgated by the retirement board pursuant to section 36-8-3. Provided, that
-
-the employer contribution shall be deferred from the effective date of this act until June 15, 2010.
-
-The amounts that would have been contributed shall be deposited in a special fund and not used
-
-for any purpose.
-
-SECTION 5. Section 35-6-1 of the General Laws in Chapter 35-6 entitled "Accounts and
-
-Control" is hereby amended to read as follows:
-
-35-6-1. Controller -- Duties in general. -- (a) Within the department of administration
-
-there shall be a controller who shall be appointed by the director of administration pursuant to
-
-chapter 4 of title 36. The controller shall be responsible for accounting and expenditure control
-
-and shall be required to:
-
-(1) Administer a comprehensive accounting and recording system which will classify the
-
-transactions of the state departments and agencies in accordance with the budget plan;
-
-(2) Maintain control accounts for all supplies, materials, and equipment for all
-
-departments and agencies except as otherwise provided by law;
-
-(3) Prescribe a financial, accounting, and cost accounting system for state departments
-
-and agencies;
-
-(4) Preaudit all state receipts and expenditures;
-
-(5) Prepare financial statements required by the several departments and agencies, by the
-
-governor , or by the general assembly;
-
-(6) Approve the orders drawn on the general treasurer; provided, that the preaudit of all
-
-expenditures under authority of the legislative department and the judicial department by the state
-
-controller shall be purely ministerial, concerned only with the legality of the expenditure and
-
-availability of the funds, and in no event shall the state controller interpose his or her judgment
-
-regarding the wisdom or expediency of any item or items of expenditure;
-
-(7) Prepare and timely file, on behalf of the state, any and all reports required by the
-
-United States , including, but not limited to, the internal revenue service, or required by any
-
-department or agency of the state, with respect to the state payroll; and
-
-(8) Prepare a preliminary closing statement for each fiscal year. The controller shall
-
-forward the statement to the chairpersons of the house finance committee and the senate finance
-
-committee , with copies to the house fiscal advisor and the senate fiscal and policy advisor, by
-
-September 1 following the fiscal year ending the prior June 30 or thirty (30) days after enactment
-
-of the appropriations act, whichever is later. The report shall include but is not limited to:
-
-( i ) A report of all revenues received by the state in the completed fiscal year, together
-
-with the estimates adopted for that year as contained in the final enacted budget, and together
-
-with all deviations between estimated revenues and actual collections. The report shall also
-
-include cash collections and accrual adjustments;
-
-(ii) A comparison of actual expenditures with each of the actual appropriations,
-
-including supplemental appropriations and other adjustments provided for in the Rhode Island
-
-General Laws;
-
-(iii) A statement of the opening and closing surplus in the general revenue account; and
-
-(iv) A statement of the opening surplus, activity, and closing surplus in the state budget
-
-reserve and cash stabilization account and the state bond capital fund.
-
-(b) The controller shall provide supporting information on revenues, expenditures,
-
-capital projects, and debt service upon request of the house finance committee chairperson, senate
-
-finance committee chairperson, house fiscal advisor, or senate fiscal and policy advisor.
-
-(c) Upon issuance of the audited annual financial statement, the controller shall provide a
-
-report of the differences between the preliminary financial report and the final report as contained
-
-in the audited annual financial statement.
-
-(d) Upon issuance of the audited financial statement, the controller shall transfer all
-
-general revenues received in the completed fiscal year net of transfer to the state budget reserve
-
-and cash stabilization account as required by section 35-3-20 in excess of those estimates adopted
-
-for that year as contained in the final enacted budget to the employees' retirement system of the
-
-state of Rhode Island as defined in section 36-8-2.
-
-(e) The controller shall create a special fund not part of the general fund and shall deposit
-
-amounts equivalent to all deferred contributions under this act into that fund. From the special
-
-funds for deferred contributions to the retirement system, the controller shall transfer the amounts
-
-due to the retirement system to the general treasurer who shall transfer such amounts into the
-
-retirement fund as appropriate.
-
-(e) The controller shall create a special fund not part of the general fund and shall deposit
-
-amounts equivalent to all deferred contributions under this act into that fund. Any amounts
-
-remaining in the fund on June 15, 2010, shall be transferred to the general treasurer who shall
-
-transfer such amounts into the retirement system as appropriate.
-
-SECTION 6. This act shall take effect upon passage.
-
-=======
-
-LC02517
-
-=======
+effect on July 1, 2010.
