@@ -1,293 +1,565 @@
-# Chapter 8: Taxation -- Motor Vehicle And Trailer Excise Tax Elimination Act Of 1988
+# Chapter 8: Restricted Receipt Accounts
 
-Chapter 008
+ARTICLE 8 SUBSTITUTE A AS AMENDED
 
-2010 -- H 8064 AS AMENDED
+RELATING TO RESTRICTED RECEIPT ACCOUNTS
 
-Enacted 05/01/10
+SECTION 1. Section 35-4-27 of the General Laws in Chapter 35-4 entitled “State
 
-A N A C T
+Funds” is hereby amended to read as follows:
 
-RELATING TO TAXATION -- MOTOR VEHICLE AND TRAILER EXCISE TAX ELIMINATION ACT OF 1988
+35-4-27. Indirect cost recoveries on restricted receipt accounts. -- Indirect cost
 
-Introduced By: Representatives Costantino , Carter, and Melo
+recoveries of ten percent (10%) of cash receipts shall be transferred from all restricted receipt
 
-Date Introduced: April 28, 2010
+accounts , to be recorded as general revenues in the general fund. However, there shall be no
 
-It is enacted by the General Assembly as follows:
+transfer from cash receipts with restrictions received exclusively: (1) from contributions from
 
-SECTION 1. Section 44-34.1-2 of the General Laws in Chapter 44-34.1 entitled "Motor
+non-profit charitable organizations; (2) from the assessment of indirect cost recovery rates on
 
-Vehicle and Trailer Excise Tax Elimination Act of 1998" is hereby amended to read as follows:
+federal grant funds; or (3) through transfers from state agencies to the department of
 
-44-34.1-2. City and town and fire district reimbursement. -- (a) In fiscal years 2000
+administration for the payment of debt service. These indirect cost recoveries shall be applied to
 
-and thereafter, cities and towns and fire districts shall receive reimbursements, as set forth in this
+all accounts, unless prohibited by federal law or regulation, court order, or court settlement. The
 
-section , from state general revenues equal to the amount of lost tax revenue due to the phase out
+following restricted receipt accounts shall not be subject to the provisions of this section:
 
-or reduction of the excise tax. Cities and towns and fire districts shall receive advance
+Department of Human Services
 
-reimbursements through state fiscal year 2002. In the event the tax is phased out, cities and towns
+Veterans' home – Restricted account
 
-and fire districts shall receive a permanent distribution of sales tax revenue pursuant to section
+Veterans' home – Resident benefits
 
-44-18-18 in an amount equal to any lost revenue resulting from the excise tax elimination. Lost
+Organ transplant fund
 
-revenues must be determined using a base tax rate fixed at fiscal year 1998 levels for each city,
+Veteran's Cemetery Memorial Fund
 
-town , and fire district, except that the Town of Johnston 's base tax rate must be fixed at a fiscal
+Department of Health
 
-year 1999 level.
+Pandemic medications and equipment account
 
-(b) (1) The director of administration shall determine the amount of general revenues to
+Department of Mental Health, Retardation and Hospitals
 
-be distributed to each city and town and fire district for the fiscal years 1999 and thereafter so that
+Eleanor Slater non-Medicaid third-party payor account
 
-every city and town and fire district is held harmless from tax loss resulting from this chapter,
+Hospital Medicare Part D Receipts
 
-assuming that tax rates are indexed to inflation through fiscal year 2003.
+RICLAS Group Home Operations
 
-(2) The director of administration shall index the tax rates for inflation by applying the
+Vigneron Memorial Fund Grant
 
-annual change in the December Consumer Price Index -- All Urban Consumers (CPI-U),
+Department of Environmental Management
 
-published by the Bureau of Labor Statistics of the United States Department of Labor, to the
+National heritage revolving fund
 
-indexed tax rate used for the prior fiscal year calculation; provided, that for state reimbursements
+Environmental response fund II
 
-in fiscal years 2004 and thereafter, the indexed tax rate shall not be subject to further CPI-U
+Underground storage tank registration fees
 
-adjustments . The director shall apply the following principles in determining reimbursements:
+Rhode Island Council on the Arts
 
-( i ) Exemptions granted by cities and towns and fire districts in the fiscal year 1998 must
+Art for public facilities fund
 
-be applied to assessed values prior to applying the exemptions in section 44-34.1-1(c)(1). Cities
+Rhode Island Foundation Grant
 
-and towns and fire districts will not be reimbursed for these exemptions.
+Rhode Island Historical Preservation and Heritage Commission
 
-(ii) City, town, and fire districts shall be reimbursed by the state for revenue losses
+Historic preservation revolving loan fund
 
-attributable to the exemptions provided for in section 44-34.1-1 and the inflation indexing of tax
+Historic Preservation loan fund – Interest revenue
 
-rates through fiscal 2003. Reimbursement for revenue losses shall be calculated based upon the
+State Police Department of Public Safety
 
-difference between the maximum taxable value less personal exemptions and the net assessed
+Forfeited property – Retained
 
-value .
+Forfeitures – Federal
 
-(iii) Inflation reimbursements shall be the difference between:
+Forfeited property – Gambling
 
-(A) The levy calculated at the tax rate used by each city and town and fire district for
+Donation – Polygraph and Law Enforcement Training
 
-fiscal year 1998 after adjustments for personal exemptions but prior to adjustments for
+Rhode Island State Firefighter’s League Training Account
 
-exemptions contained in section 44-34.1-1(c)(1); provided, that for the town of Johnston the tax
+Fire Academy Training Fees Account
 
-rate used for fiscal year 1999 must be used for the calculation; and
+Attorney General
 
-(B) The levy calculated by applying the appropriate cumulative inflation adjustment
+Forfeiture of property
 
-through state fiscal 2003 to the tax rate used by each city and town and fire district for fiscal year
+Federal forfeitures
 
-1998; provided, that for the town of Johnston the tax rate used for fiscal year 1999 shall be used
+Attorney General multi-state account
 
-for the calculation after adjustments for personal exemptions but prior to adjustments for
+Department of Administration
 
-exemptions contained in section 44-34.1-1.
+Restore and replacement – Insurance coverage
 
-(c) (1) Funds shall be distributed to the cities and towns and fire districts as follows:
+Convention Center Authority rental payments
 
-( i ) On October 20, 1998, and each October 20 thereafter through October 20, 2001,
+Investment Receipts – TANS
 
-twenty- five percent (25%) of the amount calculated by the director of administration to be the
+Car Rental Tax/Surcharge-Warwick Share
 
-difference for the upcoming fiscal year.
+OPEB System Restricted Receipt Account
 
-(ii) On February 20, 1999, and each February 20 thereafter through February 20, 2002,
+ARRA Administrative Expenses – Bureau of Audits
 
-twenty- five percent (25%) of the amount calculated by the director of administration to be the
+ARRA Administrative Expenses – Purchasing
 
-difference for the upcoming fiscal year.
+Legislature
 
-(iii) On June 20, 1999, and each June 20 thereafter through June 20, 2002, fifty percent
+Audit of federal assisted programs
 
-(50%) of the amount calculated by the director of administration to be the difference for the
+Department of Elderly Affairs
 
-upcoming fiscal year.
+Pharmaceutical Rebates Account
 
-(iv) On August 1, 2002, and each August 1 thereafter, twenty-five percent (25%) of the
+Department of Children Youth and Families
 
-amount calculated by the director of administration to be the difference for the current fiscal year.
+Children's Trust Accounts – SSI
 
-(v) On November 1, 2002, and each November 1 thereafter, twenty-five percent (25%)
+Military Staff
 
-of the amount calculated by the director of administration to be the difference for the current
+RI Military Family Relief Fund
 
-fiscal year.
+Treasury
 
-(vi) On February 1, 2003, and each February 1 thereafter, twenty-five percent (25%) of
+Admin. Expenses – State Retirement System
 
-the amount calculated by the director of administration to be the difference for the current fiscal
+Retirement – Treasury Investment Options
 
-year .
+Business Regulation
 
-(vii) On May 1, 2003, and each May 1 thereafter, except May 1, 2010, twenty-five
+Banking Division Reimbursement Account
 
-percent (25%) of the amount calculated by the director of administration to be the difference for
+Office of the Health Insurance Commissioner Reimbursement Account
 
-the current fiscal year.
+Securities Division Reimbursement Account
 
-(viii) On June 15, 2010, twenty-five percent (25%) of the amount calculated by the
+Commercial Licensing and Racing and Athletics Division Reimbursement Account
 
-director of administration to be the difference for the current fiscal year.
+Insurance Division Reimbursement Account
 
-Provided, however, the February and May payments , and June payment in 2010, shall be
+Historic Preservation Tax Credit Account
 
-subject to submission of final certified and reconciled motor vehicle levy information.
+Judiciary
 
-(2) Each city, town, or fire district shall submit final certified and reconciled motor
+Arbitration Fund Restricted Receipt Account
 
-vehicle levy information by August 30 of each year. Any adjustment to the estimated amounts
+Department of Elementary and Secondary Education
 
-paid in the previous fiscal year shall be included or deducted from the payment due November 1.
+Statewide Student Transportation Services Account
 
-(3) On any of the payment dates specified in paragraphs (1 )( i ) through (vii) of this
+Office of the Governor
 
-subsection , the director is authorized to deduct previously made over-payments or add
+ARRA Administrative Expenses – Office of Economic Recovery and ReInvestment
 
-supplemental payments as may be required to bring the reimbursements into full compliance with
+Department of Labor and Training
 
-the requirements of this chapter.
+Job Development Fund – Title XII loans principal and interest
 
-(4) For the city of East Providence , the payment schedule is twenty-five percent (25%)
+SECTION 2. Section 16-21-1 of the General Laws in Chapter 16-21 entitled “Health and
 
-on February 20, 1999, and each February 20 thereafter through February 20, 2002, twenty-five
+Safety of Pupils” is hereby amended to read as follows:
 
-percent (25%) on June 20, 1999, and each June 20 thereafter through June 20, 2002, which
+16-21-1. Transportation of public and private school pupils. -- (a) The school
 
-includes final reconciliation of the previous year's payment, and fifty percent (50%) on October
+committee of any town or city shall provide suitable transportation to and from school for pupils
 
-20, 1999, and each October 20 thereafter through October 20, 2002. For local fiscal years 2003
+attending public and private schools of elementary and high school grades, except private schools
 
-and thereafter, the payment schedule is twenty-five percent (25%) on each November 1, twenty-
+that are operated for profit, who reside so far from the public or private school which the pupil
 
-five percent (25%) on each February 1, twenty-five percent (25%) on each May 1, which includes
+attends as to make the pupil's regular attendance at school impractical and for any pupil whose
 
-final reconciliation of the previous year's payment, and twenty-five percent (25%) on each
+regular attendance would otherwise be impracticable on account of physical disability or
 
-August 1; provided, the May and August payments shall be subject to submission of final
+infirmity .
 
-certified and reconciled motor vehicle levy information.
+(b) For transportation provided to children enrolled in grades kindergarten through five
 
-(5) When the tax is phased out, funds distributed to the cities, towns, and fire districts for
+(5), school bus monitors, other than the school bus driver, shall be required on all school bound
 
-the following fiscal year shall be calculated as the funds distributed in the fiscal year of the phase-
+and home bound routes. Variances to the requirement for a school bus monitor may be granted by
 
-out . Twenty-five percent (25%) of the amounts calculated shall be distributed to the cities and
+the commissioner of elementary and secondary education if he or she finds that an alternative
 
-towns and fire districts on August 1, in the fiscal year of the phase-out, twenty-five percent (25%)
+plan provides substantially equivalent safety for children. For the purposes of this section a
 
-on the following November 1, twenty-five percent (25%) on the following February 1, and
+" school bus monitor" means any person sixteen (16) years of age or older.
 
-twenty- five percent (25%) on the following May 1. The funds shall be distributed to each city and
+(c) No school committee shall negotiate, extend, or renew any transportation contract
 
-town and fire district in the same proportion as distributed in the fiscal year of the phase-out.
+unless such contract enables the district to participate in the statewide transportation system,
 
-(6) When the tax is phased out to August 1, of the following fiscal year the director of
+without penalty to the district, upon implementation of the statewide transportation system
 
-administration shall calculate to the nearest tenth of one cent ($.001) the number of cents of sales
+described in RIGL §§ 16-21.1-7 and 16-21.1-8. Notice of the implementation of the statewide
 
-tax received for the fiscal year ending June 30, of the year following the phase-out equal to the
+transportation system for in-district transportation shall be provided in writing by the department
 
-amount of funds distributed to the cities, towns, and fire districts under this chapter during the
+of elementary and secondary education to the superintendent of each district upon
 
-fiscal year following the phase-out and the percent of the total funds distributed in the fiscal year
+implementation . Upon implementation of the statewide system of transportation for all students,
 
-following the phase-out received by each city, town, and fire district, calculated to the nearest
+each school committee shall purchase transportation services for their own resident students by
 
-one- hundredth of one percent (0.01%). The director of the department of administration shall
+accessing the statewide system on a fee-for-service basis for each student; provided, however,
 
-transmit those calculations to the governor, the speaker of the house, the president of the senate,
+that any school committee that fulfills its transportation obligations primarily through the use of
 
-the chairperson of the house finance committee, the chairperson of the senate finance committee,
+district-owned buses or district employees may continue to do so. Variances to the requirement
 
-the house fiscal advisor, and the senate fiscal advisor. The number of cents, applied to the sales
+for the purchase of transportation services through the statewide transportation system for non-
 
-taxes received for the prior fiscal year, shall be the basis for determining the amount of sales tax
+public and non-shared routes may be granted by the commissioner of elementary and secondary
 
-to be distributed to the cities and towns and fire districts under this chapter for second fiscal year
+education if the commissioner finds that an alternative system is more cost effective. All fees paid
 
-following the phase-out and each year thereafter. The cities and towns and fire districts shall
+for transportation services provided to students under the statewide system shall be paid into a
 
-receive that amount of sales tax in the proportions calculated by the director of administration as
+statewide student transportation services restricted receipt account within the department of
 
-that received in the fiscal year following the phase-out.
+elementary and secondary education. Payments from the account shall be limited to payments to
 
-(7) When the tax is phased out, twenty-five percent (25%) of the funds shall be
+the transportation service provider and transportation system consultants. This restricted receipt
 
-distributed to the cities, towns, and fire districts on August 1, of the following fiscal year and
+account shall not be subject to the indirect cost recoveries provisions set forth in § 35-4-27.
 
-every August 1 thereafter; twenty-five percent (25%) shall be distributed on the following
+SECTION 3. Sections 16-21.1-7 and 16-21.1-8 of the General Laws in Chapter 16-21.1
 
-November 1, and every November 1 thereafter; twenty-five percent (25%) shall be distributed on
+entitled “Transportation of School Pupils Beyond City and Town Limits” are hereby amended to
 
-the following February 1, and every February 1 thereafter; and twenty-five percent (25%) shall be
+read as follows:
 
-distributed on the following May 1, and every May 1 thereafter.
+16-21.1-7. Statewide transportation of students with special needs. -- Notwithstanding
 
-(8) For the city of East Providence , in the event the tax is phased out, twenty-five percent
+the regional structure created in this chapter, and pursuant to the obligation of school committees
 
-(25%) shall be distributed on November 1, of the following fiscal year and every November 1
+to transport children with special needs to and from school either within the school district or in
 
-thereafter , twenty-five percent (25%) shall be distributed on the following February 1, and every
+another school district of the state created by § 16-24-4, the department of elementary and
 
-February 1 thereafter; twenty-five percent (25%) shall be distributed on the following May 1, and
+secondary education, in collaboration with the office of statewide planning of the department of
 
-every May 1 thereafter; and twenty-five percent (25%) of the funds shall be distributed on the
+administration , and the Rhode Island public transit authority shall develop a plan for the creation
 
-following August 1, and every August 1 thereafter.
+and implementation of a statewide system of transportation of students with special needs to and
 
-(9) As provided for in section 44-34-6, the authority of fire districts to tax motor vehicles
+from school. The statewide school transportation system for children with special needs shall be
 
-is eliminated effective with the year 2000 tax roll and the state reimbursement for fire districts
+provided through a competitive request for proposals to which vendors of transportation services
 
-shall be based on the provisions of section 44-34-6. All references to fire districts in this chapter
+may respond. Effective upon the implementation of this statewide system of transportation for
 
-do not apply to the year 2001 tax roll and thereafter.
+students with special needs, each school committee shall purchase the transportation services for
 
-(10) For reimbursements payable in the year ending June 30, 2008 and thereafter, the
+their own resident students with special needs by accessing this integrated statewide system of
 
-director of administration shall discount the calculated value of the exemption to ninety-eight
+transportation for children with special needs on a fee-for-service basis for each child; provided,
 
-percent (98%) in order to establish a collection rate that is comparable to the collection rate
+however , that any school committee that fulfills its transportation obligations primarily through
 
-achieved by municipalities in the levy of the motor vehicle excise tax.
+the use of district-owned buses or district employees may continue to do so. All fees paid for
 
-SECTION 2. Chapter 45-2 of the General Laws entitled "General Powers" is hereby
+transportation services provided to students under the statewide system shall be paid into a
+
+statewide student transportation services restricted receipt account within the department of
+
+elementary and secondary education. Payments from the account shall be limited to payments to
+
+the transportation service provider and transportation system consultants. This restricted receipt
+
+account shall not be subject to the indirect cost recoveries provisions set forth in § 35-4-27. The
+
+goal of the statewide system of transportation for students with special needs shall be the
+
+reduction of duplication of cost and routes in transporting children from the various cities and
+
+towns to the same special education program providers using different buses from each city and
+
+town , the improvement of services to children through the development of shorter ride times and
+
+more efficient routes of travel, and the reduction of cost to local school committees through
+
+achieving efficiency in eliminating the need for each school district to contract for and provide
+
+these specialized transportation services separately. The department of elementary and secondary
+
+education shall submit a report of their findings and plans to the general assembly by March 30,
+
+2008.
+
+16-21.1-8. Statewide transportation system for all students to be established.--
+
+Notwithstanding the regional structure created in this chapter, the department of elementary and
+
+secondary education, in collaboration with the office of statewide planning of the department of
+
+administration , and the Rhode Island public transit authority shall conduct a comprehensive study
+
+of all current transportation services for students in Rhode Island school districts in order to
+
+develop a plan for the creation and implementation of a statewide system of transportation of all
+
+students to and from school. The statewide school transportation system for all students shall be
+
+provided through a competitive request for proposals to which vendors of transportation services
+
+may respond. Effective upon the implementation of this statewide system of transportation for all
+
+students , each school committee shall purchase the transportation services for their own resident
+
+students by accessing this integrated statewide system of transportation on a fee-for-service basis
+
+or each child; provided, however, that any school committee that fulfills its transportation
+
+obligations primarily through the use of district-owned buses or district employees may continue
+
+to do so. All fees paid for transportation services provided to students under the statewide system
+
+shall be paid into a statewide student transportation services restricted receipt account within the
+
+department of elementary and secondary education. Payments from the account shall be limited
+
+to payments to the transportation service provider and transportation system consultants. This
+
+restricted receipt account shall not be subject to the indirect cost recoveries provisions set forth in
+
+§ 35-4-27. The goals of the statewide system of transportation for all students shall be the
+
+reduction of duplication of cost and routes in transporting children from the various cities and
+
+towns using different buses within and between each city and town, the improvement of services
+
+to children through the development of shorter ride times and more efficient routes of travel, and
+
+the reduction of cost to local school committees through achieving efficiency in eliminating the
+
+need for each school district to contract for and provide these transportation services separately.
+
+The comprehensive study of all current transportation services for students in Rhode Island
+
+school districts and development of a plan for a statewide system of transportation of all students
+
+to and from school shall be completed, with a report to the general assembly by March 30, 2008.
+
+SECTION 4. Chapter 23-28.2 of the General Laws entitled “Division of Fire Safety” is
+
+hereby amended by adding thereto the following section:
+
+23-28.2-28. Rhode Island state firefighter's league grant account .-- (a) There is
+
+hereby created within the department of public safety a restricted receipt account to be known as
+
+the Rhode Island state firefighter’s league grant account. Donations received from the Rhode
+
+Island state firefighter’s league shall be deposited into this account, and shall be used solely to
+
+fund education and training programs for firefighters in the state.
+
+(b) All amounts deposited in the Rhode Island state firefighter's league grant account
+
+shall be exempt from the indirect cost recovery provisions of § 35-4-27.
+
+SECTION 5. Chapter 40.1-3 of the General Laws entitled “Curative Services” is hereby
 
 amended by adding thereto the following section:
 
-45-2-1.1. Authorization of every town, city and district to postpone their budgets
+40.1-3-16. Vigneron memorial fund grant account .-- (a) There is hereby created
 
-and Financial Town Meetings for Fiscal Year 2010-2011. – (a) Notwithstanding any general or
+within the department of mental health, retardation, and hospitals a restricted receipt account to
 
-public law or rule or local charter or ordinance to the contrary, every city or town council in the
+be known as the Vigneron memorial fund grant account. Donations deposited into the Vigneron
 
-State of Rhode Island is hereby authorized to postpone their FY 2010-2011 budget decisions,
+memorial fund grant account shall be used solely to provide material for the patients at
 
-including their financial town meetings for up to ninety (90) days.
+Zambarano hospital to improve their ability to express themselves, participate in motivating
 
-(b) For FY 2010-2011 only, every state or local statute, regulation, ordinance or other
+activities , exert greater control over their daily environment, and increase their independence.
 
-rule that requires related action (for example, the certifying of a tax roll) shall be extended for
+(b) All amounts deposited in the Vigneron memorial fund grant account on or after June
 
-ninety (90) days from the date the statute, regulation, ordinance or other rule otherwise requires.
+24, 2009, shall be exempt from the indirect cost recovery provisions of § 35-4-27.
 
-SECTION 3. This act shall take effect upon passage.
+SECTION 6. Chapter 42-7 of the General Laws entitled “Executive Department” is
 
-=======
+hereby amended by adding thereto the following section:
 
-LC02516
+42-7-8. American Recovery and Reinvestment Act Administration Expenses .-- (a)
 
-=======
+There is hereby created restricted receipt accounts, within the office of the governor, for the
+
+office of economic recovery and reinvestment, and within the department of administration for
+
+the bureau of audits and the division of purchasing, to be known as ARRA administrative expense
+
+accounts . Payments from the accounts shall be limited to expenses for administrative oversight
+
+of American Recovery and Reinvestment Act (ARRA) funds. The governor's office of economic
+
+recovery and reinvestment is authorized by OMB memorandum 09-18 to receive up to one-half
+
+percent (0.5%) of stimulus funding to cover oversight expenses.
+
+(b) All amounts deposited in the ARRA administration accounts shall be exempt from the
+
+indirect cost recovery provisions of § 35-4-27.
+
+(c) It is hereby provided, at the end of the American Recovery and Reinvestment Act
+
+oversight period, balances from the ARRA administrative accounts shall revert to general
+
+revenues .
+
+SECTION 7. Section 42-75-13 of the General Laws in Chapter 42-75 entitled "Council
+
+on the Arts" is hereby amended to read as follows:
+
+42-75-13. Appropriation. – (a) During the fiscal year ending June 30, 2008, the state
+
+lottery division within the department of revenue shall conduct, pursuant to chapter 62.61 of the
+
+general laws, an instant game to be known as the "Arts Lottery Game." The net revenue from the
+
+first three (3) months of the running of the "Arts Lottery Game" shall be deposited in a restricted
+
+revenue account to be used by the Rhode Island Council on the Arts for the support and
+
+improvement of the arts in this state. The provisions of this section shall prevail over any
+
+inconsistent provisions of chapter 42-61.
+
+(b) During the fiscal year ending June 30, 2010, the Rhode Island Council on the Arts
+
+shall deposit any funds received from the Rhode Island Foundation in a restricted receipt account
+
+to be used for the support and improvement of the arts in this state. All such funds deposited shall
+
+be exempt from the indirect cost recovery provisions of section 35-4-7.
+
+SECTION 8. Section 40.1-1-13 of the General Laws in Chapter 40.1-1 entitled
+
+"Department of Mental Health, Retardation, and Hospitals" is hereby amended to read as follows:
+
+40.1-1-13. Powers and duties of the office. -- Notwithstanding any provision of the
+
+Rhode Island general laws to the contrary, the department of mental health, retardation, and
+
+hospitals shall have the following powers and duties:
+
+(1) To establish and promulgate the overall plans, policies, objectives, and priorities for
+
+state substance abuse education, prevention and treatment; provided, however, that the director
+
+shall obtain and consider input from all interested state departments and agencies prior to the
+
+promulgation of any such plans or policies;
+
+(2) Evaluate and monitor all state grants and contracts to local substance abuse service
+
+providers ;
+
+(3) Develop, provide for, and coordinate the implementation of a comprehensive state
+
+plan for substance abuse education, prevention and treatment;
+
+(4) Ensure the collection, analysis, and dissemination of information for planning and
+
+evaluation of substance abuse services;
+
+(5) Provide support, guidance, and technical assistance to individuals, local
+
+governments , community service providers, public and private organizations in their substance
+
+abuse education, prevention and treatment activities;
+
+(6) Confer with all interested department directors to coordinate the administration of
+
+state programs and policies that directly affect substance abuse treatment and prevention;
+
+(7) Seek and receive funds from the federal government and private sources in order to
+
+further the purposes of this chapter;
+
+(8) Act in the capacity of "state substance abuse authority" as that term has meaning for
+
+coordination of state substance abuse planning and policy and as it relates to requirements set
+
+forth in pertinent federal substance abuse laws and regulations;
+
+(9) Propose, review and/or approve, as appropriate, proposals, policies or plans involving
+
+insurance and managed care systems for substance abuse services in Rhode Island ;
+
+(10) To enter into, in compliance with the provisions of title 37, chapter 2, contractual
+
+relationships and memoranda of agreement as necessary for the purposes of this chapter;
+
+(11) To license facilities and programs for the care and treatment of substance abusers,
+
+and for the prevention of substance abuse;
+
+(12) To promulgate rules and regulations necessary to carry out the requirements of this
+
+chapter ;
+
+(13) Perform other acts and exercise any other powers necessary or convenient to carry
+
+out the intent and purposes of this chapter; and
+
+(14) To exercise the authority and responsibilities relating to education, prevention and
+
+treatment of substance abuse, as contained in, but not limited to, the following chapters: chapter
+
+1.10 of title 23; chapter 10.1 of title 23; chapter 28.2 of title 23; chapter 21.2 of title 16; chapter
+
+21.3 of title 16; chapter 50.1 of title 42; chapter 109 of title 42; chapter 69 of title 5 and section
+
+35-4-18.
+
+(15) To establish a Medicare Part D restricted receipt account in the Hospitals and
+
+Community Rehabilitation Services program to receive and expend Medicare Part D
+
+reimbursements from pharmacy benefit providers consistent with the purposes of this chapter.
+
+(16) To establish a RICLAS Group Home Operations restricted receipt account in the
+
+services for the developmentally disabled program to receive and expend rental income from
+
+RICLAS group clients for group home-related expenditures, including food, utilities, community
+
+activities , and the maintenance of group homes.
+
+(17) To establish a non-Medicaid third-party payor restricted receipt account in the
+
+hospitals and community rehabilitation services program to receive and expend reimbursement
+
+from non-Medicaid third-party payors to fund hospital patient services that are not Medicaid
+
+eligible .
+
+SECTION 9. Chapter 23-28.2 of the General Laws entitled "Division of Fire Safety" is
+
+hereby amended by adding thereto the following section:
+
+23-28.2-29. Fire academy training fees restricted receipt account. – There is hereby
+
+created with the department of public safety a restricted receipt account to be known as the fire
+
+academy training fees account. All receipts collected pursuant to section 23-28.2-23 shall be
+
+deposited in this account and shall be used to fund costs associated with the fire training
+
+academy . All amounts deposited into the fire academy training restricted receipt account shall be
+
+exempt from the indirect cost recovery provisions of section 35-4-27.
+
+SECTION 10. Section 9 shall take effect on July 1, 2010. The remainder of this article
+
+shall take effect upon passage and shall apply retroactively to July 1, 2009, except as provided
+
+within .
