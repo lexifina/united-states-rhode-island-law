@@ -1,311 +1,55 @@
-# Chapter 12: Alcoholic Beverages -- Retail Liquor Licenses
+# Chapter 12: Public Utilities Commission Catv Assessment
 
-Chapter 012
+ARTICLE 12 SUBSTITUTE A
 
-2010 -- S 2802 SUBSTITUTE A
+RELATING TO PUBLIC UTILITIES COMMISSION CATV ASSESSMENT
 
-Enacted 05/14/10
+SECTION 1. Section 39-19-9 of the General Laws in Chapter 39-19 entitled
 
-A N A C T
+“Community Antenna Television Systems” is hereby amended to read as follows:
 
-RELATING TO ALCOHOLIC BEVERAGES -- RETAIL LIQUOR LICENSES
+39-19-9. Administrative expenses – Assessment against franchise holders. -- (a)
 
-Introduced By: Senators Felag , and DiPalma
+The administrator shall determine the expenses of the division of public utilities and carriers
 
-Date Introduced: April 15, 2010
+associated with the regulation of operational community antenna television systems, including the
 
-It is enacted by the General Assembly as follows:
+cost of division personnel and consultants performing duties directly associated with the systems
 
-SECTION 1. Section 3-7-19 of the General Laws in Chapter 3-7 entitled "Retail
+for each upcoming year. The administrator shall apportion and assess one hundred percent
 
-Licenses" is hereby amended to read as follows:
+(100%) of the expenses among the several operating CATV franchise holders located in this state
 
-3-7-19. Objection by adjoining property owners -- Proximity to schools and
+in the proportion that the gross revenue of each CATV franchise shall bear to the gross revenues
 
-churches . -- (a) Retailers' Class B, C and I licenses under this chapter shall not be issued to
+of all of the CATV franchises issued and operational; provided, however, that the sum so
 
-authorize the sale of beverages in any building where the owner of the greater part of the land
+apportioned and assessed shall not exceed two hundred fifty thousand dollars ($250,000) for any
 
-within two hundred feet (200') of any point of the building files with the body or official having
+fiscal year and the amount of any individual assessment shall not exceed three percent (3%) of
 
-jurisdiction to grant licenses his or her objection to the granting of the license, nor in any building
+any individual CATV franchise holder's gross revenues. The sum so apportioned and assessed
 
-within two hundred feet (200') of the premises of any public, private, or parochial school or a
+shall be in addition to any taxes payable to the state under any other provision of law.
 
-place of public worship. In the city of East Providence , retailer's Class A licenses shall not be
+(b) CATV franchise awardees who have received compliance order certificates but
 
-issued to authorize the sale of beverages in any building within five hundred feet (500') of the
+have not received operational certificates shall be assessed two thousand five hundred dollars
 
-premises of any public, private, or parochial school or a place of public worship.
+($2,500) for any fiscal year in which they are franchised but not in operation.
 
-(b) As used in this section, "private school" means any nonpublic institution of
+(c) The administrator shall apply any budgetary balance or shortfalls from the
 
-elementary or secondary (K-12th Grade) education, accredited or recognized as a private school
+preceding annual assessment toward the next fiscal year assessment.
 
-by the department of elementary and secondary education or the school committee of the city or
+(d) Upon collection from the several franchise holders operating in this state,
 
-town having jurisdiction over private schools.
+assessments shall be deposited in the public utilities commission funding account as established
 
-(c) This section shall not apply to any Class B or C license holder whose license was
+pursuant to § 39-1-23. The moneys deposited in the public utilities commission funding account
 
-issued prior to January 1, 1978, nor shall this section apply to or constitute the basis of an
+pursuant to this section shall be expended at the discretion of the administrator for meeting
 
-objection to or disapproval of the transfer of a Class B or C license where the location of the
+CATV related operations expenses of the division.
 
-licensed establishment predates the location of the public, private, or parochial school or place of
-
-public worship.
-
-(d) (1) Notwithstanding the provisions of this section, the board of licenses of the city of
-
-Providence shall, after application, have the authority to exempt from the provisions of this
-
-section any proposed retailer Class B, C or I license intended to be located within the following
-
-described area(s) in the city of Providence :
-
-(A) Beginning at a point, that point being the intersection of the southerly line of Smith
-
-Street and the easterly taking line of Interstate Route 95;
-
-Thence running in a general southwesterly direction along the easterly taking line of
-
-Interstate Route 95 to the center line of Kingsley Avenue ;
-
-Thence turning and running northwesterly in part along the southerly line of Kingsley
-
-Avenue to its intersection with the southerly line of Harris Avenue ;
-
-Thence turning and running westerly along the southerly line of Harris Avenue to its
-
-intersection with the southerly line of Atwells Avenue ;
-
-Thence turning and running easterly along the southerly line of Atwells Avenue to the
-
-easterly taking line of Interstate Route 95;
-
-Thence turning and running in a general southerly and southeasterly direction along the
-
-easterly taking line of Interstate Route 95 to the center line of Pine Street ;
-
-Thence turning and running northeasterly along the northerly taking line of I-195 to its
-
-intersection with the northerly taking line of I-195;
-
-Thence turning and running northeasterly along the northerly taking line of I-195 to its
-
-intersection with the westerly shore line of the Providence River ;
-
-Thence turning and running northerly along the westerly shore line of the Providence
-
-River to its intersection with the southerly line of Crawford Street ;
-
-Thence running northwesterly across Dyer Street to the intersection of the westerly line
-
-of Dyer Street to the southerly line of Custom House Street ;
-
-Thence running northerly in part along the southerly line of Dyer Street and in part along
-
-the westerly line of Market Square to its intersection with the westerly line of Canal Street ;
-
-Thence turning and running northerly along the westerly line of Canal Street to its
-
-intersection with the southerly line of Smith Street ;
-
-Thence turning and running westerly along the southerly line of Smith Street to the point
-
-and place of beginning.
-
-(B) Beginning at a point, that point being the intersection of the westerly line of Brook
-
-Street and the northerly line of Wickenden Street ;
-
-Thence running in a general westerly direction along the northerly line of Wickenden
-
-Street to the intersection of Wickenden Street and Benefit Street ;
-
-Thence running in a general northerly direction along the easterly line of Benefit Street
-
-to the intersection of Benefit Street and Sheldon Street ;
-
-Thence turning and running in an easterly direction along the southerly line of Sheldon
-
-Street to the intersection of Sheldon Street and Brook Street ;
-
-Thence turning and running in a general southerly line to the intersection of Brook Street
-
-and Wickenden Street that being the point of beginning.
-
-(2) Notwithstanding the provisions of this section, the board of licenses of the city of
-
-Newport shall, after application, have authority to exempt from the provisions of this section any
-
-proposed retailer Class B license intended to be located within the following described area in the
-
-city of Newport :
-
-Beginning at a point, that point being the intersection of the northerly line of Touro
-
-Street and the easterly line of Spring Street;
-
-Thence running in a general easterly direction along the northerly line of Touro Street
-
-distance of sixty-two and one-tenth feet (62.1');
-
-Thence turning and running northerly to the southerly line of Barney Street a distance of
-
-one- hundred four and two-tenths feet (104.2');
-
-Thence turning and running westerly along the southerly line of Barney Street a distance
-
-of sixteen and five-tenths feet (16.5');
-
-Thence turning and running southerly a distance of twenty-nine feet (29');
-
-Thence turning and running southwesterly to the easterly line of Spring Street, a distance
-
-of sixty-four feet (64');
-
-Thence turning and running southerly along the easterly line of Spring Street a distance
-
-of fifty-six and eight-tenths feet (56.8') to the point and place of beginning.
-
-(3) Notwithstanding the provisions of this section, the board of licenses of the town of
-
-Warren shall, after application, have the authority to exempt from the provisions of this section
-
-any proposed retailer Class B, C or I license intended to be located within any zoning district in
-
-the town of Warren which is designated as a limited business district or as a general business
-
-district pursuant to the zoning ordinance of the town of Warren .
-
-(4) Notwithstanding the provisions of this section, the board of licenses of the town of
-
-Bristol shall, after application, have the authority to exempt from the provisions of this section
-
-any proposed retailer Class B license intended to be located on lot 34 of tax assessors plat 10 of
-
-the Bristol tax assessors map as of December 31, 1999.
-
-(5) Notwithstanding the provisions of this section, the board of licenses for the city of
-
-Newport shall, after application, have the authority to exempt from the provisions of this section
-
-as to places of public worship any proposed sidewalk cafe as defined in the Codified Ordinance
-
-of the city of Newport , provided that the applicant be an existing holder of a Retailers' Class B
-
-license .
-
-(6) Notwithstanding the provisions of this section, the board of licenses of the city of
-
-Providence shall, after application, have the authority to exempt from the provisions of this
-
-section any proposed retailer Class B license intended to be located on lot 131 of tax assessors
-
-plat 68 of the Providence tax assessors map as of December 31, 1999 and any proposed retailer
-
-Class B license intended to be located on lot 21 of the tax assessors map plat 49 and any proposed
-
-retailer class BV license intended to be located on lots 3 and 5 of tax assessors map plat 35 of the
-
-Providence tax assessors map as of December 31, 2003.
-
-(7) Notwithstanding the provisions of this section, the board of licenses of the city of
-
-Cranston shall, after application, have the authority to exempt from the provisions of this section
-
-any proposed retailer Class B license intended to be located on either lot 160 of tax assessor's plat
-
-9, and/or on lot 152 of tax assessor's plat 9, of the Cranston tax assessor's map as of December 31,
-
-2002; provided, however, as to the subsequent transfer of said Class B license issued by the city
-
-of Cranston under this exemption, whether said transfer is attributable to the holder's death or
-
-otherwise , any person desiring to become the potential transferee of said Class B license shall
-
-comply with those restrictions as to its use (and shall refrain from those activities which result in
-
-its reversion) set forth in the city of Cranston Memorandum of Understanding dated May 13,
-
-2003 and, in addition, those requirements applicable to anyone who desires to become a
-
-transferee of a validly issued and outstanding Class B license designated for use in any location in
-
-the State of Rhode Island . Neither the exemption granted herein nor any future exemption granted
-
-hereafter shall be effective until the proposed Class B license and the underlying property owner
-
-is certified to be current in the payment of any and all local and state taxes.
-
-(8) Notwithstanding the provisions of this section, the board of licenses of the city of
-
-Pawtucket shall, after application, have the authority to exempt from the provisions of this section
-
-any proposed retailer Class B, C or I license intended to be located within the following described
-
-area in the city of Pawtucket :
-
-Beginning at the point of intersection of Dexter Street and the Central Falls line, then
-
-east along the Central Falls line to the Blackstone River , then north along the city boundary on
-
-the Blackstone River to the Cumberland line, then west along the Pawtucket city boundary line to
-
-I-95, then south along I-95 to Pine Street, then north on Pine Street to AMTRAK Right of Way,
-
-then northwest along the AMTRAK Right of Way to Dexter Street, then north on Dexter Street to
-
-the Central Falls line.
-
-(9) Notwithstanding the provisions of this section the town council of the town of Little
-
-Compton , after application, is authorized to exempt from the provisions of this section relating to
-
-places of worship any class B license limited to malt and vinous beverages intended to be located
-
-on Plat 30, Lot 33 of the town of Little Compton tax assessment map existing as of December 31,
-
-2004.
-
-(10) Notwithstanding the provisions of this section, the board of licenses of the town of
-
-Bristol shall, after application, have the authority to exempt from the provisions of this section
-
-any proposed retailers' Class B license intended to be located on lots 3, 18, and 19 of tax
-
-assessors plat 10 of the Bristol tax assessors map as of December 31, 2007.
-
-(11) Notwithstanding the provisions of this section the town council of the town of
-
-Smithfield , after application, is authorized to exempt from the provisions of this section, any class
-
-B, C or I license intended to be located on Plat 45, Lot 042 of the town of Smithfield , tax
-
-assessment map existing as of December 31, 2007.
-
-(12) Notwithstanding the provisions of this section, the board of licenses of the city of
-
-Providence shall, after application, have the authority to exempt from the provisions of this
-
-section any proposed retailer Class B license intended to be located on plat 13, lots 31 and 32 of
-
-the applicable city of Providence tax assessment map.
-
-(13) Notwithstanding the provisions of this section, the board of licenses of the town of
-
-Tiverton shall, after the application, have the authority to exempt from the provisions of this
-
-section a proposed retailer's Class BV license for a restaurant located on tax assessor's plat 181,
-
-lot 1A.
-
-SECTION 2. This act shall take effect upon passage.
-
-=======
-
-LC02426/SUB A
-
-=======
+SECTION 2. This article shall take effect on July 1, 2010.
