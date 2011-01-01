@@ -1,827 +1,1153 @@
-# Chapter 20: Medical Assistance
+# Chapter 20: Taxation - Personal Income Tax
 
-ARTICLE 20 SUBSTITUTE A AS AMENDED
+Chapter 020
 
-RELATING TO MEDICAL ASSISTANCE
+2010 – S 2921 SUBSTITUTE A
 
-SECTION 1. Sections 40-8-13.3, 40-8-13.4 and 40-8-29 of the General Laws in Chapter
+Enacted 06/09/10
 
-40-8 entitled “Medical Assistance” are hereby amended to read as follows:
+A N A C T
 
-40-8-13.3. Payment for services provided by in state and out of state hospitals. -- The
+RELATING TO TAXATION - PERSONAL INCOME TAX
 
-department of human services and/or the secretary of executive office of health and human
+Introduced By: Senators DaPonte , Connors, Felag , Ruggerio , and Lynch
 
-services is hereby authorized and directed to amend its rules and regulations and amend the
+Date Introduced: May 20, 2010
 
-Rhode Island state plan for medical assistance (Medicaid) pursuant to Title XIX of the federal
+It is enacted by the General Assembly as follows:
 
-Social Security Act in order to provide for payment to hospitals for services provided to eligible
+SECTION 1 . Section 44-30-2.6 of the General Laws in Chapter 44-30 entitled "Personal
 
-recipients in accordance with this chapter. Such amended rules and regulations will continue to
+Income Tax" is hereby amended to read as follows:
 
-recognize the importance, impact, and cost of the Graduate Medical Education and training
+44-30-2.6. Rhode Island taxable income – Rate of tax. -- (a) " Rhode Island taxable
 
-programs supported by the hospitals in Rhode Island . The provisions of this section shall be
+income " means federal taxable income as determined under the Internal Revenue Code, 26 U.S.C.
 
-effective upon the promulgation of the amendments and new payment methodology pursuant to
+§ 1 et seq., not including the increase in the basic standard deduction amount for married couples
 
-this section and section 40-8-13.4, which shall in any event be no later than March 30, 2010 on
+filing joint returns as provided in the Jobs and Growth Tax Relief Reconciliation Act of 2003 and
 
-July 1, 2010 , at which time the provisions of sections 40-8-13.2, 27-19-14, 27-19-15 and 27-19-
+the Economic Growth and Tax Relief Reconciliation Act of 2001 (EGTRRA), and as modified by
 
-16 shall be repealed in their entirety.
+the modifications in § 44-30-12.
 
-40-8-13.4. Rate methodology for payment for in state and out of state hospital
+(b) Notwithstanding the provisions of §§ 44-30-1 and 44-30-2, for tax years beginning
 
-services . -- (a) The department of human services shall implement a new methodology for
+on or after January 1, 2001, a Rhode Island personal income tax is imposed upon the Rhode
 
-payment for in state and out of state hospital services in order to ensure access to and the
+Island taxable income of residents and nonresidents, including estates and trusts, at the rate of
 
-provision of high quality and cost-effective hospital care to its eligible recipients.
+twenty- five and one-half percent (25.5%) for tax year 2001, and twenty-five percent (25%) for
 
-(b) In order to improve efficiency and cost effectiveness, the department of human
+tax year 2002 and thereafter of the federal income tax rates, including capital gains rates and any
 
-services shall:
+other special rates for other types of income, except as provided in § 44-30-2.7, which were in
 
-(1) (A) With respect to inpatient services : Implement for persons in fee for service
+effect immediately prior to enactment of the Economic Growth and Tax Relief Reconciliation Act
 
-Medicaid, which is non-managed care, implement a new payment methodology for inpatient
+of 2001 (EGTRRA); provided, rate schedules shall be adjusted for inflation by the tax
 
-services utilizing the Diagnosis Related Groups (DRG) method of payment, which is, a patient
+administrator beginning in taxable year 2002 and thereafter in the manner prescribed for
 
-classification method which provides a means of relating payment to the hospitals to the type of
+adjustment by the commissioner of Internal Revenue in 26 U.S.C. § 1(f). However, for tax years
 
-patients cared for by the hospitals. It is understood that a payment method based on Diagnosis
+beginning on or after January 1, 2006, a taxpayer may elect to use the alternative flat tax rate
 
-Related Groups may include cost outlier payments and other specific exceptions. The department
+provided in § 44-30-2.10 to calculate his or her personal income tax liability.
 
-will review the DRG payment method and the DRG base price annually, making adjustments as
+(c) For tax years beginning on or after January 1, 2001, if a taxpayer has an alternative
 
-appropriate in consideration of such elements as trends in hospital input costs, patterns in hospital
+minimum tax for federal tax purposes, the taxpayer shall determine if he or she has a Rhode
 
-coding , beneficiary access to care, and the Center for Medicare and Medicaid Services national
+Island alternative minimum tax. The Rhode Island alternative minimum tax shall be computed by
 
-CMS Prospective Payment System (IPPS) Hospital Input Price index.
+multiplying the federal tentative minimum tax without allowing for the increased exemptions
 
-(B) With respect to inpatient services for persons enrolled in Medicaid managed care
+under the Jobs and Growth Tax Relief Reconciliation Act of 2003 (as redetermined on federal
 
-plans , it is required effective January 1, 2011, that: ( i ) Medicaid managed care payment rates to
+form 6251 Alternative Minimum Tax-Individuals) by twenty-five and one-half percent (25.5%)
 
-any hospital, in aggregate on a case mix adjusted basis (adjusting payment for a beneficiary’s
+for tax year 2001, and twenty-five percent (25%) for tax year 2002 and thereafter, and comparing
 
-condition and needs), shall be reduced by 9.9 percent for the state fiscal year 2011 of that
+the product to the Rhode Island tax as computed otherwise under this section. The excess shall be
 
-hospital’s Medicaid payment rates; (ii) Medicaid managed care payment rates between each
+the taxpayer's Rhode Island alternative minimum tax.
 
-hospital and health plan shall not exceed contracted payment rates between the hospital and the
+(1) For tax years beginning on or after January 1, 2005 and thereafter the exemption
 
-health plan that were in effect during calendar year 2009 as adjusted by the Center for Medicare
+amount for alternative minimum tax, for Rhode Island purposes, shall be adjusted for inflation by
 
-and Medicaid Services national CMS Prospective Payment System (IPPS) Hospital Input Price
+the tax administrator in the manner prescribed for adjustment by the commissioner of Internal
 
-index as measured annually and using calendar year 2009 as a base year. Calculation of each
+Revenue in 26 U.S.C. § 1(f).
 
-hospital's aggregate payment rates on a case mix adjusted basis, shall be based using a single
+(2) For the period January 1, 2007 through December 31, 2007, and thereafter, Rhode
 
-statewide rate schedule notwithstanding hospital-specific rates that may be paid on a transitional
+Island taxable income shall be determined by deducting from federal adjusted gross income as
 
-basis under fee-for-service Medicaid; (iii) all hospitals licensed in Rhode Island shall accept such
+defined in 26 U.S.C. § 62 as modified by the modifications in § 44-30-12 the Rhode Island
 
-payment rates as payment in full; and (iv) for all such hospitals, compliance with the provisions
+itemized deduction amount and the Rhode Island exemption amount as determined in this section.
 
-of this section shall be a condition of participation in the Rhode Island Medicaid program.
+(A) Tax imposed.
 
-(2) With respect to outpatient services . : Notwithstanding and notwithstanding any
+(1) There is hereby imposed on the taxable income of married individuals filing joint
 
-provisions of the law to the contrary, for persons enrolled in fee for service Medicaid, the
+returns and surviving spouses a tax determined in accordance with the following table:
 
-department will reimburse hospitals for outpatient services using a rate methodology determined
+(2) There is hereby imposed on the taxable income of every head of household a tax
 
-by the department and in accordance with federal regulations. With respect to the outpatient rate,
+determined in accordance with the following table:
 
-it is required as of January 1, 2011 that the Medicaid managed care payment rates between each
+If taxable income is: The tax is:
 
-hospital and health plan shall not exceed one hundred percent (100%) of the rate in effect as of
+Not over $53,150 3.75% of taxable income
 
-July 1, 2010 for state fiscal year 2011.
+Over $53,150 but not over $128,500 $1,993.13 plus 7.00% of the excess over
 
-(c) It is intended that payment utilizing the Diagnosis Related Groups method shall
+$53,150
 
-reward hospitals for providing the most efficient care, and provide the department the opportunity
+Over $128,500 but not over $195,850 $7,267.63 plus 7.75% of the excess over
 
-to conduct value based purchasing of inpatient care.
+$128,500
 
-(d) The director of the department of human services and/or the secretary of executive
+Over $195,850 but not over $349,700 $12,487.25 plus 9.00% of the excess
 
-office of health and human services is hereby authorized to promulgate such rules and regulations
+over $195,850
 
-consistent with this chapter, and to establish fiscal procedures he or she deems necessary for the
+Over $349,700 $26,333.75 plus 9.90% of the excess
 
-proper implementation and administration of this chapter in order to provide payment to hospitals
+over $349,700
 
-using the Diagnosis Related Group payment methodology. Furthermore, amendment of the
+If taxable income is: The tax is:
 
-Rhode Island state plan for medical assistance (Medicaid) pursuant to Title XIX of the federal
+Not over $42,650 3.75% of taxable income
 
-Social Security Act is hereby authorized to provide for payment to hospitals for services provided
+Over $42,650 but not over $110,100 $1,599.38 plus 7.00% of the excess over
 
-to eligible recipients in accordance with this chapter.
+$42,650
 
-(e) The department shall comply with all public notice requirements necessary to
+Over $110,100 but not over $178,350 $6,320.88 plus 7.75% of the excess over
 
-implement these rate changes.
+$110,100
 
-(f) As a condition of participation in the DRG methodology for payment of hospital
+Over $178,350 but not over $349,700 $11,610.25 plus 9.00% of the excess
 
-services , every hospital shall submit year-end settlement reports to the department within one
+over $178,350
 
-year from the close of a hospital's fiscal year. Should a participating hospital fail to timely submit
+Over $349,700 $27,031.75 plus 9.90% of the excess
 
-a year-end settlement report as required by this section, the department shall withhold financial
+over $349,700
 
-cycle payments due by any state agency with respect to this hospital by not more than ten percent
+(3) There is hereby imposed on the taxable income of unmarried individuals (other than
 
-(10%) until said report is submitted.
+surviving spouses and heads of households) a tax determined in accordance with the following
 
-(g) The provisions of this section shall be effective upon implementation of the
+table :
 
-amendments and new payment methodology pursuant to this section and section 40-8-13.3, which
+If taxable income is: The tax is:
 
-shall in any event be no later than March 30, 2010, at which time the provisions of §§ 40-8-13.2,
+Not over $31,850 3.75% of taxable income
 
-27-19-14, 27-19-15 and 27-19-16 shall be repealed in their entirety.
+Over $31,850 but not over $77,100 $1,194.38 plus 7.00% of the excess over
 
-(h) The director of the Department of Human Services shall establish an independent
+$31,850
 
-study commission comprised of representatives of the hospital network, representatives from the
+Over $77,100 but not over $160,850 $4,361.88 plus 7.75% of the excess over
 
-communities the hospitals serve, state and local policy makers and any other stakeholders or
+$77,100
 
-consumers interested in improving the access and affordability of hospital care.
+Over $160,850 but not over $349,700 $10,852.50 plus 9.00% of the excess
 
-The study commission shall assist the director in identifying: issues of concern and
+over $160,850
 
-priorities in the community hospital system, the delivery of services and rate structures, including
+Over $349,700 $27,849.00 plus 9.90% of the excess
 
-graduate medical education and training programs; and opportunities for building sustainable and
+over $349,700
 
-effective pubic-private partnerships that support the missions of the department and the state's
+(4) There is hereby imposed on the taxable income of married individuals filing separate
 
-community hospitals.
+returns and bankruptcy estates a tax determined in accordance with the following table:
 
-The director of the Department of Human Services shall report to the chairpersons of the
+If taxable income is: The tax is:
 
-House and Senate Finance Committees the findings and recommendations of the study
+Not over $26,575 3.75% of taxable income
 
-commission by December 31, 2010.
+Over $26,575 but not over $64,250 $996.56 plus 7.00% of the excess over
 
-40-8-29. Selective contracting. -- (a) Notwithstanding any other provision of state law,
+$26,575
 
-the department of human services is authorized to utilize selective contracting with prior general
+Over $64,250 but not over $97,925 $3,633.81 plus 7.75% of the excess over
 
-assembly approval for the purpose of purchasing for Medicaid recipients shared living provider
+$64,250
 
-services , durable medical equipment and supplies, non-emergency transportation, and any other
+Over $97,925 but not over $174,850 $6,243.63 plus 9.00% of the excess over
 
-Medicaid services, when appropriate, in order to assure that all service expenditures under this
+$97,925
 
-chapter have the maximum benefit of competition, and afford Rhode Islanders the overall best
+Over $174,850 $13,166.88 plus 9.90% of the excess
 
-value , optimal quality, and the most cost-effective care possible. Beneficiaries will be limited to
+over $174,850
 
-using the services/products of only those providers determined in a competitive bidding process
+(5) There is hereby imposed a taxable income of an estate or trust a tax determined in
 
-to meet the standards for best quality, performance and price set by the department in accordance
+accordance with the following table:
 
-with applicable federal and state laws.
+If taxable income is: The tax is:
 
-(b) For purposes of this section "selective contracting" shall mean the process for
+Not over $2,150 3.75% of taxable income
 
-choosing providers to serve Medicaid beneficiaries based on their ability to deliver the best
+Over $2,150 but not over $5,000 $80.63 plus 7.00% of the excess over
 
-quality products or services, at the best value or price.
+$2,150
 
-(c) To ensure all services allowable for Medicare reimbursement for beneficiaries who
+Over $5,000 but not over $7,650 $280.13 plus 7.75% of the excess over
 
-are dually eligible, selective contractors must be willing and able to accept Medicare.
+$5,000
 
-SECTION 2. Section 40-8.3-5 of the General Laws in Chapter 40-8.3 entitled
+Over $7,650 but not over $10,450 $485.50 plus 9.00% of the excess over
 
-“Uncompensated Care” is hereby amended to read as follows:
+$7,650
 
-40-8.3-5. Hospital payments. -- Due to the high ratio of unqualified uncompensated
+Over $10,450 $737.50 plus 9.90% of the excess over
 
-care expenses to qualified uncompensated care expenses, the department of human services is
+$10,450
 
-hereby authorized and directed to pay during state fiscal years 2009 and by September 1, 2010
+(6) Adjustments for inflation.
 
-from revenues derived from taxes imposed in accordance with § 44-17-1: (1) acute care hospitals
+The dollars amount contained in paragraph (A) shall be increased by an amount equal to:
 
-in Washington County the amount of five hundred thousand dollars ($500,000) to South County
+(a) Such dollar amount contained in paragraph (A) in the year 1993, multiplied by;
 
-Hospital, and seven hundred and fifty thousand dollars ($750,000) to The Westerly Hospital; (2)
+(b) The cost-of-living adjustment determined under section (J) with a base year of 1993;
 
-any acute care hospital in Kent County the amount of eight hundred thousand dollars ($800,000);
+(c) The cost-of-living adjustment referred to in subparagraph (a) and (b) used in making
 
-and (3) Miriam Hospital the amount of one million six hundred thousand dollars ($1,600,000).
+adjustments to the nine percent (9%) and nine and nine tenths percent (9.9%) dollar amounts shall
 
-The department of human services is authorized and directed to pay four million seven hundred
+be determined under section (J) by substituting "1994" for "1993."
 
-fifty thousand dollars ($4,750,000) during state fiscal year 2011 to the following hospitals: one
+(B) Maximum capital gains rates
 
-million seven hundred seventy-eight thousand eight hundred forty-three dollars ($1,778,843) to
+(1) In general
 
-Kent Hospital ; six hundred and forty-two thousand three hundred forty dollars ($642,340) to
+If a taxpayer has a net capital gain for tax years ending prior to January 1, 2010, the tax
 
-Saint Joseph 's Hospital; one million one hundred thirty-one thousand, nine hundred twenty-nine
+imposed by this section for such taxable year shall not exceed the sum of:
 
-dollars ($1,131,929) to Miriam Hospital ; four hundred thirty-eight thousand and four hundred
+(a) 2.5 % of the net capital gain as reported for federal income tax purposes under section
 
-eighty-two dollars ($438,482) to South County Hospital; two hundred ninety-seven thousand
+26 U.S.C. 1(h )( 1)(a) and 26 U.S.C. 1(h)(1)(b).
 
-eight hundred and six dollars ($297,806) to Westerly Hospital ; one hundred thirty-three thousand
+(b) 5% of the net capital gain as reported for federal income tax purposes under 26 U.S.C.
 
-and six hundred seventy-two dollars ($133,672) to Newport Hospital ; one hundred seventy
+1(h )( 1)(c).
 
-thousand nine hundred and sixty-four dollars ($170,964) to Butler Hospital ; and one hundred
+(c) 6.25% of the net capital gain as reported for federal income tax purposes under 26
 
-fifty- five thousand and nine hundred sixty-three dollars ($155,963) to Bradley Hospital of Rhode
+U.S.C. 1(h )( 1)(d).
 
-Island.
+(d) 7% of the net capital gain as reported for federal income tax purposes under 26 U.S.C.
 
-SECTION 3. Section 40-8.5-1.1 of the General Laws in Chapter 40-8.5 entitled “The
+1(h )( 1)(e).
 
-Health Care for Elderly and Disabled Residents Act” is hereby amended to read as follows:
+(C) Itemized deductions.
 
-40-8.5-1.1. Managed health care delivery systems. -- (a) To ensure that all medical
+(1) In general
 
-assistance beneficiaries, including the elderly and all individuals with disabilities, have access to
+For the purposes of section (2) "itemized deductions" means the amount of federal
 
-quality and affordable health care, the department of human services is authorized to implement
+itemized deductions as modified by the modifications in § 44-30-12.
 
-mandatory managed care health systems.
+(2) Individuals who do not itemize their deductions
 
-(b) "Managed care" is defined as systems that: integrate an efficient financing
+In the case of an individual who does not elect to itemize his deductions for the taxable
 
-mechanism with quality service delivery; provides a "medical home" to assure appropriate care
+year , they may elect to take a standard deduction.
 
-and deter unnecessary services; and place emphasis on preventive and primary care. For purposes
+(3) Basic standard deduction.
 
-of Medical Assistance, managed care systems are also defined to include a primary care case
+The Rhode Island standard deduction shall be allowed in accordance with the following
 
-management model in which ancillary services are provided under the direction of a physician in
+table :
 
-a practice that meets standards established by the department of human services. Managed care
+Filing status Amount
 
-systems may also include services and supports that optimize the health and independence of
+Single $5,350
 
-recipients who are determined to need Medicaid funded long-term care under chapter 40-8.10
+Married filing jointly or qualifying widow( er ) $8,900
 
-or to be at risk for such care under applicable rules and regulations promulgated by the department.
+Married filing separately $4,450
 
-Those Any medical assistance recipients who have third-party medical coverage or insurance may
+Head of Household $7,850
 
-be provided such services through an entity certified by or in a contractual arrangement with the
+(4) Additional standard deduction for the aged and blind.
 
-department or, as deemed appropriate, exempt from mandatory managed care in accordance with
+An additional standard deduction shall be allowed for individuals age sixty-five (65) or
 
-rules and regulations promulgated by the department of human services. The department is
+older or blind in the amount of $1,300 for individuals who are not married and $1,050 for
 
-further authorized to redesign benefit packages for medical assistance beneficiaries subject to
+individuals who are married.
 
-appropriate federal approval.
+(5) Limitation on basic standard deduction in the case of certain dependents.
 
-(c) The In accordance with § 42-12.4-7, the department is authorized to obtain any
+In the case of an individual to whom a deduction under section (E) is allowable to another
 
-approval through waiver(s) , category II or III changes, and/or state plan amendments, from the
+taxpayer , the basic standard deduction applicable to such individual shall not exceed the greater
 
-secretary of the United States department of health and human services, that are necessary to
+of :
 
-implement mandatory managed health care delivery systems for all medical assistance recipients,
+(a) $850;
 
-including the primary case management model in which ancillary services are provided under the
+(b) The sum of $300 and such individual's earned income;
 
-direction of a physician in a practice that meets standards established by the department of human
+(6) Certain individuals not eligible for standard deduction.
 
-services . The waiver(s) , category II or III changes, and/or state plan amendments shall include the
+In the case of:
 
-authorization to exempt extend managed care to cover long-term care services and supports.
+(a) A married individual filing a separate return where either spouse itemizes deductions;
 
-Such authorization shall also include, as deemed appropriate, exempting certain beneficiaries
+(b) Nonresident alien individual;
 
-with third-party medical coverage or insurance from mandatory managed care in accordance with
+(c) An estate or trust;
 
-rules and regulations promulgated by the department of human services.
+The standard deduction shall be zero.
 
-(d) To ensure the delivery of timely and appropriate services to persons who become
+(7) Adjustments for inflation.
 
-eligible for Medicaid by virtue of their eligibility for a U.S. social security administration
+Each dollars amount contained in paragraphs (3), (4) and (5) shall be increased by an
 
-program , the department of human services is authorized to seek any and all data sharing
+amount equal to:
 
-agreements or other agreements with the social security administration as may be necessary to
+(a) Such dollar amount contained in paragraphs (3), (4) and (5) in the year 1988,
 
-receive timely and accurate diagnostic data and clinical assessments. Such information shall be
+multiplied by
 
-used exclusively for the purpose of service planning, and shall be held and exchanged in
+(b) The cost-of-living adjustment determined under section (J) with a base year of 1988.
 
-accordance with all applicable state and federal medical record confidentiality laws and
+(D) Overall Limitation on Itemized Deductions
 
-regulations .
+(1) General rule.
 
-SECTION 4. Section 35-17-1 of the General Laws in Chapter 35-17 entitled "Medical
+In the case of an individual whose adjusted gross income as modified by § 44-30-12
 
-Assistance and Public Assistance Caseload Estimating Conferences" is hereby amended to read
+exceeds the applicable amount, the amount of the itemized deductions otherwise allowable for the
+
+taxable year shall be reduced by the lesser of:
+
+(a) Three percent (3%) of the excess of adjusted gross income as modified by § 44-30-12
+
+over the applicable amount; or
+
+(b) Eighty percent (80%) of the amount of the itemized deductions otherwise allowable
+
+for such taxable year.
+
+(2) Applicable amount.
+
+( a ) In general.
+
+For purposes of this section, the term "applicable amount" means $156,400 ($78,200 in
+
+the case of a separate return by a married individual)
+
+(b) Adjustments for inflation.
+
+Each dollar amount contained in paragraph (a) shall be increased by an amount equal to:
+
+( i ) Such dollar amount contained in paragraph (a) in the year 1991, multiplied by
+
+(ii) The cost-of-living adjustment determined under section (J) with a base year of 1991.
+
+(3) Phase-out of Limitation.
+
+( a ) In general.
+
+In the case of taxable year beginning after December 31, 2005, and before January 1,
+
+2010, the reduction under section (1) shall be equal to the applicable fraction of the amount which
+
+would be the amount of such reduction.
+
+(b) Applicable fraction.
+
+For purposes of paragraph (a), the applicable fraction shall be determined in accordance
+
+with the following table:
+
+For taxable years beginning in calendar year The applicable fraction is
+
+2006 and 2007 2/3
+
+2008 and 2009 1/3
+
+(E) Exemption Amount
+
+(1) In general.
+
+Except as otherwise provided in this subsection, the term "exemption amount" mean
+
+$3,400.
+
+(2) Exemption amount disallowed in case of certain dependents.
+
+In the case of an individual with respect to whom a deduction under this section is
+
+allowable to another taxpayer for the same taxable year, the exemption amount applicable to such
+
+individual for such individual's taxable year shall be zero.
+
+(3) Adjustments for inflation.
+
+The dollar amount contained in paragraph (1) shall be increased by an amount equal to:
+
+(a) Such dollar amount contained in paragraph (1) in the year 1989, multiplied by
+
+(b) The cost-of-living adjustment determined under section (J) with a base year of 1989.
+
+(4) Limitation.
+
+( a ) In general.
+
+In the case of any taxpayer whose adjusted gross income as modified for the taxable year
+
+exceeds the threshold amount shall be reduced by the applicable percentage.
+
+(b) Applicable percentage.
+
+In the case of any taxpayer whose adjusted gross income for the taxable year exceeds the
+
+threshold amount, the exemption amount shall be reduced by two (2) percentage points for each
+
+$2,500 (or fraction thereof) by which the taxpayer's adjusted gross income for the taxable year
+
+exceeds the threshold amount. In the case of a married individual filing a separate return, the
+
+preceding sentence shall be applied by substituting "$1,250" for "$2,500." In no event shall the
+
+applicable percentage exceed one hundred percent (100%).
+
+(c) Threshold Amount.
+
+For the purposes of this paragraph, the term "threshold amount" shall be determined with
+
+the following table:
+
+Filing status Amount
+
+Single $156,400
+
+Married filing jointly of qualifying widow( er ) $234,600
+
+Married filing separately $117,300
+
+Head of Household $195,500
+
+(d) Adjustments for inflation.
+
+Each dollars amount contain in paragraph (b) shall be increased by an amount equal to:
+
+( i ) Such dollar amount contained in paragraph (b) in the year 1991, multiplied by
+
+(ii) The cost-of-living adjustment determined under section (J) with a base year of 1991.
+
+(5) Phase-out of Limitation.
+
+( a ) In general.
+
+In the case of taxable years beginning after December 31, 2005, and before January 1,
+
+2010, the reduction under section 4 shall be equal to the applicable fraction of the amount which
+
+would be the amount of such reduction.
+
+(b) Applicable fraction.
+
+For the purposes of paragraph (a), the applicable fraction shall be determined in
+
+accordance with the following table:
+
+For taxable years beginning in calendar year The applicable fraction is
+
+2006 and 2007 2/3
+
+2008 and 2009 1/3
+
+(F) Alternative Minimum Tax
+
+(1) General rule. There is hereby imposed (in addition to any other tax imposed by this
+
+subtitle ) a tax equal to the excess (if any) of:
+
+(a) The tentative minimum tax for the taxable year, over
+
+(b) The regular tax for the taxable year.
+
+(2) The tentative minimum tax for the taxable year is the sum of:
+
+(a) 6.5 percent of so much of the taxable excess as does not exceed $175,000, plus
+
+(b) 7.0 percent of so much of the taxable excess above $175,000.
+
+(3) The amount determined under the preceding sentence shall be reduced by the
+
+alternative minimum tax foreign tax credit for the taxable year.
+
+(4) Taxable excess. For the purposes of this subsection the term "taxable excess" means
+
+so much of the federal alternative minimum taxable income as modified by the modifications in §
+
+44-30-12 as exceeds the exemption amount.
+
+(5) In the case of a married individual filing a separate return, subparagraph (2) shall be
+
+applied by substituting "$87,500" for $175,000 each place it appears.
+
+(6) Exemption amount.
+
+For purposes of this section "exemption amount" means:
+
+Filing status Amount
+
+Single $39,150
+
+Married filing jointly or qualifying widow( er ) $53,700
+
+Married filing separately $26,850
+
+Head of Household $39,150
+
+Estate or trust $24,650
+
+(7) Treatment of unearned income of minor children
+
+( a ) In general.
+
+In the case of a minor child, the exemption amount for purposes of section (6) shall not
+
+exceed the sum of:
+
+( i ) Such child's earned income, plus
+
+(ii) $6,000.
+
+(8) Adjustments for inflation.
+
+The dollar amount contained in paragraphs (6) and (7) shall be increased by an amount
+
+equal to:
+
+(a) Such dollar amount contained in paragraphs (6) and (7) in the year 2004, multiplied
+
+by
+
+(b) The cost-of-living adjustment determined under section (J) with a base year of 2004.
+
+(9) Phase-out.
+
+( a ) In general.
+
+The exemption amount of any taxpayer shall be reduced (but not below zero) by an
+
+amount equal to twenty-five percent (25%) of the amount by which alternative minimum taxable
+
+income of the taxpayer exceeds the threshold amount.
+
+(b) Threshold amount.
+
+For purposes of this paragraph, the term "threshold amount" shall be determined with the
+
+following table:
+
+Filing status Amount
+
+Single $123,250
+
+Married filing jointly or qualifying widow( er ) $164,350
+
+Married filing separately $82,175
+
+Head of Household $123,250
+
+Estate or Trust $82,150
+
+(c) Adjustments for inflation
+
+Each dollar amount contained in paragraph (9) shall be increased by an amount equal to:
+
+( i ) Such dollar amount contained in paragraph (9) in the year 2004, multiplied by
+
+(ii) The cost-of-living adjustment determined under section (J) with a base year of 2004.
+
+(G) Other Rhode Island Taxes
+
+(1) General rule. There is hereby imposed (in addition to any other tax imposed by this
+
+subtitle ) a tax equal to twenty-five percent (25%) of:
+
+(a) The Federal income tax on lump-sum distributions.
+
+(b) The Federal income tax on parents' election to report child's interest and dividends.
+
+(c) The recapture of Federal tax credits that were previously claimed on Rhode Island
+
+return .
+
+(H) Tax for children under 18 with investment income
+
+(1) General rule. There is hereby imposed a tax equal to twenty-five percent (25%) of:
+
+(a) The Federal tax for children under the age of 18 with investment income.
+
+(I) Averaging of farm income
+
+(1) General rule. At the election of an individual engaged in a farming business or fishing
+
+business , the tax imposed in section 2 shall be equal to twenty-five percent (25%) of:
+
+(a) The Federal averaging of farm income as determined in IRC section 1301.
+
+(J) Cost-of-Living Adjustment
+
+(1) In general.
+
+The cost-of-living adjustment for any calendar year is the percentage (if any) by which:
+
+(a) The CPI for the preceding calendar year exceeds
+
+(b) The CPI for the base year.
+
+(2) CPI for any calendar year.
+
+For purposes of paragraph (1), the CPI for any calendar year is the average of the
+
+Consumer Price Index as of the close of the twelve (12) month period ending on August 31 of
+
+such calendar year.
+
+(3) Consumer Price Index
+
+For purposes of paragraph (2), the term "consumer price index" means the last consumer
+
+price index for all urban consumers published by the department of labor. For purposes of the
+
+preceding sentence, the revision of the consumer price index which is most consistent with the
+
+consumer price index for calendar year 1986 shall be used.
+
+(4) Rounding.
+
+( a ) In general.
+
+If any increase determined under paragraph (1) is not a multiple of $50, such increase
+
+shall be rounded to the next lowest multiple of $50.
+
+(b) In the case of a married individual filing a separate return, subparagraph (a) shall be
+
+applied by substituting "$25" for $50 each place it appears.
+
+(K) Credits against tax. For tax years beginning on or after January 1, 2001, a taxpayer
+
+entitled to any of the following federal credits enacted prior to January 1, 1996 shall be entitled to
+
+a credit against the Rhode Island tax imposed under this section:
+
+(1) [Deleted by P.L. 2007, ch . 73, art. 7, § 5].
+
+(2) Child and dependent care credit;
+
+(3) General business credits;
+
+(4) Credit for elderly or the disabled;
+
+(5) Credit for prior year minimum tax;
+
+(6) Mortgage interest credit;
+
+(7) Empowerment zone employment credit;
+
+(8) Qualified electric vehicle credit.
+
+(L) Credit Against Tax for Adoption. For tax years beginning on or after January 1, 2006,
+
+a taxpayer entitled to the federal adoption credit shall be entitled to a credit against the Rhode
+
+Island tax imposed under this section if the adopted child was under the care, custody, or
+
+supervision of the Rhode Island department of children, youth and families prior to the adoption.
+
+(M) The credit shall be twenty-five percent (25%) of the aforementioned federal credits
+
+provided there shall be no deduction based on any federal credits enacted after January 1, 1996,
+
+including the rate reduction credit provided by the federal Economic Growth and Tax
+
+Reconciliation Act of 2001 (EGTRRA). In no event shall the tax imposed under this section be
+
+reduced to less than zero. A taxpayer required to recapture any of the above credits for federal tax
+
+purposes shall determine the Rhode Island amount to be recaptured in the same manner as
+
+prescribed in this subsection.
+
+(N) Rhode Island Earned Income Credit
+
+(1) In general.
+
+A taxpayer entitled to a federal earned income credit shall be allowed a Rhode Island
+
+earned income credit equal to twenty-five percent (25%) of the federal earned income credit.
+
+Such credit shall not exceed the amount of the Rhode Island income tax.
+
+(2) Refundable portion.
+
+In the event the Rhode Island earned income credit allowed under section (J) exceeds the
+
+amount of Rhode Island income tax, a refundable earned income credit shall be allowed.
+
+(a) For purposes of paragraph (2) refundable earned income credit means fifteen percent
+
+(15%) of the amount by which the Rhode Island earned income credit exceeds the Rhode Island
+
+income tax.
+
+(O) The tax administrator shall recalculate and submit necessary revisions to paragraphs
+
+(A) through (J) to the general assembly no later than February 1, 2010 and every three (3) years
+
+thereafter for inclusion in the statute.
+
+(3) For the period January 1, 2011 through December 31, 2011, and thereafter, “Rhode
+
+Island taxable income” means federal adjusted gross income as determined under the Internal
+
+Revenue Code, 26 U.S.C. 1 et seq., and as modified for Rhode Island purposes pursuant to
+
+section 44-30-12 less the amount of Rhode Island Basic Standard Deduction allowed pursuant to
+
+subparagraph 44-30-2.6(c)(3)(B), and less the amount of personal exemption allowed pursuant of
+
+subparagraph 44 -30-2.6(c)(3)(C).
+
+(A) Tax imposed.
+
+(I) There is hereby imposed on the taxable income of married individuals filing joint
+
+returns , qualifying widow( er ), every head of household, unmarried individuals, married
+
+individuals filing separate returns and bankruptcy estates, a tax determined in accordance with the
+
+following table:
+
+RI Taxable Income RI Income Tax
+
+Over But not over Pay + %on Excess on the amount over
+
+$0 - $ 55,000 $0 + 3.75% $ 0
+
+55,000 - 125,000 2,063 + 4.75% 55,000
+
+125,000 - 5,388 + 5.99% 125,000
+
+(II) There is hereby imposed on the taxable income of an estate or trust a tax determined
+
+in accordance with the following table:
+
+RI Taxable Income RI Income Tax
+
+Over But not over Pay + % on Excess on the amount over
+
+$0 - $ 2,230 $0 + 3.75% $ 0
+
+2,230 - 7,022 84 + 4.75% 2,230
+
+7,022 - 312 + 5.99% 7,022
+
+(B) Deductions:
+
+(I) Rhode Island Basic Standard Deduction.
+
+Only the Rhode Island standard deduction shall be allowed in accordance with the
+
+following table:
+
+Filing status: Amount
+
+Single $7,500
+
+Married filing jointly or qualifying widow( er ) $15,000
+
+Married filing separately $7,500
+
+Head of Household $11,250
+
+(II) Nonresident alien individuals, estates and trusts are not eligible for standard
+
+deductions .
+
+(III) In the case of any taxpayer whose adjusted gross income, as modified for Rhode
+
+Island purposes pursuant to section 44-30-12, for the taxable year exceeds one hundred seventy-
+
+five thousand dollars ($175,000), the standard deduction amount shall be reduced by the
+
+applicable percentage. The term “applicable percentage” means twenty (20) percentage points for
+
+each five thousand dollars ($5,000) (or fraction thereof) by which the taxpayer’s adjusted gross
+
+income for the taxable year exceeds one hundred seventy-five thousand dollars ($175,000).
+
+(C) Exemption Amount:
+
+(I) The term "exemption amount" means three thousand five hundred dollars ($3,500)
+
+multiplied by the number of exemptions allowed for the taxable year for federal income tax
+
+purposes .
+
+(II) Exemption amount disallowed in case of certain dependents. In the case of an
+
+individual with respect to whom a deduction under this section is allowable to another taxpayer
+
+for the same taxable year, the exemption amount applicable to such individual for such
+
+individual's taxable year shall be zero.
+
+(D) In the case of any taxpayer whose adjusted gross income, as modified for Rhode
+
+Island purposes pursuant to section 33-30-12, for the taxable year exceeds one hundred seventy-
+
+five thousand dollars ($175,000), the exemption amount shall be reduced by the applicable
+
+percentage . The term “applicable percentage” means twenty (20) percentage points for each five
+
+thousand dollars ($5,000) (or fraction thereof) by which the taxpayer’s adjusted gross income for
+
+the taxable year exceeds one hundred seventy-five thousand dollars ($175,000).
+
+(E) Adjustment for inflation. The dollar amount contained in subparagraphs 44-30-
+
+2.6(c )( 3)(A), 44-30-2.6(c)(3)(B) and 44-30-2.6(c)(3)(C) shall be increased annually by an amount
+
+equal to:
+
+(I) Such dollar amount contained in subparagraphs 44-30-2.6(c )( 3)(A), 44-30-
+
+2.6(c )( 3)(B) and 44-30-2.6(c)(3)(C) adjusted for inflation using a base tax year of 2000,
+
+multiplied by;
+
+(II) The cost-of-living adjustment with a base year of 2000.
+
+(III) For the purposes of this section the cost-of-living adjustment for any calendar year is
+
+the percentage (if any) by which the consumer price index for the preceding calendar year
+
+exceeds the consumer price index for the base year. The consumer price index for any calendar
+
+year is the average of the consumer price index as of the close of the twelve (12) month period
+
+ending on August 31, of such calendar year.
+
+(IV) For the purpose of this section the term “consumer price index” means the last
+
+consumer price index for all urban consumers published by the department of labor. For the
+
+purpose of this section the revision of the consumer price index which is most consistent with the
+
+consumer price index for calendar year 1986 shall be used.
+
+(V) If any increase determined under this section is not a multiple of fifty dollars
+
+($50.00), such increase shall be rounded to the next lower multiple of fifty dollars ($50.00). In the
+
+case of a married individual filing separate return, if any increase determined under this section is
+
+not a multiple of twenty-five dollars ($25.00), such increase shall be rounded to the next lower
+
+multiple of twenty-five dollars ($25.00).
+
+(E) Credits against tax.
+
+(I) Notwithstanding any other provisions of Rhode Island Law, for tax years beginning on
+
+or after January 1, 2011, the only credits allowed against a tax imposed under this chapter shall be
 
 as follows:
 
-35-17-1. Purpose and membership. -- (a) In order to provide for a more stable and
+(a) Rhode Island Earned Income Credit: Credit shall be allowed for earned income credit
 
-accurate method of financial planning and budgeting, it is hereby declared the intention of the
+pursuant to subparagraph 44-30-2.6(c)(2)(N).
 
-legislature that there be a procedure for the determination of official estimates of anticipated
+(b) Property Tax Relief Credit: Credit shall be allowed for property tax relief as provided
 
-medical assistance expenditures and public assistance caseloads, upon which the executive budget
+in section 44-33-1 et seq.
 
-shall be based and for which appropriations by the general assembly shall be made.
+(c) Lead Paint Credit: Credit shall be allowed for residential lead abatement income tax
 
-(b) The state budget officer, the house fiscal advisor, and the senate fiscal advisor shall
+credit as provided in section 44-30.3-1 et seq.
 
-meet in regularly scheduled caseload estimating conferences (C.E.C.). These conferences shall be
+(d) Credit for income taxes of other states. Credit shall be allowed for income tax paid to
 
-open public meetings.
+other states pursuant to section 44-30-74.
 
-(c) The chairpersonship of each regularly scheduled C.E.C. will rotate among the state
+(e) Historic Structures Tax Credit: Credit shall be allowed for historic structures tax
 
-budget officer, the house fiscal advisor, and the senate fiscal advisor, hereinafter referred to as
+credit as provided in section 44-33.2-1 et seq.
 
-principals . The schedule shall be arranged so that no chairperson shall preside over two (2)
+(f) Motion Picture Productions Tax Credit: Credit shall be allowed for motion picture
 
-successive regularly scheduled conferences on the same subject.
+production tax credit as provided in section 44-31.2-1 et seq.
 
-(d) Representatives of all state agencies are to participate in all conferences for which
+(g) Child and Dependent Care: Credit shall be allowed for twenty-five percent (25%) of
 
-their input is germane.
+the federal child and dependent care credit allowable for the taxable year for federal purposes;
 
-(e) The department of human services shall provide monthly data to the members of the
+provided , however, such credit shall not exceed the Rhode Island tax liability.
 
-caseload estimating conference by the fifteenth day of the following month. Monthly data shall
+(h) Tax credits for contributions to Scholarship Organizations: Credit shall be allowed for
 
-include , but is not limited to, actual caseloads and expenditures for the following case assistance
+contributions to scholarship organizations as provided in section 44-62 et seq.
 
-programs : temporary assistance to needy families, SSI federal program and SSI state program,
+( i ) Credit for tax withheld. Wages upon which tax is required to be withheld shall be
 
-general public assistance, child care, state food stamp program, and weatherization. The report
+taxable as if no withholding were required, but any amount of Rhode Island personal income tax
 
-shall include relevant caseload information and expenditures for the following medical assistance
+actually deducted and withheld in any calendar year shall be deemed to have been paid to the tax
 
-categories : hospitals, nursing homes, managed care, special education, and all other. In the
+administrator on behalf of the person from whom withheld, and the person shall be credited with
 
-category of managed care, caseload information and expenditures for the following populations
+having paid that amount of tax for the taxable year beginning in that calendar year. For a taxable
 
-shall be separately identified and reported: children with disabilities, children in foster care, and
+year of less than twelve (12) months, the credit shall be made under regulations of the tax
 
-children receiving adoption assistance. The information shall include the number of Medicaid
+administrator .
 
-recipients whose estate may be subject to a recovery, the anticipated recoveries from the estate
+(2) Except as provided in section 1 above, no other state and federal tax credit shall be
 
-and the total recoveries collected each month .
+available to the taxpayers in computing tax liability under this chapter.
 
-SECTION 5. Section 40-8.9-9 of the General Laws in Chapter 40-8.9 entitled "Medical
+SECTION 2. Section 44-30-2.10 of the General Laws in Chapter 44-30 entitled "Personal
 
-Assistance - Long-Term Care Service and Finance Reform" is hereby amended to read as
+Income Tax" is hereby amended to read as follows:
 
-follows :
+44-30-2.10. Alternative flat tax rate. -- (a) For tax years beginning on or after January
 
-40-8.9-9. Long-term care re-balancing system reform goal .-- (a) Notwithstanding any
+1, 2006 and ending prior to January 1, 2011 , a taxpayer may elect to compute his or her Rhode
 
-other provision of state law, the department of human services is authorized and directed to apply
+Island personal income tax liability as provided in this section. If no election is made, the
 
-for and obtain any necessary waiver(s), waiver amendment(s) and/or state plan amendments from
+taxpayer's personal income tax liability shall be computed as otherwise provided in this chapter.
 
-the secretary of the United States department of health and human services, and to promulgate
+(b) For purposes of this section, "alternative Rhode Island taxable income" shall mean
 
-rules necessary to adopt an affirmative plan of program design and implementation that addresses
+federal adjusted gross income as determined for federal income tax purposes as modified by §§
 
-the goal of allocating a minimum of fifty percent (50%) of Medicaid long-term care funding for
+44-30-12 and 44-30-32 for residents and nonresidents, respectively. No other state or federal
 
-persons aged sixty-five (65) and over and adults with disabilities excluding ,in addition to
+deductions or adjustments to income shall be available to the taxpayer.
 
-services for persons with developmental disabilities and mental disabilities, to home and
+(c) For purposes of this section, the "alternative tax rate" shall be eight percent (8.0%)
 
-community-based care on or before December 31, 2013; provided, further, the executive office of
+for the tax year 2006; seven and one-half percent (7.5%) for tax year 2007; seven percent (7%)
 
-health and human services shall report annually as part of its budget submission, the percentage
+for tax year 2008; six and one-half percent (6.5%) for tax year 2009; and six percent (6%) for tax
 
-distribution between institutional care and home and community-based care by population and
+year 2010; and five and one-half percent (5.5%) for tax years 2011 and thereafter;
 
-shall report current and projected waiting lists for long-term care and home and community-
+(d) The alternative personal income tax shall be determined by multiplying the
 
-based care services. The department is further authorized and directed to prioritize investments in
+taxpayer's alternative Rhode Island taxable income by the alternative tax rate, less the following
 
-home and community-based care and to maintain the integrity and financial viability of all current
+credits :
 
-long-term care services while pursuing this goal.
+(1) Credit for income taxes paid to other states as provided for in § 44-30-18;
 
-(b) The reformed long-term care system re-balancing goal is person-centered and
+(2) Credit for Rhode Island personal income tax withheld as provided in § 44-30-74;
 
-encourages individual self-determination, family involvement, interagency collaboration, and
+(3) Credit for Rhode Island payments of estimated tax as provided in § 44-30-56(e) and
 
-individual choice through the provision of highly specialized and individually tailored home-
+RI Reg. Sec. PIT 90-17;
 
-based services. Additionally, individuals with severe behavioral, physical, or developmental
+(4) Credit for Rhode Island overpayment of taxes as provided in § 44-30-86(a); and
 
-disabilities must have the opportunity to live safe and healthful lives through access to a wide
+(5) Credit for Rhode Island amount remitted by a limited liability company on behalf of
 
-range of supportive services in an array of community-based settings, regardless of the
+a nonresident member as provided in § 7-16-73(4).
 
-complexity of their medical condition, the severity of their disability, or the challenges of their
+No other state or federal tax credits shall be available to the taxpayer in computing the
 
-behavior . Delivery of services and supports in less costly and less restrictive community settings,
+alternative personal income tax liability.
 
-will enable children, adolescents and adults to be able to curtail, delay or avoid lengthy stays in
+(e) The provisions of this section may apply regardless of the taxpayer's filing status.
 
-long-term care institutions, such as behavioral health residential treatment facilities, long-term
+SECTION 3. Section 44-33-3 of the General Laws in Chapter 44-33 entitled "Property
 
-care hospitals, intermediate care facilities and/or skilled nursing facilities.
+Tax Relief" is hereby amended to read as follows:
 
-( c ) Pursuant to federal authority procured under section 42-7.2-16 of the general laws,
+44-33-3. Definitions. -- As used in this chapter:
 
-the department of human services is directed and authorized to adopt a tiered set of criteria to be
+(1) "Claimant" means a homeowner or renter, who has filed a claim under this chapter
 
-used to determine eligibility for services. Such criteria shall be developed in collaboration with
+and was domiciled in this state for the entire calendar year for which he or she files a claim for
 
-the state's health and human services departments and, to the extent feasible, any consumer
+relief under this chapter. In the case of claim for rent constituting property taxes accrued, the
 
-group , advisory board, or other entity designated for such purposes, and shall encompass
+claimant shall have rented property during the preceding year for which he or she files for relief
 
-eligibility determinations for long-term care services in nursing facilities, hospitals, and
+under this chapter. Claimant shall not mean or include any person claimed as a dependent by any
 
-intermediate care facilities for the mentally retarded as well as home and community-based
+taxpayer under the Internal Revenue Code of the United States , 26 U.S.C. section 1 et seq. When
 
-alternatives , and shall provide a common standard of income eligibility for both institutional and
+two (2) individuals of a household are able to meet the qualifications for a claimant, they may
 
-home and community-based care. The department is, subject to prior approval of the general
+determine between themselves as to who the claimant is. If they are unable to agree, the matter is
 
-assembly , authorized to adopt criteria for admission to a nursing facility, hospital, or
+referred to the tax administrator and his or her decision is final. If a homestead is occupied by two
 
-intermediate care facility for the mentally retarded that are more stringent than those employed
+(2) or more individuals, and more than one individual is able to qualify as a claimant, and some or
 
-for access to home and community-based services. The department is also authorized to
+all of the qualified individuals are not related, the individuals may determine among themselves
 
-promulgate rules that define the frequency of re-assessments for services provided for under this
+as to who the claimant is. If they are unable to agree, the matter is referred to the tax
 
-section . Legislatively approved levels of care may be applied in accordance with the following:
+administrator , and his or her decision is final.
 
-(1) The department shall apply pre-waiver level of care criteria for any Medicaid
+(2) "Disabled" means those persons who are receiving a social security disability benefit.
 
-recipient eligible for a nursing facility, hospital, or intermediate care facility for the mentally
+(3) "Gross rent" means rental paid in cash or its equivalent solely for the right of
 
-retarded as of June 30, 2009, unless the recipient transitions to home and community based
+occupancy of a homestead, exclusive of charges for any utilities, services, furniture, furnishings,
 
-services because he or she: (a) Improves to a level where he/she would no longer meet the pre-
+or personal property appliances furnished by the landlord as a part of the rental agreement. If the
 
-waiver level of care criteria; or (b) The individual chooses home and community based services
+landlord and tenant have not dealt with each other at arm's length, and the tax administrator is
 
-over the nursing facility, hospital, or intermediate care facility for the mentally retarded. For the
+satisfied that the gross rent charged was excessive, he or she may adjust the gross rent to a
 
-purposes of this section, a failed community placement, as defined in regulations promulgated by
+reasonable amount for purposes of this chapter. "Gross rent" includes the rental of space paid to a
 
-the department, shall be considered a condition of clinical eligibility for the highest level of care.
+landlord for parking of a mobile home, or docking or mooring a houseboat, exclusive of any
 
-The department shall confer with the long-term care ombudsperson with respect to the
+charges for utilities, services, furniture, furnishings, or personal appliances furnished by the
 
-determination of a failed placement under the ombudsperson's jurisdiction. Should any Medicaid
+landlord as a part of the rental. Twenty percent (20%) of the annual gross rental plus the space
 
-recipient eligible for a nursing facility, hospital, or intermediate care facility for the mentally
+rental fees paid during the year are the annual "property taxes accrued."
 
-retarded as of June 30, 2009 receive a determination of a failed community placement, the
+(4) " Homestead " means the dwelling, whether owned or rented, and so much of the land
 
-recipient shall have access to the highest level of care; furthermore, a recipient who has
+surrounding it, not exceeding one acre, as is reasonably necessary for use of the dwelling as a
 
-experienced a failed community placement shall be transitioned back into his or her former
+home , and may consist of a part of the multi-dwelling or multi-purpose building and a part of the
 
-nursing home, hospital, or intermediate care facility for the mentally retarded whenever possible.
+land upon which it is built ("owned" includes a vendee in possession under a land contract and
 
-Additionally, residents shall only be moved from a nursing home, hospital, or intermediate care
+one or more joint tenants or tenants in common). It does not include personal property such as
 
-facility for the mentally retarded in a manner consistent with applicable state and federal laws.
+furniture , furnishings, or appliances, but a mobile home or a houseboat may be a homestead.
 
-(2) Any Medicaid recipient eligible for the highest level of care who voluntarily leaves a
+(5) "Household" means one or more persons occupying a dwelling unit and living as a
 
-nursing home, hospital, or intermediate care facility for the mentally retarded shall not be subject
+single nonprofit housekeeping unit. "Household" shall not include bona fide lessees, tenants, or
 
-to any wait list for home and community based services.
+roomers , and boarders on contract.
 
-(3) No nursing home, hospital, or intermediate care facility for the mentally retarded
+(6) "Household income" means all income received by all persons of a household in a
 
-shall be denied payment for services rendered to a Medicaid recipient on the grounds that the
+calendar year while members of the household.
 
-recipient does not meet level of care criteria unless and until the department of human services
+(7) "Income" means the sum of federal adjusted gross income as defined in the Internal
 
-has : ( i ) performed an individual assessment of the recipient at issue and provided written notice to
+Revenue Code of the United States , 26 U.S.C. section 1 et seq., and all non-taxable income
 
-the nursing home, hospital, or intermediate care facility for the mentally retarded that the
+including , but not limited to, the amount of capital gains excluded from adjusted gross income,
 
-recipient does not meet level of care criteria; and (ii) the recipient has either appealed that level of
+alimony , support money, non-taxable strike benefits, cash public assistance and relief (not
 
-care determination and been unsuccessful, or any appeal period available to the recipient
+including relief granted under this chapter), the gross amount of any pension or annuity
 
-regarding that level of care determination has expired.
+( including Railroad Retirement Act (see 45 U.S.C. section 231 et seq.) benefits, all payments
 
-(d) The department of human services is further authorized and directed to consolidate
+received under the federal Social Security Act, 42 U.S.C. section 301 et seq., state unemployment
 
-all home and community-based services currently provided pursuant to section 1915(c) of title
+insurance laws, and veterans' disability pensions (see 38 U.S.C. section 301 et seq.)), non-taxable
 
-XIX of the United States Code into a single system of home and community-based services that
+interest received from the federal government or any of its instrumentalities, workers'
 
-include options for consumer direction and shared living. The resulting single home and
+compensation , and the gross amount of "loss of time" insurance. It shall not include gifts from
 
-community-based services system shall replace and supersede all section 1915(c) programs when
+nongovernmental sources, or surplus foods or other relief in kind supplied by a public or private
 
-fully implemented. Notwithstanding the foregoing, the resulting single program home and
+agency . For the purpose of this chapter, the calculation of "income" shall not include any
 
-community-based services system shall include the continued funding of assisted living services
+deductions for rental losses, business losses, capital losses, exclusion for foreign income, and any
 
-at any assisted living facility financed by the Rhode Island housing and mortgage finance
+losses received from pass-through entities.
 
-corporation prior to January 1, 2006, and shall be in accordance with chapter 66.8 of title 42 of
+(8) "Property taxes accrued" means property taxes (exclusive of special assessments,
 
-the general laws as long as assisted living services are a covered Medicaid benefit.
+delinquent interest, and charges for service) levied on a claimant's homestead in this state in 1977
 
-(e) The department of human services is authorized to promulgate rules that permit
+or any calendar year thereafter. If a homestead is owned by two (2) or more persons or entities as
 
-certain optional services including, but not limited to, homemaker services, home modifications,
+joint tenants or tenants in common, and one or more persons or entities are not a member of
 
-respite , and physical therapy evaluations to be offered subject to availability of state-appropriated
+claimant's household, "property taxes accrued" is that part of property taxes levied on the
 
-funding for these purposes.
+homestead which reflects the ownership percentage of the claimant and his or her household. For
 
-(f) To promote the expansion of home and community-based service capacity, the
+purposes of this subdivision, property taxes are "levied" when the tax roll is certified by the city
 
-department of human services is authorized and directed to pursue rate reform for homemaker,
+or town assessor. When a homestead is sold during the calendar year of the levy, the "property
 
-personal care (home health aide) and adult day care services, as follows:
+taxes accrued" for the seller and buyer is the amount of the tax levy prorated to each in the
 
-(1) A prospective base adjustment effective, not later than July 1, 2008, across all
+closing agreement pertaining to the sale of the homestead or, if not provided for in the closing
 
-departments and programs, of ten percent (10%) of the existing standard or average rate,
+agreement , the tax levy is prorated between seller and buyer based upon the delivery date of the
 
-contingent upon a demonstrated increase in the state-funded or Medicaid caseload by June 30,
+deed of conveyance. When a household owns and occupies two (2) or more homesteads in the
 
-2009;
+same calendar year, "property taxes accrued" is the sum of the prorated taxes attributable to the
 
-(2) Development, not later than September 30, 2008, of certification standards
+household for each of the homesteads. If the household owns and occupies the homestead for the
 
-supporting and defining targeted rate increments to encourage service specialization and
+part of the calendar year and rents a household for part of the calendar year, it may include both
 
-scheduling accommodations including, but not limited to, medication and pain management,
+the proration of taxes on the homestead owned and "rent constituting property taxes accrued"
 
-wound management, certified Alzheimer's Syndrome treatment and support programs, and shift
+with respect to the months the homestead is rented, in computing the amount of the claim. All
 
-differentials for night and week-end services; and
+prorations are made on the basis of the gross tax levy after all exemptions. If a homestead is an
 
-(3) Development and submission to the governor and the general assembly, not later than
+integral part of a larger unit such as a farm, or a multi-purpose or multi-dwelling building,
 
-December 31, 2008, of a proposed rate-setting methodology for home and community-based
+property taxes accrued is that percentage of the total property taxes accrued as the value of the
 
-services to assure coverage of the base cost of service delivery as well as reasonable coverage of
+homestead is of the total value. For the purposes of this subdivision, "unit" refers to the parcel of
 
-changes in cost caused by wage inflation.
+property covered by a single tax statement of which the homestead is a part.
 
-(g) The department, in collaboration with the executive office of human services, shall
+(9) "Rent constituting property taxes accrued" means twenty percent (20%) of the gross
 
-implement a long-term care options counseling program to provide individuals or their
+rent actually paid in cash or its equivalent in any calendar year by a claimant and his or her
 
-representatives , or both, with long-term care consultations that shall include, at a minimum,
+household solely for the right of occupancy of their Rhode Island homestead in the calendar year,
 
-information about: long-term care options, sources and methods of both public and private
+and which rent constitutes the basis, in the succeeding calendar year, of a claim for relief under
 
-payment for long-term care services and an assessment of an individual's functional capabilities
+this chapter by the claimant, but shall not include any part of the rent paid for occupancy of
 
-and opportunities for maximizing independence. Each individual admitted to or seeking
+premises which are legally exempt from the payment of property taxes.
 
-admission to a long-term care facility regardless of the payment source shall be informed by the
+SECTION 4. This act shall take effect on January 1, 2011.
 
-facility of the availability of the long-term care options counseling program and shall be provided
+=======
 
-with long-term care options consultation if they so request. Each individual who applies for
+LC02665/SUB A/2
 
-Medicaid long-term care services shall be provided with a long-term care consultation.
-
-(h) The department of human services is also authorized, subject to availability of
-
-appropriation of funding, to pay for certain expenses necessary to transition residents back to the
-
-community ; provided, however, payments shall not exceed an annual or per person amount.
-
-( i ) To assure the continued financial viability of nursing facilities, the department of
-
-human services is authorized and directed to develop a proposal for revisions to section 40-8-19
-
-that reflect the changes in cost and resident acuity that result from implementation of this re-
-
-balancing goal. Said proposal shall be submitted to the governor and the general assembly on or
-
-before January 1, 2010.
-
-(j) To ensure persons with long-term care needs who remain living at home have
-
-adequate resources to deal with housing maintenance and unanticipated housing related costs, the
-
-department of human services is authorized to develop higher resource eligibility limits for
-
-persons on home and community waiver services who are living in their own homes or rental
-
-units .
-
-SECTION 6. Section 40-8-19 of the General Laws in Chapter 40-8 entitled "Medical
-
-Assistance" is hereby amended to read as follows:
-
-40-8-19. Rates of payment to nursing facilities. -- (a) Rate reform.
-
-(1) The rates to be paid by the state to nursing facilities licensed pursuant to chapter 17
-
-of title 23, and certified to participate in the Title XIX Medicaid program for services rendered to
-
-Medicaid-eligible residents, shall be reasonable and adequate to meet the costs which must be
-
-incurred by efficiently and economically operated facilities in accordance with 42 U.S.C. section
-
-1396a( a)(13). The department of human services shall promulgate or modify the principles of
-
-reimbursement for nursing facilities currently in effect on July 1, 2003 to be consistent with the
-
-provisions of this section and Title XIX, 42 U.S.C. section 1396 et seq., of the Social Security
-
-Act.
-
-(2) The department of human services shall review the current methodology for
-
-providing Medicaid payments to nursing facilities, including other long-term care services
-
-providers , and is authorized to modify the principles of reimbursement to provide for an acuity
-
-based rate adjustment to nursing facilities. The department of human services is authorized to
-
-implement changes to the payment structure for the purpose of basing compensation for Medicaid
-
-services to nursing facilities and long term care service providers for services which shall be
-
-based upon performance, quality, and the scope and the intensity of the services required by the
-
-provider to meet the Medicaid recipient's level of care needs. The acuity based rate adjustment
-
-shall take effect on January 15, 2010, provided the Department of Human Services has held
-
-public hearings and submitted the final implementation plan to the Chairpersons of the House and
-
-Senate Finance Committees no later than December 1, 2009.
-
-No adjustment, subject to this section, that is made on the basis of, or in order to
-
-accommodate or address, resident acuity shall be designed or implemented in such a way as to:
-
-( i ) Decrease the total of Medicaid funding for nursing facility care, although such
-
-methodology may reallocate such funding from one nursing facility to another;
-
-(ii) Provide incentives, financial or otherwise, that would disproportionately influence the
-
-nursing facilities that loses funding under the acuity adjustment to accommodate those losses by
-
-decreasing nursing staff, as opposed to non-nursing staff or other areas of expense. Such a
-
-prohibited incentive would be created by incorporating incentives for cost containment only with
-
-regard to nursing labor costs, or disproportionately disfavoring nursing labor costs.
-
-(iii) Result, by itself, in any single nursing facility gaining or losing more than two and
-
-two tenths percent (2.2%) of its existing per diem rate between July 1, 2010 and October 1, 2011.
-
-(3) By no later than October 1, 2011, under the direction of the Secretary of Health and
-
-Human Services, the Department of Human Services shall modify the principles of
-
-reimbursement to include the acuity needs of patients as a factor in determining the
-
-reimbursement rates to nursing facilities.
-
-(b) Rate reform. - Subject to the phase-in provisions in subsections (c) and (d), the
-
-department shall, on or before October 1, 2005, modify the principles of reimbursement for
-
-nursing facilities to include the following elements:
-
-(1) Annual base years;
-
-(2) Four (4) cost centers: direct labor, property, other operating, and pass through items;
-
-(3) Re-array of costs of all facilities in the labor and other operating cost centers every
-
-three (3) years beginning with calendar year 2002;
-
-(4) A ceiling maximum for allowable costs in the direct labor cost center to be
-
-established by the department between one hundred ten percent (110%) and one hundred twenty-
-
-five percent (125%) of the median for all facilities for the most recent array year.
-
-(5) A ceiling maximum for allowable costs in the other operating cost center to be
-
-established by the department between ninety percent (90%) and one hundred fifteen percent
-
-(115%) of the median for all facilities for the most recent array year;
-
-(6) Adjustment of costs and ceiling maximums by the increase in the National Nursing
-
-Home Price Index ("NNHPI") for the direct labor cost center and the other operating cost center
-
-for year between array years; such adjustments to be applied on October 1st of each year
-
-beginning October 1, 2003 for the direct labor cost center and October 1, 2005 for the other
-
-operating cost center, except for the fiscal year beginning July 1, 2006 for which the price index
-
-shall be applied on February 1, 2007 and for the fiscal year beginning October 1, 2007 for which
-
-the adjustment of costs and ceiling maximums shall be one and one-tenth percent (1.1%). For the
-
-fiscal year beginning July 1, 2008, the price index shall be applied on April 1, 2009.
-
-(7) Application of a fair rental value system to be developed by the department for
-
-calculating allowable reimbursement for the property cost center;
-
-(8) Such quality of care and cost containment incentives as may be established by
-
-departmental regulations.
-
-(9) Notwithstanding the above provisions, for FY 2009 the department is authorized to
-
-reduce the per diem room and board rate calculated in accordance with the principles of
-
-reimbursement as described above, paid to the nursing facilities certified to participate in the Title
-
-XIX Medicaid program for services rendered to Medicaid-eligible residents by five percent (5%).
-
-This reduction is deemed to be reasonable and adequate to meet the costs which must be incurred
-
-by efficiently and economically operated facilities in accordance with 42 U.S.C. section
-
-1396a( a)(13).
-
-(c) Phase I Implementation. - The department shall file a state plan amendment with the
-
-U.S. Department of Health and Human Services on or before August 1, 2003 to modify the
-
-principles of reimbursement for nursing facilities, to be effective on October 1, 2003, or as soon
-
-thereafter as is authorized by an approved state plan amendment, to establish the direct labor cost
-
-center and the pass through items cost center utilizing calendar year 2002 cost data, and to apply
-
-the ceiling maximums in subsections (b)(4) and (b)(5). Nursing facilities whose allowable 2002
-
-direct labor costs are below the median in the direct labor cost center may make application to the
-
-department for a direct labor cost interim payment adjustment equal to twenty-five percent (25%)
-
-of the amount such allowable 2002 direct labor costs are below the median in the direct labor cost
-
-center , provided that the interim payment adjustment granted by the department on or after
-
-October 1, 2003 must be expended by the facility on expenses allowable within the direct labor
-
-cost center, and any portion of the interim payment not expended on allowable direct labor cost
-
-center expenses shall be subject to retroactive adjustment and recoupment by the department
-
-upon the department's determination of a final direct labor payment adjustment after review of the
-
-facility's actual direct labor expenditures. The final direct labor payment adjustment will be
-
-included in the facility's October 1, 2004 rate until the facility's next base year.
-
-(d) Phase II Implementation. - The department shall file a state plan amendment with the
-
-U.S. Department of Health and Human Services to modify the principles of reimbursement for
-
-nursing facilities, to be effective on September 1, 2004, or as soon thereafter as is authorized by
-
-an approved state plan amendment, to establish a fair rental value system for calculating
-
-allowable reimbursement for the property cost center in accordance with subsection (b)(7);
-
-provided , however, that no facility shall receive a payment as of September 1, 2004 for property-
-
-related expenses pursuant to the fair rental value system that is less than the property-related
-
-payment they would have received for the other property-related ("OPR") cost center system in
-
-effect as of June 30, 2004.
-
-SECTION 7. This article shall take effect upon passage.
+=======
