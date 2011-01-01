@@ -1,139 +1,405 @@
-# Chapter 22: Education
+# Chapter 22: Unemployment Insurance
 
-Chapter 022
+ARTICLE 22 SUBSTITUTE A AS AMENDED
 
-2010 -- H 7036 SUBSTITUTE A AS AMENDED
+RELATING TO UNEMPLOYMENT INSURANCE
 
-Enacted 06/09/10
+SECTION 1. Section 28-44-6 of the General Laws in Chapter 28-44 entitled
 
-A N A C T
+“Employment Security – Benefits” is hereby amended to read as follows:
 
-RELATING TO EDUCATION
+28-44-6. Weekly benefits for total unemployment – Year established – Dependents'
 
-Introduced By: Representatives Gallison , McNamara, A Rice, Martin, and Azzinaro
+allowance . -- (a) The benefit rate payable under this chapter to any eligible individual with
 
-Date Introduced: January 07, 2010
+respect to any week of his or her total unemployment, when that week occurs within a benefit
 
-It is enacted by the General Assembly as follows:
+year , shall be, for benefit years beginning on or after October 1, 1989, four and sixty-two
 
-SECTION 1. Title 16 of the General Laws entitled "EDUCATION" is hereby amended
+hundredths percent (4.62%) of the wages paid to the individual in that calendar quarter of the
 
-by adding thereto the following chapter:
+base period in which the individual's wages were highest;
 
-CHAPTER 91
+(2) Provided, that the benefit rate shall not be more than sixty-seven percent (67%) of the
 
-SCHOOL AND YOUTH PROGRAMS CONCUSSION ACT
+average weekly wage paid to individuals in employment covered by the Employment Security
 
-16-91-1. Findings of fact. -- The general assembly hereby finds and declares: (1)
+Act for the preceding calendar year ending December 31. If the maximum weekly benefit rate is
 
-Concussions are one of the most commonly reported injuries in children and adolescents who
+not an exact multiple of one dollar ($1.00), then the rate shall be rounded to the next lower
 
-participate in sports and recreational activities. A concussion is caused by a blow or motion to the
+multiple of one dollar ($1.00).
 
-head or body that causes the brain to move rapidly inside the skull. The risk of catastrophic
+(3) The average weekly wage of individuals in covered employment shall be computed as
 
-injuries or death is significant when a concussion or head injury is not properly evaluated and
+follows : On or before May 31 of each year, the total annual wages paid to individuals in covered
 
-managed .
+employment for the preceding calendar year by all employers shall be divided by the monthly
 
-(2) Concussions are a type of brain injury that can range from mild to severe and can
+average number of individuals in covered employment during that preceding calendar year, and
 
-disrupt the way the brain normally works. Concussions can occur in any organized or
+the quotient shall be divided by fifty-two (52). That weekly benefit rates shall be effective
 
-unorganized sport or recreational activity and can result from a fall or from players colliding with
+throughout benefit years beginning on or after July 1 of that year and prior to July 1, of the
 
-each other, the ground, or with obstacles. Concussions occur with or without loss of
+succeeding calendar year.
 
-consciousness , but the vast majority occurs without loss of consciousness.
+(4) The benefit rate of any individual, if not an exact multiple of one dollar ($1.00), shall
 
-(3) Continuing to play with a concussion or symptoms of a head injury leaves the young
+be rounded to the next lower multiple of one dollar ($1.00).
 
-athlete especially vulnerable to greater injury and even death. The general assembly also
+(b) An individual to whom benefits for total or partial unemployment are payable under
 
-recognizes that, despite having generally recognized return to play standards for concussion and
+this chapter with respect to any week shall, in addition to those benefits, be paid with respect to
 
-head injury, some affected youth athletes are prematurely returned to play resulting in actual or
+each week a dependents' allowance of ten dollars ($10.00) fifteen dollars ($15.00) or five percent
 
-potential physical injury or death to youth athletes in the State of Rhode Island .
+(5%) of the individual's benefit rate whichever is greater for each of that individual's children,
 
-(4) Concussions can occur in any sport or recreational activity. All coaches, parents, and
+including adopted and stepchildren, or that individual's court appointed wards who, at the
 
-athletes shall be advised of the signs and symptoms of concussions as well as the protocol for
+beginning of the individual's benefit year, is under eighteen (18) years of age, and who is at that
 
-treatment .
+time in fact dependent on that individual, including individuals who have been appointed the
 
-16-91-2. Definitions. -- (a) For the purpose of this section, the term "youth sports
+legal guardian of such child by the appropriate court. The total dependents’ allowance paid to any
 
-programs " means any program organized for recreational and/or athletic competition purposes by
+individual shall not exceed the greater of fifty dollars ($50) or twenty-five percent (25%) of the
 
-any school district or by any school participating in Rhode Island Interscholastic League
+individual's benefit rate. Notwithstanding the above, the total amount of the dependents’
 
-Competition, and whose participants are nineteen (19) years of age or younger.
+allowance paid to individuals receiving partial unemployment benefits for any week shall be
 
-16-91-3. School district’s guidelines to be developed and implemented. -- (a) The
+based on the percentage that their partial weekly benefit rate is compared to their full weekly
 
-department of education and the department of health shall work in concert with the Rhode Island
+benefit rate.
 
-interscholastic league to develop and promulgate guidelines to inform and educate coaches, youth
+(2) The dependent's allowance shall also be paid to the individual for any child, including
 
-athletes , and their parents and/or guardians of the nature and risk of concussion and head injury
+an adopted child or a stepchild, eighteen (18) years of age or over, incapable of earning any
 
-including continuing to play after concussion or head injury. A concussion and head injury
+wages because of mental or physical incapacity, and who is dependent on that individual in fact at
 
-information sheet shall be signed and returned by the youth athlete and the athlete’s parent and/or
+the beginning of the individual's benefit year.
 
-guardian prior to the youth athlete’s return to practice or competition.
+(3) In no instance shall the number of dependents for which an individual may receive
 
-(b) School districts are required to use training materials made available by the United
+dependents ' allowances exceed five (5) in total.
 
-States Center for Disease Control and Prevention entitled "Heads Up: Concussion in the High
+(4) The weekly total of dependents' allowances payable to any individual, if not an exact
 
-School Sports/Concussion in Youth Sports" and any updates or amendments thereto, or training
+multiple of one dollar ($1.00), shall be rounded to the next lower multiple of one dollar ($1.00).
 
-materials substantively and substantially similar thereto. The department of education shall post
+(5) The number of an individual's dependents, and the fact of their dependency, shall be
 
-training materials made available by the Center for Disease Control and Prevention on its
+determined as of the beginning of that individual's benefit year. Only one individual shall be
 
-website . All coaches, trainers, and volunteers involved in a youth sport or activity covered by this
+entitled to a dependent's allowance for the same dependent with respect to any week. As to two
 
-chapter must complete a training course in concussions and traumatic brain injuries. Training may
+(2) or more parties making claim for an allowance for the same dependent for the same week, the
 
-consist of videos, classes, and any other generally accepted mode and medium of providing
+benefit shall be provided to the party who has actual custody of the dependent or in the case of
 
-information .
+joint custody, to the party who has physical possession of the dependent.
 
-(c) School districts are encouraged to have all student athletes baseline or "impact" tested
+(6) Each individual who claims a dependent's allowance shall establish his or her claim to
 
-prior to the start of every sport season. Parents and/or guardians shall be provided with
+it to the satisfaction of the director under procedures established by the director.
 
-information as to the risk of concussion and/or traumatic brain injuries prior to the start of every
+(7) This subsection shall be effective for all benefit years beginning on or after July 1,
 
-sport season and they shall sign an acknowledgement as to their receipt of such information.
+1985 January 1, 2011 .
 
-(d) A youth athlete who is suspected of sustaining a concussion or head injury in a
+SECTION 2. Section 28-44-17 of the General Laws in Chapter 28-44 entitled
 
-practice or game shall be removed from competition at that time.
+“Employment Security – Benefits” is hereby amended to read as follows:
 
-(e) A youth athlete, who has been removed from play, may not return to play until the
+28-44-17. Voluntary leaving without good cause. -- (a) An individual who leaves work
 
-athlete is evaluated by a licensed physician and until the athlete receives written clearance to
+voluntarily without good cause shall be ineligible for waiting period credit or benefits for the
 
-return to play from that licensed physician.
+week in which the voluntary quit occurred and until he or she establishes to the satisfaction of the
 
-(f) All school districts are encouraged to have an athletic trainer or similarly trained
+director that he or she has subsequent to that leaving had at least eight (8) weeks of work, and in
 
-person at all recreational and athletic events addressed by this statute.
+each of those eight (8) weeks has had earnings of at least twenty (20) times the minimum hourly
 
-16-91-4. All other youth sports program. – All other youth sports programs not
+wage as defined in chapter 12 of this title for performing services in employment for one or more
 
-specifically addressed by this statute are encouraged to follow the guidance set forth in this
+employers subject to chapters 42 – 44 of this title. For the purposes of this section, "voluntarily
 
-statute for all program participants who are age nineteen (19) and younger.
+leaving work with good cause" shall include :
 
-SECTION 2. This act shall take effect upon passage.
+(1) sexual harassment against members of either sex ;
 
-=======
+(2) voluntarily leaving work with an employer to accompany, join or follow his or her
 
-LC00062/SUB A/3
+spouse to a place, due to a change in location of the spouse’s employment, from which it is
 
-=======
+impractical for such individual to commute; and
+
+(3) the need to take care for a member of the individual’s immediate family due to illness
+
+or disability as defined by the Secretary of Labor; provided that the individual shall not be
+
+eligible for waiting period credit or benefits until he or she is able to work and is available for
+
+work . For the purposes of this provision, the following terms apply:
+
+( i ) “ immediate family member” means a spouse, parents, mother-in-law, father-in-law
+
+and children under the age of eighteen (18);
+
+(ii) “ illness ” means a verified illness which necessitates the care of the ill person for a
+
+period of time longer than the employer is willing to grant leave, paid or otherwise; and
+
+(iii) “ disability ” means all types of verified disabilities, including mental and physical
+
+disabilities , permanent and temporary disabilities, and partial and total disabilities.
+
+(b) For the purposes of this section, "voluntarily leaving work without good cause" shall
+
+include voluntarily leaving work with an employer to accompany, join or follow his or her spouse
+
+in a new locality in connection with the retirement of his or her spouse, or failure by a temporary
+
+employee to contact the temporary help agency upon completion of the most recent work
+
+assignment to seek additional work unless good cause is shown for that failure; provided, that the
+
+temporary help agency gave written notice to the individual that the individual is required to
+
+contact the temporary help agency at the completion of the most recent work assignment to seek
+
+additional work.
+
+SECTION 3. Sections 28-43-8 and 28-43-8.5 of the General Laws in Chapter 28-43
+
+entitled "Employment Security - Contributions" are hereby amended to read as follows:
+
+28-43-8. Experience rates -- Tables. -- (a) (1) Whenever, as of September 30, 1987, or
+
+any subsequent computation date, the amount in the employment security fund available for
+
+benefits is six and four tenths percent (6.4%) or more of total payrolls as determined in section
+
+28-43-1(9), an experience rate for each eligible employer for the immediately following calendar
+
+year shall be determined in accordance with schedule A in this subsection.
+
+(2) Whenever, as of September 30, 1987, or any subsequent computation date, the
+
+amount in the employment security fund available for benefits is six and one-tenth percent (6.1%)
+
+but less than six and four-tenths (6.4%) of total payrolls as determined in section 28-43-1(9), an
+
+experience rate for each eligible employer for the immediately following calendar year shall be
+
+determined in accordance with schedule B in this subsection.
+
+(3) Whenever, as of September 30, 1987, or any subsequent computation date the
+
+amount in the employment security fund available for benefits is five and eight-tenths percent
+
+(5.8%) but less than six and one-tenth (6.1%) of total payrolls as determined in section 28-43-
+
+1(9), an experience rate for each eligible employer for the immediately following calendar year
+
+shall be determined in accordance with schedule C in this subsection.
+
+(4) Whenever, as of September 30, 1987, or any subsequent computation date the
+
+amount in the employment security fund available for benefits is five and three-tenths percent
+
+(5.3%) but less than five and eight-tenths (5.8%) of total payrolls as determined in section 28-43-
+
+1(9), an experience rate for each eligible employer for the immediately following calendar year
+
+shall be determined in accordance with schedule D in this subsection.
+
+(5) Whenever, as of September 30, 1987, or any subsequent computation date the
+
+amount in the employment security fund available for benefits is four and seven-tenths percent
+
+(4.7%) but less than five and three-tenths (5.3%) of total payrolls as determined in section 28-43-
+
+1(9), an experience rate for each eligible employer for the immediately following calendar year
+
+shall be determined in accordance with schedule E in this subsection.
+
+(6) Whenever, as of September 30, 1987, or any subsequent computation date the
+
+amount in the employment security fund available for benefits is three and six-tenths percent
+
+(3.6%) but less than four and seven-tenths (4.7%) of total payrolls as determined in section 28-
+
+43-1(9), an experience rate for each eligible employer for the immediately following calendar
+
+year shall be determined in accordance with schedule F in this subsection.
+
+(7) Whenever, as of September 30, 1987, or any subsequent computation date the
+
+amount in the employment security fund available for benefits is three percent (3%) but less than
+
+three and six-tenths (3.6%) of total payrolls as determined in section 28-43-1(9), an experience
+
+rate for each eligible employer for the immediately following calendar year shall be determined in
+
+accordance with schedule G in this subsection.
+
+(8) Whenever, as of September 30, 1987, or any subsequent computation date the
+
+amount in the employment security fund available for benefits is two and seventy five hundredths
+
+percent (2.75%) but less than 3 percent (3%) of total payrolls as determined in section 28-43-1(9),
+
+an experience rate for each eligible employer for the immediately following calendar year shall be
+
+determined in accordance with schedule H in this subsection.
+
+(9) Whenever, as of September 30, 1987, or any subsequent computation date the
+
+amount in the employment security fund available for benefits is less than two and seventy five
+
+hundredths percent (2.75%) of total payrolls as determined in section 28-43-1(9), an experience
+
+rate for each eligible employer for the immediately following calendar year shall be determined in
+
+accordance with schedule I in this subsection.
+
+(10) Whenever the amount in the employment security fund available for benefits, net of
+
+obligations owed to the federal government, is less than zero at the end of the second month in
+
+any calendar quarter, every employer subject to the contribution provisions of this chapter shall
+
+be required to pay a surtax of three-tenths of one percent (.3%) of the individual employer's
+
+taxable wages for the calendar quarter, in addition to any other contribution which the employer
+
+is required to make under any other provision of this chapter; provided, however, that this surtax
+
+shall not be imposed during any quarter of calendar years 2009 and 2010 during which the
+
+interest on federal Title XII advances under section 1201 of the Social Security Act has been
+
+waived .
+
+(b) The contribution rate for each employer for a given calendar year shall be determined
+
+and the employer notified of it not later than April 1 next succeeding each computation date. That
+
+determination shall be binding unless an appeal is taken in accordance with provisions of section
+
+28-43-13.
+
+28-43-8.5. Job development assessment. -- For the tax year 2001 2011 and subsequent
+
+tax years each employer subject to this chapter shall be required to pay a job development
+
+assessment of twenty-one hundredths of one percent (0.21%) fifty-one hundredths of one percent
+
+(0.51%) of that employer's taxable payroll, in addition to any other payment which that employer
+
+is required to make under any other provision of this chapter; provided, that the assessment shall
+
+not be considered as part of the individual employer's contribution rate for the purpose of
+
+determining the individual employer's balancing charge pursuant to section 28-43-9. The tax rate
+
+for all employers subject to the contribution provisions of chapters 42 -- 44 of this title shall be
+
+reduced by twenty-one hundredths of one percent (0.21%).
+
+SECTION 4. Section 28-42-84 of the General Laws in Chapter 28-42 entitled
+
+"Employment Security - General Provisions" is hereby amended to read as follows:
+
+28-42-84. Job development fund -- Disbursements -- Unexpended balance. -- (a) The
+
+moneys in the job development fund shall be used for the following purposes:
+
+(1) To reimburse the department of labor and training for the loss of any federal funds
+
+resulting from the collection and maintenance of the fund by the department;
+
+(2) To make refunds of contributions erroneously collected and deposited in the fund;
+
+(3) To pay any administrative expenses incurred by the department of labor and training
+
+associated with the collection of the contributions for employers paid pursuant to section 28-43-
+
+8.5, and any other administrative expenses associated with the maintenance of the fund, including
+
+the payment of all premiums upon bonds required pursuant to section 28-42-85;
+
+(4) To provide for job training, counseling and assessment services, and other related
+
+activities and services. Services will include, but are not limited to, research, development,
+
+coordination , and training activities to promote workforce development and business
+
+development as established by the human resource investment council;
+
+(5) To support the state's job training for economic development; and
+
+(6) ( i ) Beginning January 1, 2001, two hundredths of one percent (0.02%) out of the
+
+twenty-one hundredths of one percent (0.21%) job development assessment paid pursuant to
+
+section 28-43-8.5 shall be used to support necessary core services in the unemployment insurance
+
+and employment services programs operated by the department of labor and training . ; and
+
+(ii) Beginning January 1, 2011, two hundredths of one percent (0.02%) out of the fifty-
+
+one hundredths of one percent (0.51%) job development assessment paid pursuant to section 28-
+
+43-8.5 shall be used to support necessary core services in the unemployment insurance and
+
+employment services programs operated by the department of labor and training; and
+
+(7) Beginning January 1, 2011, three tenths of one percent (0.3%) out of the fifty-one
+
+hundredths of one percent (0.51%) job development assessment paid pursuant to section 28-
+
+43.8.5 shall be deposited into a restricted receipt account to be used solely to pay the principal
+
+and/or interest due on Title XII advances received from the federal government in accordance
+
+with the provisions of Section 1201 of the Social Security Act; provided, however, that if the
+
+federal Title XII loans are repaid through a state revenue bond or other financing mechanism,
+
+then these funds may also be used to pay the principal and/or interest that accrues on that debt.
+
+(b) The general treasurer shall pay all vouchers duly drawn by the council upon the fund,
+
+in any amounts and in any manner that the council may prescribe. Vouchers so drawn upon the
+
+fund shall be referred to the controller within the department of administration. Upon receipt of
+
+those vouchers, the controller shall immediately record and sign them and shall promptly transfer
+
+those signed vouchers to the general treasurer. Those expenditures shall be used solely for the
+
+purposes specified in this section and its balance shall not lapse at any time but shall remain
+
+continuously available for expenditures consistent with this section. The general assembly shall
+
+annually appropriate the funds contained in the fund for the use of the human resource investment
+
+council and, in addition, for the use of the department of labor and training effective July 1,
+
+2000 . , and for the payment of the principal and interest due on federal Title XII loans beginning
+
+July 1, 2011; provided, however, that if the federal Title XII loans are repaid through a state
+
+revenue bond or other financing mechanism, then the funds may also be used to pay the principal
+
+and/or interest that accrues on that debt.
+
+SECTION 5. Sections 1 and 2 of this Article shall take effect on January 1, 2011, and
+
+Sections 3 and 4 shall take effect on July 1, 2010.
