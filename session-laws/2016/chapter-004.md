@@ -1,764 +1,1338 @@
-# Chapter 4: State Affairs And Government -- Rhode Island Bridge Replacement, Reconstruction And Maintenance Fund -- Tolls
+# Chapter 4: Government Organization
 
-Chapter 004
+=======
 
-2016 -- S 2246 SUBSTITUTE A AS AMENDED Enacted 02/11/2016
+art.004/6/004/5/004/4/004/3/004/2/004/1
 
-A N   A C T
+=======
 
-RELATING TO STATE AFFAIRS AND GOVERNMENT -- RHODE ISLAND BRIDGE REPLACEMENT, RECONSTRUCTION AND MAINTENANCE FUND -- TOLLS
+ARTICLE 4 AS AMENDED
 
-Introduced By: Senators Ruggerio, Paiva Weed, Goodwin, DiPalma, and McCaffrey
+RELATING TO GOVERNMENT ORGANIZATION
 
-Date Introduced: January 28, 2016
+SECTION 1. Sections 28-5.1-2, 28-5.1-3.1 and 28-5.1-5 of the General Laws in Chapter
 
-It is enacted by the General Assembly as follows:
+28-5.1 entitled "Equal Opportunity and Affirmative Action" are hereby amended to read as
 
-SECTION 1. Section 24-12-9 of the General Laws in Chapter 24-12 entitled "Rhode
+follows:
 
-Island Turnpike and Bridge Authority" is hereby amended to read as follows:
+28-5.1-2. State equal opportunity office. -- (a) There shall be a state equal opportunity
 
-24-12-9. Powers of authority. -- (a) The authority is hereby authorized and empowered:
+office. This office, under the direct administrative supervision of the director of
 
-(1) To adopt bylaws for the regulation of its affairs and the conduct of its business;
+administration/human resources, office of diversity, equity and opportunity, shall report to the
 
-(2) To adopt an official seal and alter it at pleasure;
+governor and to the general assembly on state equal opportunity programs. The state equal
 
-(3) To maintain an office at such place or places within the state as it may designate;
+opportunity office shall be responsible for assuring ensuring compliance with the requirements
 
-(4) To sue and be sued in its own name, plead , and be impleaded; provided, however,
+of all federal agencies for equal opportunity and shall provide training and technical assistance as
 
-that any and all actions at law or in equity against the authority shall be brought only in the
+may be requested by any company doing business in Rhode Island and all state departments as is
 
-county in which the principal office of the authority shall be located;
+necessary to comply with the intent of this chapter.
 
-(5) To determine, subject to the approval of the director of transportation, the location
+(b) The state equal opportunity office shall issue any guidelines, directives , or
 
-and the design standards of the Newport Bridge, the turnpike , and any additional new facility to
+instructions that are necessary to effectuate its responsibilities under this chapter, and is
 
-be constructed;
+authorized to investigate possible discrimination, hold hearings, and direct corrective action to the
 
-(6) To issue bonds of the authority for any of its purposes and to refund its bonds, all as
+discrimination.
 
-provided in this chapter;
+28-5.1-3.1. Appointments to state boards, commissions, public authorities, and
 
-(7) To combine for financing purposes the Newport Bridge, the Mount Hope Bridge, the
+quasi-public corporations. -- (a) The general assembly finds that, as a matter of public policy,
 
-Sakonnet River Bridge, the Jamestown Verrazzano Bridge, the turnpike , and any additional
+the effectiveness of each appointed state board, commission, and the governing body of each
 
-facility or facilities, or any two (2) or more of such projects;
+public authority and quasi-public corporation is enhanced when it reflects the diversity, including
 
-(8) To borrow money in anticipation of the issuance of bonds for any of its purposes and
+the racial and gender composition, of Rhode Island's population. Consequently, each person
 
-to issue notes, certificates, or other evidences of borrowing in form as may be authorized by
+responsible for appointing one or more individuals to serve on any board or commission or to the
 
-resolution of the authority, the notes, certificates, or other evidence of borrowing to be payable in
+governing body of any public authority or board shall endeavor to assure ensure that, to the
 
-the first instance from the proceeds of any bonds issued under the provisions of this chapter and
+fullest extent possible, the composition of the board, commission, or governing body reflects the
 
-to contain on their face a statement to the effect that neither the state, the authority , nor any
+diversity of Rhode Island's population.
 
-municipality or other political subdivision of the state shall be obligated to pay the same or the
+(b) During the month of January in each year the boards, agencies, commissions, or
 
-interest thereon except from the proceeds of bonds in anticipation of the issuance of which the
+authorities are requested to file with the state equal opportunity office a list of its members,
 
-notes, certificates, or other evidences of borrowing shall have been issued, or from revenues;
+designating their race, gender, and date of appointment.
 
-(9) To fix and revise , from time to time, subject to the provisions of this chapter, and to
+(c) Of the candidates considered for appointment by the governor and the general
 
-charge and collect tolls for transit over the turnpike and the several parts or sections thereof, and
+assembly, the governor and the general assembly shall give due consideration to
 
-for the use of the Newport Bridge, the Mount Hope Bridge, the Sakonnet River Bridge, the
+recommendations made by representatives of Rhode Island's minority community - based
 
-Jamestown Verrazzano Bridge , and any additional facility acquired, financed , or leased under the
+organizations . through the Rhode Island Affirmative Action Professionals (RIAAP). The human
 
-provisions of this chapter;
+resources outreach and diversity office shall act as the RIAAP's liaison with state government and
 
-(10) To acquire, hold , and dispose of real and personal property in the exercise of its
+shall forward the recommendations to appointing authorities.
 
-powers and the performance of its duties;
+(d) The appointing authority, in consultation with the equal employment opportunity
 
-(11) To acquire in the name of the authority , by purchase or otherwise, on such terms
+administrator and the human resources outreach and diversity administrator within the department
 
-and conditions and in such manner as it may deem proper, or by the exercise of the rights of
+of administration, shall annually conduct a utilization analysis of appointments to state boards,
 
-condemnation in the manner as provided by this chapter, public or private lands, including public
+commissions, public authorities and quasi-public corporations based upon the annual review
 
-parks, playgrounds, or reservations, or parts thereof or rights therein, rights-of-way, property,
+conducted pursuant to § 28-5.1-3.
 
-rights, easements , and interests as it may deem necessary for carrying out the provisions of this
+(e) The equal employment opportunity administrator shall report the results of the
 
-chapter; provided, however, that all public property damaged in carrying out the powers granted
+analysis to the Rhode Island commission for human rights and to the general assembly by or on
 
-by this chapter shall be restored or repaired and placed in its original condition as nearly as
+January 31 and July 31 of each year , consistent with § 28-5.1-17. The report shall be a public
 
-practicable;
+record and shall be made available electronically on the secretary of state's website.
 
-(12) To designate the locations, with the approval of the director of transportation, and
+28-5.1-5. Personnel administration. -- (a)(1) The office of personnel administration of
 
-establish, limit , and control the points of ingress to and egress from the turnpike and any
+the department of administration , in consultation with the office of diversity, equity and
 
-additional facility as may be necessary or desirable in the judgment of the authority to insure
+opportunity, shall prepare a comprehensive plan indicating the appropriate steps necessary to
 
-ensure the proper operation and maintenance thereof, and to prohibit entrance to and exit from
+maintain and secure the equal - opportunity responsibility and commitment of that division. The
 
-any point or points not so designated;
+plan shall set forth attainable goals and target dates based upon a utilization study for
 
-(13) To employ, in its discretion, consulting engineers, attorneys, accountants,
+achievement of the goals, together with operational assignment for each element of the plan to
 
-construction and financial experts, superintendents, managers, and such other employees and
+assure measurable progress.
 
-agents as may be necessary in its judgment, and to fix their compensation;
+(2) The office of personnel administration shall:
 
-(14) To apply for, receive , and accept from any federal agency aid and/or grants for or in
+(i) Take positive steps to insure ensure that the entire examination and testing process,
 
-aid of the repair, maintenance , and/or construction of the turnpike, the Newport Bridge, the
+including the development of job specifications and employment qualifications, is free from
 
-Sakonnet River Bridge, the Mount Hope Bridge, the Jamestown Verrazzano Bridge , or any
+either conscious or inadvertent bias, and
 
-additional facility, and to receive and accept from the state, from any municipality, or other
+(ii) Review all recruitment procedures for all state agencies covered by this chapter for
 
-political subdivision thereof and from any other source aid or contributions of either money,
+compliance with federal and state law, and bring to the attention of the equal opportunity
 
-property, labor , or other things of value, to be held, used and applied only for the purposes for
+administrator matters of concern to its jurisdiction.
 
-which the grants and contributions may be made;
+(3) The division of budget shall indicate in the annual personnel supplement progress
 
-(15) To construct grade separations at intersections of the turnpike, the approaches , and
+made toward the achievement of equal - employment goals.
 
-highway connections of the Newport Bridge, the Sakonnet River Bridge, the Mount Hope Bridge,
+(4) The division of purchases shall cooperate in administering the state contract -
 
-the Jamestown Verrazzano Bridge , and any additional facility with public highways, streets, or
+compliance programs.
 
-other public ways or places, and to change and adjust the lines and grades thereof so as to
+(5) The division of statewide planning shall cooperate in assuring ensuring compliance
 
-accommodate the same to the design of the grade separation; the cost of the grade separations and
+from all recipients of federal grants.
 
-any damage incurred in changing and adjusting the lines and grades of the highways, streets,
+(b) The office of labor relations shall propose in negotiations the inclusion of affirmative -
 
-ways, and places shall be ascertained and paid by the authority as a part of the cost of the project;
+action language suitable to the need for attaining and maintaining a diverse workforce.
 
-(16) To vacate or change the location of any portion of any public highway, street, or
+(c) There is created a five (5) six- member (6) committee which that shall monitor
 
-other public way or place, sewer, pipe, main, conduit, cable, wire, tower, pole, and other
+negotiations with all collective bargaining units within state government specifically for equal -
 
-equipment and appliance of the state or of any municipality or other political subdivision of the
+opportunity and affirmative - action interests. The members of that committee shall include the
 
-state and to reconstruct the same at such new location as the authority shall deem most favorable
+director of the Rhode Island commission for human rights, the associate director of the office of
 
-for the project and of substantially the same type and in as good condition as the original
+diversity, equity and opportunity, the equal opportunity administrator, the personnel
 
-highway, street, way, place, sewer, pipe, main, conduit, cable, wire, tower, pole, equipment, or
+administrator, one member of the house of representatives appointed by the speaker, and one
 
-appliance, and the cost of the reconstruction and any damage incurred in vacating or changing the
+member of the senate appointed by the president of the senate.
 
-location thereof shall be ascertained and paid by the authority as a part of the cost of the project;
+SECTION 2. Chapter 42-11 of the General Laws entitled "Department of
 
-any public highway, street , or other public way or place vacated or relocated by the authority
+Administration" is hereby amended by adding thereto the following section:
 
-shall be vacated or relocated in the manner provided by law for the vacation or relocation of
+42-11-2.7. Office of diversity, equity and opportunity established. -- (a) The office of
 
-public roads, and any damages awarded on account thereof shall be paid by the authority as a part
+diversity, equity and opportunity (ODEO) shall be established as a division within the department
 
-of the cost of the project;
+of administration. The purpose of the office shall be to ensure non-discrimination, diversity,
 
-(17) The authority shall also have the power to make reasonable regulations, subject to
+equity, and equal opportunity in all aspects of state government, including, but not limited to,
 
-the approval of the public utility administrator, for the installation, construction, maintenance,
+employment, procurement, policy and practices relative to state programs, services, and activities.
 
-repair, renewal, relocation and removal of tracks, pipes, mains, conduits, cables, wires, towers,
+(b) The head of this division shall be known as the associate director of ODEO, who shall
 
-poles, and other equipment and appliances (herein called "public utility facilities") of any public
+be appointed by the director of administration, in the classified service of the state, and shall be
 
-utility as defined in § 39-1-2, in, on, along, over , or under any project. Whenever the authority
+responsible to, and report to, the director. The associate director of ODEO shall oversee the
 
-shall determine that it is necessary that any public facilities which that now are, or hereafter may
+ODEO in all aspects, including, but not limited to, coordination of the provisions of chapter 37-
 
-be, located in, on, along, over, or under any project should be relocated in the project, or should
+14.1 (minority business enterprise) and chapter 28-5.1 (equal opportunity and affirmative action)
 
-be removed from the project, the public utility owning or operating the facilities shall relocate or
+wherein the ODEO shall have direct administrative supervision of the state's equal opportunity
 
-remove the facilities in accordance with the order of the authority; provided, however, that the
+office.
 
-cost and expenses of the relocation or removal, including the cost of installing the facilities in a
+(c) ODEO shall have the following duties and responsibilities:
 
-new location, or new locations, and the cost of any lands, or any rights or interests in lands, and
+(1) Develop, administer, implement, and maintain a statewide diversity plan and
 
-any other rights acquired to accomplish the relocation or removal, less the cost of any lands or
+program, including an equity, equal-opportunity, minority business enterprise, and supplier-
 
-any rights or interests in lands or any other rights of  the public utility paid to the public utility in
+diversity program, as well as other related plans and programs within the office;
 
-connection with the relocation or removal of the property, shall be ascertained and paid by the
+(2) Provide leadership in the development and coordination of recruitment and retention
 
-authority as a part of the cost of the project. In case of any relocation or removal of facilities , the
+activities in order to promote diversity and encourage the use of bias-free methods and practices
 
-public utility owning or operating the facilities, its successors or assigns, may maintain and
+in the hiring process, performance reviews, and promotions, and to ensure compliance with
 
-operate the facilities, with the necessary appurtenances, in the new location or new locations, for
+applicable federal and state laws, rules, regulations, and policies;
 
-as long a period, and upon the same terms and conditions, as it had the right to maintain and
+(3) Support the growth and development of the state's minority business enterprise
 
-operate the facilities in their former location or locations;
+program by engaging in concerted outreach programs to build relationships, maintaining effective
 
-(18) To make reasonable regulations and to grant easements for the installation,
+programs to promote minority business enterprise utilization, and facilitating minority business
 
-construction, maintenance, repair, renewal, relocation, and removal of pipelines, other equipment,
+enterprise in State procurement activities;
 
-and appliances of any corporation or person owning or operating pipelines in, on, along, over, or
+(4) Develop, coordinate, and oversee the recruitment, selection, and retention efforts and
 
-under the turnpike, whenever the authority shall determine that it is necessary that any facilities
+initiatives to promote and achieve the state's diversity goals and objectives, developing and
 
-which now are, or hereafter may be located in, on, along, over or under the turnpike should be
+recommending recruitment strategies, and assisting with special recruitment efforts directed
 
-relocated in the turnpike, or should be removed from the turnpike, the corporation or person
+toward ethnic minorities, women, and other underrepresented groups; and
 
-owning or operating the facilities shall relocate or remove the facilities in accordance with the
+(5) Provide leadership in advancing management's understanding, capacity, and
 
-order of the authority; provided, however, that the cost and expense of the relocation or removal,
+accountability for embedding diversity and equity in employment and human resource
 
-including the cost of installing the facilities in a new location, or new locations, and the cost of
+management practices as an integral part of the state's employment opportunities.
 
-any lands, or any rights or interests in lands, and any other rights acquired to accomplish the
+( d ) The director of administration may promulgate rules and regulations recommended
 
-relocation or removal, less the cost of any lands or any rights or interests in lands or any other
+by the associate director in order to effectuate the purposes and requirements of this act.
 
-rights of any corporation or person paid to any corporation or person in connection with the
+SECTION 3. Sections 29-3.1-1 and 29-3.1-7 of the General Laws in Chapter 29-3.1
 
-relocation or removal of the property, shall be ascertained and paid by the authority as a part of
+entitled "Office of Library and Information Services" are hereby amended to read as follows:
 
-the cost of the project. In case of any relocation or removal of facilities , the corporation or person
+29-3.1-1. Office of library and information services. -- Within the department of
 
-owning or operating the facilities, its successors or assigns, may maintain and operate the
+administration , division of enterprise technology strategy and services, there shall be an office of
 
-facilities, with the necessary appurtenances, in the new location or new locations, for as long a
+library and information services under the direction of a chief of library services who shall be
 
-period, and upon the same terms and conditions, as it had the right to maintain and operate the
+appointed by the director of administration and supervised by the chief digital information officer .
 
-facilities in their former location or locations;
+The office is hereby empowered to cooperate with the i I nstitute of m M useum and l L ibrary
 
-(19) To enter upon any lands, waters, and premises for the purpose of making such
+s S ervices of the United States of America in the carrying out of the purposes of any and all acts
 
-surveys, soundings, borings, and examinations as the authority may deem necessary or
+of c C ongress for the benefit of library and information services within this state. The office is
 
-convenient for its purposes, and the entry shall not be deemed a trespass, nor shall an entry for
+hereby designated as the agency for the administration of any plan, or plans , heretofore or
 
-such purposes be deemed an entry under any condemnation proceedings; provided, however, the
+hereafter formulated , in conformity with any act , or acts , of congress and is authorized to
 
-authority shall pay any actual damage resulting to the lands, water, and premises as a result of the
+administer any such plan , or plans , and to enter into such agreements with the i I nstitute of
 
-entry and activities as a part of the cost of the project;
+m M useum and l L ibrary s S ervices of the United States of America as may be , from time to time ,
 
-(20) To enter into contracts or agreements with any board, commission, public
+required under this chapter or any acts , or act , of C ongress, and , from time to time , amend any
 
-instrumentality of another state or the federal government or with any political subdivision of
+plan or plans, except any plan, or plans, or agreements, formulated or entered into or to be
 
-another state relating to the connection or connections to be established between the turnpike or
+administered by the board of regents, board of governors, or the secretary of state.
 
-any additional facility with any public highway or turnpike now in existence or hereafter to be
+29-3.1-7. Duties of chief of library services. -- The chief of library services officer shall
 
-constructed in another state, and with respect to the construction, maintenance , and operation of
+be the executive and administrative officer in charge of the office of library and information
 
-interstate turnpikes or expressways;
+services. The chief of library services shall be in a classified position of service, shall be
 
-(21) To enter into contracts with the department of transportation with respect to the
+appointed by the director of administration and shall report to the chief digital officer . The
 
-construction, reconstruction, renovation, acquisition, maintenance, repair, operation , or
+position of chief information officer shall be in the unclassified service of the state. The chief of
 
-management of any project and with the Rhode Island state police with respect to the policing of
+library services shall serve as the chief executive officer of the library board. The chief of library
 
-any project;
+services shall also carry out the duties required by this chapter and by chapters 5 and 6 of this
 
-(22) To make and enter into all contracts and agreements necessary or incidental to the
+title. In addition to the general supervision of the office of library and information services and
 
-performance of its duties and the execution of its powers under this chapter; and
+the appointment of the several officers and employees of the office, it shall be the duty of the
 
-(23) To do all other acts and things necessary or convenient to carry out the powers
+chief of library services:
 
-expressly granted in this chapter.
+(1) To develop a systematic program of information gathering, processing, and analysis
 
-(24) To grant and/or contract , through the transfer of funds of the authority to the
+addressed to every aspect of public library development and interlibrary cooperation and resource
 
-department of transportation , for the construction, reconstruction, acquisition, maintenance,
+sharing in this state, especially as that information relates to current and future library and
 
-repair, operation , or management by the department of transportation of any project or projects
+information service needs, so that current needs may be met with reasonable promptness and
 
-authorized by this chapter, and the department of transportation is authorized to accept any such
+plans formulated to meet future needs as they arise in the most efficient and economical manner
 
-grant or transfer of funds.
+possible;
 
-(b) Provided, the authority , in carrying out the provisions of this section , shall hold
+(2) To develop a master plan defining board goals and objectives for public library
 
-public hearings prior to the finalization of any specifications or the awarding of any contracts for
+development and interlibrary cooperation and resource sharing in the state. These goals and
 
-any project. Provided, further, that any revenue generated by facilities under the control of the
+objectives shall be expressed in terms of the library and information services to which individuals
 
-authority shall only be used for the purposes of the authority.
+will have access;
 
-(c) The authority is authorized to enter into contracts with the state, or any department of
+(3) To communicate with , and seek the advice of , those concerned with , and affected by ,
 
-the state, to operate and/or manage toll facilities on state roads or bridges not owned, leased by, or
+the library board's determinations;
 
-under the control of the authority, and to collect tolls from such facilities on behalf of the
+(4) To develop and implement board policy as it pertains to the goals and objectives
 
-department of transportation, provided such tolls shall be set by the state acting through the
+approved by the library board from time to time;
 
-department of transportation pursuant to chapter 13.1 of title 42.
+(5) To enforce standards and to exercise general supervision over interlibrary cooperation
 
-SECTION 2. Title 42 of the General Laws entitled "STATE AFFAIRS AND
+and resource sharing in the state;
 
-GOVERNMENT" is hereby amended by adding thereto the following chapter:
+(6) To develop , annually , the program for the use of federal funds that is submitted to the
 
-CHAPTER 13.1
+United States i I nstitute of m M useum and l L ibrary s S ervices;
 
-THE RHODE ISLAND BRIDGE REPLACEMENT, RECONSTRUCTION, AND
+(7) To supervise the operation of the office of library and information services , as defined
 
-MAINTENANCE FUND
+elsewhere in this title , and such other additional duties and responsibilities as may be assigned by
 
-42-13.1-1. Short title. -- This chapter shall be known and may be cited as "The Rhode
+the library board from time to time; and
 
-Island Bridge Replacement, Reconstruction, and Maintenance Fund Act of 2016".
+(8) To supervise the following functions:
 
-42-13.1-2. Legislative findings. -- The general assembly finds that:
+(i) To distribute state funds for public library development and interlibrary cooperation
 
-(1) The state of Rhode Island, through the Rhode Island department of transportation
+and resource sharing in accordance with law and regulations of the library board;
 
-("the department"), funds the reconstruction, replacement, and maintenance of all bridges in
+(ii) To develop standards and regulations for public library development and interlibrary
 
-Rhode Island, except the Newport Bridge, the Mount Hope Bridge, the Jamestown-Verrazano
+cooperation and resource sharing;
 
-Bridge, and the Sakonnet River Bridge.
+(iii) To certify that public library standards and services are in accordance with law and
 
-(2) According to the Federal Highway Administration (FHWA) 2015 National Bridge
+regulations of the library board;
 
-Inventory (NBI) data, there are seven hundred sixty-four (764) bridges in Rhode Island greater
+(iv) To require the observance of all laws relating to public library services and
 
-than twenty feet (20') in length. Of these NBI bridges, one hundred seventy-seven (177) bridges,
+interlibrary cooperation and resource sharing;
 
-or twenty-three percent (23%), are classified as structurally deficient.
+(v) To interpret library law;
 
-(3) For the past several decades, Rhode Island has depended on three (3) primary sources
+(vi) To give assistance, advice, and counsel to public libraries and to participants in
 
-for funding all transportation infrastructure construction, maintenance, and operations: federal
+interlibrary cooperation and resource - sharing activities;
 
-funds, state bond funds, and motor fuel tax revenue. Of these sources, two (2), federal funds and
+(vii) To require that information and statistics necessary to do the work of the office of
 
-motor fuel tax revenue, are mutable.
+library and information services be collected, to publish findings and reports thereon;
 
-(4) The 2008 governor's blue ribbon panel on transportation funding, the 2011 senate
+(viii) To provide eligible persons who are impaired, blind, reading impaired and/or
 
-special commission on sustainable transportation funding, and the 2013 special legislative
+physically impaired with library services through the t T alking b B ooks p P lus, in cooperation with
 
-commission to study the funding for East Bay bridges determined that there is insufficient
+the l L ibrary of c C ongress n N ational l L ibrary s S ervice for the b B lind and p P hysically
 
-revenue available from all existing sources to fund the maintenance and improvement of Rhode
+h H andicapped;
 
-Island transportation infrastructure.
+(ix) To cooperate with the commissioner of elementary and secondary education in
 
-(5) In 2011, the general assembly adopted a component of the recommended systemic
+supporting and encouraging effective school library media services and their integration into
 
-change to transportation funding by dedicating increased resources from the Rhode Island capital
+statewide library networking activities;
 
-plan fund and creating the Rhode Island highway maintenance account, to be funded by an
+(x) To cooperate with the state librarian and the state law librarian in strengthening
 
-increase in license and registration fees, beginning in FY2014.
+services to library users;
 
-(6) In 2014, the general assembly adopted changes to the Rhode Island highway
+(xi) To cooperate with the commissioner of higher education in supporting and
 
-maintenance account to provide additional state revenue for transportation infrastructure in future
+encouraging effective library services through the state system of higher education; and
 
-years.
+(xii) To coordinate with all other state departments and agencies in the provision of
 
-(7) Although the state is shifting from long-term borrowing to reliance upon annual
+library services to state government and to the public.
 
-revenues to fund transportation infrastructure on a pay-as-you go basis, and although a recurring
+SECTION 4. Section 42-11-2.6 of the General Laws in Chapter 42-11 entitled
 
-state source of capital funds has been established, there is still a funding gap between the revenue
+"Department of Administration" is hereby amended to read as follows:
 
-needed to maintain all bridges in structurally sound and good condition and the annual amounts
+42-11-2.6. Office of Digital Excellence established. -- (a) Within the department ,
 
-generated by current dedicated revenue sources.
+division of enterprise technology strategy and services, there shall be established the Office of
 
-(8) According to the U.S. General Accounting Office, just one, fully-loaded five-axle (5)
+Digital Excellence. The purposes of the office shall be to move RI Rhode Island state government
 
-tractor trailer has the same impact on the interstate as nine thousand six hundred (9,600)
+into the 21st century through the incorporation of innovation and modern digital capabilities
 
-automobiles. The department estimates that tractor trailers cause in excess of seventy percent
+throughout state government and to leverage technology to expand and improve the quality of
 
-(70%) of the damage to the state's transportation infrastructure, including Rhode Island bridges,
+services provided to RI Rhode Island citizens , ; to promote greater access to government and the
 
-on an annual basis. However, revenue contributions attributable to tractor trailers account for less
+internet throughout cities and towns , ; and to position Rhode Island as a national leader in e-
 
-than twenty percent (20%) of the state's total annual revenues to fund transportation
+government.
 
-infrastructure.
+(b) Within the office , there shall be a chief digital officer who shall be appointed by the
 
-(9) The United States Congress, consistent with its power to regulate interstate commerce
+director of administration with the approval of the governor and who shall be in the unclassified
 
-and pursuant to 23 USC §129, has authorized states to implement reconstruction or replacement
+service. The chief digital officer shall report to the director of administration and be required to:
 
-of a toll-free bridge and conversion of the bridge to a toll facility, provided that the state:
+(1) Manage the implementation of all new and mission - critical technology infrastructure
 
-(i) Has in effect a law that permits tolling on a bridge prior to commencing any such
+projects and upgrades for state agencies. The division of information technology enterprise
 
-activity; and
+technology strategy and services , established pursuant to executive order 04-06 § 42-11-2.8 , shall
 
-(ii) Otherwise complies with the requirements of 23 USC §129.
+continue to manage and support all day-to-day operations of the state's technology infrastructure,
 
-42-13.1-3. Definitions. -- As used in this chapter, the following words and terms shall
+telecommunications, and associated applications;
 
-have the following meanings, unless the context shall indicate another or different meaning:
+(2) Increase the number of government services that can be provided online in order to
 
-(1) "Availability payment" means a payment by the department under a contract for a toll
+allow residents and businesses to complete transactions in a more efficient and transparent
 
-facility or any other facility that is based on the availability of the facility at a specified
+manner;
 
-performance level and may include, without limitation, compensation for operations,
+(3) Improve the state's websites to provide timely information to online users and as
 
-maintenance, and financing of the facility.
+many government services as possible online; and
 
-(2) "Department" means the department of transportation, or, if the department shall be
+(4) Establish, improve , and enhance the state's use of social media and mobile
 
-abolished, the board, body, or commission succeeding to the principal functions thereof or upon
+technological applications.
 
-whom the powers given by chapter 5 of title 37 to the department shall be given by law.
+(c) The office shall coordinate its efforts with the division of information technology
 
-(3) "Large commercial truck" shall be defined pursuant to the Federal Highway
+enterprise technology strategy and services in order to plan, allocate , and implement projects
 
-Administration (FHWA) vehicle classification schedule as any vehicle within Class 8 - single
+supported by the information technology investment fund established pursuant to § 42-11-2.5.
 
-trailer, three (3) or four (4) axles, up to and including Class 13 - seven (7) or more axle multi-
+(d) All intellectual property created as a result of work undertaken by employees of the
 
-trailer trucks, as such classifications may be revised from time to time by the FHWA.
+office shall remain the property of the state of Rhode Island and Providence Plantations. Any
 
-(4) "Other vehicle" means any vehicle that has not been defined pursuant to this chapter
+patents applied for shall be in the name of the state.
 
-as a large commercial truck.
+(e) The director of administration may promulgate rules and regulations recommended by
 
-(5) "Passenger vehicle" shall be defined pursuant to the Federal Highway Administration
+the chief digital officer in order to effectuate the purposes and requirements of this act.
 
-(FHWA) vehicle classification schedule as any vehicle within Class 1, 2, and 3 as such
+(f) The chief digital officer shall report no later than January 31, 2013 , and every January
 
-classifications may be revised from time to time by the FHWA.
+31 thereafter , to the governor, the speaker of the house of representatives , and the senate president
 
-(6) "Radio frequency identification transponder" or "RFID" means a toll collection
+regarding the implementation status of all technology infrastructure projects, website
 
-system approved by the department that may consist of a toll tag placed inside the vehicle and an
+improvements , ; number of e-government transactions and revenues generated , ; projects
 
-overhead antenna that reads the toll tag and collects the toll.
+supported by the information technology investment fund ; and all other activities undertaken by
 
-(7) "Toll evader" means, for the purposes of this chapter, any registered owner of any
+the office. The annual report shall be posted on the office's website.
 
-large commercial truck that passes through any electronic tolling location as authorized pursuant
+SECTION 5. Chapter 42-11 of the General Laws entitled "Department of
 
-to §42-13.1-4 and who does not pay the required toll and/or fees, fines, or penalties within the
+Administration" is hereby amended by adding thereto the following section:
 
-maximum allowable period specified under §42-13.1-11.
+42-11-2.8. Division of enterprise technology strategy and services established. -- (a)
 
-(8) "Toll facility" means equipment or capital improvements funded in whole or in part
+Established. Within the department there shall be established the division of enterprise
 
-by toll revenue, or required to effectuate toll collection.
+technology strategy and service (ETSS), which shall include the office of information technology,
 
-(9) "Turnpike and bridge authority" means the Rhode Island turnpike and bridge
+the office of digital excellence (ODE), and the office of library and information services (OLIS).
 
-authority (RITBA), a public instrumentality of the state of Rhode Island, created by the general
+Within ETSS, there shall be a chief digital officer in the unclassified service who shall oversee
 
-assembly pursuant to chapter 12 of title 24.
+and manage the division and shall be appointed by the director of administration. Any prior
 
-42-13.1-4. Authority to collect tolls on large commercial trucks only. -- (a) The
+reference in statute to the division of information technology shall now mean ETSS. The chief
 
-department is hereby authorized to fix, revise, charge, and collect tolls for the privilege of
+digital officer shall supervise the state's chief information officer, chief technology officer, chief
 
-traveling on Rhode Island bridges to provide for replacement, reconstruction, maintenance, and
+information security officer, the directors of information technology , and all associated
 
-operation of Rhode Island bridges. The tolls shall be fixed after conducting a cost-benefit analysis
+employees. The chief digital officer may promulgate rules and regulations in order to effectuate
 
-and providing an opportunity for public comment. The tolls shall be collected on large
+the purposes and requirements of this act.
 
-commercial trucks only and shall not be collected on any other vehicle; provided, however, no
+(b) Purposes; duties. The purposes of ETSS shall be to align existing and future
 
-vehicle shall be tolled other than a tractor or truck tractor as defined in 23 CFR 658.5, pulling a
+technology platforms, along with technical expertise , across the agencies of the executive branch.
 
-trailer or trailers. No act authorizing tolls on passenger vehicles pursuant to this chapter shall take
+ETSS shall be responsible for managing and consolidating the strategy and budgets of the
 
-effect until it has been approved by the majority of those electors voting in a statewide
+division, including the office of information technology, the office of library and information
 
-referendum. The secretary of state shall certify the results of the statewide referendum. Tolls on
+services and the office of digital excellence, and the information technology investment fund. The
 
-large commercial trucks may be implemented utilizing all-electric toll collection methodologies
+focus of ETSS will be to lead the strategic technology decisions and efforts across all of the
 
-on a cash-less basis, or utilizing any other methodologies determined by the department.
+executive branch state agencies ; identify opportunities to implement technology solutions across
 
-(b) Subject to §42-13.1-14, the department will establish a program to limit the
+state agencies to prevent duplication of systems and effort ; as well as effectively support these
 
-assessment of the tolls upon the same individual large commercial truck using a RFID to once per
+solutions in an efficient manner. ETSS shall have the following duties:
 
-toll facility, per day in each direction, or an equivalent frequency use program based upon
+(1) Manage the implementation of all new and mission-critical technology infrastructure
 
-individual large commercial truck use.
+projects and upgrades for state agencies. The office of information technology, under ETSS, shall
 
-(c) Subject to §42-13.1-14, the total amount of tolls imposed upon the same individual
+manage and support all day-to-day operations of the state's technology infrastructure,
 
-large commercial truck using a RFID for making a border-to-border through trip on Route 95
+telecommunications, and associated applications;
 
-Connecticut to Route 95 Massachusetts, or the reverse, shall not exceed twenty dollars ($20.00).
+(2) Manage the office of digital excellence in order to ensure that large-scale technology
 
-(d) Subject to §42-13.1-14, the daily maximum amount of the tolls collected upon the
+projects are delivered in a timely manner in accordance with accepted best-industry practices;
 
-same individual large commercial truck using a RFID shall not exceed forty dollars ($40.00).
+(3) To oversee the chief of library services and the office of library and information
 
-(e) Tolls shall not be subject to supervision or regulation by any commission, board,
+services to ensure that this office fulfills its statutory duties in an effective manner;
 
-bureau, agency, or official of the state or any municipality or other political subdivision of the
+(4) Coordinate efforts with the director of administration in order to plan, allocate , and
 
-state except the department.
+implement projects supported by the information technology investment fund established
 
-42-13.1-5. Collection of tolls on passenger cars and other vehicles expressly
+pursuant to §42-11-2.5 ;
 
-prohibited. -- Notwithstanding any other provisions of this statute, the department is expressly
+(5) Supervise all intellectual property created as a result of work undertaken by
 
-prohibited from collecting tolls hereunder on other vehicles, herein defined to include
+employees of ETSS to ensure that ownership of this intellectual property remains with the state.
 
-motorcycles, passenger cars, and all other vehicles classed one through seven (7) pursuant to the
+Any patents applied for shall be in the name of the state.
 
-Federal Highway Administration (FHWA) vehicle classification schedule.
+(c) Reporting. The chief digital officer shall annually report no later than January 31st to
 
-42-13.1-6. Rhode Island bridge replacement, reconstruction and maintenance fund
+the governor, the speaker of the house of representatives , and the senate president regarding the
 
-established. -- (a) There is hereby created a special account in the intermodal surface
+implementation status of all technology infrastructure projects ; website improvements ; number of
 
-transportation fund, as established in §31-36-20, to be known as the Rhode Island bridge
+e-government transactions and revenues generated ; projects supported by the information
 
-replacement, reconstruction, and maintenance fund ("the fund").
+technology investment fund ; and all other activities undertaken by the division. The annual report
 
-(b) The fund shall consist of all those monies received by the department under this
+shall be posted on the ETSS website.
 
-chapter, including:
+SECTION 6. Chapter 42-11 of the General Laws entitled "Department of
 
-(1) The monies received through the collection of tolls on bridges in Rhode Island;
+Administration" is hereby amended by adding thereto the following section:
 
-(2) Any fees, fines, or penalties collected pursuant to this chapter; and
+42-11-2.9. Division of capital asset management and maintenance established. -- (a)
 
-(3) Investment earnings on amounts credited to the fund.
+Establishment. Within the department of administration there shall be established the division of
 
-(c) Unexpended balances and any earnings thereon shall not revert to the general fund but
+capital asset management and maintenance ("DCAMM"). Any prior references to the division of
 
-shall remain in the Rhode Island bridge replacement, reconstruction, and maintenance fund.
+facilities management and/or capital projects, if any, shall now mean DCAMM. Within the
 
-There shall be no requirement that monies received into the fund during any given calendar year
+DCAMM there shall be a director of DCAMM who shall be in the classified service and shall be
 
-or fiscal year be expended during the same calendar year or fiscal year.
+appointed by the director of administration. The director of DCAMM shall have the following
 
-42-13.1-7. Designation of toll bridges. -- The director of the department may designate
+responsibilities:
 
-any Rhode Island bridge on the National Highway System as a toll bridge in order to facilitate the
+(1) Oversee, coordinate, and manage the operating budget, personnel , and functions of
 
-financing of replacement, reconstruction, and maintenance of Rhode Island's system of bridges.
+DCAMM in carrying out the duties described below;
 
-42-13.1-8. Amount of tolls. -- The department's authority to fix and adjust the amount of
+(2) Review agency capital-budget requests to ensure that the request is consistent with
 
-tolls shall be determined by the costs of replacement, reconstruction, maintenance, and operation
+strategic and master facility plans for the state of Rhode Island ;
 
-of Rhode Island's system of bridges and/or any portion or portions thereof, including costs
+(3) Promulgate and adopt regulations necessary to carry out the purposes of this section.
 
-associated with the acquisition, construction, operation, and maintenance of the toll facilities and
+(b) Purpose. The purpose of the DCAMM shall be to manage and maintain state property
 
-administrative costs in connection therewith.
+and state-owned facilities in a manner that meets the highest standards of health, safety, security,
 
-42-13.1-9. Limitations on use of revenue. -- All revenue collected pursuant to this
+accessibility, energy efficiency , and comfort for citizens and state employees and ensures
 
-chapter and deposited to the Rhode Island bridge replacement, reconstruction, and maintenance
+appropriate and timely investments are made for state property and facility maintenance.
 
-fund shall be used to pay the costs associated with the operation and maintenance of the toll
+(c) Duties and Responsibilities of DCAMM. DCAMM shall have the following duties
 
-facility, and the replacement, reconstruction, maintenance, and operation of Rhode Island bridges
+and responsibilities:
 
-on the National Highway System or any other use permitted under 23 USC §129.
+(1) To oversee all new construction and rehabilitation projects on state property, not
 
-42-13.1-10. Procurement of toll facilities. -- Without limiting any right of the
+including property otherwise assigned outside of the executive department by Rhode Island
 
-department to award contracts under any other law, the department shall have the right to procure
+general laws or under the control and supervision of the judicial branch;
 
-toll facilities through contracts aggregating the services of design, engineering, construction,
+(2) To assist the department of administration in fulfilling any and all capital-asset and
 
-finance, operations, maintenance, or any combination of the foregoing. Notwithstanding any
+maintenance-related statutory duties assigned to the department under title 37 of chapter 8
 
-requirement of law to the contrary, the department may award such contracts on the basis of
+(public buildings) or any other provision of law, including, but not limited to, the following
 
-competitive negotiation in accordance with §37-2-19. Such contracts may include availability
+statutory duties provided in §42-11-2:
 
-payments or any other compensation structure determined appropriate by the department to
+(i) To maintain, equip, and keep in repair the state house, state office buildings, and other
 
-further the objectives of this chapter.
+premises , owned or rented by the state , for the use of any department or agency, excepting those
 
-42-13.1-11. Penalty for nonpayment of toll. -- (a) The department shall have the
+buildings, the control of which is vested by law in some other agency;
 
-authority to establish and collect fees, fines, and penalties from registered owners of large
+(ii) To provide for the periodic inspection, appraisal , or inventory of all state buildings
 
-commercial trucks who use, or attempt to use, any toll facility established under §42-13.1-4,
+and property, real and personal;
 
-without paying the toll at the rate then in force for such use.
+(iii) To require reports from state agencies on the buildings and property in their custody;
 
-(b) Any fee, fine, or penalty shall be in addition to the toll or tolls initially incurred and
+(iv) To issue regulations to govern the protection and custody of the property of the state;
 
-shall be no less than an amount sufficient to cover the cost of administration and collection of
+(v) To assign office and storage space , and to rent and lease land and buildings , for the
 
-said fines, fees, and penalties.
+use of the several state departments and agencies in the manner provided by law;
 
-(c) The registered owner of the large commercial truck subject to toll shall be primarily
+(vi) To control and supervise the acquisition, operation, maintenance, repair, and
 
-responsible for all tolls, fees, fines, and penalties assessed pursuant to the provisions of this
+replacement of state-owned motor vehicles by state agencies;
 
-chapter.
+(3) To generally manage, oversee, protect , and care for the state's properties and facilities ,
 
-(d) Prior to the collection of any toll on large commercial trucks, the department shall
+not otherwise assigned by Rhode Island general laws, including, but not limited to , the following
 
-establish a maximum allowable period for the payment of tolls and any subsequent fees, fines,
+duties:
 
-and penalties assessed.
+(i) Space management, procurement, usage , and/or leasing of private or public space;
 
-42-13.1-12. Additional penalties -- Toll evasion. -- Any toll evader who fails or refuses
+(ii) Care, maintenance, cleaning , and contracting for such services as necessary for state
 
-to pay or prepay the required toll and such fees, fines, and penalties as assessed under §42-13.1-
+property;
 
-11 and within the maximum allowable period specified therein, shall be required to pay a fine not
+(iii) Capital equipment replacement;
 
-to exceed three thousand dollars ($3,000) and shall pay the toll amount due and any
+(iv) Security of state property and facilities unless otherwise provided by law;
 
-administrative costs, or shall have their registration suspended until payment is made in full for
+(v) Ensuring Americans with Disabilities Act (ADA) compliance;
 
-the violation. A toll evader under this section shall receive a traffic violation summons which
+(vi) Responding to facilities emergencies;
 
-shall be subject to the jurisdiction of the traffic tribunal. All amounts due under this section shall
+(vii) Managing traffic flow on state property;
 
-be remitted to the Rhode Island bridge replacement, reconstruction, and maintenance fund.
+(viii) Grounds keeping/landscaping/snow-removal services;
 
-42-13.1-13. Conformance to statute, rules, and regulations. -- All programs and
+(ix) Maintenance and protection of artwork and historic artifacts ;
 
-funding proposals shall conform to applicable federal law, rules, and regulations. The department
+(4) To manage and oversee state fleet operations .
 
-shall promulgate state rules and regulations to carry out the purposes of this chapter. Included
+(d) All state agencies shall participate in a statewide database and/or information system
 
-within said rules and regulations shall be a provision requiring any public comment period to
+for capital assets, that shall be established and maintained by DCAMM.
 
-continue for at least thirty (30) days and a provision requiring advance notification to be provided
+(e) Offices and boards assigned to DCAMM. DCAMM shall oversee the following
 
-to the governor, speaker of the house of representatives, and president of the senate prior to any
+boards, offices , and functions:
 
-announcement of public hearing or public comment period establishing or modifying the amount
+(1) Office of planning, design, and construction (PDC);
 
-of tolls to be collected. In promulgating these rules and regulations, the department shall establish
+(2) Office of facilities management and maintenance (OFMM);
 
-policies and procedures that promote procedural transparency.
+(3) Contractors' registration and licensing board (§ 5-65-1 et seq.);
 
-42-13.1-14. Severability. -- If a part of this chapter is held unconstitutional or invalid, all
+(4) State building code (§ 23-27.3-1 et seq.) ;
 
-valid parts that are severable from the invalid or unconstitutional part remain in effect. If a part of
+(5) Office of risk management (§ 37-11-1 et seq.) ;
 
-this chapter is held unconstitutional or invalid in one or more of its applications, the part remains
+(6) Fire safety code board of appeal and review (§ 23-28.3-1 et seq.) ;
 
-in effect in all constitutional and valid applications that are severable from the invalid
+(7) Office of state fleet operations (§ 42-11-2.4(d)) .
 
-applications. This severability clause shall be applicable to each provision of this chapter,
+(f) The boards, offices , and functions assigned to DCAMM shall:
 
-regardless of whether or not any particular provision references this section.
+(1) Exercise their respective powers and duties in accordance with their statutory
 
-42-13.1-15. Bridge preservation and salt mitigation. -- (a) In any fiscal year when the
+authority and the general policy established by the director of DCAMM or in accordance with the
 
-department fails to complete appropriate bridge maintenance, no new construction and design
+powers and authorities conferred upon the director of DCAMM by this section;
 
-contracts subject to reporting under §42-13.1-16 shall be awarded for the subsequent year or until
+(2) Provide such assistance or resources as may be requested or required by the director
 
-proof of appropriate bridge maintenance is provided.
+of DCAMM or the director of administration;
 
-(b) The director must submit detailed information regarding bridge maintenance activities
+(3) Provide such records and information as may be requested or required by the director
 
-undertaken during the fiscal year to the governor, office of management and budget, the speaker
+of DCAMM or the director of administration; and
 
-of the house, and the president of the senate no later than thirty (30) days after the fiscal year
+(4) Except as provided herein, no provision of this chapter or application thereof shall be
 
-ends, beginning with fiscal year 2017. The information shall also be posted on the department's
+construed to limit or otherwise restrict the offices stated above from fulfilling any statutory
 
-website.
+requirement or complying with any valid rule or regulation.
 
-(c) Notwithstanding the provisions of §42-13.1-16, bridge maintenance requirements may
+SECTION 7. Sections 35-1.1-2 and 35-1.1-4 of the General Laws in Chapter 35-1.1
 
-be waived if the director certifies that:
+entitled "Office of Management and Budget" are hereby amended to read as follows:
 
-(1) Certain bridges are in a state of disrepair such that maintenance activities will not
+35-1.1-2. Establishment of the office of management and budget. -- There is hereby
 
-forestall further deterioration; or
+established within the department of administration an office of management and budget. This
 
-(2) Certain bridges have a maintenance plan that does not require any activities during
+office shall serve as the principal agency of the executive branch of state government for
 
-any given calendar year; or
+managing budgetary functions, performance management, internal audit , and federal grants
 
-(3) Certain bridges have been modified such that maintenance to prevent salt erosion and
+management. In this capacity, the office shall:
 
-deterioration is no longer required; or
+(1) Establish an in-depth form of data analysis within and between departments and
 
-(4) The department has not used salt on certain bridges or has stopped using salt for
+agencies, creating a more informed process for resource allocation to best meet the needs of
 
-winter maintenance as a long-term change in practice; or
+Rhode Island citizens;
 
-(5) Other specific circumstances exist to eliminate the need for maintenance activities in
+(2) Identify federal grant funding opportunities to support the G g overnor's and G g eneral
 
-any given calendar year.
+A a ssembly's major policy initiatives and provide technical assistance with the application process
 
-(d) Failure to comply is subject to the penalties contained in §35-3-24.
+and post-award grants management;
 
-42-13.1-16. Reporting. -- The department shall submit to the office of management and
+(3) Analyze federal budgetary issues and report on potential impacts to the state;
 
-budget, the house fiscal advisor, and the senate fiscal advisor, a report on the progress of
+(4) Coordinate the budget functions of the state with performance management
 
-implementation of this chapter within thirty (30) days of the close of each of the  fiscal quarters of
+objectives;
 
-each year. The reports shall also be posted on the department’s website. The reports shall include,
+(5) Maximize efficiencies in departments, agencies, advisory councils , and
 
-at a minimum:
+instrumentalities of the S s tate by improving processes and prioritizing programs;
 
-(1) Construction and design contracts of five hundred thousand dollars ($500,000) or
+(6) Upon the written request of the governor, the director of the department of
 
-greater planned to be advertised in the upcoming federal fiscal year, their value, and expected
+administration, or the director of the office of management and budget, the office shall conduct
 
-award date;
+audits, provide management advisory and consulting services, or conduct investigations relative
 
-(2) Construction and design contracts of five hundred thousand dollars ($500,000) or
+to the financial affairs or the efficiency of management, or both, of any state department or
 
-greater awarded in the prior federal fiscal year, date of award, value, and expected substantial
+agency. The office may from time to time make such investigations and additional reports to the
 
-completion date;
+governor, the director of the department of administration or the director of the office of
 
-(3) Expected final cost of:
+management and budget shall deem necessary or advisable. Be responsible for the internal audit
 
-(i) Any construction contracts of five hundred thousand dollars ($500,000) or greater that
+function of state government and conduct audits of any state department, state agency, or private
 
-reached substantial completion in the prior federal fiscal year; and
+entity that is a recipient of state funding or state grants; provide management advisory and
 
-(ii) Any design contracts of five hundred thousand dollars ($500,000) or greater
+consulting services; or conduct investigations relative to the financial affairs or the efficiency of
 
-completed in the prior federal fiscal year; and
+management, or both, of any state department or agency.
 
-(4) Total number of workers employed through the contract and the number of the
+35-1.1-4. Offices and functions assigned to the office of management and budget --
 
-workers in that total with a Rhode Island address.
+Powers and duties. -- (a) The offices assigned to the office of management and budget include
 
-42-13.1-17. Equality of opportunity. -- No bid under this chapter shall be deemed
+the budget office, the performance management office, office of internal audit , and the federal
 
-complete nor awarded if the bid fails to include a specific written plan for the bidder to be in
+grants management office.
 
-conformity with §37-14.1-6, ensuring that minority business enterprises reach a minimum of ten
+(b) The offices assigned to the office of management and budget shall:
 
-percent (10%) of the dollar value of the bid. Pursuant to §§37-14.1-1 and 37-14.1-3, for the
+(1) Exercise their respective powers and duties in accordance with their statutory
 
-purposes of chapter 13.1 of title 42, women shall be included in the definition of "minority
+authority and the general policy established by the governor or by the director acting on behalf of
 
-business enterprise." The aforementioned written plan should be submitted on forms created and
+the governor or in accordance with the powers and authorities conferred upon the director by this
 
-distributed by the director of administration.
+chapter;
 
-SECTION 3. Section 42-13-2 of the General Laws in Chapter 42-13 entitled "Department
+(2) Provide such assistance or resources as may be requested or required by the governor
 
-of Transportation" is hereby amended to read as follows:
+and/or the director;
+
+(3) Provide such records and information as may be requested or required by the
+
+governor and/or the director, to the extent allowed under the provisions of any applicable general
+
+or public law, regulation, or agreement relating to the confidentiality, privacy , or disclosure of
+
+such records or information; and ,
+
+(c) Except as provided herein, no provision of this chapter or application thereof shall be
+
+construed to limit or otherwise restrict the budget officer from fulfilling any statutory requirement
+
+or complying with any valid rule or regulation.
+
+SECTION 8. Sections 35-7-1, 35-7-3, 35-7-3.1, 35-7-5, 35-7-5.1, 35-5-7 of the General
+
+Laws in Chapter 35-7 entitled "Post Audit of Accounts" are hereby repealed.
+
+35-7-1. Bureau of audits. -- The director of administration shall create a bureau of audits
+
+which shall conduct all audits required by any department.
+
+35-7-3. Audits performed by the bureau of audits. -- (a) The bureau of audits is
+
+authorized to conduct audits of any state department, state agency, or private entity that is a
+
+recipient of state funding or state grants. As deemed necessary or expedient by the bureau of
+
+audits, audits may be made relative to the financial affairs or the economy and efficiency of
+
+management of each department and agency. The bureau of audits shall determine which such
+
+audits shall be performed in accordance with a risk-based evaluation. Unless there is an issue of
+
+misappropriation, the provisions of this section shall not apply to non-profit organizations.
+
+(b) Within twenty (20) days following the date of the issuance of the final audit report,
+
+the head of the department, agency or private entity audited shall respond in writing to each
+
+recommendation made in the final audit report. This response shall address the department's,
+
+agency's or private entity's plan of implementation for each specific audit recommendation and, if
+
+applicable, the reasons for disagreement with any recommendation proposed in the audit report.
+
+Within one year following the date on which the audit report was issued, the bureau of audits may
+
+perform a follow-up audit for the purpose of determining whether the department, agency or
+
+private entity has implemented, in an efficient and effective manner, its plan of action for the
+
+recommendations proposed in the audit report.
+
+(c) The bureau of audits shall maintain a full record of each audit. In the event that
+
+information gathered as a result of an audit indicates that criminal activity may have occurred, the
+
+chief of the bureau of audits may provide such information to a state or federal law enforcement
+
+agency. For any such information that is otherwise exempt from public disclosure under the
+
+provisions of Rhode Island general law § 38-2-1 et seq., the provision of such information to a
+
+law enforcement agency shall not therefore require that this information be further disclosed.
+
+(d) Copies of each audit report, the written response to the audit report, and the results of
+
+each follow-up audit as described in subsection (b) above shall be submitted to the chairpersons
+
+of the house finance committee and the senate finance committee.
+
+35-7-3.1. Cost of forensic examinations. -- When it is determined by the bureau of
+
+audits that an audit is necessary because there is sufficient evidence to believe that there may
+
+have been fiscal impropriety, wrongdoing or fiscal mismanagement by any employee, board
+
+member, or commissioner of any state agency or authority as defined in § 42-35-1, the bureau of
+
+audits may conduct a forensic examination of such entity. All costs associated with the forensic
+
+examination shall be paid, as deemed appropriate, either by the examined entity or by an
+
+appropriation proposed by the governor and enacted by the general assembly. Such costs shall
+
+include, but not be limited to, the following expenses:
+
+(1) One hundred percent (100%) of the total salaries and benefits paid to the examining
+
+personnel of the bureau of audits engaged in those examinations;
+
+(2) All costs associated with the procurement of a forensic consultant;
+
+(3) All costs associated with a consultant that provides expertise pertinent to the
+
+examinee's operations;
+
+(4) All reasonable technology costs related to the forensic examination process.
+
+Technology costs shall include the actual cost of software and hardware utilized in the
+
+examination process and the cost of training examination personnel in the proper use of the
+
+software hardware.
+
+35-7-5. Investigations or management advisory and consulting services upon request
+
+of governor or general assembly. -- The bureau of audits shall, upon the written request of the
+
+governor, the director of the department of administration, or of either branch of the general
+
+assembly, conduct audits, provide management advisory and consulting services, or conduct
+
+investigations relative to the financial affairs or the economy and efficiency of management, or
+
+both, of any state department or agency. The bureau of audits may from time to time make such
+
+investigations and additional reports to the governor, the director of the department of
+
+administration, and the general assembly as the chief of the bureau shall deem necessary or
+
+advisable.
+
+35-7-5.1. Management advisory and consulting services provided to state agencies
+
+and departments. -- When requested in writing by the head of a state department or agency to
+
+the director of administration, the bureau of audits may provide management advisory or
+
+consulting services to the department or agency. Any such request must include the scope of
+
+services requested and a schedule for the work to be performed.
+
+35-7-7. Persons authorized to conduct audits – Reports of irregularities. -- Any
+
+qualified person duly authorized by the director of administration to act as auditor may examine
+
+the books, papers, and documents of any department, or of the clerk of any court or office of the
+
+state having control of funds, and if the audit discloses any irregularities or improper handling of
+
+records or funds, the auditor shall report the same to the director, who shall report to the governor
+
+with his or her recommendations.
+
+SECTION 9. Section 35-7-15 of the General Laws in Chapter 35-7 entitled "Post Audit
+
+of Accounts" is hereby amended to read as follows:
+
+35-7-15. Audit of information security systems. -- (a) The general assembly recognizes
+
+that the security of government computer systems is essential to ensuring the stability and
+
+integrity of vital information gathered and stored by the government for the benefit of the
+
+citizenry and the breach of security over computer systems presents a risk to the health, safety,
+
+and welfare of the public. It is the intent of the legislature to ensure that government computer
+
+systems and information residing on these systems are protected from unauthorized access,
+
+compromise, sabotage, hacking, viruses, destruction, illegal use, cyber-attack, or any other act
+
+that might jeopardize or harm the computer systems and the information stored on them.
+
+(b) In conjunction with the powers and duties outlined in this chapter, the bureau of
+
+audits office of internal audit may conduct reviews and assessments of the various government
+
+computer systems and the security systems established to safeguard these computer systems.
+
+Computer systems subject to this section shall include systems that pertain to federal, state, or
+
+local programs, and quasi-governmental bodies, and the computer systems of any entity or
+
+program that is subject to audit by the bureau of audits office of internal audit . The bureau of
+
+audit's office of internal audit's review may include an assessment of system vulnerability,
+
+network penetration, potential security breaches, and susceptibility to cyber attack and cyber
+
+fraud.
+
+(c) The bureau of audit's office of internal audit's findings shall be deemed public records
+
+and available for public inspection; provided, however, in the event the review indicates a
+
+computer system is vulnerable, or security over the system is otherwise deficient, reasonably
+
+segregable portions of the findings shall be subject to public inspection after the redaction of any
+
+information , the disclosure of which , would endanger the security of the system or reveal the
+
+specific nature of the vulnerabilities found. Notwithstanding any other provision of law to the
+
+contrary, the work papers developed in connection with the review of computer systems and the
+
+security over those systems authorized by this section shall not be deemed public records and are
+
+not subject to disclosure.
+
+(d) In order to maintain the integrity of the computer system, the bureau of audits office
+
+of internal audit may procure the services of specialists in information security systems or other
+
+contractors deemed necessary in conducting reviews under this section, and in procuring those
+
+services shall be exempt from the requirements of the state purchasing law or regulation.
+
+(e) Any outside contractor or vendor hired to provide services in the review of the
+
+security of a computer system shall be bound by the confidentiality provisions of this section.
+
+SECTION 10. TITLE 35 of the General Laws entitled "Public Finance" is hereby
+
+amended by adding thereto the following chapter:
+
+CHAPTER 7.1
+
+THE OFFICE OF INTERNAL AUDIT
+
+35-7.1-1. Establishment of office of internal audit. -- (a) There is hereby established
+
+within the office of management and budget an office of internal audit. Within the office of
+
+internal audit, there shall be a chief, appointed by the director of administration, who shall be the
+
+administrative head of the office. The person so selected to be the chief shall be selected without
+
+regard to political affiliation and with a demonstrated ability in the following areas: accounting,
+
+auditing, financial analysis, investigation, management analysis, and public administration. The
+
+office of internal audit will report to the office of management and budget director. Any reference
+
+in general law to the "bureau of audits" shall mean the office of internal audit.
+
+(b) The chief of the office of internal audit shall not hold, or be a candidate for, any
+
+elective or any other appointed public office while a chief. No current chief shall hold a position
+
+in any political party or political committee, or, aside from voting, actively engage in the political
+
+campaign of any candidate for public office that may cause a real or perceived conflict of interest,
+
+or participate as a board member of any entity that receives state or federal funding.
+
+(c) No employee of the office of internal audit shall hold, or be a candidate for , any
+
+elective public office while an employee, nor shall he/she hold a position in any political party or
+
+political committee or, aside from voting, actively engage in a political campaign of any
+
+candidate for public office that may cause a real or perceived conflict of interest, or participate as
+
+a board member of any not for profit entity that receives state or federal funding.
+
+(d) Purposes and scope. The office of internal audit is authorized to conduct audits of any
+
+state department, state agency, or private entity that is a recipient of state funding or state grants.
+
+In addition, the office of internal audit is authorized, but not limited to, evaluating the efficiency
+
+of operations and internal controls, preventing and detecting fraud, waste, abuse , or
+
+mismanagement in the expenditure of public funds, whether federal, state, or local, that are
+
+related to any and all state programs and operations as well as the procurement of any goods,
+
+services, or construction, by public bodies. As deemed necessary or expedient by the office of
+
+internal audit, audits may be made relative to the financial affairs or the economy and efficiency
+
+of management of each department, agency or public body. The office of internal audit shall
+
+determine which such audits shall be performed in accordance with a risk-based evaluation.
+
+(e) "Public body" or "public bodies" under this chapter shall mean state agencies,
+
+bureaus, divisions, departments, offices, commissions, boards, institutions, including the public
+
+institutions of higher education, districts, authorities, quasi-agencies , or political subdivisions
+
+created by the general assembly, or the governor. "Public body" shall also include any city and
+
+town within the state of Rhode Island but municipal audits under this chapter shall only cover the
+
+expenditure of state or federal funds distributed by the state. Audits and investigations of public
+
+bodies may include the expenditures by nongovernmental agencies of federal, state, and local
+
+public funds.
+
+35-7.1-2. Duties. -- (a) The chief of internal audit shall supervise, coordinate , and/or
+
+conduct audits, civil and administrative investigations, and inspections or oversight reviews,
+
+when necessary, relating to expenditure of state or federal funds , or to any and all state programs
+
+and operations , as well as the procurement of any supplies, services, or construction, by public
+
+bodies. In the course of an audit or investigation, the office of internal audit shall review statutes
+
+and regulations of the public body and shall determine if such a public body is in compliance and
+
+shall make recommendations concerning the efficiency of operations, and the effect of such
+
+statutes or regulations on internal controls and the prevention and detection of fraud, waste and
+
+abuse. The chief of internal audit may recommend policies or procedures that may strengthen
+
+internal controls, or assist in the prevention or detection of fraud, waste , and abuse or
+
+mismanagement.
+
+(b) The person , or persons , with legal authority for any public body may request the
+
+assistance of the office of internal audit. Any such request must include the scope of services
+
+requested and the work to be performed. In such events , the chief, with the approval of the
+
+director of management and budget, may assign personnel to conduct, supervise , or coordinate
+
+such activity as deemed necessary and appropriate to perform his/her duties in a diligent and
+
+prudent manner. The expenses for any such assistance requested by the public body shall be
+
+reimbursed by the public body to the office of internal audit. The chief may recommend policies
+
+for the conduct, supervision , or coordination of the relationship, between state and other state,
+
+local governmental agencies as well as federal governmental agencies and nongovernmental
+
+entities with respect to all matters relating to the prevention and detection of fraud, waste, abuse
+
+or mismanagement in or relating to any and all programs and activities of the state of Rhode
+
+Island.
+
+(c) When it is determined by the office of internal audit that an audit is necessary because
+
+there is sufficient evidence to believe that there may have been fiscal impropriety, wrongdoing , or
+
+fiscal mismanagement by any agent, employee, board member, or commissioner of any public
+
+body, the office of internal audit may conduct a forensic examination of such entity. All costs
+
+associated with the forensic examination shall be paid, as deemed appropriate, either by the
+
+examined entity or by an appropriation by the general assembly. Such costs shall include, but not
+
+be limited to, the following expenses:
+
+(1) One hundred percent (100%) of the total salaries and benefits paid to the examining
+
+personnel of the office of internal audit engaged in those examinations;
+
+(2) All costs associated with the procurement of a forensic consultant;
+
+(3) All costs associated with a consultant that provides expertise pertinent to the
+
+examinee's operations;
+
+(4) All reasonable administrative and technology costs related to the forensic examination
+
+process. Technology costs shall include the actual cost of software and hardware utilized in the
+
+examination process and the cost of training examination personnel in the proper use of the
+
+software and hardware.
+
+35-7.1-3. Investigations or management advisory and consulting services upon
+
+request of governor or general assembly. -- The office of internal audit may, upon the written
+
+request of the governor or of the general assembly , conduct audits, provide management advisory
+
+and consulting services, or conduct investigations relative to the financial affairs or the economy
+
+and efficiency of management, or both, of any public bodies as defined in §35-7.1-1(e). The
+
+office of internal audit may , from time to time , make such investigations and additional reports to
+
+the governor, the director of the department of administration, the director of the office of
+
+management and budget , and the general assembly as deem ed necessary or advisable.
+
+35-7.1-4. Management advisory and consulting services provided to public bodies. --
+
+When requested in writing by a public body to the chief, the office of internal audit may provide
+
+management advisory or consulting services to the public body. Any such request must include
+
+the scope of services requested and a schedule for the work to be performed.
+
+35-7.1-5. Persons authorized to conduct audits – Reports of irregularities. -- Any
+
+qualified person duly authorized by the director of management and budget to act as auditor may
+
+examine the books, papers, and documents of any public body having control of state or federal
+
+funds, and if the audit discloses any irregularities or improper handling of records or funds, the
+
+auditor shall report the same to the chief who shall , in turn , report such findings and
+
+recommendations to the director of management and budget, who shall further report to the
+
+director of administration.
+
+35-7.1-6. Inspection of records and papers – Investigations. -- (a) The chief, in
+
+carrying out the duties outlined in this chapter, shall have access to all records, reports, audits,
+
+reviews, papers, books, documents, recommendations, correspondence, including information
+
+relative to the purchase of goods or services or anticipated purchase of goods or services , from
+
+any agent, contractor , or vendor by any public body , as defined in §35-7.1-1(e), and any other
+
+data and material that is maintained by or available to any public body regardless of the media in
+
+which it is maintained which is in any way related to the programs and operations with respect to
+
+public bodies.
+
+(b) The chief may request information and records, cooperation , and assistance from any
+
+state, or local governmental agency as may be necessary for carrying out his/her duties and
+
+responsibilities. Upon receipt of such request, each person in charge of the public body shall
+
+furnish to the chief , or his/her authorized agent or representative , such information and records,
+
+cooperation and assistance, including information relative to the purchase of goods or services or
+
+anticipated purchase of goods or services from any contractor or vendor by any public body ,
+
+within ten (10) business days of receipt of the chief's request. If the public body is unable to
+
+comply with the request for records and/or information within (10) business days, the public body
+
+must notify the chief , prior to the expiration of the ten (10) business days , in writing as to the
+
+reason , or reasons , why the request cannot be fulfilled within this time and whether additional
+
+time is necessary.
+
+(c) The chief may initiate and conduct audits, investigations, and compliance reviews and
+
+shall prepare detailed findings, conclusions, and recommendations concerning the administration
+
+of programs or operations, and internal controls over processes of public bodies.
+
+(d) The chief shall have direct and prompt access to any public body, its agents, officers ,
+
+and employees when necessary for any purpose pertaining to the performance of his/her duties
+
+and responsibilities under this chapter.
+
+35-7.1-7. Complaint – Investigation. -- (a) The chief shall accept and may investigate or
+
+audit complaints or information from any identified individual concerning the possible existence
+
+of any activity constituting fraud, waste, abuse , or mismanagement relating to programs and
+
+operations of public bodies.
+
+(b) The chief shall not, after receipt of a complaint or information from an employee,
+
+contractor , or private citizen who requests confidentiality, disclose the identity of that individual,
+
+without the written consent of said individual, unless the chief determines such disclosure is
+
+necessary and unavoidable during the course of an investigation. In such event, the individual
+
+filing the complaint shall be notified , if possible , immediately of such disclosure.
+
+(c) Employees are protected under the chapter 50 of title 28 "Rhode Island
+
+Whistleblowers ' Protection Act."
+
+35-7.1-8. Reports to the state police. -- In carrying out his/her duties and
+
+responsibilities, the chief shall report to the Rhode Island state police whenever the chief has
+
+reasonable grounds to believe there has been a violation of federal or state criminal law. The chief
+
+shall also refer findings to the state ethics commission, or to any other federal, state , or local
+
+agency with an interest in said findings , in the discretion of the chief. Any referrals made under
+
+this section shall not be made public by the office of internal audit.
+
+35-7.1-9. Coordination with other state agencies. -- The chief may coordinate with
+
+other state agencies that are responsible for investigating, auditing, reviewing , or evaluating the
+
+management of public bodies for the purpose of sharing information and avoiding duplication of
+
+effort.
+
+35-7.1-10. Annual and interim reports. -- (a) The office of internal audit shall prepare
+
+an annual report summarizing the activities of the office of internal audit for the prior fiscal year.
+
+The office of internal audit may also prepare interim performance reports. These reports shall be
+
+presented to the director of management and budget. The annual reports shall be posted on the
+
+office's website.
+
+(b) The annual report shall include, but not be limited to: a general description of
+
+significant problems in the areas of efficiencies, internal controls, fraud, waste, and abuse within
+
+programs and operations within the jurisdiction of the office; a general description of the
+
+recommendations for corrective actions made by the office during the reporting period with
+
+respect to significant deficiencies in the areas of efficiencies, internal controls, fraud, waste, and
+
+abuse; the identification of each significant recommendation described in previous annual reports
+
+on which corrective action has not been completed; a summary of matters referred to prosecuting
+
+authorities; a summary of any matters concerning the recovery of monies as a result of an audit
+
+finding or civil suit or a referral to another agency for the purposes of such suit; a list of all audit
+
+reports completed by the office during the reporting period ; and a statement of recommendations
+
+of amendment to this chapter or the rules , regulations , or procedures governing the office of
+
+internal audit that would improve the effectiveness or the operations of the office.
+
+(c) The annual report of the office of internal audit shall be made public on the day of
+
+filing.
+
+(d) Within twenty (20) calendar days following the date of the issuance of the
+
+management-response copy of the draft audit report, the head of the department, agency, public
+
+body , or private entity audited shall respond , in writing , to each recommendation made in the
+
+audit report. This response shall address the department's, agency's, or public body's or private
+
+entity's plan of corrective action, the party responsible to implement the corrective action plan,
+
+and the anticipated date to complete the implementation of the corrective action; and , if
+
+applicable, the reasons for disagreement with any recommendation proposed in the audit report
+
+and justification of management's acceptance of risk. The office of internal audit may perform
+
+follow-up procedures for the purpose of determining whether the department, agency, public
+
+body , or private entity has implemented, in an efficient and effective manner, its plan of
+
+correction action for the recommendations proposed in the audit report or addressed the risk
+
+discussed in the audit report.
+
+(e) Copies of each audit report, inclusive of management's responses noted in subsection
+
+( d ) shall be submitted to the chairpersons of the house finance committee, and the senate finance
+
+committee and posted on the office's website.
+
+SECTION 11. Section 42-13-2 of the General Laws in Chapter 42-13 entitled
+
+"Department of Transportation" is hereby amended to read as follows:
 
 42-13-2. Organization and functions of the department. -- (a) The department shall be
 
@@ -776,13 +1350,13 @@ completion. Project management activities include:
 
 (ii) Developing overall workload and budget for the portfolio;
 
-(iii) Developing and implementing the tools to estimate the resources necessary to
+(iii) Developing and implementing the tools to estimate the resources necessary to deliver
 
-deliver the projects; and
+the projects; and
 
-(iv) Developing and implementing processes and tools to improve the management of
+(iv) Developing and implementing processes and tools to improve the management of the
 
-the projects.
+projects.
 
 (2) Asset management is the process used for managing transportation infrastructure by
 
@@ -830,346 +1404,1004 @@ of the house, the president of the senate, and the house and senate fiscal advis
 
 status of the ten (10) year ten-year (10) transportation plan.
 
-(f) Any functions, duties, and staff relating to the Rhode Island department of
+SECTION 12. Section 42-155-7 of the General Laws in Chapter 42-155 entitled "Quasi-
 
-transportation's external audit section shall be transferred to the Rhode Island department of
+Public Corporations Accountability and Transparency Act" is hereby amended to read as follows:
 
-administration's bureau of audits, or its successor, upon passage.
+42-155-7. Audit of quasi-public corporations. -- (a) Commencing January 1, 2015, and
 
-(1) The chief of the bureau of audits, or its successor, who shall be the administrative
+every five (5) years thereafter, each quasi-public corporation shall be subject to a performance
 
-head of the bureau of audits, or its successor, shall supervise, coordinate, and/or conduct audits,
+audit, conducted in compliance with the generally acceptable governmental auditing standards or
 
-civil and administrative investigations, and inspections or oversight reviews, when necessary,
+the standards for the professional practice of internal auditing, by the chief of the bureau of audits
 
-relating to programs and operations listed in §42-13-2.
+office of internal audit . The chief, in collaboration with the quasi-public corporation, shall
 
-(2) The bureau of audits' (or its successor’s) authorization shall include, but not be
+determine the scope of the audit. To assist in the performance of an audit, the chief, in
 
-limited to, evaluating the efficiency of operations and internal controls, preventing and detecting
+collaboration with the quasi-public corporation, may procure the services of a certified public
 
-fraud, waste, abuse or mismanagement in the expenditure of public funds, whether state, federal
+accounting firm, which shall be a subcontractor of the bureau of audits office of internal audit ,
 
-or those revenues collected by the use of tolls and related to any and all transportation-related
+and shall be under the direct supervision of the bureau of audits office of internal audit . The chief
 
-programs and operations as well as the procurement of any supplies, services, or construction, by
+of the bureau of audits office of internal audit shall establish a rotating schedule identifying the
 
-the department of transportation or related institutions of the department of transportation.
+year in which each quasi-public corporation shall be audited. The schedule shall be posted on the
 
-Investigations may include the expenditures by nongovernmental agencies of federal, state, and
+website of the bureau of audits office of internal audit .
 
-local public funds. As deemed necessary or expedient by the bureau of audits, or its successor,
+(b) The audit shall be conducted in conformance with chapter 7 of title 35 ("Post Audit of
 
-audits may be made relative to the financial affairs or the economy and efficiency of management
+Account ing s ").
 
-of the department of transportation or related institutions.
+(c) Each quasi-public corporation shall be responsible for costs associated with its own
 
-SECTION 4. This section consists of a Joint Resolution submitted pursuant to chapter 18
+audit. The chief and each quasi-public corporation shall agree upon reasonable costs for the audit,
 
-of title 35.
+not to exceed seventy-five thousand dollars ($75,000), that shall be remitted to the bureau of
 
-WHEREAS, The Rhode Island Department of Transportation ("RIDOT") has undertaken
+audits office of internal audit .
 
-five (5) major transportation projects, and these projects were either substantially completed or
+(d) The results of the audit shall be made public upon completion and posted on the
 
-nearing completion in the year 2016; and
+websites of the bureau of audits office of internal audit and the quasi-public corporation.
 
-WHEREAS, The construction of these projects was deemed critical in order to preserve
+(e) For purposes of this section, a performance audit shall mean an independent
 
-and maintain the public safety and continued economic success and viability of the State of
+examination of a program, function, operation, or the management systems and procedures of a
 
-Rhode Island, its ports and infrastructure; and
+governmental or nonprofit entity to assess whether the entity is achieving economy, efficiency,
 
-WHEREAS, RIDOT explored various options to finance the costs of the five (5) major
+and effectiveness in the employment of an available resources.
 
-transportation projects and determined that the federal-aid financing program authorized in
+SECTION 13. Section 42-12-1.4 of the General Laws in Chapter 42-12 entitled
 
-federal law by Section 311 of the National Highway System Designation Act of 1995 and
+"Department of Human Services" is hereby repealed:
 
-commonly referred to as the Grant Anticipation Revenue Vehicle Program ("GARVEE
+42-12-1.4. Transfer of functions from the department of health. -- There is hereby
 
-Program") represented the best financing mechanism for the State of Rhode Island inasmuch as
+transferred from the department of health to the department of human services the administration
 
-the GARVEE Program accelerated the funding and construction of the five (5) major
+and management of the special supplemental nutrition program for women, infants, and children
 
-transportation projects; and
+(WIC) and all functions and resources associated therewith.
 
-WHEREAS, The General Assembly, in Chapter 376, Article 36, Section 8 of the Rhode
+SECTION 14. Section 42-18-5 of the General Laws in Chapter 42-18 entitled
 
-Island Public Laws of 2003, authorized the Rhode Island Economic Development Corporation,
+"Department of Health" is hereby amended to read as follows:
 
-now the Rhode Island Commerce Corporation ("Commerce Corporation"), to issue bonds
+42-18-5. Transfer of powers and functions from department of health. -- (a) There
 
-("GARVEE Bonds") or other debt instruments on behalf of RIDOT and such GARVEE Bonds
+are hereby transferred to the department of administration:
 
-are secured by future appropriations for federal-aid transportation projects whereby such amounts
+(1) Those functions of the department of health which that were administered through or
 
-are used to cover an assortment of bond-related costs, including principal and interest payments,
+with respect to departmental programs in the performance of strategic planning as defined in §
 
-issuance costs, insurance, and other costs incidental to financing; and
+42-11-10(c);
 
-WHEREAS, GARVEE Bonds may be issued as special, limited obligations payable
+(2) All officers, employees, agencies, advisory councils, committees, commissions, and
 
-solely from federal transportation funds, subject to annual appropriation by the State, without a
+task forces of the department of health who or that were performing strategic planning functions
 
-full faith and credit pledge by the State; and the holders of the GARVEE Bonds may not look to
+as defined in § 42-11-10(c); and
 
-any other revenues of the Commerce Corporation, the State or RIDOT for the payment of the
+(3) So much of other functions , or parts of functions , and employees and resources,
 
-GARVEE Bonds; and
+physical and funded, related thereto of the director of health as are incidental to , and necessary
 
-WHEREAS, The original Public Corporation Debt Management authorization in Article
+for , the performance of the functions transferred by subdivisions (1) and (2).
 
-36 of the FY 2003 Budget as Enacted included a total of $709.6 million in GARVEE funding to
+(b) There is hereby transferred to the department of human services the administration
 
-be distributed across five (5) projects, as follows: $126.2 million for the Sakonnet River Bridge;
+and management of the special supplemental nutrition program for women, infants, and children
 
-$348.3 million for the Route I-195 Relocation; $85.4 million for the Washington Bridge; $42.5
+(WIC) and all functions and resources associated therewith.
 
-million for the Freight Rail Improvement Program (FRIP); and $107.2 million for Route 403; and
+(c) ( c ) There is hereby transferred to the executive office of health and human services the
 
-WHEREAS, Interest rates are at historical lows and the existing revenue available to
+HIV/AIDS care and treatment programs and all functions and resources associated therewith. The
 
-RIDOT is insufficient to fund the necessary program to replace, reconstruct, and maintain Rhode
+department of health shall retain the HIV surveillance and prevention programs and all functions
 
-Island's bridges and otherwise bring the State's transportation infrastructure into a state of good
+and resources associated therewith.
 
-repair; and
+SECTION 15. Chapter 42-18 of the General Laws entitled "Department of Health" is
 
-WHEREAS, It would be in the best interests of the State to maximize all potential
+hereby amended by adding thereto the following section:
 
-sources of revenue to provide a more robust infrastructure program; now, therefore be it
+42-18-6 42-18-7. Transfer of functions from the department of human services. --
 
-RESOLVED AND ENACTED, That the Governor of the State of Rhode Island or the
+There is hereby transferred to the department of health those functions and resources formerly
 
-Director of the Rhode Island Department of Transportation or the Director of the Rhode Island
+administered by the department of human services relating to the administration and management
 
-Department of Administration or the Chief Executive Officer or the Chief Operating Officer of
+of the special supplemental nutrition program for women, infants, and children (WIC) authorized
 
-the Commerce Corporation each be and each hereafter are, acting singly, authorized and
+by § 23-13-17.
 
-empowered by the Rhode Island General Assembly to enter into a financing lease, guarantee, loan
+SECTION 16. Sections 30-17.1-1, 30-17.1-2, 30-17.1-3, 30-17.1-4, 30-17.1-5, 30-17.1-6,
 
-and trust agreement, indenture or other obligations or contracts or agreements and to take such
+30-17.1-7, 30-17.1-9, 30-17.1-10, 30-17.1-11 and 30-17.1-13 of the General Laws in Chapter 30-
 
-other actions as such official shall deem necessary or appropriate in order to issue or facilitate the
+17.1 entitled "Veterans' Affairs" are hereby amended to read as follows:
 
-refinancing and restructuring by the Commerce Corporation of the previously issued GARVEE
+30-17.1-1. Appropriations. -- The general assembly shall annually appropriate such
 
-Bonds pursuant to the authorization granted in Chapter 376, Article 36, Section 8 of the Rhode
+sums as it may deem necessary for the support of the veterans' home in the town of Bristol, any
 
-Island Public Laws of 2003; and be it further
+veterans' cemetery authorized and established by the general assembly, and the assistance of the
 
-RESOLVED, That the Commerce Corporation or any subsidiary thereof or other
+widows, widowers, and dependent children of deceased veterans, known as the "veterans'
 
-instrumentality, agency or quasi-public corporation otherwise authorized and empowered to
+assistance fund", for the assistance of worthy dependent veterans, and the dependent - worthy
 
-refinance and restructure the bonds specified in this Joint Resolution each be and each hereafter
+families of those veterans who served in the army, navy, marine corps, coast guard, and air force
 
-are, acting singly, authorized and empowered by the Rhode Island General Assembly to provide
+of the United States and were honorably discharged from that service, and for such clerical
 
-for the necessary security for such bonds consistent with the provisions of this Joint Resolution
+assistance as may be required in connection with the administration of that program; and the state
 
-and Act, including any action to pledge, assign or otherwise transfer the right to receive all or any
+controller is hereby authorized and directed to draw an order upon the general treasurer for the
 
-portion of future Federal Highway Administration (FHWA) appropriations for federal-aid
+payment of such sums as may be from time to time required, upon receipt by the state controller
 
-transportation projects or other revenues permitted by the laws of the State of Rhode Island to
+of proper vouchers approved by the director of human services veterans' affairs .
 
-secure or provide for the payment of any such GARVEE or other bonds; and be it further
+30-17.1-2. Powers of division office of veterans' affairs. -- The division office of
 
-RESOLVED, That notwithstanding the amount of total debt service referenced in
+veterans' affairs, in the department of human services, in addition to having the control and
 
-Chapter 376, Article 36, Section 8 of the Rhode Island Public Laws of 2003 and Chapter 241,
+management of veterans' affairs, shall have custody of all records inquiring into the needs of
 
-Article 7, Section 5 of the Rhode Island Public Laws of 2012, any refinancing and restructuring
+worthy veterans and the needs of dependent worthy families of those veterans, residing within the
 
-may be structured to provide a net benefit to RIDOT with the approval of the Governor; and be it
+State of Rhode Island, and shall also assist such cases as examination proves worthy of
 
-further
+assistance, in such sums of money and by such methods as will, in the judgment of that division
 
-RESOLVED, That no other changes in allocations or expenditure are authorized beyond
+office , best relieve the needs of worthy applicants for assistance.
 
-the amendments included in this Joint Resolution; and be it further
+30-17.1-3. Oath of officials – Bonds. -- All officials appointed under the provisions of
 
-RESOLVED, That this General Assembly hereby approves refinancing and restructuring
+this chapter or chapter 24 of this title shall be duly sworn to the faithful performance of their
 
-of the existing GARVEE bonds in order to provide funding for critical and immediate
+duties. The director of human services veterans' affairs may, in the director's discretion, require of
 
-transportation infrastructure needs; and be it further
+all officials subordinate to the director, bonds for the faithful performance of their duties.
 
-RESOLVED, That this Joint Resolution shall take effect immediately upon its passage by
+30-17.1-4. Veterans' claims assistance. -- Upon request, the director of the department
 
-the General Assembly.
+of human services veterans' affairs , or his or her designee, shall, in accordance with the applicable
 
-SECTION 5. This section consists of a Joint Resolution submitted pursuant to chapter 18
+rules and regulations of the d D epartment of v V eterans' a A ffairs of the United States, prepare and
 
-of title 35.
+present all veterans' pension and compensation claims qualifying under the provisions of § 42-12-
 
-WHEREAS, The Rhode Island Department of Transportation ("the Department") has
+5. The department of human services office of veterans' affairs shall render this assistance without
 
-completed a detailed review of available funding sources for transportation reconstruction,
+charge to the claimant for the assistance.
 
-maintenance, and repair and has determined that the funding available to carry out an immediate
+30-17.1-5. Requiring veteran to enter home. – The director of human services veterans'
 
-program of bridge reconstruction and preventative maintenance (the "program") is insufficient;
+affairs , or his or her designee, may, in his or her discretion, require any veteran who has no
+
+dependent parents, wife, or children, and who desires assistance as provided in this chapter, to
+
+become a resident of the veterans' home in order to enjoy the benefits of this chapter.
+
+30-17.1-6. Establishment of the office of veterans' affairs; division director. -- (a)
+
+There is hereby established within the executive branch of government and the department of
+
+human services a n office director of the division of veterans' affairs. The director of the division
+
+office of veterans' affairs shall be a person qualified through experience and training and shall be
+
+an honorably discharged war veteran of the United States armed forces. The director of the
+
+division office of veterans' affairs shall be appointed by and report directly to the director of the
+
+department of human services governor, but the office shall reside within the department of
+
+human services for administrative purposes. and be in the unclassified service.
+
+(b) The director of veterans' affairs shall have all such powers, consistent with law, as are
+
+necessary and/or convenient to effectuate the purposes of this chapter and to administer its
+
+functions, including, but, not limited to, the power to promulgate and adopt regulations. The
+
+director shall have authority to apply for, receive, and administer grants and funds from the
+
+federal government and all other public and private entities to accomplish the purposes of the
+
+office.
+
+30-17.1-7. Annual report to general assembly. -- The director of human services
+
+veterans' affairs shall report annually , no later than January 31 st of each year , to the governor,
+
+speaker of the house of representatives, the senate president, and house and senate finance
+
+committees, setting forth , in detail , the condition of the veterans' home, any veterans' cemetery ,
+
+authorized and established by the general assembly, and in general the character of the work of
+
+veterans' affairs ; , and shall render in the report a faithful account of all moneys received and
+
+expended by the director of human services and by the division office of veterans' services affairs
+
+in the execution of the provisions of this chapter and chapter 24 of this title, excepting the names
+
+of persons to whom they have furnished assistance which shall be omitted.
+
+30-17.1-9. Definitions. -- When used in this chapter, the following terms shall have the
+
+following meanings:
+
+(1) "Advisory Committee" means the veterans' services strategic plan advisory committee
+
+as established in § 30-17.1-10.
+
+(2) "Committee" means the veterans' committee pursuant to the provisions of subdivision
+
+§ 30-17.1-11(c) (8) .
+
+(3) "State agencies" means state entities responsible for the implementation of services
+
+for Rhode Island veterans and their families including:
+
+(i) The division office of veterans' affairs;
+
+(ii) The division of planning;
+
+(iii) The department of human services;
+
+(iv) The Rhode Island board of education;
+
+(v) The department of behavioral healthcare, developmental disabilities and hospitals;
+
+(vi) The department of health;
+
+(vii) The division of elderly affairs;
+
+(viii) The department of business regulation;
+
+(ix) The department of the attorney general;
+
+(x) The department of labor and training;
+
+(xi) The economic development corporation Rhode Island commerce corporation ;
 
 and
 
-WHEREAS, The limitation in funding has occurred, in part, due to the absence of a state-
+(xii) The office of the secretary of state.
 
-funded capital investment program in transportation infrastructure, and the level funding of
+(4) "Veterans' S s ervices S s trategic P p lan  ("VSSP ' " )" means the strategic plan as
 
-federal appropriations to the state, along with a reduction in federal funding through the
+established in § 30-17.1-11.
 
-elimination of federal earmarks and expiration of additional special federal funds; and
+30-17.1-10. Veterans' services strategic plan advisory committee established. -- (a)
 
-WHEREAS, Congress has enacted the Fixing America's Surface Transportation (FAST)
+There is hereby created a veterans' services strategic plan advisory committee known as "the
 
-Act, which provides an increase in available federal funding; and
+Rhode Island veterans' services strategic plan advisory committee" consisting of thirteen (13)
 
-WHEREAS, The Department has explored various options to finance the costs of a
+members as follows:
 
-robust infrastructure program and concluded that the federal-aid financing program authorized in
+(1) One of whom shall be the director of the division office of veterans' affairs, or his or
 
-federal law by Section 311 of the National Highway System Designation Act of 1995 and
+her designee, who shall serve as co- chairperson;
 
-commonly referred to as the Grant Anticipation Revenue Vehicle Program ("GARVEE
+(2) One of whom shall be the director of the department of human services, or his or her
 
-Program") represents the best financing mechanism for the State of Rhode Island inasmuch as the
+designee , who shall serve as co-chairperson ;
 
-GARVEE Program accelerates the funding available to ensure that more Rhode Island bridges do
+(3) One of whom shall be the associate director of the division of planning, or his or her
 
-not become structurally deficient; and
+designee;
 
-WHEREAS, The GARVEE Program allows a state to issue bonds ("GARVEE Bonds")
+(4) One of whom shall be the chair of the Rhode Island board of education, or his or her
 
-or other debt instruments backed by future appropriations for federal-aid transportation projects
+designee;
 
-whereby such amounts are used to cover an assortment of bond-related costs, including principal
+(5) One of whom shall be the director of the department of behavioral healthcare,
 
-and interest payments, issuance costs, insurance, and other costs incidental to financing; and
+developmental disabilities and hospitals, or his or her designee;
 
-WHEREAS, Among other advantages, GARVEE Bonds may be issued as special
+(6) One of whom shall be the director of department of health, or his or her designee;
 
-revenue bonds without a full faith and credit pledge by the State of Rhode Island; and
+(7) One of whom shall be the director of the division of elderly affairs, or his or her
 
-WHEREAS, This General Assembly finds that the reconstruction, maintenance, and
+designee;
 
-repair of the transportation infrastructure of the state is critical for economic development and the
+(8) One of whom shall be the director of the department of business regulation, or his or
 
-general welfare of both businesses and residents; and
+her designee;
 
-WHEREAS, The General Assembly has studied the issue of sustainable transportation
+(9) One of whom shall be the attorney general, or his or her designee;
 
-funding and has determined that no single approach, instrument or method is able to provide
+(10) One of whom shall be the director of the department of labor and training, or his or
 
-sufficient revenue to maintain the state transportation system in a state of good repair; and
+her designee;
 
-WHEREAS, The Department has determined that GARVEE bonds should be utilized to
+(11) One of whom shall be the director of the economic development corporation
 
-fund the bridge replacement, reconstruction, and maintenance component of the ten-year capital
+Rhode Island commerce corporation , or his or her designee;
 
-program known as RhodeWorks; and
+(12) One of whom shall be the secretary of state, or his or her designee;
 
-WHEREAS, In connection with the issuance of GARVEE Bonds, the State of Rhode
+(13) One of whom shall be the adjutant general of the Rhode Island N n ational G g uard, or
 
-Island, acting by and through RIDOT, may elect to receive in lieu of certain monies which would
+his or her designee.
 
-otherwise have been received as reimbursement from FHWA for project costs for bridges in the
+(b) Forthwith upon the passage of this chapter, the members of the advisory committee
 
-RhodeWorks program, debt service payments to repay indebtedness in the form of bonds or notes
+shall meet at the call of the chairperson and organize. Thereafter, the committee shall meet
 
-issued to finance the costs of the construction and financing bridges in the RhodeWorks program;
+quarterly and at the call of the chairperson or three (3) members of the advisory committee.
+
+(c) All departments and agencies of the state shall furnish such advice and information,
+
+documentation, and otherwise to the committee and its agents as is deemed necessary or desirable
+
+by the advisory committee to facilitate the purposes of this chapter.
+
+(d) The department of human services , division of veterans' affairs, is hereby directed to
+
+provide suitable quarters and staff for the advisory committee.
+
+(e) All departments and agencies of the state shall furnish such advice and information,
+
+documentation, and otherwise to the commission and its agents as is deemed necessary or
+
+desirable by the advisory committee to facilitate the purposes of this chapter.
+
+(f) The members of the advisory committee shall receive no compensation for their
+
+services. Members of the committee shall serve for a term of three (3) years and may not succeed
+
+themselves more than once after January 1, 2016.
+
+30-17.1-11. The duties of the committee. -- (a) The advisory committee acting through
+
+the division office of veterans' affairs, shall work in conjunction with the department of human
+
+services to develop, maintain and annually update a five - (5) year (5) statewide veterans' services
+
+strategic plan ("VSSP") , that includes goals and measurable outcomes to ensure that all
+
+departments deliver comprehensive services and supports for veterans and their families.
+
+(b) The advisory committee shall conduct an analysis of study toward the development of
+
+the "VSSP" that shall include, but not be limited to, the following veterans' issues:
+
+(1) Access to benefits;
+
+(2) Employment opportunities;
+
+(3) Veteran-owned small business growth;
+
+(4) Educational attainment;
+
+(5) Job skills training;
+
+(6) Behavioral health;
+
+(7) Long-term health care options;
+
+(8) Criminal justice issues; and
+
+(9) Homelessness.
+
+(c) Establish a veterans' committee comprised of no fewer than five (5) veterans,
+
+representing diverse interests and viewpoints, that shall provide input to the advisory committee
+
+on all matters pertaining to the preparation or implementation of the veterans' services strategic
+
+plan. The committee shall receive administrative support from the departments and the members
+
+shall not receive compensation for their service. The committee shall meet at least quarterly and
+
+at the call of the co-chairs or four (4) members of the veterans' committee.
+
+(d) The "VSSP" shall:
+
+(1) Be based upon comprehensive data gained through open and transparent engagement
+
+of veterans' stakeholders;
+
+(2) Produce veteran-centric policies and procedures informed by forward looking
+
+planning;
+
+(3) Realistically assess resource adequacy and capabilities delivered;
+
+(4) Ensure that existing resources are aligned to mission critical objectives;
+
+(5) Compliment, as well as leverage, existing US Veterans' Administration programs and
+
+best practices;
+
+(6) Foster state, federal , and private partnerships that seamlessly deliver exceptional
+
+services to the state's veteran population; and
+
+(7) More effectively coordinate the delivery of veterans' services to all current and future
+
+veterans in Rhode Island.
+
+30-17.1-13. Veterans' "pocket guide" and online resource application. -- Contingent
+
+upon funding:
+
+(1) The division director of the office of veterans' affairs shall produce and annually
+
+update a comprehensive " P p ocket G g uide O o f V v eterans' S s ervices." This document shall be a
+
+concise yet thorough compendium of the benefits and services available to veterans in Rhode
+
+Island.
+
+(2) Additionally, the division director of veterans' affairs shall develop and maintain a
+
+veterans' online resource application of this information.
+
+(3) The division director of veterans' affairs is hereby authorized to accept grants and
+
+donations for this project.
+
+SECTION 17. Section 30-24-5 of the General Laws in Chapter 30-24 entitled "Rhode
+
+Island Veterans' Home" is hereby amended to read as follows:
+
+30-24-5. Functions of advisory council. -- The advisory council for veterans' affairs
+
+shall exercise and perform all the duties and functions formerly exercised and performed by the
+
+advisory council for the Rhode Island veterans' home. The advisory council for the Rhode Island
+
+veterans' home is hereby abolished. The advisory council for veterans' affairs shall make
+
+suggestions to and shall advise the director of human services the office of veterans' affairs and
+
+the administrator of the veterans' home concerning the policies, rules, and the regulations of the
+
+Rhode Island veterans' home; provided, however, that the advisory council shall have no
+
+administrative power.
+
+SECTION 18. Section 42-129-2 of the General Laws in Chapter 42-129 entitled "Persian
+
+Gulf War Information Relief Commission" is hereby amended to read as follows:
+
+42-129-2. Commission established. -- (a) There is established a Legislative Advisory
+
+Persian Gulf War information and relief commission which shall obtain information relating to
+
+the health effects of exposure to any Gulf War-related risk substance for veterans of this state
+
+who may have been exposed to any such substance in the Persian Gulf region or Southwest Asia
+
+during their period of military service in the 1990-1991 Persian Gulf War or current Persian Gulf
+
+hostilities or hostilities anywhere in Southwest Asia subsequent to September 11, 2001.
+
+(b) The commission consists of eleven (11) members who shall serve for a term of five
+
+(5) years, five (5) non-appointed commissioner positions shall include:
+
+(i) The associate director of the division of veteran's affairs or his or her designee;
+
+(ii) The president of the united veteran's council, or his or her designee;
+
+(iii) The chairperson of the Multi Service council of Rhode Island or his or her designee;
+
+(iv) The past associate director of the division of veteran's affairs or his or her designee;
 
 and
 
-WHEREAS, The Rhode Island Public Corporation Debt Management Act (R.I. General
+(v) The chairperson of the advisory council to for veteran's affairs, or his or her designee.
 
-Laws §35-18-1, et seq.) requires the General Assembly to provide its consent to the issuance of
+The remaining four (4) six (6) members are appointed as follows:
 
-certain obligations for essential public facilities of the type referenced herein; and
+The president of the senate shall appoint two (2) members, one of whom shall be a
 
-WHEREAS, The design, construction, equipping and completion of these improvements
+licensed physician in epidemiology, and one of whom shall be a veteran who served in South
 
-will be financed in whole or in part through revenue bonds issued pursuant to the GARVEE
+West Asia subsequent to September 11, 2001; the speaker of the house of representatives shall
 
-Program by the Rhode Island Commerce Corporation ("Commerce Corporation") or through
+appoint two (2) members, one of whom shall be an honorably discharged veteran from the
 
-revenue bonds issued pursuant to the GARVEE Program by another agency, instrumentality or
+Persian Gulf War; and the minority leaders of the senate and the house of representatives shall
 
-quasi-public corporation established by the State of Rhode Island now or hereafter and otherwise
+each appoint one member, one who shall be an honorably discharged veteran, and one who
 
-authorized and empowered pursuant to law to issue bonds of the type referenced herein for the
+served in the Persian Gulf during the 1990-1991 Persian Gulf War. The associate director of the
 
-types of projects enumerated herein, with such issuance having an expected term of fifteen (15)
+division office of veterans' affairs, the president of the united veterans' council and the
 
-years, and annual revenues for the operation and maintenance of the bridges to be included in the
+chairperson of the advisory council shall be appointed for a term to expire August 31, 2010. The
 
-annual operating budget of RIDOT; and
+members appointed by the president of the senate and the speaker of the house shall be appointed
 
-WHEREAS, The capital costs and anticipated bond issuance amounts associated with
+for a term to expire August 31, 2009; the members appointed by the minority leaders of the house
 
-these projects are estimated to be three hundred million dollars ($300,000,000); now, therefore,
+of representatives and senate shall be appointed for a term to expire August 31, 2008. Thereafter
 
-be it
+the commissioners shall serve staggered five (5) year terms, each member serving until his or her
 
-RESOLVED AND ENACTED, That the bridges in the RhodeWorks program are each
+successor shall be appointed.
 
-essential public facilities and critical to ensure the economic viability of the citizens, businesses,
+(c) The commission shall elect a chairperson from among its members. Reappointments
 
-transportation, marine trades and port facilities of the State of Rhode Island and otherwise in the
+shall be made in the same manner as the original appointment. Vacancies in the membership of
 
-best interests of the State of Rhode Island, and that this General Assembly hereby approves
+the commission and its officers shall be filled for the unexpired term in the same manner as the
 
-financing not to exceed three hundred million dollars ($300,000,000) in principal amount of
+original appointment or election. The commission shall meet at least four (4) times a year at the
 
-GARVEE Bonds, the repayment of which shall be derived from and supported by FHWA funds
+call of the chairperson. The initial meeting of the commission shall be called by the director of the
 
-due the State of Rhode Island. The term of the GARVEE bonds shall not exceed fifteen (15) years
+department of human services not later than September 1, 2006. The members of the commission
 
-and the total debt service on the GARVEE bonds shall not exceed four hundred ninety million
+shall receive no compensation for their services.
 
-dollars ($490,000,000); and be it further
+SECTION 19. Chapter 42-51 of the General Laws entitled "Governor's Commission on
 
-RESOLVED, That the Governor of the State of Rhode Island or the Director of the
+Disabilities" is hereby amended by adding thereto the following section:
 
-Rhode Island Department of Transportation or the Director of the Rhode Island Department of
+42-51-12. Designated state entity. -- (a) The governor's commission on disabilities shall
 
-Administration or the Chief Executive Officer or the Chief Operating Officer of the Commerce
+be the designated state entity (DSE), pursuant to section 705(e) of the Workforce Innovation and
 
-Corporation each be and each hereafter are, acting singly, authorized and empowered by the
+Opportunity Act (29 U.S.C. 796c). As the DSE, the commission shall apply for and:
 
-Rhode Island General Assembly to enter into a financing lease, guarantee, loan and trust
+(1) Receive, account for, and disburse funds received by the state under Part B based on
 
-agreement, indenture or other obligations or contracts or agreements and to take such other
+the state independent living plan (SILP);
 
-actions as such official shall deem necessary or appropriate in order to issue or facilitate the
+(2) Provide administrative support services for a program under Part B;
 
-issuance of the GARVEE Bonds and to provide the Commerce Corporation or any subsidiary
+(3) Keep such records, and afford such access to such records , as the administrator finds
 
-thereof or other instrumentality, agency or quasi-public corporation otherwise authorized and
+to be necessary with respect to the programs;
 
-empowered to issue the bonds specified in this Joint Resolution for the RhodeWorks program
+(4) Submit such additional information or provide such assurances as the administrator
 
-with the necessary debt service payments up to the amount specified above and the necessary
+may require with respect to the programs; and
 
-security for such bonds consistent with the provisions of this Joint Resolution, including any
+(5) Retain not more than five percent (5%) of the funds received by the state for any
 
-action to pledge, assign or otherwise transfer the right to receive all or any portion of future
+fiscal year under Part B, for the performance of the services outlined in subdivisions (a)(1)
 
-FHWA appropriations for federal-aid transportation projects or other revenues permitted by the
+through (4) of this section. For purposes of these regulations, the five percent (5%) cap on funds
 
-laws of the State of Rhode Island to secure or provide for the payment of any such GARVEE
+for administrative expenses applies only to the Part B funds allocated to the state and to the state's
 
-Bonds; and be it further
+required ten percent (10%) Part B match. It does not apply to other program income funds,
 
-RESOLVED, That this Joint Resolution shall take effect immediately upon its passage.
+including, but not limited to, payments provided to the state from the social security
 
-SECTION 6. This act shall take effect upon passage.
+administration for assisting social security beneficiaries and recipients to achieve employment
 
-========
+outcomes, any other federal funds, or to other funds allocated by the state for IL purposes.
 
-LC004381/SUB A
+(b) The DSE shall carry out its other responsibilities under the act, including, but not
 
-========
+limited to, arranging for the delivery of IL services under Part B of the act, and for the necessary
+
+and sufficient resources needed by the statewide independent living council (SILC) to fulfill its
+
+statutory duties and authorities, as authorized in the approved state plan.
+
+(c) Fiscal and accounting requirements: The DSE shall adopt fiscal control and fund
+
+accounting procedures as may be necessary to ensure the proper disbursement of , and accounting
+
+for , federal funds provided to centers for independent living (CILs), SILCs, and/or other service
+
+providers under the independent living services (ILS) program. The DSE must comply with all
+
+applicable federal and state laws and regulations, including those in 45 CFR parts 75.
+
+(d) The SILC shall not be established as an entity within a state agency, including the
+
+DSE. The SILC shall be independent of and autonomous from the DSE and all other state
+
+agencies.
+
+SECTION 20. Upon the designation of the governor's commission on disabilities as the
+
+designated state entity, pursuant to section 705(e) of the Workforce Innovation and Opportunity
+
+Act (29 U.S.C. 796c), the governor is hereby authorized to transfer or reallocate the
+
+appropriations and any other property of the designated state unit. Any proceedings or other
+
+business or matters, undertaken or commenced prior to the effective date of this act by the
+
+designated state unit and pending on the effective date of this act, may be conducted and
+
+completed by the governor's commission on disabilities.
+
+SECTION 21. Section 40.1-1-13 of the General Laws in Chapter 40.1-1 entitled
+
+"Department of Behavioral Healthcare, Developmental Disabilities and Hospitals" is hereby
+
+amended to read as follows:
+
+40.1-1-13. Powers and duties of the office. -- Notwithstanding any provision of the
+
+Rhode Island general laws to the contrary, the department of mental health, retardation,
+
+behaviorial healthcare, development disabilities and hospitals shall have the following powers
+
+and duties:
+
+(1) To establish and promulgate the overall plans, policies, objectives, and priorities for
+
+state substance abuse education, prevention , and treatment; provided, however, that the director
+
+shall obtain and consider input from all interested state departments and agencies prior to the
+
+promulgation of any such plans or policies;
+
+(2) Evaluate and monitor all state grants and contracts to local substance - abuse service
+
+providers;
+
+(3) Develop, provide for, and coordinate the implementation of a comprehensive state
+
+plan for substance - abuse education, prevention , and treatment;
+
+(4) Ensure the collection, analysis, and dissemination of information for planning and
+
+evaluation of substance abuse services;
+
+(5) Provide support, guidance, and technical assistance to individuals, local
+
+governments, community service providers, public and private organizations in their substance -
+
+abuse education, prevention , and treatment activities;
+
+(6) Confer with all interested department directors to coordinate the administration of
+
+state programs and policies that directly affect substance - abuse treatment and prevention;
+
+(7) Seek and receive funds from the federal government and private sources in order to
+
+further the purposes of this chapter;
+
+(8) Act To act for all purposes in the capacity of "state substance abuse authority" as that
+
+term has meaning the sole designated agency with the sole responsibility agency with the sole for
+
+coordination planning, coordinating, managing, implementing , and reporting on of state
+
+substance - abuse planning and policy and , efforts as it relates to requirements set forth in pertinent
+
+federal substance - abuse laws and regulations;
+
+(9) Propose, review and/or approve, as appropriate, proposals, policies , or plans
+
+involving insurance and managed care systems for substance - abuse services in Rhode Island;
+
+(10) To enter into, in compliance with the provisions of title 37, chapter 2, contractual
+
+relationships and memoranda of agreement as necessary for the purposes of this chapter;
+
+(11) To license facilities and programs for the care and treatment of substance abusers,
+
+and for the prevention of substance abuse;
+
+(12) To promulgate rules and regulations necessary to carry out the requirements of this
+
+chapter;
+
+(13) Perform other acts and exercise any other powers necessary or convenient to carry
+
+out the intent and purposes of this chapter; and
+
+(14) To exercise the authority and responsibilities relating to education, prevention , and
+
+treatment of substance abuse, as contained in, but not limited to, the following chapters: chapter
+
+1.10 of title 23; chapter 10.1 of title 23; chapter 28.2 of title 23; chapter 21.2 of title 16; chapter
+
+21.3 of title 16; chapter 50.1 of title 42; chapter 109 of title 42; chapter 69 of title 5 and § 35-4-
+
+18 . ;
+
+(15) To establish a Medicare Part D restricted - receipt account in the Hospitals and
+
+Community Rehabilitation Services program to receive and expend Medicare Part D
+
+reimbursements from pharmacy benefit providers consistent with the purposes of this chapter . ;
+
+(16) To establish a RICLAS Group Home Operations restricted receipt account in the
+
+services for the developmentally disabled program to receive and expend rental income from
+
+RICLAS group clients for group home-related expenditures, including food, utilities, community
+
+activities, and the maintenance of group homes . ;
+
+(17) To establish a non-Medicaid , third-party payor restricted - receipt account in the
+
+hospitals and community rehabilitation services program to receive and expend reimbursement
+
+from non-Medicaid third-party payors to fund hospital patient services that are not Medicaid
+
+eligible . ; and
+
+(18) To act in conjunction with the executive office of health and human services as the
+
+state’s co-designated agency for administering federal aid and for the purpose of the calculation
+
+of expenditures relative to the substance-abuse block grant and federal funding maintenance of
+
+effort requirements.
+
+SECTION 22. Section 42-7.2-2 of the General Laws in Chapter 42-7.2 entitled "Office of
+
+Health and Human Services" is hereby amended to read as follows:
+
+42-7.2-2. Executive office of health and human services. -- There is hereby established
+
+within the executive branch of state government an executive office of health and human services
+
+to serve as the principal agency of the executive branch of state government for managing the
+
+departments of children, youth and families, health, human services, and behavioral healthcare,
+
+developmental disabilities and hospitals.  In this capacity, the office shall:
+
+(a) Lead the state's four (4) health and human services departments in order to:
+
+(1) Improve the economy, efficiency, coordination, and quality of health and human
+
+services policy and planning, budgeting , and financing.
+
+(2) Design strategies and implement best practices that foster service access, consumer
+
+safety , and positive outcomes.
+
+(3) Maximize and leverage funds from all available public and private sources, including
+
+federal financial participation, grants , and awards.
+
+(4) Increase public confidence by conducting independent reviews of health and human
+
+services issues in order to promote accountability and coordination across departments.
+
+(5) Ensure that state health and human services policies and programs are responsive to
+
+changing consumer needs and to the network of community providers that deliver assistive
+
+services and supports on their behalf.
+
+(6) Administer Rhode Island Medicaid in the capacity of the single state agency
+
+authorized under title XIX of the U.S. Social Security act, 42 U.S.C. § 1396a et seq., and exercise
+
+such single state agency authority for such other federal and state programs as may be designated
+
+by the governor. Except as provided for herein, nothing in this chapter shall be construed as
+
+transferring to the secretary the powers, duties , or functions conferred upon the departments by
+
+Rhode Island general laws for the management and operations of programs or services approved
+
+for federal financial participation under the authority of the Medicaid state agency.
+
+(7) To act in conjunction with the department of behavioral healthcare, developmental
+
+disabilities and hospitals as the state's co-designated agency for administering federal aid and for
+
+the purpose of the calculation of expenditures relative to the substance-abuse block grant and
+
+federal funding maintenance of effort requirements.
+
+SECTION 23. Section 36-4-2 of the General Laws in Chapter 36-4 entitled "Merit
+
+System" is hereby amended to read as follows:
+
+36-4-2. Positions in unclassified service. -- (a) The classified service shall comprise all
+
+positions in the state service , now existing or hereinafter established, except the following
+
+specific positions which , with other positions heretofore or hereinafter specifically exempted by
+
+legislative act , shall constitute the unclassified service:
+
+(1) Officers and legislators elected by popular vote and persons appointed to fill
+
+vacancies in elective offices.
+
+(2) Employees of both houses of the general assembly.
+
+(3) Officers, secretaries, and employees of the office of the governor, office of the
+
+lieutenant governor, department of state, department of the attorney general, and the treasury
+
+department.
+
+(4) Members of boards and commissions appointed by the governor, members of the
+
+state board of elections and the appointees of the board, members of the commission for human
+
+rights and the employees of the commission, and directors of departments.
+
+(5) The following specific offices:
+
+(i) In the department of administration: director, chief information officer ; , cybersecurity
+
+officer, director of office of management and budget, director of performance management,
+
+deputy director, chief of staff, public information officer and legislative/policy director ; , and
+
+within the health benefits exchange: director, deputy director, administrative assistant, senior
+
+policy analyst, and chief strategic planning monitoring and evaluation;
+
+(ii) In the department of business regulation: director;
+
+(iii) In the department of elementary and secondary education: commissioner of
+
+elementary and secondary education;
+
+(iv) In the department of higher education: commissioner of postsecondary education;
+
+(v) In the department of health: director, executive director, and deputy director;
+
+(vi) In the department of labor and training: director, administrative assistant,
+
+administrator of the labor board and legal counsel to the labor board, executive director , and
+
+communications director;
+
+(vii) In the department of environmental management: director;
+
+(viii) In the department of transportation: director, chief operating officer,
+
+administrator/division of project management, administrator/division of planning, chief of staff,
+
+communications director, legislative director , and policy director;
+
+(ix) In the department of human services: director and director of veterans' affairs;
+
+(x) In the state properties committee: secretary;
+
+(xi) In the workers' compensation court: judges, administrator, deputy administrator,
+
+clerk, assistant clerk, clerk secretary;
+
+(xii) In the division of elderly affairs: director;
+
+(xiii) In the department of behavioral healthcare, developmental disabilities and
+
+hospitals: director;
+
+(xiv) In the department of corrections: director, assistant director
+
+(institutions/operations), assistant director (rehabilitative services), assistant director
+
+(administration), and wardens;
+
+(xv) In the department of children, youth and families: director, one assistant director,
+
+one associate director, one executive director, and a chief of staff;
+
+(xvi) In the public utilities commission: public utilities administrator;
+
+(xvii) In the water resources board: general manager;
+
+(xviii) In the human resources investment council: executive director.
+
+(xix) In the office of health and human services: secretary of health and human services.
+
+(xx) In the office of commerce: secretary, deputy secretary, chief of staff,
+
+communications director, legislative director, and policy director.
+
+(6) Chief of the hoisting engineers, licensing division, and his or her employees;
+
+executive director of the veterans memorial building and his or her clerical employees.
+
+(7) One confidential stenographic secretary for each director of a department and each
+
+board and commission appointed by the governor.
+
+(8) Special counsel, special prosecutors, regular and special assistants appointed by the
+
+attorney general, the public defender and employees of his or her office, and members of the
+
+Rhode Island bar occupying a position in the state service as legal counsel to any appointing
+
+authority.
+
+(9) The academic and/or commercial teaching staffs of all state institution schools, with
+
+the exception of those institutions under the jurisdiction of the board of regents for elementary
+
+and secondary education and the board of governors for higher education.
+
+(10) Members of the military or naval forces, when entering or while engaged in the
+
+military or naval service.
+
+(11) Judges, referees, receivers, clerks, assistant clerks, and clerical assistants of the
+
+supreme, superior, family, and district courts, the traffic tribunal, security officers of the traffic
+
+tribunal, jurors , and any persons appointed by any court.
+
+(12) Election officials and employees.
+
+(13) Deputy sheriffs and other employees of the sheriffs division within the department
+
+of public safety.
+
+(14) Patient or inmate help in state charitable, penal, and correctional institutions and
+
+religious instructors of these institutions and student nurses in training, residents in psychiatry in
+
+training, and clinical clerks in temporary training at the institute of mental health within the state
+
+of Rhode Island medical center.
+
+(15) (i) Persons employed to make or conduct a temporary and special inquiry,
+
+investigation, project , or examination on behalf of the legislature , or a committee therefor, or on
+
+behalf of any other agency of the state if the inclusion of these persons in the unclassified service
+
+is approved by the personnel administrator. The personnel administrator shall notify the house
+
+fiscal advisor and the senate fiscal advisor whenever he or she approves the inclusion of a person
+
+in the unclassified service.
+
+(ii) The duration of the appointment of a person, other than the persons enumerated in
+
+this section, shall not exceed ninety (90) days or until presented to the department of
+
+administration. The department of administration may extend the appointment another ninety (90)
+
+days. In no event shall the appointment extend beyond one hundred eighty (180) days.
+
+(16) Members of the division of state police within the department of public safety.
+
+(17) Executive secretary of the Blackstone Valley district commission.
+
+(18) Artist and curator of state - owned art objects.
+
+(19) Mental health advocate.
+
+(20) Child advocate.
+
+(21) The position of aquaculture coordinator and marine infrastructure specialist within
+
+the coastal resources management council.
+
+(22) Employees of the office of the health insurance commissioner.
+
+(23) In the department of revenue: the director, secretary, attorney.
+
+(24) In the department of public safety: the director.
+
+(b) Provided , however , that, if any position added to the unclassified service by
+
+legislative act after January 1, 2015, is occupied by a classified employee on June 30, 2015, such
+
+position shall remain in the classified service until such position becomes vacant.
+
+SECTION 24. Section 19 shall take effect on October 1, 2016. The remainder of this
+
+article shall take effect upon passage.
