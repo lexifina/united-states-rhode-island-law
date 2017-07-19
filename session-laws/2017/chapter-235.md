@@ -1,0 +1,35 @@
+# Chapter 235: The General Assembly -- Permanent Joint Committee On Naming All New Buildings, Bridges, Edifices And Other State Constructions -- New Rhode Island Veterans Home Conference Room
+
+Chapter 235
+
+2017 -- S 0985 Enacted 07/19/2017
+
+A N   A C T
+
+RELATING TO THE GENERAL ASSEMBLY -- PERMANENT JOINT COMMITTEE ON NAMING ALL NEW BUILDINGS, BRIDGES, EDIFICES AND OTHER STATE CONSTRUCTIONS -- NEW RHODE ISLAND VETERANS HOME CONFERENCE ROOM
+
+Introduced By: Senators Felag, Coyne, Seveney, Raptakis, and Lynch Prata
+
+Date Introduced: June 21, 2017
+
+It is enacted by the General Assembly as follows:
+
+SECTION 1. Chapter 22-7.4 of the General Laws entitled "Permanent Joint Committee
+
+on Naming All New Buildings, Bridges, Edifices and Other State Constructions" is hereby
+
+amended by adding thereto the following section:
+
+22-7.4-134. S. Michael Minutelli Memorial Conference Room.
+
+One of the two (2) conference rooms in the new Rhode Island Veterans ’ Home in Bristol
+
+shall be named and known as the "S. Michael Minutelli Memorial Conference Room".
+
+SECTION 2. This act shall take effect upon passage.
+
+========
+
+LC002877
+
+========
