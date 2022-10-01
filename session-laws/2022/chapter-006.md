@@ -1,11823 +1,3341 @@
-# Chapter 6: General Assembly -- Redistricting Of The General Assembly
+# Chapter 6: Taxes And Revenues
 
-Chapter 006
+=======
 
-2022 -- S 2162 SUBSTITUTE A AS AMENDED Enacted 02/16/2022
+art.006/10/006/9/006/8/006/7/006/6/006/5/006/4/006/3/006/2/006/1
 
-A N   A C T
+=======
 
-RELATING TO GENERAL ASSEMBLY -- REDISTRICTING OF THE GENERAL ASSEMBLY
+ARTICLE 6 AS AMENDED
 
-Introduced By: Senators Archambault, Ruggerio, McCaffrey, Goodwin, Coyne, Felag, Quezada, and Sosnowski
+RELATING TO TAXES AND REVENUES
 
-Introduced By: Senators Archambault, Ruggerio, McCaffrey, Goodwin, Coyne, Felag, Quezada, and Sosnowski
+SECTION 1. Section 23-17-38.1 of the General Laws in Chapter 23-17 entitled “Licensing
 
-Date Introduced: February 02, 2022
+of Health Care Facilities” is hereby amended to read as follows:
 
-It is enacted by the General Assembly as follows:
+23-17-38.1. Hospitals -- Licensing fee.
 
-SECTION 1. Sections 22-1-1 and 22-1-2 of the General Laws in Chapter 22-1 entitled
+(a) There is imposed a hospital licensing fee at the rate of six percent (6%) upon the net
 
-"Composition of Senate" are hereby repealed.
+patient-services revenue of every hospital for the hospital's first fiscal year ending on or after
 
-22-1-1. Composition of senate.
+January 1, 2018, except that the license fee for all hospitals located in Washington County, Rhode
 
-Commencing on the first Tuesday in January, 2003, the senate shall consist of thirty-eight
+Island shall be discounted by thirty-seven percent (37%). The discount for Washington County
 
-(38) senators, one senator being elected from each of the senatorial districts into which the state is
+hospitals is subject to approval by the Secretary of the U.S. Department of Health and Human
 
-divided in § 22-1-2.
+Services of a state plan amendment submitted by the executive office of health and human services
 
-22-1-2. Districts.
+for the purpose of pursuing a waiver of the uniformity requirement for the hospital license fee. This
 
-The state is hereby divided into thirty-eight (38) senatorial districts bounded and described
+licensing fee shall be administered and collected by the tax administrator, division of taxation
+
+within the department of revenue, and all the administration, collection, and other provisions of
+
+Chapter 51 of title 44 shall apply. Every hospital shall pay the licensing fee to the tax administrator
+
+on or before July 13, 2020, and payments shall be made by electronic transfer of monies to the
+
+general treasurer and deposited to the general fund. Every hospital shall, on or before June 15,
+
+2020, make a return to the tax administrator containing the correct computation of net patient-
+
+services revenue for the hospital fiscal year ending September 30, 2018, and the licensing fee due
+
+upon that amount. All returns shall be signed by the hospital's authorized representative, subject to
+
+the pains and penalties of perjury.
+
+(b) (a) There is also imposed a hospital licensing fee for state fiscal year 2021 against each
+
+hospital in the state. The hospital licensing fee is equal to five percent (5.0%) of the net patient-
+
+services revenue of every hospital for the hospital's first fiscal year ending on or after January 1,
+
+2019, except that the license fee for all hospitals located in Washington County, Rhode Island shall
+
+be discounted by thirty-seven percent (37%). The discount for Washington County hospitals is
+
+subject to approval by the Secretary of the U.S. Department of Health and Human Services of a
+
+state plan amendment submitted by the executive office of health and human services for the
+
+purpose of pursuing a waiver of the uniformity requirement for the hospital license fee. This
+
+licensing fee shall be administered and collected by the tax administrator, division of taxation
+
+within the department of revenue, and all the administration, collection, and other provisions of
+
+Chapter chapter 51 of title 44 shall apply. Every hospital shall pay the licensing fee to the tax
+
+administrator on or before July 13, 2021, and payments shall be made by electronic transfer of
+
+monies to the general treasurer and deposited to the general fund. Every hospital shall, on or before
+
+June 15, 2020, make a return to the tax administrator containing the correct computation of net
+
+patient-services revenue for the hospital fiscal year ending September 30, 2019, and the licensing
+
+fee due upon that amount. All returns shall be signed by the hospital's authorized representative,
+
+subject to the pains and penalties of perjury.
+
+(c) (b) There is also imposed a hospital licensing fee for state fiscal year 2022 against each
+
+hospital in the state. The hospital licensing fee is equal to five and seven hundred twenty-five
+
+thousandths percent (5.725%) five and six hundred fifty-six thousandths percent (5.656%) of the
+
+net patient-services revenue of every hospital for the hospital's first fiscal year ending on or after
+
+January 1, 2020, except that the license fee for all hospitals located in Washington County, Rhode
+
+Island shall be discounted by thirty-seven percent (37%). The discount for Washington County
+
+hospitals is subject to approval by the Secretary of the U.S. Department of Health and Human
+
+Services of a state plan amendment submitted by the executive office of health and human services
+
+for the purpose of pursuing a waiver of the uniformity requirement for the hospital license fee. This
+
+licensing fee shall be administered and collected by the tax administrator, division of taxation
+
+within the department of revenue, and all the administration, collection, and other provisions of
+
+Chapter chapter 51 of title 44 shall apply. Every hospital shall pay the licensing fee to the tax
+
+administrator on or before July 13, 2022, and payments shall be made by electronic transfer of
+
+monies to the general treasurer and deposited to the general fund. Every hospital shall, on or before
+
+June 15, 2022, make a return to the tax administrator containing the correct computation of net
+
+patient-services revenue for the hospital fiscal year ending September 30, 2020, and the licensing
+
+fee due upon that amount. All returns shall be signed by the hospital's authorized representative,
+
+subject to the pains and penalties of perjury.
+
+(c) There is also imposed a hospital licensing fee for state fiscal year 2023 against each
+
+hospital in the state. The hospital licensing fee is equal to five and forty-two hundredths percent
+
+(5.42%) of the net patient-services revenue of every hospital for the hospital's first fiscal year
+
+ending on or after January 1, 2021, except that the license fee for all hospitals located in Washington
+
+County, Rhode Island shall be discounted by thirty-seven percent (37%). The discount for
+
+Washington County hospitals is subject to approval by the Secretary of the U.S. Department of
+
+Health and Human Services of a state plan amendment submitted by the executive office of health
+
+and human services for the purpose of pursuing a waiver of the uniformity requirement for the
+
+hospital license fee. This licensing fee shall be administered and collected by the tax administrator,
+
+division of taxation within the department of revenue, and all the administration, collection, and
+
+other provisions of Chapter chapter 51 of title 44 shall apply. Every hospital shall pay the licensing
+
+fee to the tax administrator on or before June 30, 2023, and payments shall be made by electronic
+
+transfer of monies to the general treasurer and deposited to the general fund. Every hospital shall,
+
+on or before May 25, 2023, make a return to the tax administrator containing the correct
+
+computation of net patient-services revenue for the hospital fiscal year ending September 30, 2021,
+
+and the licensing fee due upon that amount. All returns shall be signed by the hospital's authorized
+
+representative, subject to the pains and penalties of perjury.
+
+(d) For purposes of this section the following words and phrases have the following
+
+meanings:
+
+(1) "Hospital" means the actual facilities and buildings in existence in Rhode Island,
+
+licensed pursuant to § 23-17-1 et seq. on June 30, 2010, and thereafter any premises included on
+
+that license, regardless of changes in licensure status pursuant to chapter 17.14 of title 23 (hospital
+
+conversions) and § 23-17-6(b) (change in effective control), that provides short-term acute inpatient
+
+and/or outpatient care to persons who require definitive diagnosis and treatment for injury, illness,
+
+disabilities, or pregnancy. Notwithstanding the preceding language, the negotiated Medicaid
+
+managed care payment rates for a court-approved purchaser that acquires a hospital through
+
+receivership, special mastership, or other similar state insolvency proceedings (which court-
+
+approved purchaser is issued a hospital license after January 1, 2013) shall be based upon the newly
+
+negotiated rates between the court-approved purchaser and the health plan, and such rates shall be
+
+effective as of the date that the court-approved purchaser and the health plan execute the initial
+
+agreement containing the newly negotiated rate. The rate-setting methodology for inpatient hospital
+
+payments and outpatient hospital payments set forth in §§ 40-8-13.4(b) and 40-8-13.4(b)(2),
+
+respectively, shall thereafter apply to negotiated increases for each annual twelve-month (12)
+
+period as of July 1 following the completion of the first full year of the court-approved purchaser's
+
+initial Medicaid managed care contract.
+
+(2) "Gross patient-services revenue" means the gross revenue related to patient care
+
+services.
+
+(3) "Net patient-services revenue" means the charges related to patient care services less
+
+(i) Charges attributable to charity care; (ii) Bad debt expenses; and (iii) Contractual allowances.
+
+(e) The tax administrator shall make and promulgate any rules, regulations, and procedures
+
+not inconsistent with state law and fiscal procedures that he or she deems necessary for the proper
+
+administration of this section and to carry out the provisions, policy, and purposes of this section.
+
+(f) The licensing fee imposed by subsection (b) (a) shall apply to hospitals as defined herein
+
+that are duly licensed on July 1, 2020, and shall be in addition to the inspection fee imposed by §
+
+23-17-38 and to any licensing fees previously imposed in accordance with this section.
+
+(g) The licensing fee imposed by subsection (c) (b) shall apply to hospitals as defined
+
+herein that are duly licensed on July 1, 2021, and shall be in addition to the inspection fee imposed
+
+by § 23-17-38 and to any licensing fees previously imposed in accordance with this section.
+
+(e) (h) The licensing fee imposed by subsection (c) shall apply to hospitals as defined herein
+
+that are duly licensed on July 1, 2022, and shall be in addition to the inspection fee imposed by §
+
+23-17-38 and to any licensing fees previously imposed in accordance with this section.
+
+SECTION 2. Section 31-6-1 of the General Laws in Chapter 31-6 entitled "Registration
+
+Fees" is hereby amended to read as follows:
+
+31-6-1. Amount of registration and miscellaneous fees.
+
+The following registration fees shall be paid to the division of motor vehicles for the
+
+registration of motor vehicles, trailers, semi-trailers, and school buses subject to registration for
+
+each year of registration:
+
+(1) For the registration of every automobile, when equipped with pneumatic tires, the gross
+
+weight of which is not more than four thousand pounds (4,000 lbs.): thirty dollars ($30.00).
+
+(2) For the registration of every motor truck or tractor when equipped with pneumatic tires,
+
+the gross weight of which is not more than four thousand pounds (4,000 lbs.): thirty-four dollars
+
+($34.00).
+
+(3) For the registration of every automobile, motor truck or tractor, when equipped with
+
+pneumatic tires, the gross weight of which is:
+
+(i) More than four thousand pounds (4,000 lbs.), but not more than five thousand pounds
+
+(5,000 lbs.): forty dollars ($40.00);
+
+(ii) More than five thousand pounds (5,000 lbs.), but not more than six thousand pounds
+
+(6,000 lbs.): forty-eight dollars ($48.00);
+
+(iii) More than six thousand pounds (6,000 lbs.), but not more than seven thousand pounds
+
+(7,000 lbs.): fifty-six dollars ($56.00);
+
+(iv) More than seven thousand pounds (7,000 lbs.), but not more than eight thousand
+
+pounds (8,000 lbs.): sixty-four dollars ($64.00);
+
+(v) More than eight thousand pounds (8,000 lbs.), but not more than nine thousand pounds
+
+(9,000 lbs.): seventy dollars ($70.00);
+
+(vi) More than nine thousand pounds (9,000 lbs.), but not more than ten thousand pounds
+
+(10,000 lbs.): seventy-eight dollars ($78.00);
+
+(vii) More than ten thousand pounds (10,000 lbs.), but not more than twelve thousand
+
+pounds (12,000 lbs.): one hundred six dollars ($106);
+
+(viii) More than twelve thousand pounds (12,000 lbs.), but not more than fourteen thousand
+
+pounds (14,000 lbs.): one hundred twenty-four dollars ($124);
+
+(ix) More than fourteen thousand pounds (14,000 lbs.), but not more than sixteen thousand
+
+pounds (16,000 lbs.): one hundred forty dollars ($140);
+
+(x) More than sixteen thousand pounds (16,000 lbs.), but not more than eighteen thousand
+
+pounds (18,000 lbs.): one hundred fifty-eight dollars ($158);
+
+(xi) More than eighteen thousand pounds (18,000 lbs.), but not more than twenty thousand
+
+pounds (20,000 lbs.): one hundred seventy-six dollars ($176);
+
+(xii) More than twenty thousand pounds (20,000 lbs.), but not more than twenty-two
+
+thousand pounds (22,000 lbs.): one hundred ninety-four dollars ($194);
+
+(xiii) More than twenty-two thousand pounds (22,000 lbs.), but not more than twenty-four
+
+thousand pounds (24,000 lbs.): two hundred ten dollars ($210);
+
+(xiv) More than twenty-four thousand pounds (24,000 lbs.), but not more than twenty-six
+
+thousand pounds (26,000 lbs.): two hundred thirty dollars ($230);
+
+(xv) More than twenty-six thousand pounds (26,000 lbs.), but not more than twenty-eight
+
+thousand pounds (28,000 lbs.): two hundred ninety-six dollars ($296);
+
+(xvi) More than twenty-eight thousand pounds (28,000 lbs.), but not more than thirty
+
+thousand pounds (30,000 lbs.): three hundred sixteen dollars ($316);
+
+(xvii) More than thirty thousand pounds (30,000 lbs.), but not more than thirty-two
+
+thousand pounds (32,000 lbs.): four hundred and twenty-two dollars ($422);
+
+(xviii) More than thirty-two thousand pounds (32,000 lbs.), but not more than thirty-four
+
+thousand pounds (34,000 lbs.): four hundred and forty-eight dollars ($448);
+
+(xix) More than thirty-four thousand pounds (34,000 lbs.), but not more than thirty-six
+
+thousand pounds (36,000 lbs.): four hundred and seventy-six dollars ($476);
+
+(xx) More than thirty-six thousand pounds (36,000 lbs.), but not more than thirty-eight
+
+thousand pounds (38,000 lbs.): five hundred and two dollars ($502);
+
+(xxi) More than thirty-eight thousand pounds (38,000 lbs.), but not more than forty
+
+thousand pounds (40,000 lbs.): five hundred and twenty-eight dollars ($528);
+
+(xxii) More than forty thousand pounds (40,000 lbs.), but not more than forty-two thousand
+
+pounds (42,000 lbs.): five hundred and fifty-four dollars ($554);
+
+(xxiii) More than forty-two thousand pounds (42,000 lbs.), but not more than forty-six
+
+thousand pounds (46,000 lbs.): six hundred and eight dollars ($608);
+
+(xxiv) More than forty-six thousand pounds (46,000 lbs.), but not more than fifty thousand
+
+pounds (50,000 lbs.): six hundred and sixty dollars ($660);
+
+(xxv) More than fifty thousand pounds (50,000 lbs.), but not more than fifty-four thousand
+
+pounds (54,000 lbs.): seven hundred and twelve dollars ($712);
+
+(xxvi) More than fifty-four thousand pounds (54,000 lbs.), but not more than fifty-eight
+
+thousand pounds (58,000 lbs.): seven hundred and sixty-eight dollars ($768);
+
+(xxvii) More than fifty-eight thousand pounds (58,000 lbs.), but not more than sixty-two
+
+thousand pounds (62,000 lbs.): eight hundred and sixteen dollars ($816);
+
+(xxviii) More than sixty-two thousand pounds (62,000 lbs.), but not more than sixty-six
+
+thousand pounds (66,000 lbs.): eight hundred and seventy-six dollars ($876);
+
+(xxix) More than sixty-six thousand pounds (66,000 lbs.), but not more than seventy
+
+thousand pounds (70,000 lbs.): nine hundred and twenty-four dollars ($924);
+
+(xxx) More than seventy thousand pounds (70,000 lbs.), but not more than seventy-four
+
+thousand pounds (74,000 lbs.): nine hundred and seventy-two dollars ($972);
+
+(xxxi) Over seventy-four thousand pounds (74,000 lbs.): nine hundred and seventy-two
+
+dollars ($972), plus twenty-four dollars ($24.00) per two thousand pounds (2,000 lbs.) gross
+
+weight.
+
+(4) For the registration of every semi-trailer to be used with a truck-tractor, as defined in §
+
+31-1-4(f), shall be as follows: an annual fee of twelve dollars ($12.00) for a one-year registration;
+
+for multi-year registrations the fee of fifty dollars ($50.00) for a five-year (5) registration; and
+
+eighty dollars ($80.00) for an eight-year (8) registration. However, when in use, the weight of the
+
+resulting semi-trailer unit and its maximum carrying capacity shall not exceed the gross weight of
+
+the original semi-trailer unit from which the gross weight of the tractor was determined. A
+
+registration certificate and registration plate shall be issued for each semi-trailer so registered.
+
+There shall be no refund of payment of such fee, except that when a plate is returned prior to ninety
+
+(90) days before the effective date of that year's registration, the pro rate amount, based on the
+
+unused portion of the multi-year registration plate period at time of surrender, shall be refunded. A
+
+multi-year semi-trailer registration may be transferred to another semi-trailer subject to the
+
+provisions and fee set forth in § 31-6-11. Thirty percent (30%) of the semi-trailer registration fee
+
+shall be retained by the division of motor vehicles to defray the costs of implementation of the
+
+international registration plan (IRP) and fleet registration section.
+
+(5) For the registration of every automobile, motor truck, or tractor, when equipped with
+
+other than pneumatic tires, there shall be added to the above gross weight fees a charge of ten cents
+
+(10¢) for each one hundred pounds (100 lbs.) of gross weight.
+
+(6) For the registration of every public bus, the rates provided for motor vehicles for hire
+
+plus two dollars ($2.00) for each passenger that bus is rated to carry, the rating to be determined by
+
+the administrator of the division of motor vehicles.
+
+(7) For the registration of every motorcycle, or motor-driven cycle, thirteen dollars
+
+($13.00). Three dollars ($3.00) from that sum shall be turned over to the department of education
+
+to assist in the payment of the cost of the motorcycle driver's education program as enumerated in
+
+§ 31-10.1-1.1.
+
+(8) For the registration of every trailer, not including semi-trailers used with a truck-tractor
+
+as defined in § 31-1-4(d), with a gross weight of three thousand pounds (3,000 lbs.) or less, five
+
+dollars ($5.00). Trailers with a gross weight of more than three thousand pounds (3,000 lbs.) shall
+
+be assessed a registration fee of one dollar and fifty cents ($1.50) per thousand pounds (1,000 lbs.).
+
+(9) The annual registration fee for a motor vehicle, commonly described as a boxcar and/or
+
+locomotive, and used only by La Societe Des 40 Hommes et 8 Chevaux for civic demonstration,
+
+parades, convention purposes, or social welfare work, shall be two dollars ($2.00).
+
+(10) For the registration of every motor vehicle, trailer, or semi-trailer owned by any
+
+department or agency of any city or town or district, provided the name of the city or town or
+
+district or state department or agency owning the same shall be plainly printed on two (2) sides of
+
+the vehicle, two dollars ($2.00).
+
+(11) For the registration of motor vehicles used for racing, fifteen dollars ($15.00).
+
+(12) For every duplicate registration certificate, seventeen dollars ($17.00).
+
+(13) For every certified copy of a registration certificate or application, ten dollars ($10.00).
+
+(14) For every certificate assigning a special identification number or mark as provided in
+
+§ 31-3-37, one dollar ($1.00).
+
+(15) For every replacement of number plates or additional pair of number plates, without
+
+changing the number, thirty dollars ($30.00).
+
+(16) For the registration of every farm vehicle, used in farming as provided in § 31-3-31:
+
+ten dollars ($10.00).
+
+(17) For the registration of antique motor vehicles, five dollars ($5.00).
+
+(18) For the registration of a suburban vehicle, when used as a pleasure vehicle and the
+
+gross weight of which is not more than four thousand pounds (4,000 lbs.), the same rates as charged
+
+in subsection (1) of this section shall be applicable and when used as a commercial vehicle and the
+
+gross weight of which is not more than four thousand pounds (4,000 lbs.), the same rates as
+
+provided in subsection (2) of this section shall be applicable. The rates in subsection (3) of this
+
+section shall be applicable when the suburban vehicle has a gross weight of more than four thousand
+
+pounds (4,000 lbs.), regardless of the use of the vehicle.
+
+(19) For the registration of every motor bus that is used exclusively under contract with a
+
+political subdivision or school district of the state for the transportation of school children, twenty-
+
+five dollars ($25); provided that the motor bus may also be used for the transportation of persons
+
+to and from church and Sunday school services, and for the transportation of children to and from
+
+educational or recreational projects sponsored by a city or town or by any association or
+
+organization supported wholly or in part by public or private donations for charitable purposes,
+
+without the payment of additional registration fee.
+
+(20) For the registration of every motorized bicycle, ten dollars ($10.00).
+
+(21) For the registration of every motorized tricycle, ten dollars ($10.00).
+
+(22) For the replacement of number plates with a number change, twenty dollars ($20.00).
+
+(23) For the initial issuance and each reissuance of fully reflective plates, as required by §§
+
+31-3-10, 31-3-32, and 31-3-33, an additional eight dollars ($8.00) ; provided, however, for the initial
+
+issuance of new license plates as required by § 31-3-33(c) that feature the 2022 approved design,
+
+the fee shall be waived when the plate is issued for a vehicle with an existing registration .
+
+(24) For the issuance of a trip permit under the International Registration Plan, twenty-five
+
+dollars ($25.00) per vehicle. The division of motor vehicles is authorized to issue seventy-two-hour
+
+(72) trip permits for vehicles required to be registered in the International Registration Plan that
+
+have not been apportioned with the state of Rhode Island.
+
+(25) For the issuance of a hunter's permit under the International Registration Plan, twenty-
+
+five dollars ($25.00) per vehicle. The division of motor vehicles is authorized to issue hunter's
+
+permits for motor vehicles based in the state of Rhode Island and otherwise required to be registered
+
+in the International Registration Plan. These permits are valid for thirty (30) days.
+
+(26) For the registration of a specially adapted motor vehicle necessary to transport a family
+
+member with a disability for personal, noncommercial use, a fee of thirty dollars ($30.00) assessed.
+
+SECTION 3. Section 42-61-15 of the General Laws in Chapter 42-61 entitled "State
+
+Lottery" is hereby amended to read as follows:
+
+42-61-15. State lottery fund.
+
+(a) There is created the state lottery fund, into which shall be deposited all revenues
+
+received by the division from the sales of lottery tickets and license fees. The fund shall be in the
+
+custody of the general treasurer, subject to the direction of the division for the use of the division,
+
+and money shall be disbursed from it on the order of the controller of the state, pursuant to vouchers
+
+or invoices signed by the director and certified by the director of administration. The moneys in the
+
+state lottery fund shall be allotted in the following order, and only for the following purposes:
+
+(1) Establishing a prize fund from which payments of the prize awards shall be disbursed
+
+to holders of winning lottery tickets on checks signed by the director and countersigned by the
+
+controller of the state or his or her designee.
+
+(i) The amount of payments of prize awards to holders of winning lottery tickets shall be
+
+determined by the division, but shall not be less than forty-five percent (45%) nor more than sixty-
+
+five percent (65%) seventy-one percent (71%) of the total revenue accruing from the sale of lottery
+
+tickets;
+
+(ii) For the lottery game commonly known as "Keno," the amount of prize awards to
+
+holders of winning Keno tickets shall be determined by the division, but shall not be less than forty-
+
+five percent (45%) nor more than seventy-two percent (72%) of the total revenue accruing from
+
+the sale of Keno tickets;
+
+(2) Payment of expenses incurred by the division in the operation of the state lotteries
+
+including, but not limited to, costs arising from contracts entered into by the director for
+
+promotional, consulting, or operational services, salaries of professional, technical, and clerical
+
+assistants, and purchases or lease of facilities, lottery equipment, and materials; provided however,
+
+solely for the purpose of determining revenues remaining and available for transfer to the state's
+
+general fund, expenses incurred by the division in the operation of state lotteries shall reflect (i)
+
+Beginning in fiscal year 2015, the actuarially determined employer contribution to the Employees'
+
+Retirement System consistent with the state's adopted funding policy; and (ii) Beginning in fiscal
+
+year 2018, the actuarially determined employer contribution to the State Employees and Electing
+
+Teachers' OPEB System consistent with the state's adopted funding policy. For financial reporting
+
+purposes, the state lottery fund financial statements shall be prepared in accordance with generally
+
+accepted accounting principles as promulgated by the Governmental Accounting Standards Board;
+
+and
+
+(3) Payment into the general revenue fund of all revenues remaining in the state lottery
+
+fund after the payments specified in subsections (a)(1) -- (a)(2) of this section.
+
+(b) The auditor general shall conduct an annual post audit of the financial records and
+
+operations of the lottery for the preceding year in accordance with generally accepted auditing
+
+standards and government auditing standards. In connection with the audit, the auditor general may
+
+examine all records, files, and other documents of the division, and any records of lottery sales
+
+agents that pertain to their activities as agents, for purposes of conducting the audit. The auditor
+
+general, in addition to the annual post audit, may require or conduct any other audits or studies he
+
+or she deems appropriate, the costs of which shall be borne by the division.
+
+(c) Payments into the state's general fund specified in subsection (a)(3) of this section shall
+
+be made on an estimated quarterly basis. Payment shall be made on the tenth business day following
+
+the close of the quarter except for the fourth quarter when payment shall be on the last business
+
+day.
+
+SECTION 4. Section 44-1-7 of the General Laws in Chapter 44-1 entitled "State Tax
+
+Officials" is hereby amended to read as follows:
+
+44-1-7. Interest on delinquent payments.
+
+(a) Whenever the full amount of any state tax or any portion or deficiency, as finally
+
+determined by the tax administrator, has not been paid on the date when it is due and payable,
+
+whether the time has been extended or not, there shall be added as part of the tax or portion or
+
+deficiency interest at the rate as determined in accordance with subsection (b) of this section,
+
+notwithstanding any general or specific statute to the contrary.
+
+(b) Each January 1 the tax administrator shall compute the rate of interest to be in effect
+
+for that calendar year by adding two percent (2%) to the prime rate, which was in effect on October
+
+1 of the preceding year, except :
+
+(1) Before January 1, 2023, i I n no event shall the rate of interest exceed twenty-one percent
+
+(21%) per annum nor be less than eighteen percent (18%) per annum; .
+
+(2) On and after January 1, 2023, in no event shall the rate of interest exceed twenty-one
+
+percent (21%) per annum nor be less than twelve percent (12%) per annum except:
+
+(A) (i) for For trust fund taxes as established by §§ 44-19-35 and 44-30-76, in no event
+
+shall the rate of interest exceed twenty-one percent (21%) per annum nor be less than eighteen
+
+percent (18%) per annum .
+
+(c) "Prime rate" as used in subsection (b) of this section means the predominant prime rate
+
+quoted by commercial banks to large businesses as determined by the board of governors of the
+
+Federal Reserve System.
+
+(d) Notwithstanding any provisions of the general laws to the contrary, the tax
+
+administrator shall waive interest and penalty on the taxable portion of each Paycheck Protection
+
+Program loan taxed pursuant to §§ 44-11-11(a)(1)(iv), 44-14-11, and 44-30-12(b)(8) and forgiven
+
+during tax year 2020 provided that the tax on that portion is paid in full on or before March 31,
+
+2022. The tax administrator shall make available suitable forms with instructions for making tax
+
+payments on the taxable portion of such forgiven Paycheck Protection Program loans.
+
+SECTION 5. Chapter 44-1 of the General Laws entitled "State Tax Officials" is hereby
+
+amended by adding thereto the following section:
+
+44-1-31.2. Electronic filing of large entity tax returns, electronic payments, and
+
+penalties. .
+
+(a) For the purposes of this chapter, "larger business registrant" means any person who:
+
+(1) Operates as a business whose combined annual liability for all taxes administered by
+
+the division of taxation for the entity is or exceeds five thousand dollars ($5,000); or
+
+(2) Operated as a business whose annual gross income is over one hundred thousand dollars
+
+($100,000) for the entity.
+
+(b) Beginning on January 1, 2023, any larger business registrant is required to file returns
+
+and remit taxes to the State state of Rhode Island electronically.
+
+(c) Beginning on January 1, 2023, if any larger business registrant fails to pay said taxes
+
+by electronic funds transfer or other electronic means defined by the tax administrator as required
+
+hereunder, there shall be added to the amount of tax the lesser of five percent (5%) of the tax
+
+liability amount that was not filed electronically or five hundred dollars ($500), whichever is less,
+
+unless there was reasonable cause for the failure and such failure was not due to negligence or
+
+willful neglect.
+
+(d) Notwithstanding the provisions of subsection (c) of this section, beginning on January
+
+1, 2023, if any larger business registrant fails to file a return by electronic means defined by the tax
+
+administrator as required hereunder, there shall be added to the amount of tax equal to fifty dollars
+
+($50.00), unless there was reasonable cause for the failure and such failure was not due to
+
+negligence or willful neglect.
+
+SECTION 6. Section 44-3-3 of the General Laws in Chapter 44-3 entitled "Property
+
+Subject to Taxation" is hereby amended to read as follows:
+
+44-3-3. Property exempt. [Effective January 1, 2022.]
+
+(a) The following property is exempt from taxation:
+
+(1) Property belonging to the state, except as provided in § 44-4-4.1;
+
+(2) Lands ceded or belonging to the United States;
+
+(3) Bonds and other securities issued and exempted from taxation by the government of
+
+the United States or of this state;
+
+(4) Real estate, used exclusively for military purposes, owned by chartered or incorporated
+
+organizations approved by the adjutant general and composed of members of the national guard,
+
+the naval militia, or the independent, chartered-military organizations;
+
+(5) Buildings for free public schools, buildings for religious worship, and the land upon
+
+which they stand and immediately surrounding them, to an extent not exceeding five (5) acres so
+
+far as the buildings and land are occupied and used exclusively for religious or educational
+
+purposes;
+
+(6) Dwellings houses and the land on which they stand, not exceeding one acre in size, or
+
+the minimum lot size for zone in which the dwelling house is located, whichever is the greater,
+
+owned by, or held in trust for, any religious organization and actually used by its officiating clergy;
+
+provided, further, that in the town of Charlestown, where the property previously described in this
+
+paragraph is exempt in total, along with dwelling houses and the land on which they stand in
+
+Charlestown, not exceeding one acre in size, or the minimum lot size for zone in which the dwelling
+
+house is located, whichever is the greater, owned by, or held in trust for, any religious organization
+
+and actually used by its officiating clergy, or used as a convent, nunnery, or retreat center by its
+
+religious order;
+
+(7) Intangible personal property owned by, or held in trust for, any religious or charitable
+
+organization, if the principal or income is used or appropriated for religious or charitable purposes;
+
+(8) Buildings and personal estate owned by any corporation used for a school, academy, or
+
+seminary of learning, and of any incorporated public charitable institution, and the land upon which
+
+the buildings stand and immediately surrounding them to an extent not exceeding one acre, so far
+
+as they are used exclusively for educational purposes, but no property or estate whatever is hereafter
+
+exempt from taxation in any case where any part of its income or profits, or of the business carried
+
+on there, is divided among its owners or stockholders; provided, however, that unless any private
+
+nonprofit corporation organized as a college or university located in the town of Smithfield reaches
+
+a memorandum of agreement with the town of Smithfield, the town of Smithfield shall bill the
+
+actual costs for police, fire, and rescue services supplied, unless otherwise reimbursed, to said
+
+corporation commencing March 1, 2014;
+
+(9) Estates, persons, and families of the president and professors for the time being of
+
+Brown University for not more than ten thousand dollars ($10,000) for each officer, the officer's
+
+estate, person, and family included, but only to the extent that any person had claimed and utilized
+
+the exemption prior to, and for a period ending, either on or after December 31, 1996;
+
+(10) Property especially exempt by charter unless the exemption has been waived in whole
+
+or in part;
+
+(11) Lots of land exclusively for burial grounds;
+
+(12) Property, real and personal, held for, or by, an incorporated library, society, or any
+
+free public library, or any free public library society, so far as the property is held exclusively for
+
+library purposes, or for the aid or support of the aged poor, or poor friendless children, or the poor
+
+generally, or for a nonprofit hospital for the sick or disabled;
+
+(13) Real or personal estate belonging to, or held in trust for, the benefit of incorporated
+
+organizations of veterans of any war in which the United States has been engaged, the parent body
+
+of which has been incorporated by act of Congress, to the extent of four hundred thousand dollars
+
+($400,000) if actually used and occupied by the association; provided, that the city council of the
+
+city of Cranston may by ordinance exempt the real or personal estate as previously described in
+
+this subdivision located within the city of Cranston to the extent of five hundred thousand dollars
+
+($500,000);
+
+(14) Property, real and personal, held for, or by, the fraternal corporation, association, or
+
+body created to build and maintain a building or buildings for its meetings or the meetings of the
+
+general assembly of its members, or subordinate bodies of the fraternity, and for the
+
+accommodation of other fraternal bodies or associations, the entire net income of which real and
+
+personal property is exclusively applied or to be used to build, furnish, and maintain an asylum or
+
+asylums, a home or homes, a school or schools, for the free education or relief of the members of
+
+the fraternity, or the relief, support, and care of worthy and indigent members of the fraternity, their
+
+wives, widows, or orphans, and any fund given or held for the purpose of public education,
+
+almshouses, and the land and buildings used in connection therewith;
+
+(15) Real estate and personal property of any incorporated volunteer fire engine company
+
+or incorporated volunteer ambulance or rescue corps in active service;
+
+(16) The estate of any person who, in the judgment of the assessors, is unable from infirmity
+
+or poverty to pay the tax; provided, that in the towns of Burrillville and West Greenwich, the tax
+
+shall constitute a lien for five (5) years on the property where the owner is entitled to the exemption.
+
+At the expiration of five (5) years, the lien shall be abated in full. Provided, if the property is sold
+
+or conveyed, or if debt secured by the property is refinanced during the five-year (5) period, the
+
+lien immediately becomes due and payable; any person claiming the exemption aggrieved by an
+
+adverse decision of an assessor shall appeal the decision to the local board of tax review and
+
+thereafter according to the provisions of § 44-5-26;
+
+(17) Household furniture and family stores of a housekeeper in the whole, including
+
+clothing, bedding, and other white goods, books, and all other tangible personal property items that
+
+are common to the normal household;
+
+(18) Improvements made to any real property to provide a shelter and fallout protection
+
+from nuclear radiation, to the amount of one thousand five hundred dollars ($1,500); provided, that
+
+the improvements meet applicable standards for shelter construction established, from time to time,
+
+by the Rhode Island emergency management agency. The improvements are deemed to comply
+
+with the provisions of any building code or ordinance with respect to the materials or the methods
+
+of construction used and any shelter or its establishment is deemed to comply with the provisions
+
+of any zoning code or ordinance;
+
+(19) Aircraft for which the fee required by § 1-4-6 has been paid to the tax administrator;
+
+(20) Manufacturer's inventory.
+
+(i) For the purposes of §§ 44-4-10, 44-5-3, 44-5-20, and 44-5-38, a person is deemed to be
+
+a manufacturer within a city or town within this state if that person uses any premises, room, or
+
+place in it primarily for the purpose of transforming raw materials into a finished product for trade
+
+through any or all of the following operations: adapting, altering, finishing, making, and
+
+ornamenting; provided, that public utilities; non-regulated power producers commencing
+
+commercial operation by selling electricity at retail or taking title to generating facilities on or after
+
+July 1, 1997; building and construction contractors; warehousing operations, including distribution
+
+bases or outlets of out-of-state manufacturers; and fabricating processes incidental to warehousing
+
+or distribution of raw materials, such as alteration of stock for the convenience of a customer; are
+
+excluded from this definition;
+
+(ii) For the purposes of this section and §§ 44-4-10 and 44-5-38, the term "manufacturer's
+
+inventory," or any similar term, means and includes the manufacturer's raw materials, the
+
+manufacturer's work in process, and finished products manufactured by the manufacturer in this
+
+state, and not sold, leased, or traded by the manufacturer or its title or right to possession divested;
+
+provided, that the term does not include any finished products held by the manufacturer in any retail
+
+store or other similar selling place operated by the manufacturer whether or not the retail
+
+establishment is located in the same building in which the manufacturer operates the manufacturing
+
+plant;
+
+(iii) For the purpose of § 44-11-2, a "manufacturer" is a person whose principal business
+
+in this state consists of transforming raw materials into a finished product for trade through any or
+
+all of the operations described in paragraph (i) of this subdivision. A person will be deemed to be
+
+principally engaged if the gross receipts that person derived from the manufacturing operations in
+
+this state during the calendar year or fiscal year mentioned in § 44-11-1 amounted to more than
+
+fifty percent (50%) of the total gross receipts that person derived from all the business activities in
+
+which that person engaged in this state during the taxable year. For the purpose of computing the
+
+percentage, gross receipts derived by a manufacturer from the sale, lease, or rental of finished
+
+products manufactured by the manufacturer in this state, even though the manufacturer's store or
+
+other selling place may be at a different location from the location of the manufacturer's
+
+manufacturing plant in this state, are deemed to have been derived from manufacturing;
+
+(iv) Within the meaning of the preceding paragraphs of this subdivision, the term
+
+"manufacturer" also includes persons who are principally engaged in any of the general activities
+
+coded and listed as establishments engaged in manufacturing in the Standard Industrial
+
+Classification Manual prepared by the Technical Committee on Industrial Classification, Office of
+
+Statistical Standards, Executive Office of the President, United States Bureau of the Budget, as
+
+revised from time to time, but eliminating as manufacturers those persons, who, because of their
+
+limited type of manufacturing activities, are classified in the manual as falling within the trade
+
+rather than an industrial classification of manufacturers. Among those thus eliminated, and
+
+accordingly also excluded as manufacturers within the meaning of this paragraph, are persons
+
+primarily engaged in selling, to the general public, products produced on the premises from which
+
+they are sold, such as neighborhood bakeries, candy stores, ice cream parlors, shade shops, and
+
+custom tailors, except, that a person who manufactures bakery products for sale primarily for home
+
+delivery, or through one or more non-baking retail outlets, and whether or not retail outlets are
+
+operated by the person, is a manufacturer within the meaning of this paragraph;
+
+(v) The term "Person" means and includes, as appropriate, a person, partnership, or
+
+corporation; and
+
+(vi) The department of revenue shall provide to the local assessors any assistance that is
+
+necessary in determining the proper application of the definitions in this subdivision;
+
+(21) Real and tangible personal property acquired to provide a treatment facility used
+
+primarily to control the pollution or contamination of the waters or the air of the state, as defined
+
+in chapter 12 of title 46 and chapter 25 of title 23, respectively, the facility having been constructed,
+
+reconstructed, erected, installed, or acquired in furtherance of federal or state requirements or
+
+standards for the control of water or air pollution or contamination, and certified as approved in an
+
+order entered by the director of environmental management. The property is exempt as long as it is
+
+operated properly in compliance with the order of approval of the director of environmental
+
+management; provided, that any grant of the exemption by the director of environmental
+
+management in excess of ten (10) years is approved by the city or town in which the property is
+
+situated. This provision applies only to water and air pollution control properties and facilities
+
+installed for the treatment of waste waters and air contaminants resulting from industrial
+
+processing; furthermore, it applies only to water or air pollution control properties and facilities
+
+placed in operation for the first time after April 13, 1970;
+
+(22) Manufacturing machinery and equipment acquired or used by a manufacturer after
+
+December 31, 1974. Manufacturing machinery and equipment is defined as:
+
+(i) Machinery and equipment used exclusively in the actual manufacture or conversion of
+
+raw materials or goods in the process of manufacture by a manufacturer, as defined in subdivision
+
+(20), and machinery, fixtures, and equipment used exclusively by a manufacturer for research and
+
+development or for quality assurance of its manufactured products;
+
+(ii) Machinery and equipment that is partially used in the actual manufacture or conversion
+
+of raw materials or goods in process of manufacture by a manufacturer, as defined in subdivision
+
+(20), and machinery, fixtures, and equipment used by a manufacturer for research and development
+
+or for quality assurance of its manufactured products, to the extent to which the machinery and
+
+equipment is used for the manufacturing processes, research and development, or quality assurance.
+
+In the instances where machinery and equipment is used in both manufacturing and/or research and
+
+development and/or quality assurance activities and non-manufacturing activities, the assessment
+
+on machinery and equipment is prorated by applying the percentage of usage of the equipment for
+
+the manufacturing, research and development, and quality-assurance activity to the value of the
+
+machinery and equipment for purposes of taxation, and the portion of the value used for
+
+manufacturing, research and development, and quality assurance is exempt from taxation. The
+
+burden of demonstrating this percentage usage of machinery and equipment for manufacturing and
+
+for research and development and/or quality assurance of its manufactured products rests with the
+
+manufacturer; and
+
+(iii) Machinery and equipment described in §§ 44-18-30(7) and 44-18-30(22) that was
+
+purchased after July 1, 1997; provided that the city or town council of the city or town in which the
+
+machinery and equipment is located adopts an ordinance exempting the machinery and equipment
+
+from taxation. For purposes of this subsection, city councils and town councils of any municipality
+
+may, by ordinance, wholly or partially exempt from taxation the machinery and equipment
+
+discussed in this subsection for the period of time established in the ordinance and may, by
+
+ordinance, establish the procedures for taxpayers to avail themselves of the benefit of any
+
+exemption permitted under this section; provided, that the ordinance does not apply to any
+
+machinery or equipment of a business, subsidiary, or any affiliated business that locates or relocates
+
+from a city or town in this state to another city or town in the state;
+
+(23) Precious metal bullion, meaning any elementary metal that has been put through a
+
+process of melting or refining, and that is in a state or condition that its value depends upon its
+
+content and not its form. The term does not include fabricated precious metal that has been
+
+processed or manufactured for some one or more specific and customary industrial, professional,
+
+or artistic uses;
+
+(24) Hydroelectric power-generation equipment, which includes, but is not limited to,
+
+turbines, generators, switchgear, controls, monitoring equipment, circuit breakers, transformers,
+
+protective relaying, bus bars, cables, connections, trash racks, headgates, and conduits. The
+
+hydroelectric power-generation equipment must have been purchased after July 1, 1979, and
+
+acquired or used by a person or corporation who or that owns or leases a dam and utilizes the
+
+equipment to generate hydroelectric power;
+
+(25) Subject to authorization by formal action of the council of any city or town, any real
+
+or personal property owned by, held in trust for, or leased to an organization incorporated under
+
+chapter 6 of title 7, as amended, or an organization meeting the definition of "charitable trust" set
+
+out in § 18-9-4, as amended, or an organization incorporated under the not-for-profits statutes of
+
+another state or the District of Columbia, the purpose of which is the conserving of open space, as
+
+that term is defined in chapter 36 of title 45, as amended, provided the property is used exclusively
+
+for the purposes of the organization;
+
+(26) Tangible personal property, the primary function of which is the recycling, reuse, or
+
+recovery of materials (other than precious metals, as defined in § 44-18-30(24)(ii) and (iii)), from,
+
+or the treatment of "hazardous wastes," as defined in § 23-19.1-4, where the "hazardous wastes"
+
+are generated primarily by the same taxpayer and where the personal property is located at, in, or
+
+adjacent to a generating facility of the taxpayer. The taxpayer may, but need not, procure an order
+
+from the director of the department of environmental management certifying that the tangible
+
+personal property has this function, which order effects a conclusive presumption that the tangible
+
+personal property qualifies for the exemption under this subdivision. If any information relating to
+
+secret processes or methods of manufacture, production, or treatment is disclosed to the department
+
+of environmental management only to procure an order, and is a "trade secret" as defined in § 28-
+
+21-10(b), it shall not be open to public inspection or publicly disclosed unless disclosure is
+
+otherwise required under chapter 21 of title 28 or chapter 24.4 of title 23;
+
+(27) Motorboats as defined in § 46-22-2 for which the annual fee required in § 46-22-4 has
+
+been paid;
+
+(28) Real and personal property of the Providence Performing Arts Center, a non-business
+
+corporation as of December 31, 1986;
+
+(29) Tangible personal property owned by, and used exclusively for the purposes of, any
+
+religious organization located in the city of Cranston;
+
+(30) Real and personal property of the Travelers Aid Society of Rhode Island, a nonprofit
+
+corporation, the Union Mall Real Estate Corporation, and any limited partnership or limited liability
+
+company that is formed in connection with, or to facilitate the acquisition of, the Providence YMCA
+
+Building;
+
+(31) Real and personal property of Meeting Street Center or MSC Realty, Inc., both not-
+
+for-profit Rhode Island corporations, and any other corporation, limited partnership, or limited
+
+liability company that is formed in connection with, or to facilitate the acquisition of, the properties
+
+designated as the Meeting Street National Center of Excellence on Eddy Street in Providence,
+
+Rhode Island;
+
+(32) The buildings, personal property, and land upon which the buildings stand, located on
+
+Pomham Island, East Providence, currently identified as Assessor's Map 211, Block 01, Parcel
+
+001.00, that consists of approximately twenty-one thousand three hundred (21,300) square feet and
+
+is located approximately eight hundred sixty feet (860′), more or less, from the shore, and limited
+
+exclusively to these said buildings, personal estate and land, provided that said property is owned
+
+by a qualified 501(c)(3) organization, such as the American Lighthouse Foundation, and is used
+
+exclusively for a lighthouse;
+
+(33) The Stadium Theatre Performing Arts Centre building located in Monument Square,
+
+Woonsocket, Rhode Island, so long as said Stadium Theatre Performing Arts Center is owned by
+
+the Stadium Theatre Foundation, a Rhode Island nonprofit corporation;
+
+(34) Real and tangible personal property of St. Mary Academy — Bay View, located in
+
+East Providence, Rhode Island;
+
+(35) Real and personal property of East Bay Community Action Program and its
+
+predecessor, Self Help, Inc; provided, that the organization is qualified as a tax-exempt corporation
+
+under § 501(c)(3) of the United States Internal Revenue Code;
+
+(36) Real and personal property located within the city of East Providence of the Columbus
+
+Club of East Providence, a Rhode Island charitable nonprofit corporation;
+
+(37) Real and personal property located within the city of East Providence of the Columbus
+
+Club of Barrington, a Rhode Island charitable nonprofit corporation;
+
+(38) Real and personal property located within the city of East Providence of Lodge 2337
+
+BPO Elks, a Rhode Island nonprofit corporation;
+
+(39) Real and personal property located within the city of East Providence of the St.
+
+Andrews Lodge No. 39, a Rhode Island charitable nonprofit corporation;
+
+(40) Real and personal property located within the city of East Providence of the Trustees
+
+of Methodist Health and Welfare service a/k/a United Methodist Elder Care, a Rhode Island
+
+nonprofit corporation;
+
+(41) Real and personal property located on the first floor of 90 Leonard Avenue within the
+
+city of East Providence of the Zion Gospel Temple, Inc., a religious nonprofit corporation;
+
+(42) Real and personal property located within the city of East Providence of the Cape
+
+Verdean Museum Exhibit, a Rhode Island nonprofit corporation;
+
+(43) The real and personal property owned by a qualified 501(c)(3) organization that is
+
+affiliated and in good standing with a national, congressionally chartered organization and thereby
+
+adheres to that organization's standards and provides activities designed for recreational,
+
+educational, and character building purposes for children from ages six (6) years to seventeen (17)
+
+years;
+
+(44) Real and personal property of the Rhode Island Philharmonic Orchestra and Music
+
+School; provided, that the organization is qualified as a tax-exempt corporation under § 501(c)(3)
+
+of the United States Internal Revenue Code;
+
+(45) The real and personal property located within the town of West Warwick at 211
+
+Cowesett Avenue, Plat 29-Lot 25, which consists of approximately twenty-eight thousand seven
+
+hundred fifty (28,750) square feet and is owned by the Station Fire Memorial Foundation of East
+
+Greenwich, a Rhode Island nonprofit corporation;
+
+(46) Real and personal property of the Comprehensive Community Action Program, a
+
+qualified tax-exempt corporation under § 501(c)(3) of the United States Internal Revenue Code;
+
+(47) Real and personal property located at 52 Plain Street, within the city of Pawtucket of
+
+the Pawtucket Youth Soccer Association, a Rhode Island nonprofit corporation;
+
+(48) Renewable energy resources, as defined in § 39-26-5, used in residential systems and
+
+associated equipment used therewith in service after December 31, 2015;
+
+(49) Renewable energy resources, as defined in § 39-26-5, if employed by a manufacturer,
+
+as defined in subsection (a) of this section, shall be exempt from taxation in accordance with
+
+subsection (a) of this section;
+
+(50) Real and personal property located at 415 Tower Hill Road within the town of North
+
+Kingstown, of South County Community Action, Inc., a qualified tax-exempt corporation under §
+
+501(c)(3) of the United States Internal Revenue Code;
+
+(51) As an effort to promote business growth, tangible business or personal property, in
+
+whole or in part, within the town of Charlestown's community limits, subject to authorization by
+
+formal action of the town council of the town of Charlestown;
+
+(52) All real and personal property located at 1300 Frenchtown Road, within the town of
+
+East Greenwich, identified as assessor's map 027, plat 019, lot 071, and known as the New England
+
+Wireless and Steam Museum, Inc., a qualified tax-exempt corporation under § 501(c)(3) of the
+
+United States Internal Revenue Code;
+
+(53) Real and tangible personal property of Mount Saint Charles Academy located within
+
+the city of Woonsocket, specifically identified as the following assessor's plats and lots: Logee
+
+Street, plat 23, lot 62, Logee Street, plat 24, lots 304 and 305; Welles Street, plat 23, lot 310;
+
+Monroe Street, plat 23, lot 312; and Roberge Avenue, plat 24, lot 47;
+
+(54) Real and tangible personal property of Steere House, a Rhode Island nonprofit
+
+corporation, located in Providence, Rhode Island;
+
+(55) Real and personal property located within the town of West Warwick of Tides Family
+
+Services, Inc., a Rhode Island nonprofit corporation;
+
+(56) Real and personal property of Tides Family Services, Inc., a Rhode Island nonprofit
+
+corporation, located in the city of Pawtucket at 242 Dexter Street, plat 44, lot 444;
+
+(57) Real and personal property located within the town of Middletown of Lucy's Hearth,
+
+a Rhode Island nonprofit corporation;
+
+(58) Real and tangible personal property of Habitat for Humanity of Rhode Island—
+
+Greater Providence, Inc., a Rhode Island nonprofit corporation, located in Providence, Rhode
+
+Island;
+
+(59) Real and personal property of the Artic Playhouse, a Rhode Island nonprofit
+
+corporation, located in the town of West Warwick at 1249 Main Street;
+
+(60) Real and personal property located at 321 Main Street, within the town of South
+
+Kingstown, of the Contemporary Theatre Company, a qualified, tax-exempt corporation under §
+
+501(c)(3) of the United States Internal Revenue Code;
+
+(61) Real and personal property of The Samaritans, Inc., a Rhode Island nonprofit §
+
+501(c)(3) corporation located at 67 Park Place, Pawtucket, Rhode Island, to the extent the city
+
+council of Pawtucket may from time to time determine;
+
+(62) Real and personal property of North Kingstown, Exeter Animal Protection League,
+
+Inc., dba "Pet Refuge," 500 Stony Lane, a Rhode Island nonprofit corporation, located in North
+
+Kingstown, Rhode Island;
+
+(63) Real and personal property located within the city of East Providence of Foster
+
+Forward (formerly the Rhode Island Foster Parents Association), a Rhode Island charitable
+
+nonprofit corporation;
+
+(64) Real and personal property located at 54 Kelly Avenue within the town of East
+
+Providence, of the Associated Radio Amateurs of Southern New England, a Rhode Island nonprofit
+
+corporation;
+
+(65) Real and tangible personal property of Providence Country Day School, a Rhode
+
+Island nonprofit corporation, located in East Providence, Rhode Island and further identified as plat
+
+406, block 6, lot 6, and plat 506, block 1, lot 8;
+
+(66) As an effort to promote business growth, tangible business or personal property, in
+
+whole or in part, within the town of Bristol's community limits, subject to authorization by formal
+
+action of the town council of the town of Bristol;
+
+(67) Real and tangible personal property of the Heritage Harbor Foundation, a Rhode
+
+Island nonprofit corporation, located at 1445 Wampanoag Trail, Suites 103 and 201, within the city
+
+of East Providence;
+
+(68) Real property of Ocean State Community Wellness, Inc., a qualified tax-exempt
+
+corporation under § 501(c)(3) of the United States Internal Revenue Code, located in North
+
+Kingstown, Rhode Island, with a physical address of 7450 Post Road, and further identified as plat
+
+108, lot 83;
+
+(69) Real and tangible personal property of St. John Baptist De La Salle Institute, d/b/a La
+
+Salle Academy, a Rhode Island domestic nonprofit corporation, located in Providence, Rhode
+
+Island denominated at the time this subsection was adopted as Plat 83 Lot 276 by the tax assessor
+
+for the city of Providence comprising approximately 26.08 acres of land along with all buildings
+
+and improvements that have been or may be made;
+
+(70) Real and tangible personal property of The Providence Community Health Centers,
+
+Inc., a Rhode Island domestic nonprofit corporation, located in Providence, Rhode Island; and
+
+(71) In the city of Central Falls and the city of Pawtucket, real property and tangible
+
+personal property located on or in the premise acquired or leased by a railroad entity and for the
+
+purpose of providing boarding and disembarking of railroad passengers and the supporting
+
+passenger railroad operations and services. For the purpose of this section, a railroad entity shall be
+
+any incorporated entity that has been duly authorized by the Rhode Island public utilities
+
+commission to provide passenger railroad services.
+
+(b) Except as provided below, when a city or town taxes a for-profit hospital facility, the
+
+value of its real property shall be the value determined by the most recent full revaluation or
+
+statistical property update performed by the city or town; provided, however, in the year a nonprofit
+
+hospital facility converts to or otherwise becomes a for-profit hospital facility, or a for-profit
+
+hospital facility is initially established, the value of the real property and personal property of the
+
+for-profit hospital facility shall be determined by a valuation performed by the assessor for the
+
+purpose of determining an initial assessed value of real and personal property, not previously taxed
+
+by the city or town, as of the most recent date of assessment pursuant to § 44-5-1, subject to a right
+
+of appeal by the for-profit hospital facility which shall be made to the city or town tax assessor with
+
+a direct appeal from an adverse decision to the Rhode Island superior court business calendar.
+
+A "for-profit hospital facility" includes all real and personal property affiliated with any
+
+hospital as identified in an application filed pursuant to chapter 17 or 17.14 of title 23.
+
+Notwithstanding the above, a city or town may enter into a stabilization agreement with a for-profit
+
+hospital facility under § 44-3-9 or other laws specific to the particular city or town relating to
+
+stabilization agreements. In a year in which a nonprofit hospital facility converts to, or otherwise
+
+becomes, a for-profit hospital facility, or a for-profit hospital facility is otherwise established, in
+
+that year only the amount levied by the city or town and/or the amount payable under the
+
+stabilization agreement for that year related to the for-profit hospital facility shall not be counted
+
+towards determining the maximum tax levy permitted under § 44-5-2.
+
+(c) Notwithstanding any other provision of law to the contrary, in an effort to provide relief
+
+for businesses, including small businesses, and to promote economic development, a city, town, or
+
+fire district may establish an exemption for tangible personal property within its geographic limits
+
+by formal action of the appropriate governing body within the city, town, or fire district, which
+
+exemptions shall be uniformly applied and in compliance with local tax classification requirements.
+
+Exemptions established pursuant to this subsection shall conform to the requirements of § 44-5-
+
+12.2.
+
+SECTION 7. Chapter 44-5 of the General Laws entitled " Levy and Assessment of Local
+
+Taxes" is hereby amended by adding thereto the following sections:
+
+44-5-11.16 44-5-11.17. Division of Municipal Finance Classification Exemption
+
+Authority municipal finance classification exemption authority.
+
+Notwithstanding any other provision of law to the contrary, the Division division of
+
+Municipal Finance municipal finance ( Division division ) within the Department department of
+
+Revenue revenue shall have the authority to grant a one-year exemption to any city or town
+
+authorized to have a property tax classification structure under this chapter, where in the absence
+
+of such an exemption, the city or town would not be in compliance with its applicable tax
+
+classification structure. Any city or town seeking such an exemption shall provide the Division
+
+division with any documentation that the Division division deems necessary to grant an exemption.
+
+Such exemption, if approved by the Division division , shall be limited to one year. The city or
+
+town, if granted such an exemption, shall be required to either have applicable state legislation
+
+approved amending the specific section of law for which the exemption was sought or adjust its
+
+class tax rates so that the city or town is in compliance for its next fiscal year.
+
+44-5-12.2. Tangible personal property exemption -- Tax rate cap.
+
+Notwithstanding any other provision of law to the contrary, the tax rate for the class of
+
+property that includes tangible personal property for any city, town, or fire district that also
+
+establishes a tangible personal property assessment exemption, pursuant to subsections (a)(51),
+
+(a)(66), or (c) of § 44-3-3, § 44-3-47, § 44-3-65, or any other provision of law that enables a city,
+
+town, or fire district to establish a tangible personal property assessment exemption, shall be capped
+
+at the tax rate in effect for the assessment date immediately preceding the assessment date on which
+
+the exemption takes effect or the assessment date immediately following the effective date of this
+
+section, whichever is later.
+
+SECTION 8. Section 44-18-30 of the General Laws in Chapter 44-18 entitled "Sales and
+
+Use Taxes - Liability and Computation" is hereby amended to read as follows:
+
+44-18-30. Gross receipts exempt from sales and use taxes.
+
+There are exempted from the taxes imposed by this chapter the following gross receipts:
+
+(1) Sales and uses beyond constitutional power of state. From the sale and from the storage,
+
+use, or other consumption in this state of tangible personal property the gross receipts from the sale
+
+of which, or the storage, use, or other consumption of which, this state is prohibited from taxing
+
+under the Constitution of the United States or under the constitution of this state.
+
+(2) Newspapers.
+
+(i) From the sale and from the storage, use, or other consumption in this state of any
+
+newspaper.
+
+(ii) "Newspaper" means an unbound publication printed on newsprint that contains news,
+
+editorial comment, opinions, features, advertising matter, and other matters of public interest.
+
+(iii) "Newspaper" does not include a magazine, handbill, circular, flyer, sales catalog, or
+
+similar item unless the item is printed for, and distributed as, a part of a newspaper.
+
+(3) School meals. From the sale and from the storage, use, or other consumption in this
+
+state of meals served by public, private, or parochial schools, school districts, colleges, universities,
+
+student organizations, and parent-teacher associations to the students or teachers of a school,
+
+college, or university whether the meals are served by the educational institutions or by a food
+
+service or management entity under contract to the educational institutions.
+
+(4) Containers.
+
+(i) From the sale and from the storage, use, or other consumption in this state of:
+
+(A) Non-returnable containers, including boxes, paper bags, and wrapping materials that
+
+are biodegradable and all bags and wrapping materials utilized in the medical and healing arts,
+
+when sold without the contents to persons who place the contents in the container and sell the
+
+contents with the container.
+
+(B) Containers when sold with the contents if the sale price of the contents is not required
+
+to be included in the measure of the taxes imposed by this chapter.
+
+(C) Returnable containers when sold with the contents in connection with a retail sale of
+
+the contents or when resold for refilling.
+
+(D) Keg and barrel containers, whether returnable or not, when sold to alcoholic beverage
+
+producers who place the alcoholic beverages in the containers.
+
+(ii) As used in this subdivision, the term "returnable containers" means containers of a kind
+
+customarily returned by the buyer of the contents for reuse. All other containers are "non-returnable
+
+containers."
+
+(5)(i) Charitable, educational, and religious organizations. From the sale to, as in defined
+
+in this section, and from the storage, use, and other consumption in this state, or any other state of
+
+the United States of America, of tangible personal property by hospitals not operated for a profit;
+
+"educational institutions" as defined in subdivision (18) not operated for a profit; churches,
+
+orphanages, and other institutions or organizations operated exclusively for religious or charitable
+
+purposes; interest-free loan associations not operated for profit; nonprofit, organized sporting
+
+leagues and associations and bands for boys and girls under the age of nineteen (19) years; the
+
+following vocational student organizations that are state chapters of national vocational student
+
+organizations: Distributive Education Clubs of America (DECA); Future Business Leaders of
+
+America, Phi Beta Lambda (FBLA/PBL); Future Farmers of America (FFA); Future Homemakers
+
+of America/Home Economics Related Occupations (FHA/HERD); Vocational Industrial Clubs of
+
+America (VICA); organized nonprofit golden age and senior citizens clubs for men and women;
+
+and parent-teacher associations; and from the sale, storage, use, and other consumption in this state,
+
+of and by the Industrial Foundation of Burrillville, a Rhode Island domestic nonprofit corporation.
+
+(ii) In the case of contracts entered into with the federal government, its agencies, or
+
+instrumentalities, this state, or any other state of the United States of America, its agencies, any
+
+city, town, district, or other political subdivision of the states; hospitals not operated for profit;
+
+educational institutions not operated for profit; churches, orphanages, and other institutions or
+
+organizations operated exclusively for religious or charitable purposes, the contractor may purchase
+
+such materials and supplies (materials and/or supplies are defined as those that are essential to the
+
+project) that are to be utilized in the construction of the projects being performed under the contracts
+
+without payment of the tax.
+
+(iii) The contractor shall not charge any sales or use tax to any exempt agency, institution,
+
+or organization but shall in that instance provide his or her suppliers with certificates in the form
+
+as determined by the division of taxation showing the reason for exemption and the contractor's
+
+records must substantiate the claim for exemption by showing the disposition of all property so
+
+purchased. If any property is then used for a nonexempt purpose, the contractor must pay the tax
+
+on the property used.
+
+(6) Gasoline. From the sale and from the storage, use, or other consumption in this state of:
+
+(i) Gasoline and other products taxed under chapter 36 of title 31 and (ii) Fuels used for the
+
+propulsion of airplanes.
+
+(7) Purchase for manufacturing purposes.
+
+(i) From the sale and from the storage, use, or other consumption in this state of computer
+
+software, tangible personal property, electricity, natural gas, artificial gas, steam, refrigeration, and
+
+water, when the property or service is purchased for the purpose of being manufactured into a
+
+finished product for resale and becomes an ingredient, component, or integral part of the
+
+manufactured, compounded, processed, assembled, or prepared product, or if the property or
+
+service is consumed in the process of manufacturing for resale computer software, tangible personal
+
+property, electricity, natural gas, artificial gas, steam, refrigeration, or water.
+
+(ii) "Consumed" means destroyed, used up, or worn out to the degree or extent that the
+
+property cannot be repaired, reconditioned, or rendered fit for further manufacturing use.
+
+(iii) "Consumed" includes mere obsolescence.
+
+(iv) "Manufacturing" means and includes: manufacturing, compounding, processing,
+
+assembling, preparing, or producing.
+
+(v) "Process of manufacturing" means and includes all production operations performed in
+
+the producing or processing room, shop, or plant, insofar as the operations are a part of and
+
+connected with the manufacturing for resale of tangible personal property, electricity, natural gas,
+
+artificial gas, steam, refrigeration, or water and all production operations performed insofar as the
+
+operations are a part of and connected with the manufacturing for resale of computer software.
+
+(vi) "Process of manufacturing" does not mean or include administration operations such
+
+as general office operations, accounting, collection, or sales promotion, nor does it mean or include
+
+distribution operations that occur subsequent to production operations, such as handling, storing,
+
+selling, and transporting the manufactured products, even though the administration and
+
+distribution operations are performed by, or in connection with, a manufacturing business.
+
+(8) State and political subdivisions. From the sale to, and from the storage, use, or other
+
+consumption by, this state, any city, town, district, or other political subdivision of this state. Every
+
+redevelopment agency created pursuant to chapter 31 of title 45 is deemed to be a subdivision of
+
+the municipality where it is located.
+
+(9) Food and food ingredients. From the sale and storage, use, or other consumption in this
+
+state of food and food ingredients as defined in § 44-18-7.1(l).
+
+For the purposes of this exemption "food and food ingredients" shall not include candy,
+
+soft drinks, dietary supplements, alcoholic beverages, tobacco, food sold through vending
+
+machines, or prepared food, as those terms are defined in § 44-18-7.1, unless the prepared food is:
+
+(i) Sold by a seller whose primary NAICS classification is manufacturing in sector 311,
+
+except sub-sector 3118 (bakeries);
+
+(ii) Sold in an unheated state by weight or volume as a single item;
+
+(iii) Bakery items, including: bread, rolls, buns, biscuits, bagels, croissants, pastries,
+
+donuts, danish, cakes, tortes, pies, tarts, muffins, bars, cookies, tortillas; and
+
+is not sold with utensils provided by the seller, including: plates, knives, forks, spoons,
+
+glasses, cups, napkins, or straws.
+
+(10) Medicines, drugs, and durable medical equipment. From the sale and from the storage,
+
+use, or other consumption in this state, of:
+
+(i) "Drugs" as defined in § 44-18-7.1(h)(i), sold on prescriptions, medical oxygen, and
+
+insulin whether or not sold on prescription. For purposes of this exemption drugs shall not include
+
+over-the-counter drugs and grooming and hygiene products as defined in § 44-18-7.1(h)(iii).
+
+(ii) Durable medical equipment as defined in § 44-18-7.1(k) for home use only, including,
+
+but not limited to: syringe infusers, ambulatory drug delivery pumps, hospital beds, convalescent
+
+chairs, and chair lifts. Supplies used in connection with syringe infusers and ambulatory drug
+
+delivery pumps that are sold on prescription to individuals to be used by them to dispense or
+
+administer prescription drugs, and related ancillary dressings and supplies used to dispense or
+
+administer prescription drugs, shall also be exempt from tax.
+
+(11) Prosthetic devices and mobility enhancing equipment. From the sale and from the
+
+storage, use, or other consumption in this state, of prosthetic devices as defined in § 44-18-7.1(t),
+
+sold on prescription, including, but not limited to: artificial limbs, dentures, spectacles, eyeglasses,
+
+and artificial eyes; artificial hearing devices and hearing aids, whether or not sold on prescription;
+
+and mobility enhancing equipment as defined in § 44-18-7.1(p), including wheelchairs, crutches,
+
+and canes.
+
+(12) Coffins, caskets, urns, shrouds and burial garments. From the sale and from the
+
+storage, use, or other consumption in this state of coffins, caskets, burial containers, urns, urn liners,
+
+urn vaults, grave liners, grave vaults, burial tent setups, prayer cards, shrouds, and other burial
+
+garments that are ordinarily sold by a funeral director as part of the business of funeral directing.
+
+(13) Motor vehicles sold to nonresidents.
+
+(i) From the sale, subsequent to June 30, 1958, of a motor vehicle to a bona fide nonresident
+
+of this state who does not register the motor vehicle in this state, whether the sale or delivery of the
+
+motor vehicle is made in this state or at the place of residence of the nonresident. A motor vehicle
+
+sold to a bona fide nonresident whose state of residence does not allow a like exemption to its
+
+nonresidents is not exempt from the tax imposed under § 44-18-20. In that event, the bona fide
+
+nonresident pays a tax to Rhode Island on the sale at a rate equal to the rate that would be imposed
+
+in his or her state of residence not to exceed the rate that would have been imposed under § 44-18-
+
+20. Notwithstanding any other provisions of law, a licensed motor vehicle dealer shall add and
+
+collect the tax required under this subdivision and remit the tax to the tax administrator under the
+
+provisions of chapters 18 and 19 of this title. When a Rhode Island licensed, motor vehicle dealer
+
+is required to add and collect the sales and use tax on the sale of a motor vehicle to a bona fide
+
+nonresident as provided in this section, the dealer in computing the tax takes into consideration the
+
+law of the state of the nonresident as it relates to the trade-in of motor vehicles.
+
+(ii) The tax administrator, in addition to the provisions of §§ 44-19-27 and 44-19-28, may
+
+require any licensed motor vehicle dealer to keep records of sales to bona fide nonresidents as the
+
+tax administrator deems reasonably necessary to substantiate the exemption provided in this
+
+subdivision, including the affidavit of a licensed motor vehicle dealer that the purchaser of the
+
+motor vehicle was the holder of, and had in his or her possession a valid out-of-state motor vehicle
+
+registration or a valid out-of-state driver's license.
+
+(iii) Any nonresident who registers a motor vehicle in this state within ninety (90) days of
+
+the date of its sale to him or her is deemed to have purchased the motor vehicle for use, storage, or
+
+other consumption in this state, and is subject to, and liable for, the use tax imposed under the
+
+provisions of § 44-18-20.
+
+(14) Sales in public buildings by blind people. From the sale and from the storage, use, or
+
+other consumption in all public buildings in this state of all products or wares by any person
+
+licensed under § 40-9-11.1.
+
+(15) Air and water pollution control facilities. From the sale, storage, use, or other
+
+consumption in this state of tangible personal property or supplies acquired for incorporation into
+
+or used and consumed in the operation of a facility, the primary purpose of which is to aid in the
+
+control of the pollution or contamination of the waters or air of the state, as defined in chapter 12
+
+of title 46 and chapter 23 of title 23, respectively, and that has been certified as approved for that
+
+purpose by the director of environmental management. The director of environmental management
+
+may certify to a portion of the tangible personal property or supplies acquired for incorporation
+
+into those facilities or used and consumed in the operation of those facilities to the extent that that
+
+portion has as its primary purpose the control of the pollution or contamination of the waters or air
+
+of this state. As used in this subdivision, "facility" means any land, facility, device, building,
+
+machinery, or equipment.
+
+(16) Camps. From the rental charged for living quarters, or sleeping, or housekeeping
+
+accommodations at camps or retreat houses operated by religious, charitable, educational, or other
+
+organizations and associations mentioned in subsection (5), or by privately owned and operated
+
+summer camps for children.
+
+(17) Certain institutions. From the rental charged for living or sleeping quarters in an
+
+institution licensed by the state for the hospitalization, custodial, or nursing care of human beings.
+
+(18) Educational institutions. From the rental charged by any educational institution for
+
+living quarters, or sleeping, or housekeeping accommodations or other rooms or accommodations
+
+to any student or teacher necessitated by attendance at an educational institution. "Educational
+
+institution" as used in this section means an institution of learning not operated for profit that is
+
+empowered to confer diplomas, educational, literary, or academic degrees; that has a regular
+
+faculty, curriculum, and organized body of pupils or students in attendance throughout the usual
+
+school year; that keeps and furnishes to students and others records required and accepted for
+
+entrance to schools of secondary, collegiate, or graduate rank; and no part of the net earnings of
+
+which inures to the benefit of any individual.
+
+(19) Motor vehicle and adaptive equipment for persons with disabilities.
+
+(i) From the sale of: (A) Special adaptations; (B) The component parts of the special
+
+adaptations; or (C) A specially adapted motor vehicle; provided that the owner furnishes to the tax
+
+administrator an affidavit of a licensed physician to the effect that the specially adapted motor
+
+vehicle is necessary to transport a family member with a disability or where the vehicle has been
+
+specially adapted to meet the specific needs of the person with a disability. This exemption applies
+
+to not more than one motor vehicle owned and registered for personal, noncommercial use.
+
+(ii) For the purpose of this subsection the term "special adaptations" includes, but is not
+
+limited to: wheelchair lifts, wheelchair carriers, wheelchair ramps, wheelchair securements, hand
+
+controls, steering devices, extensions, relocations, and crossovers of operator controls, power-
+
+assisted controls, raised tops or dropped floors, raised entry doors, or alternative signaling devices
+
+to auditory signals.
+
+(iii) From the sale of: (a) Special adaptations, (b) The component parts of the special
+
+adaptations, for a "wheelchair accessible taxicab" as defined in § 39-14-1, and/or a "wheelchair
+
+accessible public motor vehicle" as defined in § 39-14.1-1.
+
+(iv) For the purpose of this subdivision the exemption for a "specially adapted motor
+
+vehicle" means a use tax credit not to exceed the amount of use tax that would otherwise be due on
+
+the motor vehicle, exclusive of any adaptations. The use tax credit is equal to the cost of the special
+
+adaptations, including installation.
+
+(20) Heating fuels. From the sale and from the storage, use, or other consumption in this
+
+state of every type of heating fuel.
+
+(21) Electricity and gas. From the sale and from the storage, use, or other consumption in
+
+this state of electricity and gas.
+
+(22) Manufacturing machinery and equipment.
+
+(i) From the sale and from the storage, use, or other consumption in this state of tools, dies,
+
+molds, machinery, equipment (including replacement parts), and related items to the extent used in
+
+an industrial plant in connection with the actual manufacture, conversion, or processing of tangible
+
+personal property, or to the extent used in connection with the actual manufacture, conversion, or
+
+processing of computer software as that term is utilized in industry numbers 7371, 7372, and 7373
+
+in the standard industrial classification manual prepared by the Technical Committee on Industrial
+
+Classification, Office of Statistical Standards, Executive Office of the President, United States
+
+Bureau of the Budget, as revised from time to time, to be sold, or that machinery and equipment
+
+used in the furnishing of power to an industrial manufacturing plant. For the purposes of this
+
+subdivision, "industrial plant" means a factory at a fixed location primarily engaged in the
+
+manufacture, conversion, or processing of tangible personal property to be sold in the regular
+
+course of business;
+
+(ii) Machinery and equipment and related items are not deemed to be used in connection
+
+with the actual manufacture, conversion, or processing of tangible personal property, or in
+
+connection with the actual manufacture, conversion, or processing of computer software as that
+
+term is utilized in industry numbers 7371, 7372, and 7373 in the standard industrial classification
+
+manual prepared by the Technical Committee on Industrial Classification, Office of Statistical
+
+Standards, Executive Office of the President, United States Bureau of the Budget, as revised from
+
+time to time, to be sold to the extent the property is used in administration or distribution operations;
+
+(iii) Machinery and equipment and related items used in connection with the actual
+
+manufacture, conversion, or processing of any computer software or any tangible personal property
+
+that is not to be sold and that would be exempt under subdivision (7) or this subdivision if purchased
+
+from a vendor or machinery and equipment and related items used during any manufacturing,
+
+converting, or processing function is exempt under this subdivision even if that operation, function,
+
+or purpose is not an integral or essential part of a continuous production flow or manufacturing
+
+process;
+
+(iv) Where a portion of a group of portable or mobile machinery is used in connection with
+
+the actual manufacture, conversion, or processing of computer software or tangible personal
+
+property to be sold, as previously defined, that portion, if otherwise qualifying, is exempt under
+
+this subdivision even though the machinery in that group is used interchangeably and not otherwise
+
+identifiable as to use.
+
+(23) Trade-in value of motor vehicles. From the sale and from the storage, use, or other
+
+consumption in this state of so much of the purchase price paid for a new or used automobile as is
+
+allocated for a trade-in allowance on the automobile of the buyer given in trade to the seller, or of
+
+the proceeds applicable only to the automobile as are received from the manufacturer of
+
+automobiles for the repurchase of the automobile whether the repurchase was voluntary or not
+
+towards the purchase of a new or used automobile by the buyer. For the purpose of this subdivision,
+
+the word "automobile" means a private passenger automobile not used for hire and does not refer
+
+to any other type of motor vehicle.
+
+(24) Precious metal bullion.
+
+(i) From the sale and from the storage, use, or other consumption in this state of precious
+
+metal bullion, substantially equivalent to a transaction in securities or commodities.
+
+(ii) For purposes of this subdivision, "precious metal bullion" means any elementary
+
+precious metal that has been put through a process of smelting or refining, including, but not limited
+
+to: gold, silver, platinum, rhodium, and chromium, and that is in a state or condition that its value
+
+depends upon its content and not upon its form.
+
+(iii) The term does not include fabricated precious metal that has been processed or
+
+manufactured for some one or more specific and customary industrial, professional, or artistic uses.
+
+(25) Commercial vessels. From sales made to a commercial ship, barge, or other vessel of
+
+fifty (50) tons burden or over, primarily engaged in interstate or foreign commerce, and from the
+
+repair, alteration, or conversion of the vessels, and from the sale of property purchased for the use
+
+of the vessels including provisions, supplies, and material for the maintenance and/or repair of the
+
+vessels.
+
+(26) Commercial fishing vessels. From the sale and from the storage, use, or other
+
+consumption in this state of vessels and other watercraft that are in excess of five (5) net tons and
+
+that are used exclusively for "commercial fishing," as defined in this subdivision, and from the
+
+repair, alteration, or conversion of those vessels and other watercraft, and from the sale of property
+
+purchased for the use of those vessels and other watercraft including provisions, supplies, and
+
+material for the maintenance and/or repair of the vessels and other watercraft and the boats nets,
+
+cables, tackle, and other fishing equipment appurtenant to or used in connection with the
+
+commercial fishing of the vessels and other watercraft. "Commercial fishing" means taking or
+
+attempting to take any fish, shellfish, crustacea, or bait species with the intent of disposing of it for
+
+profit or by sale, barter, trade, or in commercial channels. The term does not include subsistence
+
+fishing, i.e., the taking for personal use and not for sale or barter; or sport fishing; but shall include
+
+vessels and other watercraft with a Rhode Island party and charter boat license issued by the
+
+department of environmental management pursuant to § 20-2-27.1 that meet the following criteria:
+
+(i) The operator must have a current United States Coast Guard (U.S.C.G.) license to carry
+
+passengers for hire; (ii) U.S.C.G. vessel documentation in the coast wide fishery trade; (iii)
+
+U.S.C.G. vessel documentation as to proof of Rhode Island home port status or a Rhode Island boat
+
+registration to prove Rhode Island home port status; and (iv) The vessel must be used as a
+
+commercial passenger carrying fishing vessel to carry passengers for fishing. The vessel must be
+
+able to demonstrate that at least fifty percent (50%) of its annual gross income derives from charters
+
+or provides documentation of a minimum of one hundred (100) charter trips annually; and (v) The
+
+vessel must have a valid Rhode Island party and charter boat license. The tax administrator shall
+
+implement the provisions of this subdivision by promulgating rules and regulations relating thereto.
+
+(27) Clothing and footwear. From the sales of articles of clothing, including footwear,
+
+intended to be worn or carried on or about the human body for sales prior to October 1, 2012.
+
+Effective October 1, 2012, the exemption will apply to the sales of articles of clothing, including
+
+footwear, intended to be worn or carried on or about the human body up to two hundred and fifty
+
+dollars ($250) of the sales price per item. For the purposes of this section, "clothing or footwear"
+
+does not include clothing accessories or equipment or special clothing or footwear primarily
+
+designed for athletic activity or protective use as these terms are defined in section 44-18-7.1(f). In
+
+recognition of the work being performed by the streamlined sales and use tax governing board,
+
+upon passage of any federal law that authorizes states to require remote sellers to collect and remit
+
+sales and use taxes, this unlimited exemption will apply as it did prior to October 1, 2012. The
+
+unlimited exemption on sales of clothing and footwear shall take effect on the date that the state
+
+requires remote sellers to collect and remit sales and use taxes.
+
+(28) Water for residential use. From the sale and from the storage, use, or other
+
+consumption in this state of water furnished for domestic use by occupants of residential premises.
+
+(29) Bibles. [Unconstitutional; see Ahlburn v. Clark, 728 A.2d 449 (R.I. 1999); see Notes
+
+to Decisions.] From the sale and from the storage, use, or other consumption in the state of any
+
+canonized scriptures of any tax-exempt nonprofit religious organization including, but not limited
+
+to, the Old Testament and the New Testament versions.
+
+(30) Boats.
+
+(i) From the sale of a boat or vessel to a bona fide nonresident of this state who does not
+
+register the boat or vessel in this state or document the boat or vessel with the United States
+
+government at a home port within the state, whether the sale or delivery of the boat or vessel is
+
+made in this state or elsewhere; provided, that the nonresident transports the boat within thirty (30)
+
+days after delivery by the seller outside the state for use thereafter solely outside the state.
+
+(ii) The tax administrator, in addition to the provisions of §§ 44-19-27 and 44-19-28, may
+
+require the seller of the boat or vessel to keep records of the sales to bona fide nonresidents as the
+
+tax administrator deems reasonably necessary to substantiate the exemption provided in this
+
+subdivision, including the affidavit of the seller that the buyer represented himself or herself to be
+
+a bona fide nonresident of this state and of the buyer that he or she is a nonresident of this state.
+
+(31) Youth activities equipment. From the sale, storage, use, or other consumption in this
+
+state of items for not more than twenty dollars ($20.00) each by nonprofit Rhode Island
+
+eleemosynary organizations, for the purposes of youth activities that the organization is formed to
+
+sponsor and support; and by accredited elementary and secondary schools for the purposes of the
+
+schools or of organized activities of the enrolled students.
+
+(32) Farm equipment. From the sale and from the storage or use of machinery and
+
+equipment used directly for commercial farming and agricultural production; including, but not
+
+limited to: tractors, ploughs, harrows, spreaders, seeders, milking machines, silage conveyors,
+
+balers, bulk milk storage tanks, trucks with farm plates, mowers, combines, irrigation equipment,
+
+greenhouses and greenhouse coverings, graders and packaging machines, tools and supplies and
+
+other farming equipment, including replacement parts appurtenant to or used in connection with
+
+commercial farming and tools and supplies used in the repair and maintenance of farming
+
+equipment. "Commercial farming" means the keeping or boarding of five (5) or more horses or the
+
+production within this state of agricultural products, including, but not limited to, field or orchard
+
+crops, livestock, dairy, and poultry, or their products, where the keeping, boarding, or production
+
+provides at least two thousand five hundred dollars ($2,500) in annual gross sales to the operator,
+
+whether an individual, a group, a partnership, or a corporation for exemptions issued prior to July
+
+1, 2002. For exemptions issued or renewed after July 1, 2002, there shall be two (2) levels. Level I
+
+shall be based on proof of annual, gross sales from commercial farming of at least twenty-five
+
+hundred dollars ($2,500) and shall be valid for purchases subject to the exemption provided in this
+
+subdivision except for motor vehicles with an excise tax value of five thousand dollars ($5,000) or
+
+greater. Level II shall be based on proof of annual gross sales from commercial farming of at least
+
+ten thousand dollars ($10,000) or greater and shall be valid for purchases subject to the exemption
+
+provided in this subdivision including motor vehicles with an excise tax value of five thousand
+
+dollars ($5,000) or greater. For the initial issuance of the exemptions, proof of the requisite amount
+
+of annual gross sales from commercial farming shall be required for the prior year; for any renewal
+
+of an exemption granted in accordance with this subdivision at either level I or level II, proof of
+
+gross annual sales from commercial farming at the requisite amount shall be required for each of
+
+the prior two (2) years. Certificates of exemption issued or renewed after July 1, 2002, shall clearly
+
+indicate the level of the exemption and be valid for four (4) years after the date of issue. This
+
+exemption applies even if the same equipment is used for ancillary uses, or is temporarily used for
+
+a non-farming or a non-agricultural purpose, but shall not apply to motor vehicles acquired after
+
+July 1, 2002, unless the vehicle is a farm vehicle as defined pursuant to § 31-1-8 and is eligible for
+
+registration displaying farm plates as provided for in § 31-3-31.
+
+(33) Compressed air. From the sale and from the storage, use, or other consumption in the
+
+state of compressed air.
+
+(34) Flags. From the sale and from the storage, consumption, or other use in this state of
+
+United States, Rhode Island or POW-MIA flags.
+
+(35) Motor vehicle and adaptive equipment to certain veterans. From the sale of a motor
+
+vehicle and adaptive equipment to and for the use of a veteran with a service-connected loss of or
+
+the loss of use of a leg, foot, hand, or arm, or any veteran who is a double amputee, whether service
+
+connected or not. The motor vehicle must be purchased by and especially equipped for use by the
+
+qualifying veteran. Certificate of exemption or refunds of taxes paid is granted under rules or
+
+regulations that the tax administrator may prescribe.
+
+(36) Textbooks. From the sale and from the storage, use, or other consumption in this state
+
+of textbooks by an "educational institution," as defined in subsection (18) of this section, and any
+
+educational institution within the purview of § 16-63-9(4), and used textbooks by any purveyor.
+
+(37) Tangible personal property and supplies used in on-site hazardous waste recycling,
+
+reuse, or treatment. From the sale, storage, use, or other consumption in this state of tangible
+
+personal property or supplies used or consumed in the operation of equipment, the exclusive
+
+function of which is the recycling, reuse, or recovery of materials (other than precious metals, as
+
+defined in subdivision (24)(ii) of this section) from the treatment of "hazardous wastes," as defined
+
+in § 23-19.1-4, where the "hazardous wastes" are generated in Rhode Island solely by the same
+
+taxpayer and where the personal property is located at, in, or adjacent to a generating facility of the
+
+taxpayer in Rhode Island. The taxpayer shall procure an order from the director of the department
+
+of environmental management certifying that the equipment and/or supplies as used or consumed,
+
+qualify for the exemption under this subdivision. If any information relating to secret processes or
+
+methods of manufacture, production, or treatment is disclosed to the department of environmental
+
+management only to procure an order, and is a "trade secret" as defined in § 28-21-10(b), it is not
+
+open to public inspection or publicly disclosed unless disclosure is required under chapter 21 of
+
+title 28 or chapter 24.4 of title 23.
+
+(38) Promotional and product literature of boat manufacturers. From the sale and from the
+
+storage, use, or other consumption of promotional and product literature of boat manufacturers
+
+shipped to points outside of Rhode Island that either: (i) Accompany the product that is sold; (ii)
+
+Are shipped in bulk to out-of-state dealers for use in the sale of the product; or (iii) Are mailed to
+
+customers at no charge.
+
+(39) Food items paid for by food stamps. From the sale and from the storage, use, or other
+
+consumption in this state of eligible food items payment for which is properly made to the retailer
+
+in the form of U.S. government food stamps issued in accordance with the Food Stamp Act of 1977,
+
+7 U.S.C. § 2011 et seq.
+
+(40) Transportation charges. From the sale or hiring of motor carriers as defined in § 39-
+
+12-2(12) to haul goods, when the contract or hiring cost is charged by a motor freight tariff filed
+
+with the Rhode Island public utilities commission on the number of miles driven or by the number
+
+of hours spent on the job.
+
+(41) Trade-in value of boats. From the sale and from the storage, use, or other consumption
+
+in this state of so much of the purchase price paid for a new or used boat as is allocated for a trade-
+
+in allowance on the boat of the buyer given in trade to the seller or of the proceeds applicable only
+
+to the boat as are received from an insurance claim as a result of a stolen or damaged boat, towards
+
+the purchase of a new or used boat by the buyer.
+
+(42) Equipment used for research and development. From the sale and from the storage,
+
+use, or other consumption of equipment to the extent used for research and development purposes
+
+by a qualifying firm. For the purposes of this subsection, "qualifying firm" means a business for
+
+which the use of research and development equipment is an integral part of its operation and
+
+"equipment" means scientific equipment, computers, software, and related items.
+
+(43) Coins. From the sale and from the other consumption in this state of coins having
+
+numismatic or investment value.
+
+(44) Farm structure construction materials. Lumber, hardware, and other materials used in
+
+the new construction of farm structures, including production facilities such as, but not limited to:
+
+farrowing sheds, free stall and stanchion barns, milking parlors, silos, poultry barns, laying houses,
+
+fruit and vegetable storages, rooting cellars, propagation rooms, greenhouses, packing rooms,
+
+machinery storage, seasonal farm worker housing, certified farm markets, bunker and trench silos,
+
+feed storage sheds, and any other structures used in connection with commercial farming.
+
+(45) Telecommunications carrier access service. Carrier access service or
+
+telecommunications service when purchased by a telecommunications company from another
+
+telecommunications company to facilitate the provision of telecommunications service.
+
+(46) Boats or vessels brought into the state exclusively for winter storage, maintenance,
+
+repair, or sale. Notwithstanding the provisions of §§ 44-18-10, 44-18-11 and 44-18-20, the tax
+
+imposed by § 44-18-20 is not applicable for the period commencing on the first day of October in
+
+any year up to and including the 30th day of April next succeeding with respect to the use of any
+
+boat or vessel within this state exclusively for purposes of: (i) Delivery of the vessel to a facility in
+
+this state for storage, including dry storage and storage in water by means of apparatus preventing
+
+ice damage to the hull, maintenance, or repair; (ii) The actual process of storage, maintenance, or
+
+repair of the boat or vessel; or (iii) Storage for the purpose of selling the boat or vessel.
+
+(47) Jewelry display product. From the sale and from the storage, use, or other consumption
+
+in this state of tangible personal property used to display any jewelry product; provided that title to
+
+the jewelry display product is transferred by the jewelry manufacturer or seller and that the jewelry
+
+display product is shipped out of state for use solely outside the state and is not returned to the
+
+jewelry manufacturer or seller.
+
+(48) Boats or vessels generally. Notwithstanding the provisions of this chapter, the tax
+
+imposed by §§ 44-18-20 and 44-18-18 shall not apply with respect to the sale and to the storage,
+
+use, or other consumption in this state of any new or used boat. The exemption provided for in this
+
+subdivision does not apply after October 1, 1993, unless prior to October 1, 1993, the federal ten
+
+percent (10%) surcharge on luxury boats is repealed.
+
+(49) Banks and regulated investment companies interstate toll-free calls. Notwithstanding
+
+the provisions of this chapter, the tax imposed by this chapter does not apply to the furnishing of
+
+interstate and international, toll-free terminating telecommunication service that is used directly
+
+and exclusively by or for the benefit of an eligible company as defined in this subdivision; provided
+
+that an eligible company employs on average during the calendar year no less than five hundred
+
+(500) "full-time equivalent employees" as that term is defined in § 42-64.5-2. For purposes of this
+
+section, an "eligible company" means a "regulated investment company" as that term is defined in
+
+the Internal Revenue Code of 1986, 26 U.S.C. § 851, or a corporation to the extent the service is
+
+provided, directly or indirectly, to or on behalf of a regulated investment company, an employee
+
+benefit plan, a retirement plan or a pension plan, or a state-chartered bank.
+
+(50) Mobile and manufactured homes generally. From the sale and from the storage, use,
+
+or other consumption in this state of mobile and/or manufactured homes as defined and subject to
+
+taxation pursuant to the provisions of chapter 44 of title 31.
+
+(51) Manufacturing business reconstruction materials.
+
+(i) From the sale and from the storage, use, or other consumption in this state of lumber,
+
+hardware, and other building materials used in the reconstruction of a manufacturing business
+
+facility that suffers a disaster, as defined in this subdivision, in this state. "Disaster" means any
+
+occurrence, natural or otherwise, that results in the destruction of sixty percent (60%) or more of
+
+an operating manufacturing business facility within this state. "Disaster" does not include any
+
+damage resulting from the willful act of the owner of the manufacturing business facility.
+
+(ii) Manufacturing business facility includes, but is not limited to, the structures housing
+
+the production and administrative facilities.
+
+(iii) In the event a manufacturer has more than one manufacturing site in this state, the sixty
+
+percent (60%) provision applies to the damages suffered at that one site.
+
+(iv) To the extent that the costs of the reconstruction materials are reimbursed by insurance,
+
+this exemption does not apply.
+
+(52) Tangible personal property and supplies used in the processing or preparation of floral
+
+products and floral arrangements. From the sale, storage, use, or other consumption in this state of
+
+tangible personal property or supplies purchased by florists, garden centers, or other like producers
+
+or vendors of flowers, plants, floral products, and natural and artificial floral arrangements that are
+
+ultimately sold with flowers, plants, floral products, and natural and artificial floral arrangements
+
+or are otherwise used in the decoration, fabrication, creation, processing, or preparation of flowers,
+
+plants, floral products, or natural and artificial floral arrangements, including descriptive labels,
+
+stickers, and cards affixed to the flower, plant, floral product, or arrangement, artificial flowers,
+
+spray materials, floral paint and tint, plant shine, flower food, insecticide, and fertilizers.
+
+(53) Horse food products. From the sale and from the storage, use, or other consumption
+
+in this state of horse food products purchased by a person engaged in the business of the boarding
+
+of horses.
+
+(54) Non-motorized recreational vehicles sold to nonresidents.
+
+(i) From the sale, subsequent to June 30, 2003, of a non-motorized recreational vehicle to
+
+a bona fide nonresident of this state who does not register the non-motorized recreational vehicle
+
+in this state, whether the sale or delivery of the non-motorized recreational vehicle is made in this
+
+state or at the place of residence of the nonresident; provided that a non-motorized recreational
+
+vehicle sold to a bona fide nonresident whose state of residence does not allow a like exemption to
+
+its nonresidents is not exempt from the tax imposed under § 44-18-20; provided, further, that in
+
+that event the bona fide nonresident pays a tax to Rhode Island on the sale at a rate equal to the rate
+
+that would be imposed in his or her state of residence not to exceed the rate that would have been
+
+imposed under § 44-18-20. Notwithstanding any other provisions of law, a licensed, non-motorized
+
+recreational vehicle dealer shall add and collect the tax required under this subdivision and remit
+
+the tax to the tax administrator under the provisions of chapters 18 and 19 of this title. Provided,
+
+that when a Rhode Island licensed, non-motorized recreational vehicle dealer is required to add and
+
+collect the sales and use tax on the sale of a non-motorized recreational vehicle to a bona fide
+
+nonresident as provided in this section, the dealer in computing the tax takes into consideration the
+
+law of the state of the nonresident as it relates to the trade-in of motor vehicles.
+
+(ii) The tax administrator, in addition to the provisions of §§ 44-19-27 and 44-19-28, may
+
+require any licensed, non-motorized recreational vehicle dealer to keep records of sales to bona fide
+
+nonresidents as the tax administrator deems reasonably necessary to substantiate the exemption
+
+provided in this subdivision, including the affidavit of a licensed, non-motorized recreational
+
+vehicle dealer that the purchaser of the non-motorized recreational vehicle was the holder of, and
+
+had in his or her possession a valid out-of-state non-motorized recreational vehicle registration or
+
+a valid out-of-state driver's license.
+
+(iii) Any nonresident who registers a non-motorized recreational vehicle in this state within
+
+ninety (90) days of the date of its sale to him or her is deemed to have purchased the non-motorized
+
+recreational vehicle for use, storage, or other consumption in this state, and is subject to, and liable
+
+for, the use tax imposed under the provisions of § 44-18-20.
+
+(iv) "Non-motorized recreational vehicle" means any portable dwelling designed and
+
+constructed to be used as a temporary dwelling for travel, camping, recreational, and vacation use
+
+that is eligible to be registered for highway use, including, but not limited to, "pick-up coaches" or
+
+"pick-up campers," "travel trailers," and "tent trailers" as those terms are defined in chapter 1 of
+
+title 31.
+
+(55) Sprinkler and fire alarm systems in existing buildings. From the sale in this state of
+
+sprinkler and fire alarm systems; emergency lighting and alarm systems; and the materials
+
+necessary and attendant to the installation of those systems that are required in buildings and
+
+occupancies existing therein in July 2003 in order to comply with any additional requirements for
+
+such buildings arising directly from the enactment of the Comprehensive Fire Safety Act of 2003
+
+and that are not required by any other provision of law or ordinance or regulation adopted pursuant
+
+to that act. The exemption provided in this subdivision shall expire on December 31, 2008.
+
+(56) Aircraft. Notwithstanding the provisions of this chapter, the tax imposed by §§ 44-18-
+
+18 and 44-18-20 shall not apply with respect to the sale and to the storage, use, or other consumption
+
+in this state of any new or used aircraft or aircraft parts.
+
+(57) Renewable energy products. Notwithstanding any other provisions of Rhode Island
+
+general laws, the following products shall also be exempt from sales tax: solar photovoltaic
+
+modules or panels, or any module or panel that generates electricity from light; solar thermal
+
+collectors, including, but not limited to, those manufactured with flat glass plates, extruded plastic,
+
+sheet metal, and/or evacuated tubes; geothermal heat pumps, including both water-to-water and
+
+water-to-air type pumps; wind turbines; towers used to mount wind turbines if specified by or sold
+
+by a wind turbine manufacturer; DC to AC inverters that interconnect with utility power lines; and
+
+manufactured mounting racks and ballast pans for solar collector, module, or panel installation. Not
+
+to include materials that could be fabricated into such racks; monitoring and control equipment, if
+
+specified or supplied by a manufacturer of solar thermal, solar photovoltaic, geothermal, or wind
+
+energy systems or if required by law or regulation for such systems but not to include pumps, fans
+
+or plumbing or electrical fixtures unless shipped from the manufacturer affixed to, or an integral
+
+part of, another item specified on this list; and solar storage tanks that are part of a solar domestic
+
+hot water system or a solar space heating system. If the tank comes with an external heat exchanger
+
+it shall also be tax exempt, but a standard hot water tank is not exempt from state sales tax.
+
+(58) Returned property. The amount charged for property returned by customers upon
+
+rescission of the contract of sale when the entire amount exclusive of handling charges paid for the
+
+property is refunded in either cash or credit, and where the property is returned within one hundred
+
+twenty (120) days from the date of delivery.
+
+(59) Dietary supplements. From the sale and from the storage, use, or other consumption
+
+of dietary supplements as defined in § 44-18-7.1(l)(v), sold on prescriptions.
+
+(60) Blood. From the sale and from the storage, use, or other consumption of human blood.
+
+(61) Agricultural products for human consumption. From the sale and from the storage,
+
+use, or other consumption of livestock and poultry of the kinds of products that ordinarily constitute
+
+food for human consumption and of livestock of the kind the products of which ordinarily constitute
+
+fibers for human use.
+
+(62) Diesel emission control technology. From the sale and use of diesel retrofit technology
+
+that is required by § 31-47.3-4.
+
+(63) Feed for certain animals used in commercial farming. From the sale of feed for animals
+
+as described in subsection (61) of this section.
+
+(64) Alcoholic beverages. From the sale and storage, use, or other consumption in this state
+
+by a Class A licensee of alcoholic beverages, as defined in § 44-18-7.1, excluding beer and malt
+
+beverages; provided, further, notwithstanding § 6-13-1 or any other general or public law to the
+
+contrary, alcoholic beverages, as defined in § 44-18-7.1, shall not be subject to minimum markup.
+
+(65) Seeds and plants used to grow food and food ingredients. From the sale, storage, use,
+
+or other consumption in this state of seeds and plants used to grow food and food ingredients as
+
+defined in § 44-18-7.1(l)(i). "Seeds and plants used to grow food and food ingredients" shall not
+
+include marijuana seeds or plants.
+
+(66) Feminine hygiene products. From the sale and from the storage, use, or other
+
+consumption of tampons, panty liners, menstrual cups, sanitary napkins, and other similar products
+
+the principal use of which is feminine hygiene in connection with the menstrual cycle.
+
+(67) “ Breast pump collection and storage supplies" means items of tangible personal
+
+property used in conjunction with a breast pump to collect milk expressed from a human breast and
+
+to store collected milk until it is ready for consumption. "Breast pump collection and storage
+
+supplies" include, but are not limited to, breast shields and breast shield connectors; breast pump
+
+tubes and tubing adapters adaptors ; breast pump valves and membranes; backflow protectors and
+
+backflow protector adaptors; bottles and bottle caps specific to the operation of the breast pump;
+
+breast milk storage bags; and related items sold as part of a breast pump kit pre-packaged by the
+
+breast pump manufacturer. "Breast pump collection and storage supplies" does not include: bottles
+
+and bottle caps not specific to the operation of the breast pump; breast pump travel bags and other
+
+similar carrying accessories, including ice packs, labels, and other similar products, unless sold as
+
+part of a breast pump kit pre-packed by the breast pump manufacturer; breast pump cleaning
+
+supplies, unless sold as part of a breast pump kit pre-packaged by the breast pump manufacturer;
+
+nursing bras, bra pads, breast shells, and other similar products; and creams, ointments, and other
+
+similar products that relieve breastfeeding-related symptoms or conditions of the breasts or nipples.
+
+(68) Trade-in value of motorcycles. From the sale and from the storage, use, or other
+
+consumption in this state of so much of the purchase price paid for a new or used motorcycle as is
+
+allocated for a trade­ in allowance on the motorcycle of the buyer given in trade to the seller, or of
+
+the proceeds applicable only to the motorcycle as are received from the manufacturer of
+
+motorcycles for the repurchase of the motorcycle whether the repurchase was voluntary or not
+
+towards the purchase of a new or used motorcycle by the buyer. For the purpose of this subsection,
+
+the word "motorcycle" means a motorcycle not used for hire and does not refer to any other type
+
+of motor vehicle.
+
+SECTION 9. Section 44-30-12 of the General Laws in Chapter 44-30 entitled "Personal
+
+Income Tax" is hereby amended to read as follows:
+
+44-30-12 Rhode Island income of a resident individual.
+
+(a) General. The Rhode Island income of a resident individual means his or her adjusted
+
+gross income for federal income tax purposes, with the modifications specified in this section.
+
+(b) Modifications increasing federal adjusted gross income. There shall be added to federal
+
+adjusted gross income:
+
+(1) Interest income on obligations of any state, or its political subdivisions, other than
+
+Rhode Island or its political subdivisions;
+
+(2) Interest or dividend income on obligations or securities of any authority, commission,
+
+or instrumentality of the United States, but not of Rhode Island or its political subdivisions, to the
+
+extent exempted by the laws of the United States from federal income tax but not from state income
+
+taxes;
+
+(3) The modification described in § 44-30-25(g);
+
+(4) (i) The amount defined below of a nonqualified withdrawal made from an account in
+
+the tuition savings program pursuant to § 16-57-6.1. For purposes of this section, a nonqualified
+
+withdrawal is:
+
+(A) A transfer or rollover to a qualified tuition program under Section 529 of the Internal
+
+Revenue Code, 26 U.S.C. § 529, other than to the tuition savings program referred to in § 16-57-
+
+6.1; and
+
+(B) A withdrawal or distribution that is:
+
+(I) Not applied on a timely basis to pay "qualified higher education expenses" as defined
+
+in § 16-57-3(12) of the beneficiary of the account from which the withdrawal is made;
+
+(II) Not made for a reason referred to in § 16-57-6.1(e); or
+
+(III) Not made in other circumstances for which an exclusion from tax made applicable by
+
+Section 529 of the Internal Revenue Code, 26 U.S.C. § 529, pertains if the transfer, rollover,
+
+withdrawal, or distribution is made within two (2) taxable years following the taxable year for
+
+which a contributions modification pursuant to subsection (c)(4) of this section is taken based on
+
+contributions to any tuition savings program account by the person who is the participant of the
+
+account at the time of the contribution, whether or not the person is the participant of the account
+
+at the time of the transfer, rollover, withdrawal or distribution;
+
+(ii) In the event of a nonqualified withdrawal under subsection (b)(4)(i)(A) or (b)(4)(i)(B)
+
+of this section, there shall be added to the federal adjusted gross income of that person for the
+
+taxable year of the withdrawal an amount equal to the lesser of:
+
+(A) The amount equal to the nonqualified withdrawal reduced by the sum of any
+
+administrative fee or penalty imposed under the tuition savings program in connection with the
+
+nonqualified withdrawal plus the earnings portion thereof, if any, includible in computing the
+
+person's federal adjusted gross income for the taxable year; and
+
+(B) The amount of the person's contribution modification pursuant to subsection (c)(4) of
+
+this section for the person's taxable year of the withdrawal and the two (2) prior taxable years less
+
+the amount of any nonqualified withdrawal for the two (2) prior taxable years included in
+
+computing the person's Rhode Island income by application of this subsection for those years. Any
+
+amount added to federal adjusted gross income pursuant to this subdivision shall constitute Rhode
+
+Island income for residents, nonresidents and part-year residents;
+
+(5) The modification described in § 44-30-25.1(d)(3)(i);
+
+(6) The amount equal to any unemployment compensation received but not included in
+
+federal adjusted gross income;
+
+(7) The amount equal to the deduction allowed for sales tax paid for a purchase of a
+
+qualified motor vehicle as defined by the Internal Revenue Code § 164(a)(6); and
+
+(8) For any taxable year beginning on or after January 1, 2020, the amount of any Paycheck
+
+Protection Program loan forgiven for federal income tax purposes as authorized by the Coronavirus
+
+Aid, Relief, and Economic Security Act and/or the Consolidated Appropriations Act, 2021 and/or
+
+any other subsequent federal stimulus relief packages enacted by law, to the extent that the amount
+
+of the loan forgiven exceeds $250,000, including an individual's distributive share of the amount
+
+of a pass-through entity's loan forgiveness in excess of $250,000.
+
+(c) Modifications reducing federal adjusted gross income. There shall be subtracted from
+
+federal adjusted gross income:
+
+(1) Any interest income on obligations of the United States and its possessions to the extent
+
+includible in gross income for federal income tax purposes, and any interest or dividend income on
+
+obligations, or securities of any authority, commission, or instrumentality of the United States to
+
+the extent includible in gross income for federal income tax purposes but exempt from state income
+
+taxes under the laws of the United States; provided, that the amount to be subtracted shall in any
+
+case be reduced by any interest on indebtedness incurred or continued to purchase or carry
+
+obligations or securities the income of which is exempt from Rhode Island personal income tax, to
+
+the extent the interest has been deducted in determining federal adjusted gross income or taxable
+
+income;
+
+(2) A modification described in § 44-30-25(f) or § 44-30-1.1(c)(1);
+
+(3) The amount of any withdrawal or distribution from the "tuition savings program"
+
+referred to in § 16-57-6.1 that is included in federal adjusted gross income, other than a withdrawal
+
+or distribution or portion of a withdrawal or distribution that is a nonqualified withdrawal;
+
+(4) Contributions made to an account under the tuition savings program, including the
+
+"contributions carryover" pursuant to subsection (c)(4)(iv) of this section, if any, subject to the
+
+following limitations, restrictions and qualifications:
+
+(i) The aggregate subtraction pursuant to this subdivision for any taxable year of the
+
+taxpayer shall not exceed five hundred dollars ($500) or one thousand dollars ($1,000) if a joint
+
+return;
+
+(ii) The following shall not be considered contributions:
+
+(A) Contributions made by any person to an account who is not a participant of the account
+
+at the time the contribution is made;
+
+(B) Transfers or rollovers to an account from any other tuition savings program account or
+
+from any other "qualified tuition program" under section 529 of the Internal Revenue Code, 26
+
+U.S.C. § 529; or
+
+(C) A change of the beneficiary of the account;
+
+(iii) The subtraction pursuant to this subdivision shall not reduce the taxpayer's federal
+
+adjusted gross income to less than zero (0);
+
+(iv) The contributions carryover to a taxable year for purpose of this subdivision is the
+
+excess, if any, of the total amount of contributions actually made by the taxpayer to the tuition
+
+savings program for all preceding taxable years for which this subsection is effective over the sum
+
+of:
+
+(A) The total of the subtractions under this subdivision allowable to the taxpayer for all
+
+such preceding taxable years; and
+
+(B) That part of any remaining contribution carryover at the end of the taxable year which
+
+exceeds the amount of any nonqualified withdrawals during the year and the prior two (2) taxable
+
+years not included in the addition provided for in this subdivision for those years. Any such part
+
+shall be disregarded in computing the contributions carryover for any subsequent taxable year;
+
+(v) For any taxable year for which a contributions carryover is applicable, the taxpayer
+
+shall include a computation of the carryover with the taxpayer's Rhode Island personal income tax
+
+return for that year, and if for any taxable year on which the carryover is based the taxpayer filed a
+
+joint Rhode Island personal income tax return but filed a return on a basis other than jointly for a
+
+subsequent taxable year, the computation shall reflect how the carryover is being allocated between
+
+the prior joint filers;
+
+(5) The modification described in § 44-30-25.1(d)(1);
+
+(6) Amounts deemed taxable income to the taxpayer due to payment or provision of
+
+insurance benefits to a dependent, including a domestic partner pursuant to chapter 12 of title 36 or
+
+other coverage plan;
+
+(7) Modification for organ transplantation.
+
+(i) An individual may subtract up to ten thousand dollars ($10,000) from federal adjusted
+
+gross income if he or she, while living, donates one or more of his or her human organs to another
+
+human being for human organ transplantation, except that for purposes of this subsection, "human
+
+organ" means all or part of a liver, pancreas, kidney, intestine, lung, or bone marrow. A subtract
+
+modification that is claimed hereunder may be claimed in the taxable year in which the human
+
+organ transplantation occurs.
+
+(ii) An individual may claim that subtract modification hereunder only once, and the
+
+subtract modification may be claimed for only the following unreimbursed expenses that are
+
+incurred by the claimant and related to the claimant's organ donation:
+
+(A) Travel expenses.
+
+(B) Lodging expenses.
+
+(C) Lost wages.
+
+(iii) The subtract modification hereunder may not be claimed by a part-time resident or a
+
+nonresident of this state;
+
+(8) Modification for taxable Social Security income.
+
+(i) For tax years beginning on or after January 1, 2016:
+
+(A) For a person who has attained the age used for calculating full or unreduced social
+
+security Social Security retirement benefits who files a return as an unmarried individual, head of
+
+household, or married filing separate whose federal adjusted gross income for the taxable year is
+
+less than eighty thousand dollars ($80,000); or
+
+(B) A married individual filing jointly or individual filing qualifying widow(er) who has
+
+attained the age used for calculating full or unreduced social security social security retirement
+
+benefits whose joint federal adjusted gross income for the taxable year is less than one hundred
+
+thousand dollars ($100,000), an amount equal to the social security social security benefits
+
+includible in federal adjusted gross income.
+
+(ii) Adjustment for inflation. The dollar amount contained in subsections (c)(8)(i)(A) and
+
+(c)(8)(i)(B) of this section shall be increased annually by an amount equal to:
+
+(A) Such dollar amount contained in subsections (c)(8)(i)(A) and (c)(8)(i)(B) of this section
+
+adjusted for inflation using a base tax year of 2000, multiplied by;
+
+(B) The cost-of-living adjustment with a base year of 2000.
+
+(iii) For the purposes of this section the cost-of-living adjustment for any calendar year is
+
+the percentage (if any) by which the consumer price index for the preceding calendar year exceeds
+
+the consumer price index for the base year. The consumer price index for any calendar year is the
+
+average of the consumer price index as of the close of the twelve-month (12) period ending on
+
+August 31, of such calendar year.
+
+(iv) For the purpose of this section the term "consumer price index" means the last
+
+consumer price index for all urban consumers published by the department of labor. For the purpose
+
+of this section the revision of the consumer price index which is most consistent with the consumer
+
+price index for calendar year 1986 shall be used.
+
+(v) If any increase determined under this section is not a multiple of fifty dollars ($50.00),
+
+such increase shall be rounded to the next lower multiple of fifty dollars ($50.00). In the case of a
+
+married individual filing separate return, if any increase determined under this section is not a
+
+multiple of twenty-five dollars ($25.00), such increase shall be rounded to the next lower multiple
+
+of twenty-five dollars ($25.00);
+
+(9) Modification for up to fifteen thousand dollars ($15,000) of taxable retirement income
+
+from certain pension plans or annuities.
+
+(i) For tax years beginning on or after January 1, 2017 , until the tax year beginning January
+
+1, 2022 , a modification shall be allowed for up to fifteen thousand dollars ($15,000) , and for tax
+
+years beginning on or after January 1, 2023 , a modification shall be allowed for up to twenty
+
+thousand dollars ($20,000), of taxable pension and/or annuity income that is included in federal
+
+adjusted gross income for the taxable year:
+
+(A) For a person who has attained the age used for calculating full or unreduced social
+
+security Social Security retirement benefits who files a return as an unmarried individual, head of
+
+household, or married filing separate whose federal adjusted gross income for such taxable year is
+
+less than the amount used for the modification contained in subsection (c)(8)(i)(A) of this section
+
+an amount not to exceed $15,000 for tax years beginning on or after January 1, 2017 , until the tax
+
+year beginning January 1, 2022, and an amount not to exceed twenty thousand dollars ($20,000)
+
+for tax years beginning on or after January 1, 2023, of taxable pension and/or annuity income
+
+includible in federal adjusted gross income; or
+
+(B) For a married individual filing jointly or individual filing qualifying widow(er) who
+
+has attained the age used for calculating full or unreduced social security Social Security retirement
+
+benefits whose joint federal adjusted gross income for such taxable year is less than the amount
+
+used for the modification contained in subsection (c)(8)(i)(B) of this section an amount not to
+
+exceed $15,000 for tax years beginning on or after January 1, 2017 , until the tax year beginning
+
+January 1, 2022, and an amount not to exceed twenty thousand dollars ($20,000) for tax years
+
+beginning on or after January 1, 2023, of taxable pension and/or annuity income includible in
+
+federal adjusted gross income.
+
+(ii) Adjustment for inflation. The dollar amount contained by reference in subsections
+
+(c)(9)(i)(A) and (c)(9)(i)(B) of this section shall be increased annually for tax years beginning on
+
+or after January 1, 2018, by an amount equal to:
+
+(A) Such dollar amount contained by reference in subsections (c)(9)(i)(A) and (c)(9)(i)(B)
+
+of this section adjusted for inflation using a base tax year of 2000, multiplied by;
+
+(B) The cost-of-living adjustment with a base year of 2000.
+
+(iii) For the purposes of this section, the cost-of-living adjustment for any calendar year is
+
+the percentage (if any) by which the consumer price index for the preceding calendar year exceeds
+
+the consumer price index for the base year. The consumer price index for any calendar year is the
+
+average of the consumer price index as of the close of the twelve-month (12) period ending on
+
+August 31, of such calendar year.
+
+(iv) For the purpose of this section, the term "consumer price index" means the last
+
+consumer price index for all urban consumers published by the department of labor. For the purpose
+
+of this section, the revision of the consumer price index which is most consistent with the consumer
+
+price index for calendar year 1986 shall be used.
+
+(v) If any increase determined under this section is not a multiple of fifty dollars ($50.00),
+
+such increase shall be rounded to the next lower multiple of fifty dollars ($50.00). In the case of a
+
+married individual filing a separate return, if any increase determined under this section is not a
+
+multiple of twenty-five dollars ($25.00), such increase shall be rounded to the next lower multiple
+
+of twenty-five dollars ($25.00) ; . and
+
+(vi) For tax years beginning on or after January 1, 2022, the dollar amount contained by
+
+reference in subsection (c)(9)(i)(A) shall be adjusted to equal the dollar amount contained in
+
+subsection (c)(8)(i)(A), as adjusted for inflation, and the dollar amount contained by reference in
+
+subsection(c)(9)(i)(B) shall be adjusted to equal the dollar amount contained in subsection
+
+(c)(8)(i)(B), as adjusted for inflation . ;
+
+(10) Modification for Rhode Island investment in opportunity zones. For purposes of a
+
+taxpayer's state tax liability, in the case of any investment in a Rhode Island opportunity zone by
+
+the taxpayer for at least seven (7) years, a modification to income shall be allowed for the
+
+incremental difference between the benefit allowed under 26 U.S.C. § 1400Z-2(b)(2)(B)(iv) and
+
+the federal benefit allowed under 26 U.S.C. § 1400Z-2(c) . ; and
+
+(11) Modification for military service pensions.
+
+(i) For purposes of a taxpayer’s state tax liability, a modification to income shall be allowed
 
 as follows:
 
-(1) It is understood and intended that for the purpose of this section a line described as
+(A) For the tax years beginning on January 1, 2023, a taxpayer may subtract from federal
 
-running on, on, to or through any street (including road, avenue, lane, way, parkway, expressway,
+adjusted gross income the taxpayer’s military service pension benefits included in federal adjusted
 
-divided highway, state route or interstate route, or trail), stream or river, is intended to mean the
+gross income;
 
-center line of that street, stream or river, and a line described as the shoreline is intended to mean
+(ii) As used in this subsection, the term “military service” shall have the same meaning as
 
-the line on the mean low water level, and a feature extension is intended to mean the imaginary
+set forth in 20 CFR C.F.R. Section § 212.2 . ;
 
-straight-line extension from the end of a map feature, usually a street or road, to another feature, as
+(iii) At no time shall the modification allowed under this subsection alone or in conjunction
 
-for example, from the end of a dead-end street to a nearby river, in all instances, unless it shall be
+with subsection (c)(9) exceed the amount of the military service pension received in the tax year
 
-otherwise specified.
+for which the modification is claimed . ; and
 
-(2) It is further understood and intended that for the purpose of this section, the districts
+(12) Any rebate issued to the taxpayer pursuant to § 44-30-103 to the extent included in
 
-described in this section shall be composed of United States census geography (tracts and blocks),
+gross income for federal tax purposes.
 
-as defined by the 2010 version of the "TIGER" files from the United States Census Bureau, whose
+(d) Modification for Rhode Island fiduciary adjustment. There shall be added to, or
 
-boundaries correspond to the below metes and bounds set forth in this section and which are hereby
+subtracted from, federal adjusted gross income (as the case may be) the taxpayer's share, as
 
-made a part of this chapter. A listing of which census blocks are contained within each district shall
+beneficiary of an estate or trust, of the Rhode Island fiduciary adjustment determined under § 44-
 
-be deemed to be incorporated by reference.
+30-17.
 
-(3)(i) It is further understood and intended that for the purpose of this section, the districts
+(e) Partners. The amounts of modifications required to be made under this section by a
 
-will be depicted on thirty-nine (39) maps, compiled by Election Data Services, Inc. for each city
+partner, which relate to items of income or deduction of a partnership, shall be determined under §
 
-and town, and hereinafter may be referred to as town maps.
+44-30-15.
 
-(ii) The secretary of state shall keep a copy of each set of the foregoing maps and a copy
+SECTION 10. Chapter 30 of Title 44 of the General Laws entitled "Personal Income Tax"
 
-of the census tract and block listing available for inspection during ordinary business hours at his
+is amended to add Section 103 as follows:
 
-or her office. The secretary of state shall furnish each city and town a copy of the town map covering
+44-30-103. Child Tax Rebates tax rebates.
 
-that particular city or town within ten (10) days from the passage of this act.
+(a) As used in this section, (1) "child" means an individual who is eighteen years of age or
 
-(iii) For purposes of this title, references to "tract" or "CT" shall mean "census tract," as
+under as of December 31, 2021, and (2) "eligible taxpayer" means any natural person domiciled in
 
-that demographic unit is established by the United States Bureau of the census for the 2010 census
+this state who filed a Rhode Island state personal income tax return for the 2021 taxable year by
 
-as described by maps and publications of the bureau. References to "block," "blocks," or "block
+the due date for filing said return either as a:
 
-groups," refer to those demographic units as established by the United States Census Bureau for
+(1) Single, married filing separately, head of household, or qualifying widow/widower
 
-the 2010 census as described by maps and publications of the bureau.
+taxpayer with a federal adjusted gross income of $100,000.00 or less for the 2021 taxable year; or
 
-(iv) Any reference to a "city or town," "city or town boundaries," or "city or town limits"
+(2) Married filing jointly with a federal adjusted gross income of $200,000.00 or less for
 
-shall refer to the boundaries or limits of the particular city or town as defined by the 2010 version
+the 2021 taxable year.
 
-of the "TIGER" files from the United States Census Bureau.
+(b) (1) An eligible taxpayer will be issued a rebate payment in the amount of two hundred
 
-(v) In the census tract and block listing, the first two (2) digits of a census description shall
+fifty dollars for each child, up to a maximum of three children, who whom the eligible taxpayer
 
-refer to the State of Rhode Island (44), the next three (3) digits of a census description shall refer
+validly claims as a dependent on such taxpayer's Rhode Island state personal income tax return
 
-to the county in which the district lies. Bristol county carries the code 001; Kent county carries the
+properly filed with this state for the 2021 taxable year by the due date for filing said return.
 
-code 003; Newport county carries the code 005; Providence county carries the code 007 and
+(2) The rebate amount shall be determined by the division of taxation based on the eligible
 
-Washington county carries the code 009. The next six (6) digits refer to the census tract within the
+taxpayer's Rhode Island state personal income tax return filed for the 2021 taxable year in
 
-county set forth in the description. The last four (4) digits refer to the census block within the census
+accordance with this section and no determination shall be based on amended filings received by
 
-tract. "TIGER" is an acronym for the computer readable geographic data base that automates the
+the division of taxation after August 31, 2022.
 
-mapping and related geographic activities required to support the United States' Census Bureau's
+(3) In the case of a married couple filing separately, the rebate payment will be made to the
 
-census and survey programs and stands for "Topologically Integrated Geographic Encoding and
+eligible taxpayer making the filing and in the case of a married couple filing jointly, the rebate
 
-Referencing."
+payment will be made jointly to the eligible taxpayers.
 
-(vi) If any census tract, block, block group, or enumeration district is omitted, listed more
+(4) Rebate payments made under this subsection shall not be subject to offset pursuant to
 
-than once, or is only partially provided for, it is intended that the districts be defined in such a
+chapter 44- 30.1 of this title and shall not be considered income for the purposes of state personal
 
-manner as to not omit any area of Rhode Island from a district and to comply with the standard of
+income tax under this chapter 44-30 or for determining eligibility for any state program.
 
-Articles VII and VIII of the Rhode Island Constitution requiring that districts be reasonably equal.
+(5) In no event shall the rebate amount provided for in this section accrue interest for the
 
-In order to carry out the intent of the general assembly as expressed in this section the secretary of
+benefit of any eligible taxpayer.
 
-state, shall if necessary, undertake measures to insure compliance with this section.
+(6) In addition to all other penalties provided under Rhode Island state law, any eligible
 
-(vii) In the event of a discrepancy between the metes and bounds description, the
+taxpayer that fraudulently claims a dependent on the taxpayer's Rhode Island state personal income
 
-description of census tracts and blocks, and the maps which shall be on file with the secretary of
+tax return shall pay a ten thousand dollar ($10,000) penalty for each dependent fraudulently claimed
 
-state, then the listing of census tracts and blocks shall take precedence and be controlling.
+and shall pay any rebate amount fraudulently received. The tax administrator shall have the same
 
-First district: The first senatorial district shall consist of all of that part of the city of
+powers to collect payment under this subsection as under title 44 of the general laws.
 
-Providence bounded by a line beginning at the intersection of the Providence-North Providence
+SECTION 11. Section 44-33-9 of the General Laws in Chapter 44-33 entitled "Property
 
-boundary line and Woodward Rd; thence southeasterly on Woodward to Branch Ave; thence
+Tax Relief" is hereby amended to read as follows:
 
-westerly on Branch Ave to Douglas Ave; thence southeasterly on Douglas Ave to Easton St; thence
+44-33-9. Computation of credit.
 
-southwesterly on Easton St to Veazie St; thence southeasterly on Veazie St to Douglas Ave; thence
+The amount of any claim made pursuant to this chapter shall be determined as follows:
 
-southerly on Douglas Ave to Eaton St; thence westerly on Eaton St to Tyndall Ave; thence southerly
+(1) For any taxable year, a claimant is entitled to a credit against his or her tax liability
 
-on Tyndall Ave to Smith St; thence westerly on Smith St to River Ave; thence southerly on River
+equal to the amount by which the property taxes accrued or rent constituting property taxes accrued
 
-Ave to Whitford Ave; thence westerly on Whitford Ave to Academy Ave; thence southerly on
+upon the claimant's homestead for the taxable year exceeds a certain percentage of the claimant's
 
-Academy Ave to Justice St; thence easterly to the southern side of Pleasant Valley Pkwy; thence
+total household income for that taxable year, which percentage is based upon income level and
 
-easterly on the southern side of Pleasant Valley Pkwy to Berlin St; thence southerly on Berlin St to
+household size. The credit shall be computed in accordance with the following table:
 
-Chalkstone Ave; thence westerly on Chalkstone Ave to Academy Ave; thence northerly on
+Income Range	1 Person 	2 or More Persons
 
-Academy Ave to Molloy St; thence westerly on Molloy St to Rowan St; thence southerly on Rowan
+less than $6000	3%	3%
 
-St to Chalkstone Ave; thence westerly on Chalkstone Ave to Carleton St; thence southerly on
+$6001-9000	4%	4%
 
-Carleton St to Roanoke St; thence easterly on Roanoke St to Academy Ave; thence southerly on
+$9001-12000	5%	5%
 
-Academy Ave to Regent Ave; thence easterly on Regent Ave to Harold St; thence southerly on
+$12001-15000	6%	5%
 
-Harold St to Allston St; thence westerly on Allston St continuing on the boundary line between
+$15001- 30000 35000 6%	6%
 
-census block 40070022003000 and census blocks 440070022002012, 440070022002013,
+(2) The maximum amount of the credit granted under this chapter will be as follows:
 
-440070022002014, 440070022002017, 440070022002018, and 440070022003006 to Academy
+Year	Credit Maximum
 
-Ave; thence southerly on Academy Ave to Atwells Ave; thence easterly on Atwells Ave to US
+Commencing July 1977	$55.00
 
-Highway 6; thence easterly on US Highway 6 to I-95; thence northerly on I-95 to Providence Place;
+Commencing July 1978	$150.00
 
-thence easterly on Providence Place to the Woonasquatucket River; thence easterly on the
+Commencing July 1979	$175.00
 
-Woonasquatucket River to Exchange St; thence northwesterly on Exchange St to Stillman St;
+Commencing July 1980	$200.00
 
-thence northeasterly on Stillman St to Park Row W; thence easterly on Park Row W to the
+Commencing on July 1997 and subsequent years	$250.00
 
-Moshassuck River; thence northerly on the Moshassuck River to Smith St; thence westerly on
+Commencing on July 2006	$300.00
 
-Smith St to the New York, New Haven and Hartford RR; thence northerly on the New York, New
+Commencing July 2007 and subsequent years and subsequent tax years ending on or before
 
-Haven and Hartford RR to I-95; thence northeasterly on I-95 to the Providence-Pawtucket boundary
+December 31, 2021 , the credit shall be increased, at a minimum, to the maximum amount to the
 
-line; thence westerly on the Providence-Pawtucket boundary line to the Providence-North
+nearest five dollars ($5.00) increment within the allocation of five one-hundredths of one percent
 
-Providence boundary line; thence westerly on the Providence-North Providence Boundary Line to
+(0.05%) of net terminal income derived from video lottery games up to a maximum of five million
 
-the point of origin.
+dollars ($5,000,000) until a maximum credit of five hundred dollars ($500) is obtained pursuant to
 
-Second district: The second senatorial district shall consist of all of that part of the city of
+the provisions of § 42-61-15. In no event shall the exemption in any fiscal year be less than the
 
-Providence bounded by a line beginning at the intersection of Niantic Ave and Cranston St; thence
+prior fiscal year.
 
-easterly on Cranston St to the New York, New Haven and Hartford RR; thence westerly on the
+For tax years beginning on or after January 1, 2022 , the maximum credit shall be six
 
-New York New Haven and Hartford RR to State Highway 10; thence northerly on State Highway
+hundred dollars ($600).
 
-10 to Westminster St; thence easterly on Westminster St to Messer St; thence southerly on Messer
+For tax years beginning on or after January 1, 2023 , the income range provided pursuant
 
-St to Chapin Ave; thence easterly on Chapin Ave to the intersection of Parade St thence
+to subsection (1) of this section and the maximum credit granted pursuant to subsection (2) of this
 
-southeasterly on the line between census blocks 440070013002004 and 440070013002006 to
+section shall be adjusted by the percentage increase in the Consumer Price Index for all Urban
 
-Cranston St; thence northeasterly on Cranston St to Dexter St; thence southerly on Dexter St to
+Consumers (CPI-U) as published by the United States Department of Labor Statistics determined
 
-Lester St; thence easterly on Lester St to Bridgham St; thence easterly on Bridgham St to Elmwood
+as of September 30 of the prior calendar years. Said adjustment shall be compounded annually and
 
-Ave; thence southwesterly on Elmwood Ave to Parkis Ave; thence easterly on Parkis Ave to Broad
+shall be rounded up to the nearest five dollar ($5.00) increment. In no event shall the income range
 
-St; thence southeasterly on Broad St to Hawthorne Ave; thence southwesterly on Hawthorne Ave
+or the maximum credit in any tax year be less than the prior tax year.
 
-to Fredrick C. Greene Memorial Blvd; thence easterly on Fredrick C. Greene Memorial Blvd to
+SECTION 12. Chapter 44-34.1 of the General Laws entitled "Motor Vehicle and Trailer
 
-Natural History Ave; thence southerly on Natural History Ave to census block 44007001022010;
+Excise Tax Elimination Act of 1998" is hereby amended by adding thereto the following section:
 
-thence easterly on the boundary line between census block 440070001022010 and census blocks
+44-34.1-5. Excise tax elimination.
 
-440070001024007 and 44070001023016 to Verndale Ave; thence northeasterly on Verndale Ave
+(a) Notwithstanding any provisions of the general or public laws to the contrary, for each
 
-to Montgomery Ave; thence easterly on Montgomery Ave to the Providence-Cranston boundary
+city, town, and fire district, except for the city of East Providence:
 
-line; thence southerly, westerly, and northerly on the Providence-Cranston boundary line to the
+(1) The motor vehicle and trailer excise tax established by § 44-34-1 shall be repealed
 
-point of origin.
+effective July 1, 2022. For fiscal year 2023 and thereafter, no tax shall be levied.
 
-Third district: The third senatorial district shall consist of all of that part of the city of
+(2) For fiscal year 2023, each city, town, and fire district shall receive a reimbursement
 
-Providence bounded by a line beginning at the place where the western side of N Main Street and
+equal to the amount it received in fiscal year 2017 plus its FY 2018 baseline amount (“FY 2023
 
-the Providence -- Pawtucket boundary line; thence easterly on the Providence -- Pawtucket
+reimbursement amount”). A city, town, or fire district is entitled to receive additional
 
-boundary line to the Providence -- East Providence boundary line; thence southerly on the
+reimbursement in fiscal year 2023 as follows:
 
-Providence -- East Providence boundary line to Wilkes Barre Pier; thence westerly from Wilkes
+(i) If the department of revenue certifies that a city, town, or fire district’s budgeted motor
 
-Barre Pier to the mid-point of the Providence Harbor channel where the Providence River and the
+vehicle levy for the assessment date of December 31, 2021 , is in excess of its FY 2023
 
-Seekonk River; thence northerly on the Providence River to the intersection of census blocks
+reimbursement amount, the city, town, or fire district shall be reimbursed the difference between
 
-440070037002005, 440070037002006 and 440070037002007 thence easterly on the boundary line
+such motor vehicle levy and its FY 2023 reimbursement amount.
 
-between census blocks 440070037002007 and 440070037002005 to S Water Street; thence
+(3) Any fire district reimbursement amounts outstanding as of the effective date of this act
 
-northerly on S Water Street to James St; thence easterly on James St to S Main St; thence northerly
+shall be distributed by August 1, 2022.
 
-on S Main St to N Main St; thence northerly on N Main St to Mill St; thence northerly on Mill St
+(4) For fiscal year 2024 and thereafter, cities, towns, and fire districts shall receive
 
-to the western side of N Main St; thence northerly on the western side of N Main St to Olney St;
+reimbursements in accordance with § 44-34.1-2.
 
-thence easterly on Olney St to Hope St; thence northerly on Hope St to Cypress St; thence
+(b) Notwithstanding any provisions of the general or public laws to the contrary, for the
 
-northwesterly on Cypress St to Ivy St; thence northerly on Ivy St to Woodbine St; thence westerly
+city of East Providence the following shall apply:
 
-on Woodbine St to Camp St; thence northerly on Camp St to Rochambeau Ave; thence westerly
+(1) It shall levy the excise tax in its fiscal year 2022 because its implementation of the
 
-on Rochambeau Ave to the western side of N Main St; thence northerly on the western side of N
+phase out was delayed by one year to match its fiscal year; provided, however, it shall apply the
 
-Main St to the point of origin.
+phase-out parameters for fiscal year 2023 as set forth in §§ 44-34-11 and 44-34.1-1.
 
-Fourth district: The fourth senatorial district shall consist of all of that part of the town of
+(2) The motor vehicle and trailer excise tax established by § 44-34-1 shall be repealed
 
-North Providence bounded by a line beginning at the intersection of the Smithfield-North
+effective July 1, 2023.
 
-Providence boundary line and Smithfield Rd; thence southerly on Smithfield Rd to Bicentennial
+(3) For its fiscal year 2023 and thereafter, no tax shall be levied, and the city of East
 
-Way; thence westerly on Bicentennial Way to Locust Ave; thence southerly on Locust Ave to
+Providence shall receive reimbursements in accordance with § 44-34.1-2.
 
-Mineral Spring Ave; thence easterly on Mineral Spring Ave to Central Ave; thence southerly on
+SECTION 13. Section 45-13-14 of the General Laws in Chapter 45-13 entitled "State Aid"
 
-Central Ave to Hobson Ave; thence southwesterly on Hobson Ave to Dewey Ave; thence southerly
+is hereby amended to read as follows:
 
-on Dewey Ave to Smith St; thence southeasterly on Smith St to the Providence-North Providence
+45-13-14. Adjustments to tax levy, assessed value, and full value when computing state
 
-boundary line; thence northeasterly on the Providence-North Providence boundary line to the North
+aid.
 
-Providence -- Pawtucket boundary line; thence northerly on the North Providence -- Pawtucket
+(a) Whenever the director of revenue computes the relative wealth of municipalities for the
 
-boundary line to Jane St; thence westerly on Jane St to Volturno St; thence westerly on Volturno
+purpose of distributing state aid in accordance with title 16 and the provisions of § 45-13-12, he or
 
-St to Charles St; thence northerly on Charles St to Mineral Spring Ave; thence westerly on Mineral
+she shall base it on the full value of all property except:
 
-Spring Ave to Terry St; thence northerly on Terry St to Benjamin Dr; thence westerly on Benjamin
+(1) That exempted from taxation by acts of the general assembly and reimbursed under §
 
-Dr to Evergreen Pkwy; thence northerly on Evergreen Pkwy to Angell Rd; thence northwesterly
+45-13-5.1 of the general laws , which shall have its value calculated as if the payment in lieu of tax
 
-on Angell Rd continuing on the boundary line between census blocks 440070119022003 and
+revenues received pursuant to § 45-13-5.1, has resulted from a tax levy;
 
-44070119023000 before returning to Angell Rd; thence northwesterly on Angell Rd to the Lincoln-
+(2) That whose tax levy or assessed value is based on a tax treaty agreement authorized by
 
-North Providence boundary line; thence westerly on the Lincoln-North Providence boundary line
+a special public law or by reason of agreements between a municipality and the economic
 
-to the Smithfield-North Providence boundary line; thence westerly on the Smithfield-North
+development corporation in accordance with § 42-64-20 prior to May 15, 2005, which shall not
 
-Providence boundary line to the point of origin.
+have its value included;
 
-The fourth senatorial district shall also consist of all of that part of the city of Providence
+(3) That whose tax levy or assessed value is based on tax treaty agreements or tax
 
-bounded by a line beginning at the intersection of the Providence-North Providence boundary line
+stabilization agreements in force prior to May 15, 2005, which shall not have its value included;
 
-and Smith St; thence southeasterly on Smith St to Tyndall Ave; thence northerly on Tyndall Ave
+(4) That which is subject to a payment in lieu of tax agreement in force prior to May 15,
 
-to Eaton St; thence easterly on Eaton St to Douglas Ave; thence northerly on Douglas Ave to Veazie
+2005;
 
-St; thence northwesterly on Veazie St to Easton St; thence northeasterly on Easton St to Douglas
+(5) Any other property exempt from taxation under state law; or
 
-Ave; thence northwesterly on Douglas Ave to Branch Ave; thence easterly on Branch Ave to
+(6) Any property subject to chapter 27 of title 44, taxation of Farm, Forest, and Open Space
 
-Woodward Rd; thence northwesterly on Woodward Rd to the Providence-North Providence
+Land . ; or
 
-boundary line; thence southwesterly on the Providence-North Providence boundary line to the point
+(7) Any property exempt from taxation, in whole or in part, under the provisions of
 
-of origin.
+subsections (a)(51), (a)(66), or (c) of § 44-3-3, § 44-3-47, § 44-3-65, or any other provision of law
 
-Fifth district: The fifth senatorial district shall consist of all of that part of the city of
+that enables a city, town, or fire district to establish a tangible personal property exemption, which
 
-Providence bounded by a line beginning at the intersection of Hartford Ave and Flower St; thence
+shall have its value calculated as the full value of the property minus the exemption amount.
 
-northerly on Flower St to Dresser St; thence westerly on Dresser St to Ponagansett Ave; thence
+(b) The tax levy of each municipality and fire district shall be adjusted for any real estate
 
-northerly on Ponagansett Ave and its extension to the Woonasquatucket River; thence
+and personal property exempt from taxation by act of the general assembly by the amount of
 
-northwesterly on the Woonasquatucket River to Glenbridge Ave; thence northerly on Glenbridge
+payment in lieu of property tax revenue anticipated to be received pursuant to § 45-13-5.1 relating
 
-Ave to Richland St; thence easterly on Richland St to Fairfield Ave; thence northerly on Fairfield
+to property tax from certain exempt private and state properties, and for any property subject to any
 
-Ave to Manton Ave; thence westerly on Manton Ave to Rushmore Ave; thence northerly on
+payment in lieu of tax agreements, any tax treaty agreements or tax stabilization agreements in
 
-Rushmore Ave to Actinia St; thence easterly on Actinia St to Imera St; thence northerly on Imera
+force after May 15, 2005, by the amount of the payment in lieu of taxes pursuant to such
 
-St to Chalkstone Ave, continuing north on the boundary line between census block
+agreements.
 
-440070024005009 and census blocks 440070020004004, 440070020004003, and
+(c) Fire district tax levies within a city or town shall be included as part of the total levy
 
-440070020004002 to Galileo Ave; thence northeasterly on Galileo Ave to Standish Ave; thence
+attributable to that city or town.
 
-northerly on Standish Ave to Metropolitan Rd; thence easterly on Metropolitan Rd to Mount
+(d) The changes as required by subsections (a) through (c) of this section shall be
 
-Pleasant Ave; thence northerly on Mount Pleasant Ave to Cathedral Ave; thence northeasterly on
+incorporated into the computation of entitlements effective for distribution in fiscal year 2007-2008
 
-Cathedral Ave to Smith St; thence southeasterly on Smith St to River Ave; thence southerly on
+and thereafter.
 
-River Ave to Whitford Ave; thence westerly on Whitford Ave to Academy Ave; thence southerly
+SECTION 14. Section 8 of this article shall take effect on October 1, 2022. Sections 1
 
-on Academy Ave to Justice St; thence easterly to the southern side of Pleasant Valley Pkwy; thence
-
-easterly on the southern side of Pleasant Valley Pkwy to Berlin St; thence southerly on Berlin St to
-
-Chalkstone Ave; thence westerly on Chalkstone Ave to Academy Ave; thence northerly on
-
-Academy Ave to Molloy St; thence westerly on Molloy St to Rowan St; thence southerly on Rowan
-
-St to Chalkstone Ave; thence westerly on Chalkstone Ave to Carleton St; thence southerly on
-
-Carleton St to Roanoke St; thence easterly on Roanoke St to Academy Ave; thence southerly on
-
-Academy Ave to Regent Ave; thence easterly on Regent Ave to Harold St; thence southerly on
-
-Harold St to Allston St; thence westerly on Allston St continuing on the boundary line between
-
-census block 440070022003000 and census blocks 440070022002012, 440070022002013,
-
-440070022002014, 440070022002017, 440070022002018, and 440070022003006 to Academy
-
-Ave; thence southerly on Academy Ave to Atwells Ave; thence easterly on Atwells Ave to US
-
-Highway 6; thence easterly on US Highway 6 to I-95; thence southerly on I-95 to Broadway; thence
-
-easterly on Broadway to Greene St; thence southeasterly on Greene St to Broad St; thence
-
-southwesterly on Broad St to Fenner St; thence northwesterly on Fenner St to Pond St; thence
-
-westerly on Pond St to Franklin St; thence northwesterly on Franklin St to Westminster St; thence
-
-westerly on Westminster St to Bridgham St; thence southerly on Bridgham St to Lester St; thence
-
-westerly on Lester St to Dexter St; thence northerly on Dexter St to Cranston St; thence westerly
-
-on Cranston St census block 440070013002004 then northwesterly on the boundary line between
-
-census block 440070013002004 and 440070013002006 to Chapin Ave; thence westerly on Chapin
-
-Ave to Messer St; thence northerly on Messer St to Westminster St; thence westerly on Westminster
-
-St to State Highway 10; thence southerly on State Highway 10 to US Highway 6; thence westerly
-
-on US Highway 6 to Plainfield St; thence westerly on Plainfield St to the former Providence &
-
-Springfield RR; thence northwesterly on the former Providence & Springfield RR to Hartford Ave;
-
-thence westerly on Hartford Ave to the point of origin.
-
-Sixth district: The sixth senatorial district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at the intersection of Broad St and Parkis Ave; thence
-
-westerly on Parkis Ave to Elmwood Ave; thence northerly on Elmwood Ave to Bridgham St;
-
-thence northwesterly on Bridgham St to Westminster St; thence easterly on Westminster St to
-
-Franklin St; thence southerly on Franklin St to Pond St; thence easterly on Pond St to Fenner St;
-
-thence southeasterly on Fenner St to Broad St; thence northeasterly on Broad St to Greene St;
-
-thence northwesterly on Greene St to Broadway; thence westerly on Broadway to I-95; thence
-
-northerly on I-95 to Providence Place; thence easterly on Providence Place to the Woonasquatucket
-
-River; then easterly on the Woonasquatucket River to Exchange St; thence northwesterly on
-
-Exchange St to Stillman St; thence northeasterly on Stillman St to Park Row W; thence easterly on
-
-Park Row W to the Moshassuck River; thence northerly on the Moshassuck River to Smith St;
-
-thence westerly on Smith St to the New York New Haven and Hartford RR; thence northerly on
-
-the New York New Haven and Hartford RR to I-95; thence northeasterly on I-95 to the Providence-
-
-Pawtucket boundary line; thence easterly on the Providence-Pawtucket boundary line to the
-
-western side of N Main St; thence southerly on the western side of N Main St to Rochambeau Ave;
-
-thence easterly on Rochambeau Ave to Camp St; thence southerly on Camp St to Woodbine St;
-
-thence easterly on Woodbine St to Ivy St; thence southerly on Ivy St to Cypress St; thence easterly
-
-on Cypress St to Hope St; thence southerly on Hope St to Olney St; thence westerly on Olney St to
-
-the western side of N Main St; thence southerly on the western side of N Main St to Mill St; thence
-
-southerly on Mill St to N Main St; thence southerly on N Main St to S Main St; thence southerly
-
-on S Main St to James St; thence westerly on James St to S Water St; thence southerly on S Water
-
-St to census block 440070037002007; thence westerly on the boundary line between census blocks
-
-440070037002005 and 440070037002005 to the Providence River, then southerly on the
-
-Providence River to the mid-point of the Providence Harbor channel where the Providence River
-
-and the Seekonk River; thence easterly to the Wilkes-Barre Pier and the Providence -- East
-
-Providence boundary line; thence southerly on the Providence -- East Providence boundary line to
-
-census block 440070001011000; thence westerly on the boundary line between census blocks
-
-440070006001099 and 440070001011000 to the New York, New Haven and Hartford RR; thence
-
-westerly on the New York, New Haven and Hartford RR to Allens Ave; thence southerly on Allens
-
-Ave to Chapman St; thence easterly on Chapman St to Tennessee Ave; thence southerly on
-
-Tennessee Ave to New York Ave; thence easterly on New York Ave to Michigan Ave; thence
-
-southerly on Michigan Ave to Indiana Ave; thence westerly on Indiana Ave to Narragansett Blvd;
-
-thence southerly on Narragansett Blvd to the Providence -- Cranston boundary line; thence westerly
-
-on the Providence -- Cranston boundary line to Montgomery Ave; thence westerly on Montgomery
-
-Ave to Verndale Ave; thence northwesterly on Verndale Ave to census block 440070001023016,
-
-continuing on the boundary line between census block 440070001022010 and census blocks
-
-440070001024007 and 44070001023016 to Natural History Dr. thence northerly on Natural
-
-History Dr to Fredrick C. Greene Memorial Blvd; thence westerly on Fredrick C. Greene Memorial
-
-Blvd to Hawthorne Ave; thence northeasterly on Hawthorne Ave to Broad St; thence northwesterly
-
-on Broad St to the point of origin.
-
-Seventh district: The seventh senatorial district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at the place where the Providence -- Johnston boundary
-
-line and Plainfield St; thence southeasterly on the Providence -- Johnston boundary line to the
-
-Providence -- Cranston boundary line; thence easterly on the Providence -- Cranston boundary line
-
-to State Highway 10; thence northerly on State Highway 10 to US Highway 6; thence westerly on
-
-US Highway 6 to Plainfield St; thence westerly on Plainfield St to the former Providence &
-
-Springfield RR; thence northwesterly on the former Providence & Springfield RR to Hartford Ave;
-
-thence westerly on Hartford Ave to Flower St; thence northerly on Flower St to Dresser St; thence
-
-westerly on Dresser St to Ponagansett Ave; thence northerly on Ponagansett Ave and its extension
-
-to the Woonasquatucket River; thence northwesterly on the Woonasquatucket River to Glenbridge
-
-Ave; thence northerly on Glenbridge Ave to Richland St; thence easterly on Richland St to Fairfield
-
-Ave; thence northerly on Fairfield Ave to Manton Ave; thence westerly on Manton Ave to
-
-Rushmore Ave; thence northerly on Rushmore Ave to Actinia St; thence easterly on Actinia St to
-
-Imera St; thence northerly on Imera St to Chalkstone Ave, continuing north on the boundary line
-
-between census block 440070024005009 and census blocks 440070020004004,
-
-440070020004003, and 440070020004002 to Galileo Ave; thence northeasterly on Galileo Ave to
-
-Standish Ave; thence northerly on Standish Ave to Metropolitan Rd; thence easterly on
-
-Metropolitan Rd to Mount Pleasant Ave; thence northerly on Mount Pleasant Ave to Cathedral
-
-Ave; thence northeasterly on Cathedral Ave to Smith St; thence northwesterly on Smith Street to
-
-the Providence -- North Providence boundary line; thence southwesterly on the Providence -- North
-
-Providence boundary line to the Providence -- Johnston boundary line; southerly on the Providence
-
--- Johnston boundary line to the point of origin.
-
-The seventh senatorial district shall also consist of all of that part of the town of North
-
-Providence bounded by a line beginning at the intersection of the Providence-North Providence
-
-boundary line and Smith St; thence northwesterly on Smith St to Atlantic Blvd; thence
-
-southwesterly on Atlantic Blvd to Hatherly St; thence southerly on Hatherly St to Gaudet St; thence
-
-westerly on Gaudet St to Chandler St; thence westerly on Chandler St to Woonasquatucket Ave;
-
-thence southerly on Woonasquatucket Ave to Zambarano Ave; thence westerly on Zambarano Ave
-
-to the North Providence -- Johnston boundary line; thence southeasterly on the North Providence -
-
-- Johnston boundary line to the Providence -- North Providence boundary line; thence northeasterly
-
-on the Providence -- North Providence boundary line to the point of origin.
-
-Eighth district: The eighth district shall consist of all of that part of the city of Pawtucket
-
-bounded by a line beginning at the place where Central Ave and N Bend St; thence southerly on N
-
-Bend St to S Bend St; thence southerly on S Bend St to Meadow St; thence westerly on Meadow
-
-St to Summit St; thence northerly on Summit St to Walcott St; thence westerly on Walcott St to
-
-Broadway; thence westerly on Broadway to Main St; thence northwesterly on Main St to the
-
-Seekonk River; thence northerly on the Seekonk River to the Blackstone River; thence northerly
-
-on the Blackstone River to the Rhode Island -- Massachusetts boundary line; thence easterly and
-
-southerly on the Rhode Island -- Massachusetts boundary line to Pequot Rd; thence southerly on
-
-Pequot Rd to Naushon Rd; thence easterly on Naushon Rd to Naushon Ct; thence southeasterly and
-
-westerly on Naushon Ct to its terminus, continuing westerly on the boundary line between census
-
-blocks 440070169002002 and 440070169002027, and continuing westerly on the boundary line
-
-between census block 440070169002022 and census blocks 440070170002000 and
-
-440070169002026 to Newport Ave; thence northerly on Newport Ave to Armistice Blvd; thence
-
-westerly on Armistice Blvd to York Ave; thence northerly on York Ave to Central Ave; thence
-
-westerly on Central Ave to the point of origin.
-
-Ninth district: The ninth senatorial district shall consist of all of that part of the town of
-
-West Warwick bounded by a line beginning at the intersection of the Cranston -- West Warwick
-
-boundary line and Natick Rd; thence southerly on Natick Rd to Wakefield St; thence southeasterly
-
-on Wakefield St to Wilson St; thence southerly on Wilson St to Prospect Hill Ave; thence easterly
-
-on Prospect Hill Ave to Providence St; thence southerly on Providence St to Market St; thence
-
-easterly on Market St to census block 440030205002025; thence southwesterly on the boundary
-
-line between census blocks 440030205002025 and 440030223002027 to Providence St and the
-
-West Warwick -- Warwick boundary line; thence southwesterly, easterly, and southerly on the West
-
-Warwick -- Warwick boundary line to the West Warwick -- East Greenwich boundary line; thence
-
-westerly on the West Warwick -- East Greenwich boundary line to the West Warwick -- Coventry
-
-boundary line; thence northerly on the West Warwick -- Coventry boundary line to the Cranston -
-
-- West Warwick boundary line; thence easterly on the Cranston -- West Warwick boundary line to
-
-the point of origin.
-
-Tenth district: The tenth senatorial district shall consist of all of the town of Warren.
-
-The tenth senatorial district shall also consist of all of that part of the town of Bristol
-
-bounded by a line beginning at the intersection of the Bristol-Warren boundary line and Hope St;
-
-thence southerly on Hope St to Tupelo St; thence easterly on Tupelo St to Metacom Ave; thence
-
-southerly on Metacom Ave to Chestnut St; thence westerly on Chestnut St to Sherry Ave; thence
-
-southerly on Sherry Ave to Perry St; thence southerly and westerly on Perry St to Thompson Ave
-
-thence southerly on Thompson Ave to Bayview Ave; thence easterly on Bayview to Alma Ave;
-
-thence southerly on Alma to Roma St; thence westerly on Roma St to Gray St; thence southerly on
-
-Gray St to Franklin St thence easterly on Franklin St to Magnolia St; thence southerly on Magnolia
-
-St to State St; thence easterly on State St to Metacom Ave; thence southerly on Metacom Ave to
-
-Tower St; thence easterly on Tower St to Pokanoket Place; thence easterly on Pokanoket Place to
-
-census block 440010308004002; thence northerly on the boundary line between census block
-
-440010308004002 and census blocks 440010308004007 and 440010309013019 to the Mount
-
-Hope Bay and the Bristol -- Tiverton boundary line; thence northeasterly on the Bristol -- Tiverton
-
-boundary line to the Bristol -- Warren boundary line; thence northwesterly and westerly on the
-
-Bristol -- Warren boundary line to the point of origin.
-
-The tenth senatorial district shall also consist of all of that part of the town of Tiverton
-
-bounded by a line beginning at the intersection of the Tiverton -- Portsmouth boundary line and the
-
-New York, New Haven and Hartford RR; then easterly on the New York, New Haven and Hartford
-
-RR to the shoreline; thence easterly and southerly on the shoreline to State Highway 24; thence
-
-northeasterly on State Highway 24 to Eagleville Rd; thence easterly on Eagleville Rd to Sucker
-
-Brook; thence southerly on Sucker Brook to Stafford Pond; thence southeasterly on the western
-
-shoreline of Stafford Pond to census block 440050417011067; thence northerly on the boundary
-
-line between census blocks 440050417011050 and 440050417011067 to Forand Ln and its
-
-extension; thence easterly on Forand Ln to Stafford Rd; thence southerly on Stafford Rd to
-
-Fairwood Dr; thence easterly on Fairwood Dr to Fairway Dr; thence easterly and southerly on
-
-Fairway Dr to Fairwood Dr; thence easterly on Fairwood Dr to Captains Cir; thence easterly on
-
-Captains Cir to the Rhode Island -- Massachusetts boundary line; thence northerly and westerly on
-
-the Rhode Island -- Massachusetts boundary line to the Mount Hope Bay; and the point where the
-
-Tiverton, Warren, Bristol and town lines meet; thence southwesterly on the Tiverton, Warren,
-
-Bristol and Portsmouth town boundaries to the point of origin; thence southerly on the shoreline to
-
-the point of origin.
-
-Eleventh district: The eleventh senatorial district shall consist of all of the town of
-
-Portsmouth.
-
-The eleventh senatorial district shall also consist of all of that part of the town of Bristol
-
-bounded by a line beginning at the place where State St and its extension and Bristol Harbor; thence
-
-easterly on State St to Thames St; thence northerly on Thames St to Franklin St; thence easterly on
-
-Franklin St to Magnolia St; thence southerly on Magnolia St to State St; thence easterly on State St
-
-to Metacom Ave; thence southerly on Metacom Ave to Tower St; thence easterly on Tower St to
-
-Pokanoket Pl; thence easterly on Pokanoket Pl to census block 440010308004002; thence northerly
-
-on the boundary line between census block 440010308004002 and census blocks
-
-440010308004007 and 440010309013019 to the Mount Hope Bay and the Bristol -- Tiverton
-
-boundary line; thence southwesterly on the Bristol -- Tiverton boundary line to the Bristol --
-
-Portsmouth boundary line; continuing southwesterly and northwesterly on the Bristol -- Portsmouth
-
-boundary to Bristol Harbor; thence northerly on the western shore of Bristol to the point of origin.
-
-The eleventh senatorial district shall also consist of all of that part of the town of Tiverton
-
-bounded by a line beginning at the intersection of the Tiverton -- Portsmouth boundary line and the
-
-New York, New Haven and Hartford RR; then easterly on the New York, New Haven and Hartford
-
-RR to the shoreline; thence easterly and southerly on the shoreline to State Highway 24; thence
-
-easterly on State Highway 24 to Eagleville Rd; thence easterly on to Eagleville Rd to Sucker Brook;
-
-thence southerly on Sucker Brook to Stafford Pond; thence southeasterly on the western and
-
-southern shoreline of Stafford Pond to census block 440050417011025; thence easterly on the
-
-boundary line between census blocks 440050417011025 and 440050417011020 to Stafford Rd;
-
-thence southerly on Stafford Rd to Bulgarmarsh Rd; thence westerly on Bulgarmarsh Rd to Main
-
-Rd; thence westerly on Main Rd to census block 440050416021031; thence westerly on the
-
-boundary line between census blocks 440050416021031 and 440050417023000 to Nannaquaket
-
-Pond; thence northwesterly on the eastern shoreline of Nannaquaket Pond to the Sakonnet River;
-
-thence northerly on the shoreline to the point of origin.
-
-Twelfth district: The twelfth senatorial district shall consist of all of the town of
-
-Middletown.
-
-The twelfth senatorial district shall also consist of all of the town of Little Compton.
-
-The twelfth senatorial district shall also consist of all of that part of the town of Tiverton
-
-bounded by a line beginning at the Portsmouth -- Tiverton boundary line and the inlet to
-
-Nannaquaket Pond; thence southeasterly through the inlet to census block 440050416021031
-
-thence easterly on the boundary line between census blocks 440050417023000 and
-
-440050416021031 to Main Rd; thence southeasterly on Main Rd to Bulgarmarsh Rd; thence
-
-northeasterly on Bulgarmarsh Rd to Stafford Rd; thence northerly on Stafford Rd to census block
-
-440050417011025; thence westerly on the boundary line of census blocks 440050417011025 and
-
-440050417011020 to Stafford Pond; thence around the southern, western, and northern shorelines
-
-of Stafford Pond to census block 440050417011067; thence northerly on the boundary line between
-
-census blocks 440050417011050 and 440050417011067 to Forand Ln and its extension; thence
-
-easterly on Forand Ln to Stafford Rd; thence southerly on Stafford Rd to Fairwood Dr; thence
-
-easterly on Fairwood Dr to Fairway Dr; thence easterly and southerly on Fairway Dr to Fairwood
-
-Dr; thence easterly on Fairwood Dr to Captains Cir; thence easterly on Captains Cir to the Rhode
-
-Island -- Massachusetts boundary line; thence southerly on the Rhode Island -- Massachusetts
-
-boundary line to the Tiverton -- Little Compton boundary line; thence westerly on the Tiverton --
-
-Little Compton boundary line to the Sakonnet River; thence northerly on the shoreline to the point
-
-of origin.
-
-The twelfth senatorial district shall also consist of all of that part of the city of Newport
-
-bounded by a line beginning where the Middletown -- Newport boundary and Gibson Park Place;
-
-thence southerly on Gibson Park Place to Bliss Rd; thence westerly on Bliss Rd to Broadway;
-
-thence southerly on Broadway to Cranston Ave; thence easterly on Cranston Ave to Kay St; thence
-
-northeasterly on Kay St to Prairie Ave; thence southeasterly on Prairie Ave to Ellery Rd; thence
-
-easterly on Ellery Rd to Eustis Ave; thence southerly on Eustis Ave to census block
-
-440050407002010; thence easterly on the boundary line between census blocks 440050407002002
-
-and 440050407002010 to Easton South Pond; thence southerly and easterly on the pond shoreline
-
-to the Middletown -- Newport boundary line; thence northwesterly on the Middletown -- Newport
-
-boundary line to the point of origin.
-
-Thirteenth district: The thirteenth senatorial district shall consist of all of that part of the
-
-city of Newport bounded by a line beginning where the Middletown -- Newport boundary and
-
-Gibson Park Place; thence southerly on Gibson Park Place to Bliss Rd; thence westerly on Bliss
-
-Rd to Broadway; thence southerly on Broadway to Cranston Ave; thence easterly on Cranston Ave
-
-to Kay St; thence northeasterly on Kay St to Prairie Ave; thence southeasterly on Prairie Ave to
-
-Ellery Rd; thence easterly on Ellery Rd to Eustis Ave; thence southerly on Eustis Ave to census
-
-block 440050407002010; thence easterly on the boundary line between census blocks
-
-440050407002002 and 440050407002010 to Easton South Pond; thence southerly and easterly on
-
-the pond shoreline to the Middletown -- Newport boundary line; thence southerly on the
-
-Middletown -- Newport boundary line to the Atlantic Ocean; thence westerly southerly, and
-
-northerly on shoreline to the Middletown -- Newport boundary line; thence southeasterly on the
-
-Middletown -- Newport boundary line to the point of origin.
-
-The thirteenth senatorial district shall also consist of all of that part of the city of Newport
-
-known as Coasters Harbor Island (U.S. Naval Station).
-
-The thirteenth senatorial district shall also consist of all of the town of Jamestown.
-
-Fourteenth district: The fourteenth senatorial district shall consist of all of that part of the
-
-city of East Providence bounded by a line beginning at the place where the East Providence
-
-shoreline and the boundary line between census blocks 440070105021038 and 440070106003002;
-
-thence easterly on the boundary line between census blocks 440070105021038 and
-
-440070106003002 to Whipple Ave and its extension; thence easterly on Whipple Ave to Bullocks
-
-Point Ave; thence northerly on Bullocks Point Ave to the New York, New Haven and Hartford RR;
-
-thence easterly on the New York, New Haven and Hartford RR, to an unnamed stream located
-
-between census block 44070105024008 and census block 440070105023013 to thence northerly
-
-on the unnamed stream to Socony Rd; thence easterly on Socony Rd to census block
-
-440070105023019; thence northerly on the boundary between census blocks 440070105023004
-
-and 440070105023019 to Wampanoag Trail; thence northwesterly on Wampanoag Trail, Shore
-
-Expressway; thence northerly on Shore Expressway to census block 440070105011013; thence
-
-westerly on the boundary line between census blocks 440070105011013 and 440070105011015 to
-
-Rowley St; and its extension thence westerly on Rowley St to Burroughs St; thence northerly on
-
-Burroughs St to Mayflower St; thence westerly on Mayflower St to Dover Ave; thence northerly
-
-on Dover Ave to Baldwin St; thence westerly on Baldwin St to Pawtucket Ave; thence northerly
-
-on Pawtucket Ave to Centre St; thence westerly on Centre St to Benson Ave; thence southerly on
-
-Benson Ave to Metacomet Ave; thence northwesterly on Metacomet Ave to Lynn Ave; thence
-
-southerly on Lynn Ave to Tab Ave; thence westerly on Tab Ave to N Broadway; thence northerly
-
-on N Broadway to Greenwood Ave; thence northwesterly on Greenwood Ave to the New York,
-
-New Haven and Hartford RR; thence northerly on the New York, New Haven and Hartford RR to
-
-Pawtucket Ave; thence northwesterly on Pawtucket Ave to the Pawtucket -- East Providence
-
-boundary line; thence westerly on the Pawtucket -- East Providence boundary line to the Providence
-
--- East Providence boundary line; thence southerly and easterly on the Providence -- East
-
-Providence boundary line to the point of origin.
-
-Fifteenth district: The fifteenth senatorial district shall consist of all of that part of the city
-
-of Pawtucket bounded by a line beginning at the intersection of Mineral Spring Ave and Hurley
-
-Ave; thence southerly on Hurley Ave to Grotto Ave; thence easterly on Grotto Ave to Dix Ave;
-
-thence northeasterly on Dix Ave to Lonsdale Ave; thence southerly on Lonsdale Ave to I-95; thence
-
-easterly on I-95 to Pine St; thence northerly on Pine St to Church St; thence easterly on Church St
-
-to Park Pl W; thence northerly on Park Pl W to Dexter St; thence northwesterly on Dexter St to
-
-Goff Ave; thence northeasterly on Goff Ave to Broad St; thence northerly on Broad St to Exchange
-
-St; thence easterly on Exchange St to the Seekonk River; thence southerly on the Seekonk River to
-
-Main St; thence easterly on Main St to Broadway; thence easterly on to Broadway to Walcott St;
-
-thence easterly on Walcott St to Summit St; thence southerly on Summit St to Meadow St; thence
-
-easterly on Meadow St to S Bend St; thence northerly on S Bend St to Division St; thence easterly
-
-on Division St to Ben Mondor Way; thence southerly on Ben Mondor Way to Moss St; thence
-
-easterly on Moss St to Bacon St; thence southerly on Bacon St to Lake St; thence southwesterly on
-
-Lake St to Columbus Ave; thence northwesterly on Columbus Ave to Rhode Island Ave; thence
-
-southwesterly on Rhode Island Ave to Dunnell Ln; thence easterly on Dunnell Ln to E Dunnell Ln;
-
-thence southerly on E Dunnell Ln to census block 440070171003003; thence westerly on the
-
-boundary line between census blocks 44007017003007 and 440070171003003 to Rhode Island
-
-Ave; thence southwesterly on Rhode Island Ave to Prospect St; thence southeasterly on Prospect
-
-St to census block 440070171003018; thence northeasterly on the boundary line between census
-
-blocks 44007017003003 and 440070171003009 and census block 440070171003018 to York Ave;
-
-thence southerly on York Ave to Wellesley Ave; thence westerly on Wellesley Ave to Notre Dame
-
-Ave; thence southerly on Notre Dame Ave to Beverage Hill Ave; thence westerly on Beverage Hill
-
-Ave to Prospect St; thence northwesterly on Prospect St to census block 440070171001016; thence
-
-southwesterly on the boundary line between census blocks 440070171001016 and
-
-440070171001017 to Beverage Hill Ave; thence westerly on Beverage Hill Ave to School St;
-
-thence southerly on School St to the unnamed stream at census block 440070171001011; thence
-
-westerly on the unnamed stream between census blocks 440070171001010 and 440070171001011
-
-to the Seekonk River; thence southerly on the Seekonk River to the Pawtucket -- Providence
-
-boundary line; thence westerly on the Pawtucket -- Providence boundary line to the North
-
-Providence -- Pawtucket boundary line; thence northerly on the North Providence -- Pawtucket
-
-boundary line to the Lincoln -- Pawtucket boundary line; thence easterly on the Lincoln --
-
-Pawtucket boundary line to Moshassuck Valley Industrial Highway; thence southerly on the
-
-Moshassuck Valley Industrial Highway to Weeden St; thence easterly on Weeden St to Lorraine
-
-St; thence southerly on Lorraine St to Mineral Spring Ave; thence easterly on Mineral Spring Ave
-
-to the point of origin.
-
-The fifteenth senatorial district shall also consist of all of that part of the town of North
-
-Providence bounded by a line beginning where the North Providence -- Pawtucket boundary line
-
-and Jane St; thence westerly on Jane St to Volturno St; thence westerly on Volturno St to Charles
-
-St; thence northerly on Charles St to Mineral Spring Ave; thence westerly on Mineral Spring Ave
-
-to Cooper St; thence northerly on Cooper St to Charles St; thence northwesterly on Charles St to
-
-Gillen Ave; thence northerly on Gillen Ave to Adams St; thence easterly on Adams St to Lojai
-
-Blvd; thence northerly on Lojai Blvd to Garfield St; thence southerly on Garfield St to Ward Ave;
-
-thence easterly on Ward Ave to Campbell Ave; thence northerly on Campbell Ave to Finch Ave;
-
-thence easterly on Finch Ave to Dorman Ave; thence northeasterly on Dorman Ave to the North
-
-Providence -- Pawtucket boundary line; thence southerly on the North Providence -- Pawtucket
-
-boundary line to the point of origin.
-
-Sixteenth district: The sixteenth senatorial district shall consist of all of the city of Central
-
-Falls.
-
-The sixteenth senatorial district shall also consist of all of that part of the city of Pawtucket
-
-bounded by a line beginning where the Lincoln -- Pawtucket boundary line and the Moshassuck
-
-Valley Industrial Highway; thence southerly on the Moshassuck Valley Industrial Highway to
-
-Weeden St; thence easterly on Weeden St to Lorraine St; thence southerly on Lorraine St to Mineral
-
-Spring Ave; thence easterly on Mineral Spring Ave to Hurley Ave; thence southerly on Hurley Ave
-
-to Grotto Ave; thence easterly on Grotto Ave to Dix Ave; thence northeasterly on Dix Ave to
-
-Lonsdale Ave; thence southerly on Lonsdale Ave to I-95; thence easterly on I-95 to Pine St; thence
-
-northerly on Pine St to Church St; thence easterly on Church St to Park Pl W; thence northerly on
-
-Park Pl W to Dexter St; thence northwesterly on Dexter St to Goff Ave; thence northeasterly on
-
-Goff Ave to Broad St; thence northerly on Broad St to Exchange St; thence easterly on Exchange
-
-St to the Seekonk River; thence northerly on the Seekonk River to the Central Falls -- Pawtucket
-
-boundary line; thence westerly on the Central Falls -- Pawtucket boundary line to the Lincoln --
-
-Pawtucket boundary line; thence westerly on the Lincoln -- Pawtucket boundary line to the point
-
-of origin.
-
-Seventeenth district: The seventeenth senatorial district shall consist of all of that part of
-
-the town of Lincoln bounded by a line beginning at the place where the Cumberland -- Lincoln
-
-boundary line and Lonsdale Ave; thence southerly on Lonsdale Ave to Cook St; thence westerly
-
-on Cook St to Carrington St; thence southwesterly on Carrington St to Front St; thence
-
-southwesterly on Front St to Grove St; thence northwesterly on Grove St to Union St; thence
-
-westerly on Union St to Pleasant St; thence northerly on Pleasant St to Leicester Dr; thence westerly
-
-on Leicester Dr to Arlington Dr; thence northerly on Arlington Dr to Keane St; thence westerly on
-
-Keane St to River Rd; thence southwesterly on River Rd to Great Rd; thence southerly on Great
-
-Rd to Smithfield Ave; thence southerly on Smithfield Ave to Sayesville Pond; thence southeasterly
-
-on the eastern shoreline of Sayesville Pond to Walker St; thence easterly on Walker St to
-
-Moshassuck Rd; thence southeasterly on Moshassuck Rd to Conduit St; thence northeasterly on
-
-Conduit St to the Central Falls -- Lincoln boundary line; thence southerly on the Central Falls --
-
-Lincoln boundary line to the Lincoln -- Pawtucket boundary line; thence westerly on the Lincoln -
-
-- Pawtucket boundary line to the Lincoln -- North Providence boundary line; thence westerly on
-
-the Lincoln -- North Providence boundary line to the Smithfield -- Lincoln boundary line; thence
-
-northerly on the Smithfield -- Lincoln boundary line to the North Smithfield -- Lincoln boundary
-
-line; thence northerly on the North Smithfield -- Lincoln boundary line to the Cumberland --
-
-Lincoln boundary line; thence southeasterly on the Cumberland -- Lincoln boundary line to the
-
-point of origin.
-
-The seventeenth senatorial district shall also consist of all of that part of the town of North
-
-Providence bounded by a line beginning where the Lincoln -- North Providence boundary line and
-
-Angell Rd; thence southeasterly on Angell Rd, and its extension continuing on the boundary line
-
-between census blocks 440070119022003 and 440070119023000 to Evergreen Parkway; thence
-
-southerly on Evergreen Parkway to Benjamin Dr; thence easterly on Benjamin Dr to Terry St;
-
-thence southerly on Terry St to Mineral Spring Ave; thence easterly on Mineral Spring Ave to
-
-Cooper St; thence northerly on Cooper St to Charles St; thence northwesterly on Charles St to
-
-Gillen Ave; thence northerly on Gillen Ave to Adams St; thence easterly on Adams St to Lojai
-
-Blvd; thence northerly on Lojai Blvd to Garfield St; thence southerly on Garfield St to Ward Ave;
-
-thence easterly on Ward Ave to Campbell Ave; thence northerly on Campbell Ave to Finch Ave;
-
-thence easterly on Finch Ave to Dorman Ave; thence northeasterly on Dorman Ave to the North
-
-Providence -- Pawtucket boundary line; thence northerly on the North Providence -- Pawtucket
-
-boundary line to the Lincoln -- North Providence boundary line; then westerly on the Lincoln --
-
-North Providence boundary line to the point of origin.
-
-The seventeenth senatorial district shall also consist of all of that part of the town of North
-
-Smithfield bounded by a line beginning where the Burrillville -- North Smithfield boundary line
-
-and Slatersville Reservoir; thence northeasterly on the center of Slatersville Reservoir to
-
-Providence Pike; thence northwesterly on Providence Pike to Main St; thence easterly on Main St
-
-to Greene St; thence northeasterly on Greene St to School St; thence easterly on School St to N
-
-Smithfield Expressway; thence southeasterly on N Smithfield Expresswayy to Greenville Rd;
-
-thence northeasterly on Greenville Rd to Providence St; thence northeasterly on Providence St to
-
-the northernmost National Grid Right of Way; thence easterly on the northernmost National Grid
-
-Right of Way to the Woonsocket -- North Smithfield boundary line; thence easterly on the
-
-Woonsocket -- North Smithfield boundary line to the North Smithfield -- Lincoln boundary line;
-
-thence southerly on the North Smithfield -- Lincoln boundary line to the North Smithfield --
-
-Smithfield boundary line; thence westerly on the North Smithfield -- Smithfield boundary line to
-
-the Burrillville -- North Smithfield boundary line; thence northerly on the Burrillville -- North
-
-Smithfield boundary line to the point of origin.
-
-Eighteenth district: The eighteenth senatorial district shall consist of all of that part of the
-
-city of East Providence bounded by a line beginning where the East Providence -- Barrington
-
-boundary line and Willett Ave; thence westerly on Willett Ave to Crescent View Ave; thence
-
-westerly on Crescent View Ave to Bullocks Pt Ave; thence northerly on Bullocks Pt Ave to Beach
-
-Rd; thence westerly on Beach Rd and its extension to Narragansett Bay; and the Providence --
-
-Cranston boundary line thence northerly on the East Providence -- Cranston boundary line to the
-
-point where Whipple Ave and its extension meet the town boundary line at census block
-
-440070105021039 thence easterly on the boundary line between census blocks 440070105021039
-
-and 440070106003003, to Whipple Ave and its extension; thence easterly on Whipple to Bullocks
-
-Point Ave; thence northerly on Bullocks Point Ave to the New York, New Haven and Hartford RR;
-
-thence easterly on the New York, New Haven and Hartford RR, to the unnamed stream at census
-
-block 44070105024008 thence northerly on the unnamed stream to Socony Rd; thence easterly on
-
-Socony Rd to census block 440070105023019; thence northerly on the boundary between census
-
-blocks 440070105023004 and 440070105023019 to Wampanoag Trail; thence northwesterly on
-
-Wampanoag Trail to Shore Expressway; thence northerly on Shore Expressway to census block
-
-440070105011013; thence westerly on the boundary line between census blocks 440070105011013
-
-and 440070105011015 to Rowley St; and its extension thence westerly on Rowley St to Burroughs
-
-St; thence northerly on Burroughs St to Mayflower St; thence westerly on Mayflower St to Dover
-
-Ave; thence northerly on Dover Ave to Baldwin St; thence westerly on Baldwin St to Pawtucket
-
-Ave; thence northerly on Pawtucket Ave to Centre St; thence westerly on Centre St to Benson Ave;
-
-thence southerly on Benson Ave to Metacomet Ave; thence westerly on Metacomet Ave to Lynn
-
-Ave; thence southerly on Lynn Ave to Tab Ave; thence westerly on Tab Ave to N Broadway;
-
-thence northerly on N Broadway to Greenwood Ave; thence northwesterly on Greenwood Ave to
-
-the New York, New Haven and Hartford RR; thence northerly on the New York, New Haven and
-
-Hartford RR to Pawtucket Ave; thence northwesterly on Pawtucket Ave to the Pawtucket -- East
-
-Providence boundary line; thence easterly on the Pawtucket -- East Providence boundary line to
-
-the Rhode Island -- Massachusetts boundary line; thence southerly on the Rhode Island --
-
-Massachusetts boundary line to the East Providence -- Barrington boundary line; thence
-
-southwesterly on the East Providence -- Barrington boundary line to the Wampanoag Trail; thence
-
-northwesterly on the Wampanoag Trail to Forbes St; thence westerly on Forbes St to Willett Ave;
-
-thence southerly on Willett Ave to Kingsford Ave; thence easterly on Kingsford Ave to Somerset
-
-Ave; thence southerly on Somerset Ave to Burnside Ave; thence easterly on Burnside Ave to
-
-Meadowcrest Dr; thence southerly on Meadowcrest Dr to Woodbine St; thence southerly on
-
-Woodbine St to Willett Ave; thence southeasterly on Willett Ave to Rounds Ave; thence easterly
-
-on Rounds Ave to Grassy Plain Rd; thence easterly on Grassy Plain Rd to Ormond Dr; thence
-
-southeasterly on Ormond Dr to the East Providence -- Barrington boundary line; thence
-
-southwesterly on the East Providence -- Barrington boundary line to the point of origin.
-
-The eighteenth senatorial district shall also consist of all of that part of the city of Pawtucket
-
-bounded by a line beginning at the Massachusetts -- Rhode Island boundary and Pequot Rd; thence
-
-southerly on Pequot Rd to Naushon Rd; thence easterly on Naushon Rd to Naushon Ct; thence
-
-southeasterly and westerly on Naushon Ct to its terminus, continuing westerly on the boundary line
-
-between census blocks 440070169002002 and 440070169002027, continuing westerly on the
-
-boundary line between census block 440070169002022 and census blocks 440070170002000 and
-
-440070169002026 to Newport Ave; thence northerly on Newport Ave to Armistice Blvd; thence
-
-westerly on Armistice Blvd to York Ave; thence northerly on York Ave to Central Ave; thence
-
-westerly on Central Ave to N Bend St; thence southerly on N Bend St to S Bend St; thence southerly
-
-on S Bend St to Division St; thence easterly on Division St to Ben Mondor Way; thence southerly
-
-on Ben Mondor Way to Moss St; thence easterly on Moss St to Bacon St; thence southerly on
-
-Bacon St to Lake St; thence southwesterly on Lake St to Columbus Ave; thence northwesterly on
-
-Columbus Ave to Rhode Island Ave; thence southwesterly on Rhode Island Ave to Dunnell Ln;
-
-thence easterly on Dunnell Ln to E Dunnell Ln; thence southerly on E Dunnell Ln to census block
-
-440070171003003; thence westerly on the boundary line between census blocks 44007017003007
-
-and 440070171003003 to Rhode Island Ave; thence southwesterly on Rhode Island Ave to Prospect
-
-St; thence southeasterly on Prospect St to census block 440070171003018; thence northeasterly on
-
-the boundary line between census blocks 44007017003003 and 440070171003009 and census
-
-block 440070171003018 to York Ave; thence southerly on York Ave to Wellesley Ave; thence
-
-westerly on Wellesley Ave to Notre Dame Ave; thence southerly on Notre Dame Ave to Beverage
-
-Hill Ave; thence westerly on Beverage Hill Ave to Prospect St; thence northwesterly on Prospect
-
-St to census block 440070171001016; thence southwesterly on the boundary line between census
-
-blocks 440070171001016 and 440070171001017 to Beverage Hill Ave; thence westerly on
-
-Beverage Hill Ave to School St; thence southerly on School St to the unnamed stream at census
-
-block 440070171001011; thence westerly on the unnamed stream between census blocks
-
-440070171001010 and 440070171001011 to the Seekonk River; thence southerly on the Seekonk
-
-River to the Pawtucket -- East Providence boundary line; thence easterly on the Pawtucket -- East
-
-Providence boundary line to the Massachusetts -- Rhode Island boundary line; thence northerly on
-
-the Massachusetts -- Rhode Island boundary line to the point of origin.
-
-Nineteenth district: The nineteenth senatorial district shall consist of all of that part of the
-
-town of Cumberland bounded by a line beginning where the Lincoln -- Cumberland boundary line
-
-and School St; thence easterly on School St to census block 440070114034007; thence northerly
-
-on the boundary line between census blocks 440070114033004 and 440070114034007 to Kennedy
-
-Ct; thence southerly on Kennedy Ct to Plantation Dr; thence easterly on Plantation Dr to Farm Dr;
-
-thence southeasterly on Farm Dr to Secluded Ct; thence around Secluded Ct to Farm Dr; thence
-
-easterly on Farm Dr to Oakridge Dr; thence southerly on Oakridge Dr to Fiske Ave; thence easterly
-
-on Fiske Ave to Mullen St; thence southerly on Mullen St to Boardman Ave; thence easterly on
-
-Boardman Ave to Mendon Rd; thence northerly on Mendon Rd to Pound Rd; thence northeasterly
-
-on Pound Rd to census block 440070114022054; thence northerly on the boundary line between
-
-census block 440070114022067 and 440070114022054 to Nate Whipple Hwy; thence easterly on
-
-Nate Whipple Hwy to Sneech Pond Rd; thence easterly on Sneech Pond Rd to Little Pond County
-
-Rd; thence northerly on Little Pond County Rd to Nate Whipple Hwy; thence easterly on Nate
-
-Whipple Hwy to Diamond Hill Rd; thence northerly on Diamond Hill Rd to Pine Swamp Rd; thence
-
-westerly on Pine Swamp Rd to census block 440070114021030; thence northeasterly on the
-
-boundary line between census blocks 440070114021030 and 440070114021055 to Cook Rd;
-
-thence northerly on Cook Rd to the Rhode Island -- Massachusetts boundary line; thence easterly
-
-and southerly on the Rhode Island -- Massachusetts boundary line to the Cumberland -- Central
-
-Falls boundary line; thence westerly on the Cumberland -- Central Falls boundary line to the
-
-Lincoln -- Cumberland boundary line; thence northwesterly on the Lincoln -- Cumberland
-
-boundary line to the point of origin.
-
-The nineteenth senatorial district shall also consist of all of that part of the town of Lincoln
-
-bounded by a line beginning at the place where the Cumberland -- Lincoln boundary line and
-
-Lonsdale Ave; thence southerly on Lonsdale Ave to Cook St; thence westerly on Cook St to
-
-Carrington St; thence southwesterly on Carrington St to Front St; thence southwesterly on Front St
-
-to Grove St; thence northwesterly on Grove St to Union St; thence westerly on Union St to Pleasant
-
-St; thence northerly on Pleasant St to Leicester Dr; thence westerly on Leicester Dr to Arlington
-
-Dr; thence northerly on Arlington Dr to Keane St; thence westerly on Keane St to River Rd; thence
-
-southwesterly on River Rd to Great Rd; thence southerly on Great Rd to Smithfield Ave; thence
-
-southerly on Smithfield Ave to Sayesville Pond; thence southeasterly on the eastern shoreline of
-
-Sayesville Pond to Walker St; thence easterly on Walker St to Moshassuck Rd; thence southeasterly
-
-on Moshassuck Rd to Conduit St; thence northeasterly on Conduit St to the Central Falls -- Lincoln
-
-boundary line; thence northeasterly on the Central Falls -- Lincoln boundary line to the Cumberland
-
--- Lincoln boundary line; thence northerly on the Cumberland -- Lincoln boundary line to the point
-
-of origin.
-
-Twentieth district: The twentieth senatorial district shall consist of all of that part of the
-
-city of Woonsocket bounded by a line beginning at the place where the Rhode Island --
-
-Massachusetts boundary line and Rathbun St; thence southerly on Rathbun St to Diamond Hill Rd;
-
-thence easterly on to Diamond Hill Rd to Social St; thence southerly on Social St to E School St;
-
-thence westerly on E School St to Rathbun St; thence southerly on Rathbun St to Cumberland St;
-
-thence easterly on Cumberland St to the Peters River; thence southwesterly on the Peters River to
-
-the Blackstone River; thence southwesterly on the Blackstone River to Bernon St; thence easterly
-
-on Bernon St to Manville Rd; thence southerly on Manville Rd to the Woonsocket -- North
-
-Smithfield boundary line; thence easterly on the Woonsocket -- North Smithfield boundary line to
-
-the Woonsocket -- Cumberland boundary line; thence northeasterly on the Woonsocket --
-
-Cumberland boundary line to the Rhode Island -- Massachusetts boundary line; then westerly on
-
-the Rhode Island -- Massachusetts boundary line to the point of origin.
-
-The twentieth senatorial district shall also consist of all of that part of the town of
-
-Cumberland bounded by a line beginning where the Lincoln -- Cumberland boundary line and
-
-School St; thence easterly on School St to census block 440070114034007; thence northerly on the
-
-boundary line between census blocks 440070114033004 and 440070114034007 to Kennedy Ct;
-
-thence southerly on Kennedy Ct to Plantation Dr; thence easterly on Plantation Dr to Farm Dr;
-
-thence southeasterly on Farm Dr to Secluded Ct; thence around Secluded Ct to Farm Dr; thence
-
-easterly on Farm Dr to Oakridge Dr; thence southerly on Oakridge Dr to Fiske Ave; thence easterly
-
-on Fiske Ave to Mullen St; thence southerly on Mullen St to Boardman Ave; thence easterly on
-
-Boardman Ave to Mendon Rd; thence northerly on Mendon Rd to Pound Rd; thence northeasterly
-
-on Pound Rd to census block 440070114022054; thence northerly on the boundary line between
-
-census block 440070114022067 and 440070114022054 to Nate Whipple Hwy; thence easterly on
-
-Nate Whipple Hwy to Sneech Pond Rd; thence easterly on Sneech Pond Rd to Little Pond County
-
-Rd; thence northerly on Little Pond County Rd to Nate Whipple Hwy; thence easterly on Nate
-
-Whipple Hwy to Diamond Hill Rd; thence northerly on Diamond Hill Rd to Pine Swamp Rd; thence
-
-westerly on Pine Swamp Rd to census block 440070114021030; thence northeasterly on the
-
-boundary line between census blocks 440070114021030 and 440070114021055 to Cook Rd;
-
-thence northerly on Cook Rd to the Rhode Island -- Massachusetts boundary line; thence westerly
-
-on the Massachusetts -- Rhode Island boundary line to the Woonsocket -- Cumberland boundary
-
-line; thence southwesterly on the Woonsocket -- Cumberland boundary line to the Lincoln --
-
-Cumberland boundary line; thence southeasterly on the Lincoln -- Cumberland boundary line to
-
-the point of origin.
-
-Twenty-first district: The twenty-first senatorial district shall consist of all of the town of
-
-Foster.
-
-The twenty-first senatorial district shall also consist of all of the town of Scituate.
-
-The twenty-first senatorial district shall also consist of all of that part of the town of West
-
-Greenwich bounded by a line beginning where the Rhode Island -- Connecticut boundary line and
-
-Bailey Pond Rd; thence easterly on Bailey Pond Rd to Hazard Rd; thence northerly on Hazard Rd
-
-to Muddy Brook Rd; thence easterly on Muddy Brook Rd to Coney Brook; thence southeasterly on
-
-Coney Brook to census block 440030208003016; thence northeasterly on the unnamed brook
-
-between census blocks 440030208003015 and 440030208003016 to Hudson Pond Rd; thence
-
-southeasterly on Hudson Pond Rd to Liberty Hill Rd; thence northeasterly on Liberty Hill Rd to
-
-Plain Meeting House Rd; thence easterly on Plain Meeting House Rd to Acid Factory Brook; thence
-
-southeasterly on Acid Factory Brook to Eisenhower Lake; thence on the north and the eastern
-
-shoreline of Eisenhower Lake to census block 440030208003052; thence easterly on the
-
-unidentified St between census block 440030208003041 and census blocks 440030208003052 and
-
-440030208003051 to John Potter Rd; thence southeasterly on John Potter Rd to Matteson Plain Rd;
-
-thence northerly on Matteson Plain Rd to Browns Corner Rd; thence northeasterly on Browns
-
-Corner Rd to Victory Hwy; thence southerly on Victory Hwy to Linden Ln; thence easterly on
-
-Linden Ln to Regina Dr; thence southeasterly on Regina Dr to Fry Pond Rd; thence northerly on
-
-Fry Pond Rd to Sharpe St; thence easterly on Sharpe St to Weaver Hill Rd; thence easterly on
-
-Weaver Hill Rd to Big River Rd; thence northeasterly on Big River Rd and its extension to the Big
-
-River; thence southerly on the Big River to I-95; thence easterly on I-95 to Nooseneck Hill Rd;
-
-thence northerly on Nooseneck Hill Rd to the Coventry -- West Greenwich boundary line; thence
-
-westerly on the Coventry -- West Greenwich boundary line to the Connecticut -- Rhode Island
-
-boundary line; thence southerly on the Connecticut -- Rhode Island boundary line to the point of
-
-origin.
-
-The twenty-first senatorial district shall also consist of all of that part of the town of
-
-Coventry bounded by line beginning where the Coventry -- West Greenwich boundary line and
-
-Victory Hwy; thence northerly on Victory Hwy to the Washington Secondary Track; thence
-
-easterly on the Washington Secondary Track to Quidnick Brook; thence easterly on Quidnick
-
-Brook to Coventry Center Pond; thence easterly on the southern and eastern shoreline of Coventry
-
-Center Pond to census block 440030207022028; thence northeasterly on the boundary line between
-
-census blocks 440030207022028 and 440030207022031 to Phillips Hill Rd; thence northerly on
-
-Phillips Hill Rd to Flat River Rd; thence easterly on Flat River Road to the Flat River Reservoir;
-
-thence easterly on the midpoint of the Flat River Reservoir to the Mishnock River; thence
-
-southwesterly on the Mishnock River to Tiogue Ave; thence easterly on Tiogue Ave to census
-
-block 440030206022024; thence northeasterly on the boundary line between census blocks
-
-440030206022016 and 440030206022024 to S Main St; thence northeasterly on S Main St to
-
-Rathbun St; thence northeasterly on Rathbun St to Wood St; thence easterly on Wood St to Sandy
-
-Bottom Rd; thence northerly on Sandy Bottom Rd to Washington St; thence northeasterly on
-
-Washington St to Knotty Oak Rd; thence northerly on Knotty Oak Rd to the Scituate -- Coventry
-
-boundary line; thence westerly on the Scituate -- Coventry boundary line to the Foster -- Coventry
-
-boundary line; thence westerly on the Foster -- Coventry boundary line to the Connecticut -- Rhode
-
-Island boundary line; thence southerly on the Connecticut -- Rhode Island boundary line to the
-
-Coventry -- West Greenwich boundary line; thence easterly on the Coventry -- West Greenwich
-
-boundary line to the point of origin.
-
-Twenty-second district: The twenty-second senatorial district shall consist of all of the
-
-town of Smithfield.
-
-The twenty-second senatorial district shall also consist of all of that part of the town of
-
-North Providence bounded by line beginning at the intersection of the Smithfield-North Providence
-
-boundary line and Smithfield Road; thence southerly on Smithfield Rd to Bicentennial Way; thence
-
-westerly on Bicentennial Way to Locust Ave; thence southerly on Locust Ave to Mineral Spring
-
-Ave; thence easterly on Mineral Spring Ave to Central Ave; thence southerly on Central Ave to
-
-Hobson Ave; thence southwesterly on Hobson Ave to Dewey Ave; thence southerly on Dewey Ave
-
-to Smith St; thence easterly on Smith St to Atlantic Blvd; thence southwesterly on Atlantic Blvd to
-
-Hatherly St; thence southerly on Hatherly St to Gaudet St; thence westerly on Gaudet St to Chandler
-
-St; thence westerly on Chandler St to Woonasquatucket Ave; thence southerly on Woonasquatucket
-
-Ave to Zambarano Ave; thence westerly on Zambarano Ave to the North Providence -- Johnston
-
-boundary line; thence northwesterly on the North Providence -- Johnston boundary line to the
-
-Smithfield-North Providence boundary line; thence easterly on the Smithfield-North Providence
-
-boundary line to the point of origin.
-
-The twenty-second senatorial district shall also consist of all of that part of the town of
-
-Johnston bounded by line beginning where the former Providence & Springfield RR and
-
-Binghampton Ave; thence westerly on Binghampton Ave to Di Sarro Ave; thence southerly on Di
-
-Sarro Ave to Newman Ave; thence westerly on Newman Ave to Greenville Ave; thence northerly
-
-on Greenville Ave to George Waterman Rd; thence northerly on George Waterman Rd to Allendale
-
-Ave; thence easterly on Allendale Ave to Allendale Way; thence easterly on Allendale Way to the
-
-Johnston -- North Providence boundary line; thence southerly on the Johnston -- North Providence
-
-boundary line to Irons Ave and its extension; thence westerly on Irons Ave to the point of origin.
-
-Twenty-third district: The twenty-third senatorial district shall consist of all of the town of
-
-Burrillville.
-
-The twenty-third senatorial district shall also consist of all of the town of Glocester.
-
-The twenty-third senatorial district shall also consist of all of that part of the town of North
-
-Smithfield bounded by a line beginning where the Burrillville -- North Smithfield boundary line
-
-and Slatersville Reservoir; thence northeasterly on the center of Slatersville Reservoir to
-
-Providence Pike; thence northwesterly on Providence Pike to Main St; thence easterly on Main St
-
-to Greene St; thence northeasterly on Greene St to School St; thence easterly on School St to
-
-Victory Highway; thence northwesterly on Victory Highway to census block 440070128013040;
-
-thence northerly on the boundary line between census block 440070128013040 and census blocks
-
-44007012803003 to Harkness Rd; thence northerly and westerly on Harkness Rd to N Smithfield
-
-Expressway; thence northwesterly on the N Smithfield Expressway to the Rhode Island --
-
-Massachusetts boundary line; thence westerly on the Rhode Island -- Massachusetts boundary line
-
-to the Burrillville -- North Smithfield boundary line; thence southerly on the Burrillville -- North
-
-Smithfield boundary line to the point of origin.
-
-Twenty-fourth district: The twenty-fourth senatorial district shall consist of all of that part
-
-of the city of Woonsocket bounded by a line beginning at the place where the Rhode Island --
-
-Massachusetts boundary line and Rathbun St; thence southerly on Rathbun St to Diamond Hill Rd;
-
-thence easterly on to Diamond Hill Rd to Social St; thence southerly on Social St to E School St;
-
-thence westerly on E School St to Rathbun St; thence southerly on Rathbun St to Cumberland St;
-
-thence easterly on Cumberland St to Peters River; thence southwesterly on Peters River to the
-
-Blackstone River; thence southwesterly on the Blackstone River to Bernon St; thence easterly on
-
-Bernon St to Manville Rd; thence southerly on Manville Rd to the Woonsocket -- North Smithfield
-
-boundary line; thence westerly and northerly on the Woonsocket -- North Smithfield boundary line
-
-to the Rhode Island -- Massachusetts boundary line; thence easterly on the Rhode Island --
-
-Massachusetts boundary line to the point of origin.
-
-The twenty-fourth senatorial district shall also consist of all of that part of the town of
-
-North Smithfield bounded by a line beginning at the place where the Rhode Island -- Massachusetts
-
-boundary line and the N Smithfield Expressway; thence southeasterly on the N Smithfield
-
-Expressway to Harkness Rd; thence easterly and southeasterly on Harkness Rd to census block
-
-440070128013003; thence southeasterly on the boundary line between census block
-
-440070128013040 and census blocks 440070128013033 and 440070128013003 to Victory
-
-Highway; thence southeasterly on Victory Highway to School St; thence southwesterly on School
-
-St to N Smithfield Expressway; thence southeasterly on N Smithfield Expressway to Greenville
-
-Rd; thence northeasterly on Greenville Rd to the northernmost National Grid Right of Way; thence
-
-easterly on the northernmost National Grid Right of Way to the Woonsocket -- North Smithfield
-
-boundary line; thence northwesterly on the Woonsocket -- North Smithfield boundary line to the
-
-Rhode Island -- Massachusetts boundary line; thence westerly on the Rhode Island -- Massachusetts
-
-boundary line to the point of origin.
-
-Twenty-fifth district: The twenty-fifth senatorial district shall consist of all of that part of
-
-the town of Johnston bounded by a line beginning where the former Providence & Springfield RR
-
-and Binghampton Ave; thence westerly on Binghampton Ave to Di Sarro Ave; thence southerly on
-
-Di Sarro Ave to Newman Ave; thence westerly on Newman Ave to Greenville Ave; thence
-
-northerly on Greenville Ave to George Waterman Rd; thence northerly on George Waterman Rd
-
-to Allendale Ave; thence easterly on Allendale Ave to Allendale Way; thence easterly on Allendale
-
-Way to the Johnston -- North Providence boundary line; thence northwesterly on the Johnston --
-
-North Providence boundary line to the Johnston -- Smithfield boundary line; thence westerly on
-
-the Johnston -- Smithfield boundary line to the Scituate -- Johnston boundary line; thence southerly
-
-on the Scituate -- Johnston boundary line to the Johnston -- Cranston boundary line; thence easterly
-
-on the Johnston -- Cranston boundary line to the Johnston -- Providence boundary line; thence
-
-northerly on the Johnston -- Providence boundary line to the Johnston -- North Providence
-
-boundary line; thence northerly on the Johnston -- North Providence boundary line to Irons Ave
-
-and its extension; thence westerly on Irons Ave to Providence & Springfield RR; thence southerly
-
-on the Providence & Springfield RR; thence the point of origin.
-
-Twenty-sixth district: The twenty-sixth senatorial district shall consist of all of that part of
-
-the city of Cranston bounded by a line beginning at the place where the Cranston -- West Warwick
-
-boundary line and Natick Ave; thence northerly on Natick Ave to Wilbur Ave; thence westerly on
-
-Wilbur Ave to Apple Hill Dr; thence southwesterly on Apple Hill Dr to Apple Blossom Ln; thence
-
-southeasterly on Apple Blossom Ln to Sweet Fern Dr; thence northwesterly on Sweet Fern Dr to
-
-Blueberry Ln; thence southerly on Blueberry Ln to Honeysuckle Dr; thence westerly on
-
-Honeysuckle Dr to Phenix Ave; thence northeasterly on Phenix Ave to Atwood Ave; thence
-
-southerly on Atwood Ave to A St; thence easterly on A St to Cranston St; thence northerly on
-
-Cranston St to Park Ave; thence easterly on Park Ave to the bike path following the former Hartford
-
-RR; thence northeasterly on the bike path following the former Hartford RR to census block
-
-440070141001000; thence easterly on the boundary line between census blocks 440070141001000
-
-and 440070141003000 to the Providence -- Cranston boundary line; thence northwesterly on the
-
-Providence -- Cranston boundary line to the Johnston -- Cranston boundary line; thence
-
-southwesterly on the Johnston -- Cranston boundary line to the Scituate -- Cranston boundary line;
-
-thence southerly on the Scituate -- Cranston boundary line to the Cranston -- Coventry boundary
-
-line; thence easterly on the Cranston -- Coventry boundary line to the Cranston -- West Warwick
-
-boundary line; thence easterly on the Cranston -- West Warwick boundary line to the point of
-
-origin.
-
-Twenty-seventh district: The twenty-seventh senatorial district shall consist of all of that
-
-part of the city of Cranston bounded by a line beginning at the place where the Cranston -- West
-
-Warwick boundary line and Natick Ave; thence northerly on Natick Ave to Wilbur Ave; thence
-
-westerly on Wilbur Ave to Apple Hill Dr; thence southwesterly on Apple Hill Dr to Apple Blossom
-
-Ln; thence southeasterly on Apple Blossom Ln to Sweet Fern Dr; thence northwesterly on Sweet
-
-Fern Dr to Blueberry Ln; thence southerly on Blueberry Ln to Honeysuckle Dr; thence westerly on
-
-Honeysuckle Dr to Phenix Ave; thence northeasterly on Phenix Ave to Atwood Ave; thence
-
-southerly on Atwood Ave to A St; thence easterly on A St to Cranston St; thence northerly on
-
-Cranston St to Park Ave; thence easterly on Park Ave to Roslyn Ave; thence southerly on Roslyn
-
-Ave to Garland Ave; thence easterly on Garland Ave to Knollwood Ave; thence southerly on
-
-Knollwood Ave to Riverfarm Rd; thence southeasterly on Riverfarm Rd to Reservoir Ave; thence
-
-southwesterly on Reservoir Ave to Bridgeton Rd; thence southeasterly on Bridgeton Rd to Muriel
-
-St; thence easterly on Muriel St and continuing on the boundary line between census block
-
-440070137022013 and census blocks 440070137022007, 440070137022008, and
-
-440070137023011 to Aqueduct Rd; thence easterly on Aqueduct Rd to Eden Park Dr; thence
-
-northerly on Eden Park Dr to Waterman Ave; thence easterly on Waterman Ave to Oakland Ave;
-
-thence easterly on Oakland Ave to Glengrove Ave; thence northwesterly on Glengrove Ave to
-
-Waterman Ave; thence easterly on Waterman Ave to Autumn St; thence northerly on Autumn St
-
-to Blackamore Ave; thence easterly on Blackamore Ave to Pontiac Ave; thence southerly on
-
-Pontiac Ave to Rockland Ave; thence southeasterly on Rockland Ave to Forest Ave; thence
-
-southerly on Forest Ave to the New York New Haven and Hartford RR; thence westerly on the
-
-New York New Haven and Hartford RR to the Pawtuxet River; thence southeasterly on to the
-
-Pawtuxet River to Cranston -- Warwick boundary line; thence southwesterly on the Cranston --
-
-Warwick boundary line to State Highway 37; thence westerly on State Highway 37 to the New
-
-York New Haven and Hartford RR; thence southerly on the New York New Haven and Hartford
-
-RR to the Cranston -- Warwick boundary line; thence westerly on the Cranston -- Warwick
-
-boundary line to the point of origin.
-
-The twenty-seventh senatorial district shall consist of all of that part of the city of West
-
-Warwick bounded by a line beginning where the Cranston -- West Warwick boundary line and
-
-Natick Rd; thence southerly on Natick Rd to Wakefield St; thence easterly on Wakefield St to
-
-Wilson St; thence southerly on Wilson St to Prospect Hill Ave; thence easterly on Prospect Hill
-
-Ave to Providence St; thence southerly on Providence St to Market St; thence easterly on Market
-
-St to census block 440030205002025; thence southwesterly on the boundary line between census
-
-blocks 440030205002025 and 440030223002027 to Providence St and the West Warwick --
-
-Warwick boundary line; thence northeasterly on the West Warwick -- Warwick boundary line to
-
-the Cranston -- West Warwick boundary line; thence westerly on the Cranston -- West Warwick
-
-boundary line to the point of origin.
-
-Twenty-eighth district: The twenty-eighth senatorial district shall consist of all of that part
-
-of the city of Cranston bounded by a line beginning at the place where the Providence -- Cranston
-
-boundary line and the boundary line between census blocks 440070141001000 and
-
-440070141003000; thence easterly on the boundary line between census blocks 440070141001000
-
-and 440070141003000 to the bike path following the former Hartford RR; thence southwesterly on
-
-the bike path following the former Hartford RR to Park Ave; thence easterly on Park Ave to Roslyn
-
-Ave; thence southerly on Roslyn Ave to Garland Ave; thence easterly on Garland Ave to
-
-Knollwood Ave; thence southerly on Knollwood Ave to Riverfarm Rd; thence southeasterly on
-
-Riverfarm Rd to Reservoir Ave; thence southwesterly on Reservoir Ave to Bridgeton Rd; thence
-
-southeasterly on Bridgeton Rd to Muriel St; thence easterly on Muriel St and continuing on the
-
-boundary line between census block 440070137022013 and census blocks 440070137022007,
-
-440070137022008, and 440070137023011 to Aqueduct Rd; thence easterly on Aqueduct Rd to
-
-Eden Park Dr; thence northerly on Eden Park Dr to Waterman Ave; thence easterly on Waterman
-
-Ave to Oakland Ave; thence easterly on Oakland Ave to Glengrove Ave; thence northwesterly on
-
-Glengrove Ave to Waterman Ave; thence easterly on Waterman Ave to Autumn St; thence
-
-northerly on Autumn St to Blackamore Ave; thence easterly on Blackamore Ave to Pontiac Ave;
-
-thence southerly on Pontiac Ave to Rockland Ave; thence southeasterly on Rockland Ave to Forest
-
-Ave; thence southerly on Forest Ave to the New York New Haven and Hartford RR; thence
-
-westerly on the New York New Haven and Hartford RR the Pawtuxet River; thence southeasterly
-
-on the unnamed stream between census blocks 440070138002012 and 4400070138003010 on the
-
-Pawtuxet River to Cranston -- Warwick boundary line; thence easterly on the Cranston -- Warwick
-
-boundary line to the East Providence-Narragansett Bay; thence northerly on the East Providence -
-
-- Cranston boundary line to the Providence -- Cranston boundary line; thence westerly and
-
-southerly on the Providence -- Cranston boundary line to the point of origin.
-
-The twenty-eighth senatorial district shall also consist of all of that part of the city of
-
-Providence bounded by a line beginning at the Providence -- Cranston boundary line and
-
-Narragansett Blvd; thence northerly on Narragansett Blvd to Indiana Ave; thence easterly on
-
-Indiana Ave to Michigan Ave; thence northerly on Michigan Ave to New York Ave; thence
-
-westerly on New York Ave to Tennessee Ave; thence northerly on Tennessee Ave to Chapman St;
-
-thence westerly on Chapman St to Allens Ave; thence northerly on Allens Ave to the New York
-
-New Haven and Hartford RR; thence northeasterly on the New York New Haven and Hartford RR
-
-and its extension to the Providence -- East Providence boundary line; thence southeasterly and
-
-westerly on the Providence -- East Providence boundary line to the Providence -- Cranston
-
-boundary line; thence westerly on the Providence -- Cranston boundary line to the point of origin.
-
-Twenty-ninth district: The twenty-ninth senatorial district shall consist of all of that part of
-
-the city of Warwick bounded by a line beginning at the place where Lockwood Brook enters
-
-Narragansett Bay; thence westerly on Lockwood Brook to Old Mill Brook; thence southwesterly
-
-on Old Mill Brook to Buckeye Brook; thence northwesterly on Buckeye Brook to Warwick Ave;
-
-thence southerly on Warwick Ave to Sandy Ln; thence southwesterly on Sandy Ln to W Shore Rd;
-
-thence westerly on W Shore Rd to Main Ave; thence northwesterly on Main Ave to census block
-
-440039800001018; thence northeasterly on the boundary line between census blocks
-
-440039800001018 and 440039800001000 to Strawberry Field Rd; thence westerly on Strawberry
-
-Field Rd to census block 440039800001019; thence northerly on the boundary line between census
-
-blocks 440039800001019 and 440039800001000; thence westerly on the boundary line between
-
-census blocks 440039800001020 and 440039800001009 to the southern side of the Airport
-
-Connector Rd; thence westerly on the southern side of the Airport Connector Rd to Post Rd; thence
-
-northeasterly on Post Rd to Newfield Ave; thence northwesterly on Newfield Ave to Northampton
-
-St; thence northwesterly on Northampton St to Bourbon Pl; thence easterly on Bourbon Pl to
-
-Dryden Blvd; thence easterly on Dryden Blvd to Tennyson Rd; thence northerly on Tennyson Rd
-
-to Dryden Blvd; thence easterly on Dryden Blvd to Warwick Ave; thence southerly on Warwick
-
-Ave to Washington St; thence northeasterly on Washington St to Tyler St; thence southeasterly on
-
-Tyler St to Tilden Ave; thence southerly on Tilden Ave to Harrison Ave; thence easterly on
-
-Harrison Ave to Fair St; thence southerly on Fair St to Longwood Ave; thence northeasterly on
-
-Longwood Ave to Canonchet Ave; thence easterly on Canonchet Ave and its extension to census
-
-block 440030210022026; thence southeasterly on the boundary line between census blocks
-
-440030210022026 and 440030210024004 to Narragansett Bay and the Cranston -- Warwick
-
-boundary line; thence southerly on the shoreline to the point of origin.
-
-Thirtieth district: The thirtieth senatorial district shall consist of all of that part of the city
-
-of Warwick bounded by a line beginning at the place where Lockwood Brook enters Narragansett
-
-Bay; thence westerly on Lockwood Brook to Old Mill Brook; thence southwesterly on Old Mill
-
-Brook to Buckeye Brook; thence northwesterly on Buckeye Brook to Warwick Ave; thence
-
-southerly on Warwick Ave to Sandy Ln; thence southwesterly on Sandy Ln to W Shore Rd; thence
-
-westerly on W Shore Rd to Main Ave; thence northwesterly on Main Ave to census block
-
-440039800001018; thence northeasterly on the boundary line between census blocks
-
-440039800001018 and 440039800001000 to Strawberry Field Rd; thence westerly on Strawberry
-
-Field Rd to census block 440039800001019; thence northerly on the boundary line between census
-
-blocks 440039800001019 and 440039800001000; thence westerly on the boundary line between
-
-census blocks 440039800001020 and 440039800001009 to the southern side of the Airport
-
-Connector Rd; thence westerly on the southern side of the Airport Connector Rd to Post Rd; thence
-
-northeasterly on Post Rd to State Highway 37; then northwesterly on State Highway 37 to the New
-
-York New Haven and Hartford RR; thence southerly on the New York New Haven and Hartford
-
-RR to the Post Rd extension; thence westerly on the Post Rd extension to Brownlee Blvd; thence
-
-northerly on Brownlee Blvd to Crest Ave; thence westerly on Crest Ave to Post Rd; thence
-
-southwesterly on Post Rd to the intersection of census block 440030220002004 and
-
-440030221004016 to Greenwich Ave; thence southerly on Greenwich Ave to Post Rd; thence
-
-southerly on Post Rd to the Warwick -- East Greenwich boundary line; thence easterly on the
-
-Warwick -- East Greenwich boundary line to Greenwich Bay; thence northerly and easterly around
-
-the shoreline to the point of origin.
-
-The thirtieth senatorial district shall also consist of all that part of the city of Warwick
-
-known as Potowomut or Potowomut Neck.
-
-Thirty-first district: The thirty-first senatorial district shall consist of all of that part of the
-
-city of Warwick bounded by a line beginning at the Warwick -- East Greenwich boundary line and
-
-Post Rd; thence northerly on Post Rd to Greenwich Ave; thence northerly on Greenwich Ave to the
-
-unnamed stream connecting to the southern shoreline of Gorton Pond; thence easterly on the
-
-southern shoreline of Gorton Pond to the intersection of census blocks 440030220002004 and
-
-440030221004016; thence southerly on the boundary line between census blocks
-
-440030220002004 and 440030221004016 to Post Rd; thence northerly on Post Rd to Crest Ave;
-
-thence easterly on Crest Ave to Brownlee Blvd; thence southerly on Brownlee Blvd to the Post Rd
-
-extension; thence easterly on the Post Rd extension to the New York New Haven and Hartford RR;
-
-thence northerly on the New York New Haven and Hartford RR to State Highway 37; thence
-
-southeasterly on State Highway 37 to Post Rd; thence northeasterly on Post Rd to Newfield Ave;
-
-thence northwesterly on Newfield Ave to Northampton St; thence northwesterly on Northampton
-
-St to Bourbon Pl; thence easterly on Bourbon Pl to Dryden Blvd; thence easterly on Dryden Blvd
-
-to Tennyson Rd; thence northerly on Tennyson Rd to Dryden Blvd; thence easterly on Dryden Blvd
-
-to Warwick Ave; thence southerly on Warwick Ave to Washington St; thence northeasterly on
-
-Washington St to Tyler St; thence southeasterly on Tyler St to Tilden Ave; thence southerly on
-
-Tilden Ave to Harrison Ave; thence easterly on Harrison Ave to Fair St; thence southerly on Fair
-
-St to Longwood Ave; thence northeasterly on Longwood Ave to Canonchet Ave; thence easterly
-
-on Canonchet Ave and its extension into Narragansett Bay and the Cranston -- Warwick boundary
-
-line; thence northerly and westerly on the Cranston -- Warwick boundary line to the West Warwick
-
--- Warwick boundary line; thence southerly on the West Warwick -- Warwick boundary line to the
-
-Warwick -- East Greenwich boundary line; then easterly on the Warwick -- East Greenwich
-
-boundary line to the point of origin.
-
-The thirty-first senatorial district shall also consist of all of that part of the city of Cranston
-
-bounded by a line beginning at the Cranston -- Warwick boundary line and State Highway 37;
-
-thence westerly on State Highway 37 to New York New Haven and Hartford RR; thence southerly
-
-on New York New Haven and Hartford RR to the Cranston -- Warwick boundary line; thence
-
-northeasterly on the Cranston -- Warwick boundary line to the point of origin.
-
-Thirty-second district: The thirty-second senatorial district shall consist of all of the town
-
-of Barrington.
-
-The thirty-second senatorial district shall also consist of all of that part of the city of East
-
-Providence bounded by a line beginning at the East Providence -- Barrington boundary line and
-
-Wampanoag Trail; thence northwesterly on Wampanoag Trail to Forbes St; thence southwesterly
-
-on Forbes St to Willett Ave; thence southerly on Willett Ave to Kingsford Ave; thence easterly on
-
-Kingsford Ave to Somerset Ave; thence southerly on Somerset Ave to Burnside Ave; thence
-
-easterly on Burnside Ave to Meadowcrest Dr; thence southerly on Meadowcrest Dr to Woodbine
-
-St; thence southerly on Woodbine St to Willett Ave; thence southeasterly on Willett Ave to Rounds
-
-Ave; thence easterly on Rounds Ave to Grassy Plain Rd; thence easterly on Grassy Plain Rd to
-
-Ormond Dr; thence southeasterly on Ormond Dr to the East Providence -- Barrington boundary
-
-line; thence southwesterly on the East Providence -- Barrington boundary line to Willett Ave;
-
-thence westerly on Willett Ave to Crescent View Ave; thence westerly on Crescent View and its
-
-extension to Beach Rd; thence westerly on Beach Rd to Narragansett Bay and its extension; thence
-
-southerly and easterly on the shoreline to the East Providence -- Barrington boundary line; thence
-
-northeasterly on the East Providence -- Barrington boundary line to the point of origin.
-
-The thirty-second senatorial district shall also consist of all of that part of the town of
-
-Bristol bounded by a line beginning at the Bristol-Warren boundary line and Hope St; thence
-
-southerly on Hope St to Tupelo St; thence easterly on Tupelo St to Metacom Ave; thence southerly
-
-on Metacom Ave to Chestnut St; thence easterly on Chestnut St to Sherry Ave; thence southerly
-
-on Sherry Ave to Perry St; thence westerly on Perry St Thompson Ave; thence southerly on
-
-Thompson Ave to Bay View Ave; thence easterly on Bay View Ave to Alma Ave; thence southerly
-
-on Alma Ave to Roma St; thence westerly on Roma St to Gray St; thence southerly on Gray St to
-
-Franklin St; thence westerly on Franklin St to Thames St; thence southerly on Thames St to State
-
-St; thence westerly on State St and its extension into Bristol Harbor; thence southerly to the Bristol-
-
-Portsmouth boundary line to the point of origin.
-
-Thirty-third district: The thirty-third senatorial district shall consist of all of the town of
-
-Coventry bounded by a line beginning at the Coventry -- West Greenwich boundary line and
-
-Victory Hwy; thence northerly on Victory Hwy to Washington Secondary Track; thence easterly
-
-on Washington Secondary Track to Quidnick Brook; thence easterly on Quidnick Brook to
-
-Coventry Center Pond; thence easterly on the southern and eastern shoreline of Coventry Center
-
-Pond to census block 440030207022028; thence northeasterly on the boundary line between census
-
-blocks 440030207022028 and 440030207022031 to Phillips Hill Rd; thence northerly on Phillips
-
-Hill Rd to Flat River Rd; thence easterly on Flat River Road to Flat River Reservoir; thence easterly
-
-on the midpoint of Flat River Reservoir to the Mishnock River; thence southwesterly on the
-
-Mishnock River to Tiogue Ave; thence easterly on Tiogue Ave to census block 440030206022024;
-
-thence northeasterly on the boundary line between census blocks 440030206022016 and
-
-440030206022024 to S Main St; thence northeasterly on S Main St to Rathbun St; thence
-
-northeasterly on Rathbun St to Wood St; thence easterly on Wood St to Sandy Bottom Rd; thence
-
-northerly on Sandy Bottom Rd to Washington St; thence northeasterly on Washington St to Knotty
-
-Oak Rd; thence northerly on Knotty Oak Rd to the Scituate -- Coventry boundary line; thence
-
-easterly on the Scituate -- Coventry boundary line to the Coventry -- West Warwick boundary line;
-
-thence southerly on the Coventry -- West Warwick boundary line to the Coventry -- East Greenwich
-
-boundary line; thence westerly on the Coventry -- East Greenwich boundary line to the Coventry -
-
-- West Greenwich boundary line; thence westerly on the Coventry -- West Greenwich boundary
-
-line to the point of origin.
-
-The thirty-third senatorial district shall also consist of all of that part of the town of West
-
-Greenwich bounded by a line beginning where the West Greenwich -- Exeter boundary line and I-
-
-95; thence northerly on I-95 to Victory Highway; thence northwesterly on Victory Highway to Old
-
-Raccoon Hill Rd; thence easterly on Old Raccoon Hill Rd to Tanglewood Dr; thence northerly on
-
-Tanglewood Dr to Robin Hollow Rd; thence southeasterly on Robin Hollow Rd to Fry Pond Rd;
-
-thence northerly on Fry Pond Rd to Sharpe St; thence easterly on Sharpe St to Weaver Hill Rd;
-
-thence easterly on Weaver Hill Rd to Big River Rd; thence northeasterly on Big River Rd and its
-
-extension to the Big River; thence southerly on the Big River to I-95; thence easterly on I-95 to
-
-Nooseneck Hill Rd; thence northerly on Nooseneck Hill Rd to the Coventry -- West Greenwich
-
-boundary line; thence easterly on the Coventry -- West Greenwich boundary line to the West
-
-Greenwich -- East Greenwich boundary line; thence southerly on the West Greenwich -- East
-
-Greenwich boundary line to the West Greenwich -- Exeter boundary line; thence westerly on the
-
-West Greenwich -- Exeter boundary line to the point of origin.
-
-The thirty-third senatorial district shall also consist of all of that part of the town of East
-
-Greenwich bounded by a line beginning where the West Greenwich -- East Greenwich boundary
-
-line and Middle Rd; thence easterly on Middle Rd to Shippeetown Rd; thence northerly on
-
-Shippeetown Rd to I-95; thence northeasterly on I-95 to the West Warwick -- East Greenwich
-
-boundary line; thence westerly on the West Warwick -- East Greenwich boundary line to the
-
-Coventry -- East Greenwich boundary line; thence westerly on the Coventry -- East Greenwich
-
-boundary line to the West Greenwich -- East Greenwich boundary line; thence southerly on the
-
-West Greenwich -- East Greenwich boundary line to the point of origin.
-
-Thirty-fourth district: The thirty-fourth senatorial district shall consist of all of the town of
-
-Exeter.
-
-The thirty-fourth senatorial district shall also consist of all of the town of Richmond.
-
-The thirty-fourth senatorial district shall also consist of all of the town of Hopkinton.
-
-The thirty-fourth senatorial district shall also consist of all of that part of the town of West
-
-Greenwich bounded by a line beginning at the Rhode Island -- Connecticut boundary line and
-
-Bailey Pond Rd; thence easterly on Bailey Pond Rd to Hazard Rd; thence northerly on Hazard Rd
-
-to Muddy Brook Rd; thence easterly on Muddy Brook Rd to Coney Brook; thence southeasterly on
-
-Coney Brook to census block 440030208003016; thence northeasterly on the unnamed brook
-
-between census blocks 440030208003015 and 440030208003016 to Hudson Pond Rd; thence
-
-southeasterly on Hudson Pond Rd to Liberty Hill Rd; thence northeasterly on Liberty Hill Rd to
-
-Plain Meeting House Rd; thence easterly on Plain Meeting House Rd to Acid Factory Brook; thence
-
-southerly on Acid Factory Brook to Eisenhower Lake; thence on the northern and the eastern
-
-shoreline of Eisenhower Lake to census block 440030208003052; thence easterly on the
-
-unidentified street between census block 440030208003041 and census blocks 440030208003052
-
-and 440030208003051 to John Potter Rd; thence southeasterly on John Potter Rd to Matteson Plain
-
-Rd; thence northerly on Matteson Plain Rd to Browns Corner Rd; thence northeasterly on Browns
-
-Corner Rd to Victory Hwy; thence southerly on Victory Hwy to Linden Ln; thence easterly on
-
-Linden Ln to Regina Dr; thence southeasterly on Regina Dr to Fry Pond Rd; thence southerly on
-
-Fry Pond Rd to Robin Hollow Rd; thence northwesterly on Robin Hollow Rd to Tanglewood Dr;
-
-thence southerly on Tanglewood Dr to Old Raccoon Hill Rd; thence westerly on Old Raccoon Hill
-
-Rd to Victory Highway; thence southeasterly on Victory Highway to I-95; thence southerly on I-
-
-95 to the West Greenwich -- Exeter boundary line; thence westerly on the West Greenwich -- Exeter
-
-boundary line to the Rhode Island -- Connecticut boundary line; thence northerly on the Rhode
-
-Island -- Connecticut boundary line to the point of origin.
-
-The thirty-fourth senatorial district shall also consist of all of that part of the town of
-
-Charlestown bounded by a line beginning at the point where the Westerly -- Charlestown boundary
-
-line and Buckeye Brook Rd; thence northeasterly on Buckeye Brook Rd to Poquiant Brook; thence
-
-southeasterly on Poquiant Brook to Watchaug Pond; thence around the western, southern, and
-
-eastern shoreline of Watchaug Pond to census block 440090511013012; thence northeasterly on
-
-the boundary line between census blocks 440090511013012 and 440090511013022 to Quail Ln;
-
-thence northeasterly on Quail Ln to Kings Factory Rd; thence northwesterly on Kings Factory Rd
-
-to Burdicks Rd; thence northeasterly on Burdicks Rd to census block 440090511014104; thence
-
-easterly and southerly on the boundary line between census blocks 440090511014102 and
-
-440090511014104 to Burdicks Rd; thence southeasterly on Burdicks Rd to Deep Pond Access Rd;
-
-thence northerly on Deep Pond Access Rd to census block 440090511014092; thence southeasterly
-
-and northeasterly on the boundary line between census blocks 440090511014092 and
-
-440090511014101, 440090511014110, to the northern shoreline of Deep Pond; thence northerly
-
-and easterly on the northern shoreline of Deep Pond to Wood Trail; thence northeasterly on Wood
-
-Trail to Schoolhouse Pond Rd; thence easterly on Schoolhouse Pond Rd to census block
-
-440090511014081; thence northeasterly on the boundary line between census blocks
-
-440090511014080 and 440090511014081 to Lewis Trail; thence easterly on Lewis Trail to South
-
-County Trail; thence southerly on South County Trail to Post Rd; thence easterly on Post Rd to the
-
-Charlestown -- South Kingstown boundary line; thence northerly and westerly on the Charlestown
-
--- South Kingstown boundary line to the Richmond -- Charlestown boundary line; thence westerly
-
-on the Richmond -- Charlestown boundary line to the Hopkinton -- Charlestown boundary line;
-
-thence southerly on the Hopkinton -- Charlestown boundary line to the Westerly -- Charlestown
-
-boundary line; thence southerly on the Westerly -- Charlestown boundary line to the point of origin.
-
-Thirty-fifth district: The thirty-fifth senatorial district shall consist of all of that part of the
-
-town of East Greenwich bounded by a line beginning at the West Greenwich -- East Greenwich
-
-boundary line and Middle Rd; thence easterly on Middle Rd to Shippeetown Rd; thence northerly
-
-on Shippeetown Rd to I-95; thence northeasterly on I-95 to the West Warwick -- East Greenwich
-
-boundary line; thence easterly on the West Warwick -- East Greenwich boundary line to the
-
-Warwick -- East Greenwich boundary line; thence easterly and southerly on the Warwick -- East
-
-Greenwich boundary line to the East Greenwich -- North Kingstown boundary line; thence
-
-southerly and westerly on the East Greenwich -- North Kingstown boundary line to the East
-
-Greenwich -- Exeter boundary line; thence westerly on the East Greenwich -- Exeter boundary line
-
-to the West Greenwich -- East Greenwich boundary line; thence northerly on the West Greenwich
-
--- East Greenwich boundary line to the point of origin.
-
-The thirty-fifth senatorial district shall also consist of all of that part of the town of North
-
-Kingstown bounded by a line beginning at the place where the East Greenwich -- North Kingstown
-
-boundary line and State Highway 4; thence southerly on State Highway 4 to Oak Hill Rd; thence
-
-westerly on Oak Hill Rd to Lafayette Rd; thence southwesterly on Lafayette Rd to Exeter Rd;
-
-thence easterly on Exeter Rd to Indian Corner Rd; thence easterly on Indian Corner Rd to W
-
-Allenton Rd; thence northeasterly on W Allenton Rd to State Highway 4; thence southeasterly on
-
-State Highway 4 to US Highway 1; thence southerly on US Highway 1 to State Highway 138;
-
-thence easterly on State Highway 138 to the Mattatuxet River; thence southeasterly on the
-
-Mattatuxet River to Carr Pond; thence southeasterly on the southern shoreline of Carr Pond to the
-
-Pettaquamscutt River; thence southerly on the Pettaquamscutt River to the North Kingstown --
-
-Narragansett boundary line; thence westerly on the North Kingstown -- Narragansett boundary line
-
-to the Exeter -- North Kingstown boundary line; thence northerly on the Exeter -- North Kingstown
-
-boundary line to the East Greenwich -- North Kingstown boundary line; thence easterly on the East
-
-Greenwich -- North Kingstown boundary line to the point of origin.
-
-The thirty-fifth senatorial district shall also consist of all of that part of the town of South
-
-Kingstown bounded by a line beginning at the place where the North Kingstown -- South
-
-Kingstown boundary line and US Highway 1; thence southerly on US Highway 1 to the South
-
-Kingstown -- Narragansett boundary line; thence northeasterly on the South Kingstown --
-
-Narragansett boundary line to the North Kingstown -- South Kingstown boundary line; thence
-
-westerly on the North Kingstown -- South Kingstown boundary line to the point of origin.
-
-The thirty-fifth senatorial district shall also consist of all of that part of the town of
-
-Narragansett bounded by a line beginning at the place where the South Kingstown -- Narragansett
-
-boundary line and The Narrows; thence southeasterly through The Narrows to Narragansett Bay
-
-and the Rhode Island boundary line; thence southerly and westerly on the Rhode Island boundary
-
-line to the South Kingstown -- Narragansett boundary line; thence northerly on the South
-
-Kingstown -- Narragansett boundary line to the point of origin.
-
-Thirty-sixth district: The thirty-sixth senatorial district shall consist of all of that part of the
-
-town of North Kingstown bounded by a line beginning at the place where the East Greenwich --
-
-North Kingstown boundary line and State Highway 4; thence southerly on State Highway 4 to Oak
-
-Hill Rd; thence westerly on Oak Hill Rd to Lafayette Rd; thence southwesterly on Lafayette Rd to
-
-Exeter Rd; thence easterly on Exeter Rd to Indian Corner Rd; thence easterly on Indian Corner Rd
-
-to W Allenton Rd; thence northeasterly on W Allenton Rd to State Highway 4; thence southeasterly
-
-on State Highway 4 to US Highway 1; thence southerly on US Highway 1 to State Highway 138;
-
-thence easterly on State Highway 138 to the Mattatuxet River; thence southeasterly on the
-
-Mattatuxet River to Carr Pond; thence southeasterly on the southern shoreline of Carr Pond to the
-
-Pettaquamscutt River; thence southerly on the Pettaquamscutt River to the North Kingstown --
-
-Narragansett boundary line; thence easterly on the North Kingstown -- Narragansett boundary line
-
-to the North Kingstown-Jamestown boundary line to the Warwick -- North Kingstown boundary
-
-line; thence southwesterly on the Warwick -- North Kingstown boundary line to the East Greenwich
-
--- North Kingstown boundary line; then southerly and westerly on the East Greenwich -- North
-
-Kingstown boundary line to the point of origin.
-
-The thirty-sixth senatorial district shall also consist of all of that part of the town of
-
-Narragansett bounded by a line beginning at the place where the South Kingstown -- Narragansett
-
-boundary line and The Narrows; thence southeasterly through The Narrows to Narragansett Bay
-
-and the Rhode Island boundary line; thence northerly and westerly on the Rhode Island boundary
-
-line to the North Kingstown -- Narragansett boundary line; thence westerly on the North Kingstown
-
--- Narragansett boundary line to the South Kingstown -- Narragansett boundary line; thence
-
-southerly on the South Kingstown -- Narragansett boundary line to the point of origin.
-
-Thirty-seventh district: The thirty-seventh senatorial district shall consist of all of that part
-
-of the town of South Kingstown bounded by a line beginning at the place where the North
-
-Kingstown -- South Kingstown boundary line and US Highway 1; thence southerly on US Highway
-
-1 to the South Kingstown -- Narragansett boundary line; thence southwesterly on the South
-
-Kingstown -- Narragansett boundary line and its extension to the point where Rhode Island bounds
-
-New Shoreham; thence northerly from the point where Rhode Island bounds New Shoreham to an
-
-extension of a private road that separates census blocks 440090513024001 and 440090513024017
-
-to Cards Pond Rd; thence easterly on Cards Pond Rd to Matunuck Beach Rd; thence southerly on
-
-Matunuck Beach Rd to Community Dr; thence easterly on Community Dr to census block
-
-440090513021012; thence northerly on the unnamed road between census blocks
-
-440090513021039 and 440090513021012 to Atlantic Ave; thence easterly on Atlantic Ave to
-
-Potter Pond; thence around the southern and eastern shorelines of Potter Pond to census block
-
-440090513021007; thence southerly and northwesterly on the boundary line between census blocks
-
-440090513021007 and 440090513021001 to US Highway 1; thence westerly on US Highway 1 to
-
-the Charlestown -- South Kingstown boundary line; thence northerly on the Charlestown -- South
-
-Kingstown boundary line to the Richmond -- South Kingstown boundary line; thence northerly on
-
-the Richmond -- South Kingstown boundary line to the Exeter -- South Kingstown boundary line;
-
-thence southeasterly on the Exeter -- South Kingstown boundary line to the North Kingstown --
-
-South Kingstown boundary line; thence easterly on the North Kingstown -- South Kingstown
-
-boundary line to the point of origin.
-
-The thirty-seventh senatorial district shall also consist of all of the town of New Shoreham.
-
-Thirty-eighth district: The thirty-eighth senatorial district shall consist of all the town of
-
-Westerly.
-
-The thirty-eighth senatorial district shall also consist of all of that part of the town of
-
-Charlestown bounded by a line beginning at the point where the Westerly -- Charlestown boundary
-
-line and Buckeye Brook Rd; thence northeasterly on Buckeye Brook Rd to Poquiant Brook; thence
-
-southeasterly on Poquiant Brook to Watchaug Pond; thence around the western, southern, and
-
-eastern shoreline of Watchaug Pond to census block 440090511013012; thence northeasterly on
-
-the boundary line between census blocks 440090511013012 and 440090511013022 to Quail Ln;
-
-thence northeasterly on Quail Ln to Kings Factory Rd; thence northwesterly on Kings Factory Rd
-
-to Burdicks Rd; thence northeasterly on Burdicks Rd to census block 440090511014104; thence
-
-easterly and southerly on the boundary line between census blocks 440090511014102 and
-
-440090511014104 to Burdicks Rd; thence southeasterly on Burdicks Rd to Deep Pond Access Rd;
-
-thence northerly on Deep Pond Access Rd to census block 440090511014092; thence southeasterly
-
-and northeasterly on the boundary line between census block 440090511014092 and
-
-440090511014110, to the northern shoreline of Deep Pond; thence northerly and easterly on the
-
-northern shoreline of Deep Pond to Wood Trail; thence northeasterly on Wood Trail to Schoolhouse
-
-Pond Rd; thence easterly on Schoolhouse Pond Rd to census block 440090511014081; thence
-
-northeasterly on the boundary line between census blocks 440090511014080 and
-
-440090511014081 to Lewis Trail; thence easterly on Lewis Trail to South County Trail; thence
-
-southerly on South County Trail to Post Rd; thence easterly on Post Rd to the Charlestown -- South
-
-Kingstown boundary line; thence southerly on the Charlestown -- South Kingstown boundary line
-
-to the Atlantic Ocean; thence westerly on the town boundary to the Westerly -- Charlestown
-
-boundary line; thence northerly on the Westerly -- Charlestown boundary line to the point of origin.
-
-The thirty-eighth senatorial district shall also consist of all of that part of the town of South
-
-Kingstown bounded by a line beginning at the Charlestown -- South Kingstown boundary line and
-
-US Highway 1; thence easterly on US Highway 1 to census block 440090513021001; thence
-
-southeasterly on the boundary line between census blocks 440090513021001 and
-
-440090513021007 to Potter Pond; thence southerly around the eastern and southern shoreline of
-
-Potter Pond to the extension of Atlantic Ave; thence westerly on Atlantic Ave to census block
-
-440090513021039; thence southerly on the unnamed road between census blocks
-
-440090513021039 and 440090513021012 to Community Dr; thence westerly on Community Dr
-
-to Matunuck Beach Rd; thence northerly on Matunuck Beach Rd to Cards Pond Rd; thence westerly
-
-on Cards Pond Rd to census block 440090513024017; thence southerly on the unnamed private rd
-
-between census block 440090513024001 and 440090513024017 and its extension to the Atlantic
-
-Ocean; thence westerly on the shoreline to the Charlestown -- South Kingstown boundary line;
-
-thence northerly on the Charlestown -- South Kingstown boundary line to the point of origin.
-
-SECTION 2. Chapter 22-1 of the General Laws entitled "Composition of Senate" is hereby
-
-amended by adding thereto the following sections:
-
-22-1-1. Composition of senate.
-
-Commencing on the first Tuesday in January, 2023, the senate shall consist of thirty-eight
-
-(38) senators, one senator being elected from each of the senatorial districts into which the state is
-
-divided in § 22-1-2.
-
-22-1-2. Districts.
-
-The state is hereby divided into thirty-eight (38) senatorial districts bounded and described
-
-as follows:
-
-(1) It is understood and intended that for the purpose of this section a line described as
-
-running on, on, to or through any street (including road, avenue, lane, way, parkway, expressway,
-
-divided highway, state route or interstate route, or trail), stream or river, is intended to mean the
-
-center line of that street, stream or river, and a line described as the shoreline is intended to mean
-
-the line on the mean low water level, and a feature extension is intended to mean the imaginary
-
-straight-line extension from the end of a map feature, usually a street or road, to another feature, as
-
-for example, from the end of a dead-end street to a nearby river, in all instances, unless it shall be
-
-otherwise specified.
-
-(2) It is further understood and intended that for the purpose of this section, the districts
-
-described in this section shall be composed of United States census geography (tracts and blocks),
-
-as defined by the 2020 version of the "TIGER" files from the United States Census Bureau, whose
-
-boundaries correspond to the below metes and bounds set forth in this section and which are hereby
-
-made a part of this chapter. A listing of which census blocks are contained within each district shall
-
-be deemed to be incorporated by reference.
-
-(3)(i) It is further understood and intended that for the purpose of this section, the districts
-
-will be depicted on thirty-nine (39) maps known as Senate Plan D -- Substitute A, compiled by
-
-Election Data Services, Inc. for each city and town, and hereinafter may be referred to as town
-
-maps.
-
-(ii) The secretary of state shall keep a copy of each set of the foregoing maps and a copy
-
-of the census tract and block listing available for inspection during ordinary business hours at his
-
-or her office. The secretary of state shall furnish each city and town a copy of the town map covering
-
-that particular city or town within ten (10) days from the passage of this act.
-
-(iii) For purposes of this title, references to "tract" or "CT" shall mean "census tract," as
-
-that demographic unit is established by the United States Bureau of the census for the 2020 census
-
-as described by maps and publications of the bureau. References to "block," "blocks," or "block
-
-"groups," refer to those demographic units as established by the United States Census Bureau for
-
-the 2020 census as described by maps and publications of the bureau.
-
-(iv) Any reference to a "city or town," "city or town boundaries," or "city or town limits"
-
-shall refer to the boundaries or limits of the particular city or town as defined by the 2020 version
-
-of the "TIGER" files from the United States Census Bureau.
-
-(v) In the census tract and block listing, the first two (2) digits of a census description shall
-
-refer to the State of Rhode Island (44), the next three (3) digits of a census description shall refer
-
-to the county in which the district lies. Bristol county carries the code 001; Kent county carries the
-
-code 003; Newport county carries the code 005; Providence county carries the code 007; and
-
-Washington county carries the code 009. The next six (6) digits refer to the census tract within the
-
-county set forth in the description. The last four (4) digits refer to the census block within the census
-
-tract. "TIGER" is an acronym for the computer readable geographic data base that automates the
-
-mapping and related geographic activities required to support the United States' Census Bureau's
-
-census and survey programs and stands for "Topologically Integrated Geographic Encoding and
-
-Referencing."
-
-(vi) If any census tract, block, block group, or enumeration district is omitted, listed more
-
-than once, or is only partially provided for, it is intended that the districts be defined in such a
-
-manner as to not omit any area of Rhode Island from a district and to comply with the standard of
-
-Articles VII and VIII of the Rhode Island Constitution requiring that districts be reasonably equal.
-
-In order to carry out the intent of the general assembly as expressed in this section the secretary of
-
-state shall, if necessary, undertake measures to insure compliance with this section.
-
-(vii) In the event of a discrepancy between the metes and bounds description, the
-
-description of census tracts and blocks, and the maps which shall be on file with the secretary of
-
-state, then the listing of census tracts and blocks shall take precedence and be controlling.
-
-First district : The first senatorial district shall consist of all that part of the city of
-
-Providence bounded by a line beginning at the I-95 ramp and Memorial Blvd; thence easterly on
-
-Memorial Blvd to Exchange St; thence northwesterly on Exchange St to Railroad St; thence
-
-northeasterly on Railroad St to the eastern boundary line of Providence Amtrak Station and the
-
-New York New Haven and Hartford RR; thence northerly on New York New Haven and Hartford
-
-RR to I-95; thence northeasterly on I-95 to the Providence -- Pawtucket boundary line; thence
-
-westerly on the Providence -- Pawtucket boundary line to the Providence -- North Providence
-
-boundary line; thence westerly on the Providence -- North Providence boundary line to State Route
-
-146; thence southerly on State Route 146 to Branch Ave; thence westerly on Branch Ave to Moy
-
-St; thence southerly on Moy St to Concannon St; thence westerly on Concannon St to Douglas
-
-Ave; thence southeasterly on Douglas Ave to River Ave; thence southerly on River Ave to
-
-Chalkstone Ave; thence northeasterly on Chalkstone Ave to Lisbon St; thence southeasterly on
-
-Lisbon St to Berkley St; thence southwesterly on Berkley St to Robin St; thence southeasterly on
-
-Robin St to Prescott St; thence northeasterly on Prescott St to Wolcott St; thence southeasterly on
-
-Wolcott St to Valley St; thence northeasterly on Valley St to Pleasant Valley Pkwy; thence
-
-southeasterly on Pleasant Valley Pkwy to Woonasquatucket River; thence easterly on
-
-Woonasquatucket River to I-95; thence southerly on I-95 to the point of origin.
-
-Second district : The second senatorial district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at I-95 and the Providence -- Cranston boundary line;
-
-thence westerly and northwesterly on the Providence -- Cranston boundary line to Webster Ave;
-
-thence northerly on Webster Ave to Plainfield St; thence westerly on Plainfield St to Ralph St;
-
-thence northerly on Ralph St to Eastwood Ave; thence westerly on Eastwood Ave to Laurel Hill
-
-Ave; thence northerly on Laurel Hill Ave to Hartford Ave; thence easterly on Hartford Ave to US
-
-Highway 6; thence southeasterly and northerly on US Highway 6 to Westminster St; thence easterly
-
-on Westminster St to Messer St; thence southerly on Messer St to census block 440070013004007
-
-thence southerly and westerly on the boundary line between census blocks 440070013004000 --
-
-440070013004007, 440070013004006 -- 440070013004008 and 440070013004001 --
-
-440070013004009 to Willow St; thence westerly on Willow St to Ellery St; thence southerly on
-
-Ellery St to Chapin Ave; thence easterly on Chapin Ave to Messer St; thence southerly on Messer
-
-St to Ford St; thence easterly on Ford St to Bucklin St; thence southerly on Bucklin St to Bellevue
-
-Ave; thence easterly on Bellevue Ave to Plenty St; thence easterly on Plenty St to Broad St; thence
-
-southwesterly on Broad St to I-95; thence southwesterly on I-95 to the point of origin.
-
-Third district : The third senatorial district shall also consist of all of that part of the city
-
-of Providence bounded by a line beginning at Hope St and the Providence -- Pawtucket boundary
-
-line; thence easterly on the Providence -- Pawtucket boundary line to the Providence -- East
-
-Providence boundary line; thence southerly on the Providence -- East Providence boundary to the
-
-Providence Harbor and the line extending from the Providence River; thence northwesterly on the
-
-Providence River to the Moshassuck River; thence northerly on the Moshassuck River to Charles
-
-St; thence northerly on Charles St to Stevens St; thence easterly on Stevens St to Hewes St; thence
-
-northeasterly on Hewes St to N Main St; thence southerly on N Main St to Olney St; thence easterly
-
-on Olney St to Camp St; thence northeasterly on Camp St to Carrington Ave; thence easterly on
-
-Carrington Ave to Hope St; thence northeasterly on Hope St to the point of origin.
-
-Fourth district : The fourth senatorial district shall consist of all of that part of the town of
-
-North Providence bounded by a line beginning at the Smithfield -- North Providence boundary line
-
-and Smithfield Road; thence southeasterly on Smithfield Rd to census block 440070121043001;
-
-thence southerly, easterly and westerly on the boundary line between census blocks
-
-440070121043002 -- 440070121043001, 440070121043002 -- 440070121043000,
-
-440070121043002 440070119021003, 440070121043002 -- 440070121043019,
-
-440070121043002 -- 440070121043011 and 440070121043002 -- 440070121043005 to
-
-Bicentennial Way; thence westerly on Bicentennial Way to Locust Ave; thence southerly on Locust
-
-Ave to Jacksonia Dr; thence westerly on Jacksonia Dr to Joslin St; thence southerly on Joslin St to
-
-census block 440070121032014; thence easterly and southerly on the boundary line between
-
-census blocks 440070121032014 -- 440070121032013 to census block 440070121032015; thence
-
-westerly on the boundary line between census blocks 440070121032014 -- 440070121032015 to
-
-the intersection of Walter Ave and Joslin St; thence southerly on Joslin St to Mineral Spring Ave;
-
-thence easterly on Mineral Spring Ave to Howard Ave; thence southerly on Howard Ave to Hobson
-
-Ave; thence southwesterly on Hobson Ave to Dewey Ave; thence southerly on Dewey Ave to Smith
-
-St; thence easterly on Smith St to Atlantic Blvd; thence southwesterly on Atlantic Blvd to Swan St;
-
-thence southeasterly on Swan St to Sykes St; thence westerly and southerly on Sykes St to Intervale
-
-Ave; thence easterly on Intervale Ave to Cranberry Rd; thence southerly on Cranberry Rd to
-
-Humbert St; thence westerly on Humbert St to Greenville Ave; thence southerly on Greenville Ave
-
-to Lyman Ave; thence westerly on Lyman Ave to Woonasquatucket Ave; thence northerly on
-
-Woonasquatucket Ave to Testa Dr; thence westerly on Testa Dr and its extension to the Johnston -
-
-- North Providence boundary line; thence southerly on the Johnston -- North Providence boundary
-
-line to the Providence -- North Providence boundary line; thence northeasterly on the Providence -
-
-- North Providence boundary line to the North Providence -- Pawtucket boundary line; thence
-
-northerly on the North Providence -- Pawtucket boundary line to the Lincoln -- North Providence
-
-boundary line; thence westerly on the Lincoln -- North Providence boundary line to State Route
-
-146; thence southerly on State Route 146 to the line extending from Sudbury St; thence westerly
-
-on Sudbury St to Augusta Ave; thence northerly on Augusta Ave to Young St; thence westerly on
-
-Young St to Palm St; thence northerly on Palm St to Monticello St; thence southwesterly on
-
-Monticello St to Woodward Rd; thence southerly on Woodward Rd to Angell Rd; thence westerly
-
-on Angell Rd to Benjamin Dr; thence westerly on Benjamin Dr to Evergreen Pkwy; thence
-
-northerly on Evergreen Pkwy to census block 440070119022003; thence northerly and westerly on
-
-the boundary line between census blocks 440070119022003 -- 440070119023000 to Angell Rd;
-
-thence northerly on Angell Rd to the Lincoln -- North Providence boundary line; thence westerly
-
-on the Lincoln -- North Providence boundary line to the Smithfield -- North Providence boundary
-
-line; thence westerly on the Smithfield -- North Providence boundary line to the point of origin.
-
-The fourth senatorial district shall also consist of all of that part of the city of Providence
-
-bounded by a line beginning at the Providence -- North Providence boundary line and State Route
-
-146; thence southerly on State Route 146 to Branch Ave; thence westerly on Branch Ave to Moy
-
-St; thence southerly on Moy St to Concannon St; thence westerly on Concannon St to Douglas
-
-Ave; thence southeasterly on Douglas Ave to River Ave; thence southerly on River Ave to Admiral
-
-St; thence northwesterly on Admiral St to Texas Ave; thence westerly on Texas Ave to Gentian
-
-Ave; thence southerly on Gentian Ave to Smith St; thence northwesterly on Smith St to Old Rd;
-
-thence westerly on Old Rd to the northern boundary line of Rhode Island College; thence westerly
-
-on the northern boundary line of Rhode Island College to the Providence -- North Providence
-
-boundary line; thence northeasterly on the Providence -- North Providence boundary line to the
-
-point of origin.
-
-Fifth : The fifth senatorial district shall consist of all of that part of the city of Providence
-
-bounded by a line beginning at Westminster St and I-95; thence westerly on Westminster St to
-
-Bridgham St; thence southerly on Bridgham St to Cranston St; thence southwesterly on Cranston
-
-St to Chapin Ave; thence westerly on Chapin Ave to Ellery St; thence northerly on Ellery St to
-
-Willow St; thence easterly on Willow St to census block 440070013004009; thence northerly and
-
-easterly on the boundary line between census blocks 440070013004001 -- 440070013004009,
-
-440070013004006 -- 440070013004008, and 440070013004000 -- 440070013004007 to Messer
-
-St; thence northerly on Messer St to Westminster St; thence westerly on Westminster St to State
-
-Highway 10; thence northeasterly on State Highway 10 to Atwells Ave; thence westerly on Atwells
-
-Ave to Lynch St; thence northerly on Lynch St to Fairview St; thence westerly on Fairview St to
-
-Parnell St; thence northerly on Parnell St to Cloud St; thence westerly on Cloud St to Sisson St;
-
-thence southerly on Sisson St to Actina St; thence westerly on Actina St to Imera St; thence
-
-northerly on Imera St to the eastern boundary line of Triggs Memorial Golf Course; thence
-
-northerly on the eastern boundary line of Triggs Memorial Golf Course to Galileo Ave; thence
-
-northeasterly on Galileo Ave to Standish Ave; thence northerly on Standish Ave to Rialto St; thence
-
-easterly on Rialto St to Mt Pleasant Ave; thence northerly on Mt Pleasant Ave to Old Rd; thence
-
-easterly on Old Rd to Smith St; thence southeasterly on Smith St to Gentian Ave; thence
-
-northeasterly on Gentian Ave to Texas Ave; thence easterly on Texas Ave to Admiral St; thence
-
-southeasterly on Admiral St to River Ave; thence southerly on River Ave to Chalkstone Ave; thence
-
-northeasterly on Chalkstone Ave to Lisbon St; thence southeasterly on Lisbon St to Berkley St;
-
-thence southwesterly on Berkley St to Robin St; thence southeasterly on Robin St to Prescott St;
-
-thence northeasterly on Prescott St to Wolcott St; thence southeasterly on Wolcott St to Valley St;
-
-thence northeasterly on Valley St to Pleasant Valley Pkwy; thence southeasterly on Pleasant Valley
-
-Pkwy to the Woonasquatucket River; thence easterly on the Woonasquatucket River to I-95; thence
-
-southerly on I-95 to the point of origin.
-
-Sixth district : The sixth senatorial district shall consist of all that part of the city of
-
-Providence bounded by a line beginning at the I-95 ramp and Memorial Blvd; thence southerly on
-
-I-95 to Westminster St; thence westerly on Westminster St to Bridgham St; thence southerly on
-
-Bridgham St to Cranston St; thence southwesterly on Cranston St to Chapin Ave; thence westerly
-
-on Chapin Ave to Messer St; thence southerly on Messer St to Ford St; thence easterly on Ford St
-
-to Bucklin St; thence southerly on Bucklin St to Bellevue Ave; thence easterly on Bellevue Ave to
-
-Plenty St; thence easterly on Plenty St to Broad St; thence southwesterly on Broad St to Washington
-
-Ave; thence easterly on Washington Ave to Michigan Ave; thence northerly on Michigan Ave to
-
-census block 440070001011006; thence easterly and northerly on the boundary line between census
-
-blocks 440070001011006 -- 440070001011007 to census block 440070001011008; thence
-
-northerly and easterly on the western boundary line of census block 440070001011008 to Shipyard
-
-St; thence northwesterly on Shipyard St to Ernest St; thence westerly on Ernest St to Allens Ave;
-
-thence northerly on Allens Ave to census block 440070006001096; thence easterly on the boundary
-
-line between census blocks 440070006001096 -- 440070001011001 on the line extending to the
-
-Providence River; thence northwesterly on the Providence River to the Moshassuck River; thence
-
-northerly on the Moshassuck River to Charles St; thence northerly on Charles St to Stevens St;
-
-thence easterly on Stevens St to Hewes St; thence northeasterly on Hewes St to N Main St; thence
-
-southerly on N Main St to Olney St; thence easterly on Olney St to Camp St; thence northeasterly
-
-on Camp St to Carrington Ave; thence easterly on Carrington Ave to Hope St; thence northeasterly
-
-on Hope St to Cypress St; thence westerly on Cypress St to Ivy St; thence northerly on Ivy St to
-
-Evergreen St; thence westerly on Evergreen St to Camp St; thence northerly on Camp St to
-
-Rochambeau Ave; thence westerly on Rochambeau Ave to N Main St; thence southerly on N Main
-
-St to Branch Ave; thence northwesterly on Branch Ave to I-95; thence southerly on I-95 to New
-
-York New Haven and Hartford RR; thence southerly on the New York New Haven and Hartford
-
-RR to the eastern boundary line of Providence Amtrak Station and Railroad St; thence
-
-southwesterly on Railroad St to Exchange St; thence southeasterly on Exchange St to Memorial
-
-Blvd; thence westerly on Memorial Blvd to the point of origin.
-
-Seventh district : The seventh senatorial district shall consist of all of that part of the city
-
-of Providence bounded by a line beginning at the Providence -- Cranston boundary line and
-
-Webster Ave; thence northerly on Webster Ave to Plainfield St; thence westerly on Plainfield St to
-
-Ralph St; thence northerly on Ralph St to Eastwood Ave; thence westerly on Eastwood Ave to
-
-Laurel Hill Ave; thence northerly on Laurel Hill Ave to Hartford Ave; thence easterly on Hartford
-
-Ave to US Highway 6; thence southeasterly and northerly on US Highway 6 to Atwells Ave; thence
-
-westerly on Atwells Ave to Lynch St; thence northerly on Lynch St to Fairview St; thence westerly
-
-on Fairview St to Parnell St; thence northerly on Parnell St to Cloud St; thence westerly on Cloud
-
-St to Sisson St; thence southerly on Sisson St to Actina St; thence westerly on Actina St to Imera
-
-St; thence northerly on Imera St to the eastern boundary line of Triggs Memorial Golf Course;
-
-thence northerly on the eastern boundary line of Triggs Memorial Golf Course to Galileo Ave;
-
-thence northeasterly on Galileo Ave to Standish Ave; thence northerly on Standish Ave to Rialto
-
-St; thence easterly on Rialto St to Mt Pleasant Ave; thence northerly on Mt Pleasant Ave to census
-
-block 440070024006004; thence westerly on the northern boundary line of Rhode Island College
-
-to the Providence -- North Providence boundary line; thence southwesterly on the Providence --
-
-North Providence boundary line to the Providence -- Johnston boundary line; thence southerly on
-
-the Providence -- Johnston boundary line to the Providence -- Cranston boundary line; thence
-
-easterly on the Providence -- Cranston boundary line to the point of origin.
-
-The seventh senatorial district shall also consist of all of that part of the town of Johnston
-
-bounded by a line beginning at the Providence -- Johnston boundary line and Plainfield St; thence
-
-southerly on Plainfield St to Morgan Ave; thence westerly on Morgan Ave to School St; thence
-
-southwesterly on School St to census block 440070125001021; thence northerly on the eastern
-
-boundary lines of census blocks 440070125001021 and 440070125001014 to Downing Dr; thence
-
-northerly on Downing Dr to Central Ave; thence northeasterly on Central Ave to Alden St; thence
-
-northerly on Alden St to Boundary Ave; thence easterly on Boundary Ave to Harding Ave; thence
-
-northerly on Harding Ave to York Rd; thence easterly on York Rd to census block
-
-440070124021024; thence northerly and easterly on the boundary line between census blocks
-
-440070124021024 -- 440070124021027 and 440070124021024 - 440070124021025 to the
-
-Providence -- Johnston boundary line; thence southerly on the Providence -- Johnston boundary
-
-line to the point of origin.
-
-Eighth district : The eighth senatorial district shall consist of all of that part of the city of
-
-Pawtucket bounded by a line beginning at the Pawtucket -- East Providence boundary line and Ten
-
-Mile River; thence northerly on Ten Mile River to utility right of way; thence westerly on utility
-
-right of way to Newport Ave; thence northerly on Newport Ave to Loring Pkwy; thence easterly
-
-on Loring Pkwy to the western boundary line of Slater Memorial Park, then northerly on the
-
-western boundary line of Slater Memorial Park to Slater Park Ave; thence northerly on Slater Park
-
-Ave to Waterman St; thence westerly on Waterman St to Newport Ave; thence northerly on
-
-Newport Ave to Armistice Blvd; thence westerly on Armistice Blvd to George Bennett Hwy;
-
-thence northerly on George Bennett Hwy to Central Ave; thence westerly on Central Ave to N
-
-Bend St; thence southerly on N Bend St to Walcott St; thence westerly on Walcott St to I-95; thence
-
-southwesterly on I-95 to George St; thence northerly on George St to Park Place W; thence
-
-northerly on Park Place W to Main St; thence continuing northerly on Main St and Dexter St to
-
-Goff Ave; thence northeasterly on Goff Ave to Exchange St; thence easterly on Exchange St to the
-
-Blackstone River; thence northerly on the Blackstone River to the Pawtucket -- Central Falls
-
-boundary line; thence northerly on the Pawtucket -- Central Falls boundary line to the Rhode Island
-
--- Massachusetts boundary line; thence easterly and southerly on the Rhode Island -- Massachusetts
-
-boundary line to the Pawtucket -- East Providence boundary line; thence westerly on the Pawtucket
-
--- East Providence boundary line to the point of origin.
-
-Ninth district : The ninth senatorial district shall consist of all of that part of the town of
-
-West Warwick bounded by a line beginning at the intersection of the Cranston -- West Warwick
-
-boundary line and Natick Rd; thence southerly on Natick Rd to Wakefield St; thence southeasterly
-
-on Wakefield St to Wilson St; thence southerly on Wilson St to Prospect Hill Ave; thence easterly
-
-on Prospect Hill Ave to Providence St; thence southerly on Providence St to New London Ave and
-
-the West Warwick -- Warwick boundary line; thence southwesterly, easterly, and southerly on the
-
-West Warwick -- Warwick boundary line to the West Warwick -- East Greenwich boundary line;
-
-thence westerly on the West Warwick -- East Greenwich boundary line to the West Warwick --
-
-Coventry boundary line; thence northerly on the West Warwick -- Coventry boundary line to the
-
-Cranston -- West Warwick boundary line; thence easterly on the Cranston -- West Warwick
-
-boundary line to the point of origin.
-
-Tenth district : The tenth senatorial district shall consist of all of the town of Warren.
-
-The tenth senatorial district shall also consist of all of that part of the town of Bristol
-
-bounded by a line beginning at the Bristol -- Warren boundary line and Hope St; thence southerly
-
-on Hope St to Tupelo St; thence easterly on Tupelo St to Metacom Ave; thence southerly on
-
-Metacom Ave to Chestnut St; thence westerly on Chestnut St to Sherry Ave; thence southerly on
-
-Sherry Ave to Bayview Ave; thence easterly on Bayview Ave to Metacom Ave; thence southerly
-
-on Metacom Ave to census block 440010309013030; thence easterly on the boundary line between
-
-census blocks 440010309013030 -- 440010309013012 and 440010309013029 --
-
-440010309013005 extending to the Mount Hope Bay and the Bristol -- Tiverton boundary line;
-
-thence northeasterly on the Bristol -- Tiverton boundary line to the Bristol -- Warren boundary line;
-
-thence northwesterly and westerly on the Bristol -- Warren boundary line to the point of origin.
-
-The tenth senatorial district shall also consist of all of that part of the town of Tiverton
-
-bounded by a line beginning at the Portsmouth -- Tiverton boundary line and the inlet to
-
-Nannaquaket Pond; thence southeasterly on the inlet of Nannaquaket Pond to Nannaquaket Rd;
-
-thence northeasterly on Nannaquaket Rd to Main Rd; thence southeasterly on Main Rd to
-
-Bulgarmarsh Rd; thence northeasterly on Bulgarmarsh Rd to Fish Rd; thence northerly on Fish Rd
-
-to State Highway 24; thence northeasterly on State Highway 24 to census block 440050417011014;
-
-thence southeasterly on the boundary line between census blocks 440050417011011 --
-
-440050417011014 and 440050417011011 -- 440050417011021 to census block
-
-440050417011034; thence easterly on the boundary line between census blocks 440050417011021
-
--- 440050417011034 to Stafford Pond; thence southeasterly and northerly on the shoreline of
-
-Stafford Pond to the line extending from Mark Dr; thence easterly on Mark Dr to Stafford Rd;
-
-thence northerly on Stafford Rd to Fairwood Dr; thence easterly on Fairwood Dr to the southern
-
-segment of Captains Cir; thence easterly on Captains Cir to the Rhode Island -- Massachusetts
-
-boundary line; thence northerly and easterly on the Rhode Island -- Massachusetts boundary line
-
-to the Warren -- Tiverton boundary line; thence southerly on the Warren -- Tiverton boundary line
-
-to the point of origin.
-
-Eleventh district : The eleventh senatorial district shall consist of all of the town of
-
-Portsmouth.
-
-The eleventh senatorial district shall also consist of all of that part of the town of Bristol
-
-bounded by a line beginning at the line extending from State St and Bristol Harbor; thence easterly
-
-on State St to Hope St; thence northerly on Hope St to Chestnut St; thence easterly on Chestnut St
-
-to Sherry Ave; thence southerly on Sherry Ave to Bayview Ave; thence easterly on Bayview Ave
-
-to Metacom Ave; thence southerly on Metacom Ave to census block 440010309013030; thence
-
-easterly on the boundary line between census blocks 440010309013030 -- 440010309013012 and
-
-440010309013029 -- 440010309013005 extending to the Mount Hope Bay and the Bristol --
-
-Tiverton boundary line; thence southerly on the Bristol -- Tiverton boundary line to the Bristol --
-
-Portsmouth boundary line; thence southwesterly and northwesterly on the Bristol -- Portsmouth
-
-boundary line to Bristol Harbor; thence northerly on the shore of Bristol Harbor to the point of
-
-origin.
-
-Twelfth district : The twelfth senatorial district shall consist of all of the town of
-
-Middletown.
-
-The twelfth senatorial district shall also consist of all of the town of Little Compton.
-
-The twelfth senatorial district shall also consist of all of that part of the town of Tiverton
-
-bounded by a line beginning at the Portsmouth -- Tiverton boundary line and the inlet to
-
-Nannaquaket Pond; thence southeasterly in the inlet of Nannaquaket Pond to Nannaquaket Rd;
-
-thence northeasterly on Nannaquaket Rd to Main Rd; thence southeasterly on Main Rd to
-
-Bulgarmarsh Rd; thence northeasterly on Bulgarmarsh Rd to Fish Rd; thence northwesterly on Fish
-
-Rd to State Highway 24; thence northeasterly on State Highway 24 to census block
-
-440050417011014; thence southeasterly on the boundary line between census blocks
-
-440050417011011 -- 440050417011014 and 440050417011011 -- 440050417011021 to census
-
-block 440050417011034; thence easterly on the boundary line between census blocks
-
-440050417011021 -- 440050417011034 to Stafford Pond; thence southeasterly and northerly on
-
-the shoreline of Stafford Pond to the line extending from Mark Dr; thence easterly on Mark Dr to
-
-Stafford Rd; thence northerly on Stafford Rd to Fairwood Dr; thence easterly on Fairwood Dr to
-
-the southern segment of Captains Cir; thence easterly on Captains Cir to the Rhode Island --
-
-Massachusetts boundary line; thence southerly on the Rhode Island -- Massachusetts boundary line
-
-to the Tiverton -- Little Compton boundary line; thence westerly on the Tiverton -- Little Compton
-
-boundary line to the Portsmouth -- Tiverton boundary line; thence northerly on the Portsmouth --
-
-Tiverton boundary line to the point of origin.
-
-The twelfth senatorial district shall also consist of all of that part of the city of Newport
-
-bounded by a line beginning at the Middletown -- Newport boundary line and Broadway; thence
-
-southerly on Broadway to Vernon Ave; thence southeasterly on Vernon Ave to census block
-
-440050406001017; thence southerly on the eastern boundary line of census block
-
-440050406001017 to Almy St; thence southerly on Almy St to Bliss Rd; thence southwesterly on
-
-Bliss Rd to Broadway; thence southerly on Broadway to Cranston Ave; thence easterly on Cranston
-
-Ave to Kay St; thence northeasterly on Kay St to Prairie Ave; thence southeasterly on Prairie Ave
-
-to Ellery Rd; thence easterly on Ellery Rd to Easton Pond; thence southerly and easterly on the
-
-pond shoreline to the Middletown -- Newport boundary line; thence northerly on the Middletown
-
--- Newport boundary line to the point of origin.
-
-Thirteenth district : The thirteenth senatorial district shall consist of all of that part of the
-
-city of Newport bounded by a line beginning at the Middletown -- Newport boundary line and
-
-Broadway; thence southerly on Broadway to Vernon Ave; thence southeasterly on Vernon Ave to
-
-census block 440050406001017; thence southerly on the eastern boundary line of census block
-
-440050406001017 to Almy St; thence southerly on Almy St to Bliss Rd; thence southwesterly on
-
-Bliss Rd to Broadway; thence southerly on Broadway to Cranston Ave; thence easterly on Cranston
-
-Ave to Kay St; thence northeasterly on Kay St to Prairie Ave; thence southeasterly on Prairie Ave
-
-to Ellery Rd; thence easterly on Ellery Rd to Easton Pond; thence southerly and easterly on the
-
-pond shoreline to the Middletown -- Newport boundary line; thence southerly on the Middletown
-
--- Newport boundary line to the Atlantic Ocean; thence westerly southerly, and northerly on the
-
-shoreline to the Middletown -- Newport boundary line; thence southeasterly on the Middletown --
-
-Newport boundary line to the point of origin.
-
-The thirteenth senatorial district shall also consist of all of that part of the city of Newport
-
-known as Coasters Harbor Island (U.S. Naval Station).
-
-The thirteenth senatorial district shall also consist of all of the town of Jamestown.
-
-Fourteenth district : The fourteenth senatorial district shall consist of all of that part of the
-
-city of East Providence bounded by a line beginning at the Pawtucket -- East Providence boundary
-
-line and Newport Ave; thence westerly on the Pawtucket -- East Providence boundary line to the
-
-Providence -- East Providence boundary line; thence southerly on the Providence -- East
-
-Providence boundary line to the line extending from Waterview Ave; thence easterly on the line
-
-extending from Waterview Ave to Sunnyside Ave; thence northerly on Sunnyside Ave to Boyden
-
-Blvd; thence easterly on Boyden Blvd to Pawtucket Ave; thence southerly on Pawtucket Ave to
-
-Village Green N; thence easterly on Village Green N to census block 440070105024003; thence
-
-northerly and easterly on the boundary line between census blocks 440070105024003 --
-
-440070105024001 to census block 440070105023019; thence northerly and easterly on the western
-
-and northern boundary line of census block 440070105023019 to East Shore Expy; thence northerly
-
-on East Shore Expy N to I-195; thence westerly on I-195 to Pawtucket Ave; thence northerly on
-
-Pawtucket Ave to Centre St; thence northwesterly on Centre St to N Broadway; thence northerly
-
-on N Broadway to Geenwood Ave; thence northwesterly on Greenwood Ave to railroad tracks;
-
-thence northeasterly on railroad tracks to Pawtucket Ave; thence northwesterly on Pawtucket Ave
-
-to Newport Ave; thence northerly on Newport Ave to the point of origin.
-
-Fifteenth district : The fifteenth senatorial district shall consist of all of that part of the city
-
-of Pawtucket bounded by a line beginning at the Pawtucket -- Lincoln boundary line and
-
-Moshassuck Industrial Hwy; thence southerly on Moshassuck Industrial Hwy to Weeden St; thence
-
-easterly on Weeden St to Lorraine St; thence southerly on Lorraine St to Mineral Spring Ave;
-
-thence easterly on Mineral Spring Ave to Church St; thence easterly on Church St to George St;
-
-thence southerly on George St to I-95; thence northeasterly on I-95 to Prospect St; thence
-
-southeasterly on Prospect St to the utility right of way; thence northeasterly on the utility right of
-
-way to census block 440070171003029; thence southerly on the boundary line between census
-
-blocks 440070171003029 -- 440070171003019 to Notre Dame Ave; thence southerly on Notre
-
-Dame Ave to Beverage Hill Ave; thence westerly on Beverage Hill Ave to School St; thence
-
-southerly on School St to census block 440070171001025; thence westerly on the boundary line
-
-between census blocks 440070171001025 -- 440070171001007 to the Seekonk River; thence
-
-southerly on the Seekonk River to the Pawtucket -- East Providence boundary line; thence westerly
-
-on the Pawtucket -- East Providence boundary line to the Providence -- Pawtucket boundary line;
-
-thence northwesterly on the Providence -- Pawtucket boundary line to the North Providence --
-
-Pawtucket boundary line; thence northerly on the North Providence -- Pawtucket boundary line to
-
-the Pawtucket -- Lincoln boundary line; thence easterly on the Pawtucket -- Lincoln boundary line
-
-to the point of origin.
-
-The fifteenth senatorial district shall also consist of all of that part of the city of Providence
-
-bounded by a line beginning at I-95 and the Providence -- Pawtucket boundary line; thence easterly
-
-on the Providence -- Pawtucket boundary line to Hope St; thence southerly on Hope St to Cypress
-
-St; thence westerly on Cypress St to Ivy St; thence northerly on Ivy St to Evergreen St; thence
-
-westerly on Evergreen St to Camp St; thence northerly on Camp St to Rochambeau Ave; thence
-
-westerly on Rochambeau Ave to N Main St; thence southerly on N Main St to Branch Ave; thence
-
-northwesterly on Branch Ave to I-95; thence northerly on I-95 to the point of origin.
-
-Sixteenth district : The sixteenth senatorial district shall consist of all of the city of Central
-
-Falls.
-
-The sixteenth senatorial district shall also consist of all of that part of the city of Pawtucket
-
-bounded by a line beginning at the Pawtucket -- Lincoln boundary line and Moshassuck Industrial
-
-Hwy; thence southerly on Moshassuck Industrial Hwy to Weeden St; thence easterly on Weeden
-
-St to Lorraine St; thence southerly on Lorraine St to Mineral Spring Ave; thence easterly on Mineral
-
-Spring Ave to Church St; thence easterly on Church St to Park Place W; thence northerly on Park
-
-Place W to Main St; thence northerly on Main St and Dexter St to Goff Ave; thence northeasterly
-
-on Goff Ave to Exchange St; thence easterly on Exchange St to the Blackstone River; thence
-
-northerly on the Blackstone River to the Pawtucket -- Central Falls boundary line; thence westerly
-
-on the Pawtucket -- Central Falls boundary line to the Pawtucket -- Lincoln boundary line; thence
-
-westerly on the Pawtucket -- Lincoln boundary line to the point of origin.
-
-Seventeenth district : The seventeenth senatorial district shall consist of all of that part of
-
-the town of Lincoln bounded by a line beginning at the Cumberland -- Lincoln boundary line and
-
-Lonsdale Ave; thence southerly on Lonsdale Ave to Cook St; thence westerly on Cook St to
-
-Carrington St; thence southwesterly on Carrington St to Front St; thence southwesterly on Front St
-
-to Grove St; thence northwesterly on Grove St to Union St; thence southwesterly on Union St to
-
-Pleasant St; thence northerly on Pleasant St to Leicester Dr; thence southwesterly on Leicester Dr
-
-to census block 440070117011037; thence southwesterly on the boundary line between census
-
-blocks 440070117011037 -- 440070117011035 to Sweeney St; thence southwesterly on Sweeney
-
-St to River Rd; thence southwesterly on River Rd to Great Rd; thence southerly on Great Rd to
-
-Smithfield Ave; thence southerly on Smithfield Ave to Sayesville Pond; thence southeasterly on
-
-the eastern shoreline of Sayesville Pond to Walker St; thence easterly on Walker St to Moshassuck
-
-Rd; thence southeasterly on Moshassuck Rd to Conduit St; thence northeasterly on the line
-
-extending from Conduit St to the Central Falls -- Lincoln boundary line; thence southerly on the
-
-Central Falls -- Lincoln boundary line to the Lincoln -- Pawtucket boundary line; thence westerly
-
-on the Lincoln -- Pawtucket boundary line to the Lincoln -- North Providence boundary line; thence
-
-westerly on the Lincoln -- North Providence boundary line to Wenscott Reservoir; thence northerly
-
-on Wenscott Reservoir to census block 440070116002027; thence northerly on the boundary line
-
-between census blocks 440070116002026 -- 440070116002027 to Angell Rd; thence northerly on
-
-Angell Rd to Jenckes Hill Rd; thence northwesterly on Jenckes Hill Rd to Limerock Rd; thence
-
-westerly on Limerock Rd to the Smithfield -- Lincoln boundary line; thence northerly on the
-
-Smithfield -- Lincoln boundary line to the North Smithfield -- Lincoln boundary line; thence
-
-northerly on the North Smithfield -- Lincoln boundary line to the Cumberland -- Lincoln boundary
-
-line; thence southeasterly on the Cumberland -- Lincoln boundary line to the point of origin.
-
-The seventeenth senatorial district shall also consist of all of that part of the town of North
-
-Providence bounded by a line beginning at the Lincoln -- North Providence boundary line and State
-
-Route 146; thence southerly on State Route 146 to the line extending from Sudbury St; thence
-
-westerly on Sudbury St to Augusta Ave; thence northerly on Augusta Ave to Young St; thence
-
-westerly on Young St to Palm St; thence northerly on Palm St to Monticello St; thence
-
-southwesterly on Monticello St to Woodward Rd; thence southerly on Woodward Rd to Angell Rd;
-
-thence westerly on Angell Rd to Benjamin Dr; thence westerly on Benjamin Dr to Evergreen Pkwy;
-
-thence northerly on Evergreen Pkwy to census block 440070119022003; thence northerly and
-
-westerly on the boundary line between census blocks 440070119022003 -- 440070119023000 to
-
-Angell Rd; thence northerly on Angell Rd to the Lincoln -- North Providence boundary line; thence
-
-easterly on the Lincoln -- North Providence boundary line to the point of origin.
-
-The seventeenth senatorial district shall also consist of all of that part of the town of North
-
-Smithfield bounded by a line beginning at the Burrillville -- North Smithfield boundary line and
-
-the Slatersville Reservoir; thence northeasterly on the Slatersville Reservoir to Railroad St; thence
-
-northwesterly on Railroad St to Main St; thence easterly on Main St to Greene St; thence
-
-northeasterly on Greene St to School St; thence easterly on School St to the utility right of way;
-
-thence southeasterly on the utility right of way to Woonsocket Hill Rd; thence northeasterly on
-
-Woonsocket Hill Rd to State Route 146A; thence easterly on State Route 146A to the Woonsocket
-
--- North Smithfield boundary line; thence easterly on the Woonsocket -- North Smithfield boundary
-
-line to the North Smithfield -- Lincoln boundary line; thence southerly on the North Smithfield --
-
-Lincoln boundary line to the North Smithfield -- Smithfield boundary line; thence westerly on the
-
-North Smithfield -- Smithfield boundary line to the Burrillville -- North Smithfield boundary line;
-
-thence northerly on the Burrillville -- North Smithfield boundary line to the point of origin.
-
-Eighteenth district : The eighteenth senatorial district shall consist of all of that part of the
-
-city of East Providence bounded by a line beginning at the Pawtucket -- East Providence boundary
-
-line and Newport Ave; thence easterly on the Pawtucket -- East Providence boundary line to the
-
-Rhode Island -- Massachusetts boundary line; thence southerly on the Rhode Island --
-
-Massachusetts boundary line to Mink St; thence southerly on Mink St to Wampanoag Trl; thence
-
-southerly on Wampanoag Trl to Socony Rd; thence westerly on Socony Rd to census block
-
-440070105024012; thence southwesterly on the eastern boundary line of census block
-
-440070105024012 to census block 440070105024016; thence southerly on the western boundary
-
-lines of census block 440070105024016 to Willett Ave; thence southeasterly on Willett Ave to
-
-Crescent View Ave; thence westerly on Crescent View Ave to Beach Rd; thence westerly on Beach
-
-Rd and its extension to Narragansett Bay and the Cranston -- East Providence boundary line; thence
-
-northerly on the Cranston -- East Providence boundary line to the Providence -- East Providence
-
-boundary line; thence northerly on the Providence -- East Providence boundary line to the line
-
-extending from Waterview Ave; thence easterly on the line extending from Waterview Ave to
-
-Sunnyside Ave; thence northerly on Sunnyside Ave to Boyden Blvd; thence easterly on Boyden
-
-Blvd; thence southerly on Pawtucket Ave to Village Green N; thence easterly on Village Green N
-
-to census block 440070105024003; thence northerly and easterly on the boundary line between
-
-census blocks 440070105024003 -- 440070105024001 to census block 440070105023019; thence
-
-northerly and easterly on the western and northern boundary line of census block
-
-440070105023019 to East Shore Expy; thence northerly on East Shore Expy N to I-195; thence
-
-westerly on I-195 to Pawtucket Ave; thence northerly on Pawtucket Ave to Centre St; thence
-
-northwesterly on Centre St to N Broadway; thence northerly on N Broadway to Geenwood Ave;
-
-thence northwesterly on Greenwood Ave to railroad tracks; thence northeasterly on railroad tracks
-
-to Pawtucket Ave; thence northwesterly on Pawtucket Ave to Newport Ave; thence northerly on
-
-Newport Ave to the point of origin.
-
-The eighteenth senatorial district shall also consist of all of that part of the city of Pawtucket
-
-bounded by a line beginning at the Pawtucket -- East Providence boundary line and Ten Mile River;
-
-thence northerly on Ten Mile River to the utility right of way; thence westerly on the utility right
-
-of way to Newport Ave; thence northerly on Newport Ave to Loring Pkwy; thence easterly on
-
-Loring Pkwy to the western boundary line of Slater Memorial Park; thence northerly on the western
-
-boundary line of Slater Memorial Park to Slater Park Ave; thence northerly on Slater Park Ave to
-
-Waterman St; thence westerly on Waterman St to Newport Ave; thence northerly on Newport Ave
-
-to Armistice Blvd; thence westerly on Armistice Blvd to George Bennett Hwy; thence northerly on
-
-George Bennett Hwy to Central Ave; thence westerly on Central Ave to N Bend St; thence
-
-southerly on N Bend St to Walcott St; thence westerly on Walcott St to I-95; thence southwesterly
-
-on I-95 to Prospect St; thence southeasterly on Prospect St to the utility right of way; thence
-
-northeasterly on the utility right of way to census block 440070171003029; thence southerly on the
-
-boundary line between census blocks 440070171003029 -- 440070171003019 to Notre Dame Ave;
-
-thence southerly on Notre Dame Ave to Beverage Hill Ave; thence westerly on Beverage Hill Ave
-
-to School St; thence southerly on School St to census block 440070171001025; thence westerly on
-
-the boundary line between census blocks 440070171001025 -- 440070171001007 to the Seekonk
-
-River; thence southerly on the Seekonk River to the Pawtucket -- East Providence boundary line;
-
-thence easterly on the Pawtucket -- East Providence boundary line to the point of origin.
-
-Nineteenth district : The nineteenth senatorial district shall consist of all of that part of the
-
-town of Cumberland bounded by a line beginning at the Lincoln -- Cumberland boundary line and
-
-School St; thence easterly on School St to Albion Rd; thence southeasterly on Albion Rd to census
-
-block 440070114033042; thence easterly, northerly and westerly on the eastern boundary of census
-
-block 440070114033014 to Farm Dr; thence easterly on Farm Dr to Mendon Rd; thence northerly
-
-on Mendon Rd to Pound Rd; thence northeasterly on Pound Rd to census block 440070114022058;
-
-thence northwesterly on the western boundary lines of census blocks 440070114022058 and
-
-440070114022052 to Nate Whipple Highway; thence easterly on Nate Whipple Hwy to Diamond
-
-Hill Rd; thence northerly on Diamond Hill Rd to Wrentham Rd; thence northerly on Wrentham Rd
-
-to the Rhode Island -- Massachusetts boundary line; thence easterly and southerly on the Rhode
-
-Island -- Massachusetts boundary line to the Cumberland -- Central Falls boundary line; thence
-
-westerly on the Cumberland -- Central Falls boundary line to the Lincoln -- Cumberland boundary
-
-line; thence northwesterly on the Lincoln -- Cumberland boundary line to the point of origin.
-
-The nineteenth senatorial district shall also consist of all of that part of the town of Lincoln
-
-bounded by a line beginning at the Cumberland -- Lincoln boundary line and Lonsdale Ave; thence
-
-southerly on Lonsdale Ave to Cook St; thence westerly on Cook St to Carrington St; thence
-
-southwesterly on Carrington St to Front St; thence southwesterly on Front St to Grove St; thence
-
-northwesterly on Grove St to Union St; thence southwesterly on Union St to Pleasant St; thence
-
-northerly on Pleasant St to Leicester Dr; thence southwesterly on Leicester Dr to census block
-
-440070117011037; thence southwesterly on the boundary line between census blocks
-
-440070117011037 -- 440070117011035 to Sweeney St; thence southwesterly on Sweeney St to
-
-River Rd; thence southwesterly on River Rd to Great Rd; thence southerly on Great Rd to
-
-Smithfield Ave; thence southerly on Smithfield Ave to Sayesville Pond; thence southeasterly on
-
-the eastern shoreline of Sayesville Pond to Walker St; thence easterly on Walker St to Moshassuck
-
-Rd; thence southeasterly on Moshassuck Rd to Conduit St; thence northeasterly on the line
-
-extending from Conduit St to the Central Falls -- Lincoln boundary line; thence easterly on the
-
-Central Falls -- Lincoln boundary line to the Cumberland -- Lincoln boundary line; thence northerly
-
-on the Cumberland -- Lincoln boundary line to the point of origin.
-
-Twentieth district : The twentieth senatorial district shall consist of all of that part of the
-
-city of Woonsocket bounded by a line beginning at Rathbun St and the Rhode Island --
-
-Massachusetts boundary line; thence easterly on the Rhode Island -- Massachusetts boundary line
-
-to the Woonsocket -- Cumberland boundary line; thence southwesterly on the Woonsocket --
-
-Cumberland boundary line to the Woonsocket -- North Smithfield boundary line; thence westerly
-
-on the Woonsocket -- North Smithfield boundary line to census block 440070177002018; thence
-
-northerly on the boundary line between census blocks 440070177002017 -- 440070177002018 to
-
-Carnation St; thence easterly on Carnation St to Knight St; thence northerly on Knight St to Cooper
-
-Ave; thence easterly on Cooper Ave to Jillson Ave; thence northerly on Jillson Ave to Getchell
-
-Ave; thence westerly on Getchell Ave to census block 440070177002000; thence northerly on the
-
-boundary line between census blocks 440070177002000 -- 440070177002005 to Logee St; thence
-
-easterly on Logee St to Mt St Charles Ave; thence northeasterly on Mt St Charles Ave to Manville
-
-Rd; thence northwesterly on Manville Rd to Davison Ave; thence northerly on Davison Ave to
-
-Hamlet Ave; thence easterly on Hamlet Ave to Cumberland St; thence northwesterly on
-
-Cumberland St to Rathbun St; thence northerly on Rathbun St to the point of origin.
-
-The twentieth senatorial district shall also consist of all of that part of the town of
-
-Cumberland bounded by a line beginning at the Lincoln -- Cumberland boundary line and School
-
-St; thence easterly on School St to Albion Rd; thence southeasterly on Albion Rd to census block
-
-440070114033042; thence easterly, northerly and westerly on the eastern boundary line of census
-
-block 440070114033014 to Farm Dr; thence easterly on Farm Dr to Mendon Rd; thence northerly
-
-on Mendon Rd to Pound Rd; thence northeasterly on Pound Rd to census block 440070114022058;
-
-thence northwesterly on the western boundary lines of census blocks 440070114022058 and
-
-440070114022052 to Nate Whipple Highway; thence easterly on Nate Whipple Hwy to Diamond
-
-Hill Rd; thence northerly on Diamond Hill Rd to Wrentham Rd; thence northerly on Wrentham Rd
-
-to the Rhode Island -- Massachusetts boundary line; thence westerly on the Massachusetts -- Rhode
-
-Island boundary line to the Woonsocket -- Cumberland boundary line; thence southwesterly on the
-
-Woonsocket -- Cumberland boundary line to the Lincoln -- Cumberland boundary line; thence
-
-southeasterly on the Lincoln -- Cumberland boundary line to the point of origin.
-
-Twenty-first district : The twenty-first senatorial district shall consist of all of the town of
-
-Foster.
-
-The twenty-first senatorial district shall also consist of all of the town of Scituate.
-
-The twenty-first senatorial district shall also consist of all of that part of the town of West
-
-Greenwich bounded by a line beginning at the Rhode Island -- Connecticut boundary line and
-
-Bailey Pond Rd; thence easterly on Bailey Pond Rd to Hazard Rd; thence northerly on Hazard Rd
-
-to Muddy Brook Rd; thence easterly on Muddy Brook Rd to Hudson Pond Rd; thence southeasterly
-
-on Hudson Pond Rd to Liberty Hill Rd; thence northeasterly on Liberty Hill Rd to Plain Meeting
-
-House Rd; thence easterly on Plain Meeting House Rd to Factory Brook; thence southeasterly on
-
-Factory Brook to Eisenhower Lake; thence southerly on Eisenhower Lake's eastern shore to
-
-Stuckey Lane; thence easterly on Stuckey Lane to Wheatley Rd; thence easterly on Wheatley Rd
-
-to Francis H. Horn Dr; thence northeasterly on Francis H. Horn Dr to Browns Corner Rd; thence
-
-northeasterly on Browns Corner Rd to Victory Hwy; thence southerly on Victory Hwy to Robin
-
-Hollow Rd: thence easterly on Robin Hollow Rd to I-95; thence northeasterly on I-95 to Big River;
-
-thence northerly on Big River to the Coventry -- West Greenwich boundary line; thence westerly
-
-on the Coventry -- West Greenwich boundary line to the Rhode Island -- Connecticut boundary
-
-line; thence southerly on the Rhode Island -- Connecticut boundary line to the point of origin.
-
-The twenty-first senatorial district shall also consist of all of that part of the town of
-
-Coventry bounded by a line beginning at the Coventry -- West Greenwich boundary line and
-
-Victory Hwy; thence northerly on Victory Hwy to Harkney Hill Rd; thence easterly on Harkney
-
-Hill Rd to census block 440030207022041; thence northerly on the boundary line between census
-
-blocks 440030207022040 -- 440030207022041 to Washington Secondary Trail; thence easterly
-
-and northeasterly on Washington Secondary Trail to the eastern shore of Johnson's Pond; thence
-
-southerly on the eastern shore of Johnson's Pond to the South Branch Pawtuxet River; thence
-
-easterly on the South Branch Pawtuxet River to the Mishnock River; thence southerly on the
-
-Mishnock River to Tiogue Ave; thence easterly on Tiogue Ave to S Main Street; thence
-
-northeasterly on S Main St to Rathbun St; thence easterly on Rathbun St to Wood St; thence
-
-southeasterly on Wood St to Sandy Bottom Rd; thence northerly on Sandy Bottom Rd to Main St;
-
-thence northeasterly on Main St to Knotty Oak Rd; thence northerly on Knotty Oak Rd to the
-
-Scituate -- Coventry boundary line; thence westerly on the Scituate -- Coventry boundary line to
-
-the Foster -- Coventry boundary line; thence westerly on the Foster -- Coventry boundary line to
-
-the Rhode Island -- Connecticut boundary line; thence southerly on the Rhode Island -- Connecticut
-
-boundary line to the Coventry -- West Greenwich boundary line; thence easterly on the Coventry -
-
-- West Greenwich boundary line to the point of origin.
-
-Twenty-second district : The twenty-second senatorial district shall consist of all of the
-
-town of Smithfield.
-
-The twenty-second senatorial district shall also consist of all of that part of the town of
-
-North Providence bounded by a line beginning at the Smithfield--North Providence boundary line
-
-and Smithfield Road; thence southeasterly on Smithfield Rd to census block 440070121043001;
-
-thence southerly, easterly and westerly on the boundary line between census blocks
-
-440070121043002 -- 440070121043001, 440070121043002 -- 440070121043000,
-
-440070121043002 -- 440070119021003, 440070121043002 -- 440070121043019,
-
-440070121043002 -- 440070121043011 and 440070121043002 -- 440070121043005 to
-
-Bicentennial Way; thence westerly on Bicentennial Way to Locust Ave; thence southerly on Locust
-
-Ave to Jacksonia Dr; thence westerly on Jacksonia Dr to Joslin St; thence southerly on Joslin St to
-
-census block 440070121032014; thence easterly and southerly on the boundary line between
-
-census blocks 440070121032014 -- 440070121032013 to census block 440070121032015; thence
-
-westerly on the boundary line between census blocks 440070121032014 -- 440070121032015 to
-
-the intersection of Walter Ave and Joslin St; thence southerly on Joslin St to Mineral Spring Ave;
-
-thence easterly on Mineral Spring Ave to Howard Ave; thence southerly on Howard Ave to Hobson
-
-Ave; thence southwesterly on Hobson Ave to Dewey Ave; thence southerly on Dewey Ave to Smith
-
-St; thence easterly on Smith St to Atlantic Blvd; thence southwesterly on Atlantic Blvd to Swan St;
-
-thence southeasterly on Swan St to Sykes St; thence westerly and southerly on Sykes St to Intervale
-
-Ave; thence easterly on Intervale Ave to Cranberry Rd; thence southerly on Cranberry Rd to
-
-Humbert St; thence westerly on Humbert St to Greenville Ave; thence southerly on Greenville Ave
-
-to Lyman Ave; thence westerly on Lyman Ave to Woonasquatucket Ave; thence northerly on
-
-Woonasquatucket Ave to Testa Dr; thence westerly on Testa Dr and its extension to the Johnston -
-
-- North Providence boundary line; thence northwesterly on the Johnston -- North Providence
-
-boundary line to the Smithfield -- North Providence boundary line; thence easterly on the
-
-Smithfield -- North Providence boundary line to the point of origin.
-
-The twenty-second senatorial district shall also consist of all of that part of the town of
-
-Lincoln bounded by a line beginning at the Smithfield -- Lincoln boundary line and Douglas Pike;
-
-thence northerly on the Smithfield -- Lincoln boundary line to Wilbur Rd; thence easterly on Wilbur
-
-Rd to Jenckes Hill Rd; thence southeasterly on Jenckes Hill Rd to Angell Rd; thence southerly on
-
-Angell Rd to census block 440070116002026; thence southerly on the boundary line between
-
-census blocks 440070116002026 -- 440070116002027 to the Wenscott Reservoir; thence southerly
-
-on the Wenscott Reservoir to the Lincoln -- North Providence boundary line thence westerly on the
-
-Lincoln -- North Providence boundary line to the point of origin.
-
-Twenty-third district : The twenty-third senatorial district shall consist of all of the town
-
-of Burrillville.
-
-The twenty-third senatorial district shall also consist of all of the town of Glocester.
-
-The twenty-third senatorial district shall also consist of all of that part of the town of North
-
-Smithfield bounded by a line beginning at the Burrillville -- North Smithfield boundary line and
-
-Slatersville Reservoir; thence northeasterly on Slatersville Reservoir to Railroad St; thence
-
-northwesterly on Railroad St to Main St; thence easterly on Main St to Greene St; thence
-
-northeasterly on Greene St to School St; thence easterly on School St to the utility right of way;
-
-thence southerly on the utility right of way to Branch River; thence easterly and northerly on Branch
-
-River to the western tributary of the Blackstone River; thence northerly on the western tributary of
-
-the Blackstone River to the Rhode Island -- Massachusetts boundary line; thence westerly on the
-
-Rhode Island -- Massachusetts boundary line to the Burrillville -- North Smithfield boundary line;
-
-thence southerly on the Burrillville -- North Smithfield boundary line to the point of origin.
-
-Twenty-fourth district : The twenty-fourth senatorial district shall consist of all of that
-
-part of the city of Woonsocket bounded by a line beginning at Rathbun St and the Rhode Island --
-
-Massachusetts boundary line; thence westerly on the Rhode Island -- Massachusetts boundary line
-
-to the Woonsocket -- North Smithfield boundary line; thence southerly, westerly and southeasterly
-
-on the Woonsocket -- North Smithfield boundary line to census block 440070177002017; thence
-
-northerly on the boundary line between census blocks 440070177002017 -- 440070177002018 to
-
-Carnation St; thence easterly on Carnation St to Knight St; thence northerly on Knight St to Cooper
-
-Ave; thence easterly on Cooper Ave to Jillson Ave; thence northerly on Jillson Ave to Getchell
-
-Ave; thence westerly on Getchell Ave to census block 440070177002000; thence northerly on the
-
-boundary line between census blocks 440070177002000 -- 440070177002005 to Logee St; thence
-
-easterly on Logee St to Mt St Charles Ave; thence northeasterly on Mt St Charles Ave to Manville
-
-Rd; thence northwesterly on Manville Rd to Davison Ave; thence northerly on Davison Ave to
-
-Hamlet Ave; thence easterly on Hamlet Ave to Cumberland St; thence northwesterly on
-
-Cumberland St to Rathbun St; thence northerly on Rathbun St to the point of origin.
-
-The twenty-fourth senatorial district shall also consist of all of that part of the town of
-
-North Smithfield bounded by a line beginning at the Woonsocket -- North Smithfield boundary line
-
-and the Rhode Island -- Massachusetts boundary line; thence westerly on the Rhode Island --
-
-Massachusetts boundary line to the western tributary of the Blackstone River; thence southerly on
-
-the western tributary of the Blackstone River to the Branch River; thence southerly and westerly
-
-on the Branch River to the utility right of way; thence southeasterly on the utility right of way to
-
-Woonsocket Hill Rd; thence northeasterly on Woonsocket Hill Rd to State Route 146A; thence
-
-easterly on State Route 146A to the Woonsocket -- North Smithfield boundary line; thence
-
-northerly on the Woonsocket -- North Smithfield boundary line to the point of origin.
-
-Twenty-fifth district : The twenty-fifth senatorial district shall consist of all of that part of
-
-the town of Johnston bounded by a line beginning at the Providence -- Johnston boundary line and
-
-Plainfield St; thence southerly on Plainfield St to Morgan Ave; thence westerly on Morgan Ave to
-
-School St; thence southwesterly on School St to census block 440070125001021; thence northerly
-
-on the eastern boundary lines of census blocks 440070125001021 and 440070125001014 to
-
-Downing Dr; thence northerly on Downing Dr to Central Ave; thence northeasterly on Central Ave
-
-to Alden St; thence northerly on Alden St to Boundary Ave; thence easterly on Boundary Ave to
-
-Harding Ave; thence northerly on Harding Ave to York Rd; thence easterly on York Rd to census
-
-block 440070124021024; thence northerly and easterly on the boundary line between census blocks
-
-440070124021024 -- 440070124021027 and 440070124021024 -- 440070124021025 to the
-
-Providence -- Johnston boundary line; thence northerly and easterly on the Providence -- Johnston
-
-boundary line to the Johnston -- North Providence boundary line; thence northwesterly on the
-
-Johnston -- North Providence boundary line to the Johnston -- Smithfield boundary line; thence
-
-westerly on the Johnston -- Smithfield boundary line to the Scituate -- Johnston boundary line;
-
-thence southerly on the Scituate -- Johnston boundary line to the Johnston -- Cranston boundary
-
-line; thence easterly on the Johnston -- Cranston boundary line to the Johnston -- Providence
-
-boundary line; thence northerly on the Johnston -- Providence boundary line to the point of origin.
-
-Twenty-sixth district : The twenty-sixth senatorial district shall consist of all of that part
-
-of the city of Cranston bounded by a line beginning at the Cranston -- West Warwick boundary line
-
-and Natick Ave; thence northerly on Natick Ave to Phenix Ave; thence northeasterly on Phenix
-
-Ave to Park Ave; thence easterly on Park Ave to Washington Secondary Trail; thence northeasterly
-
-on Washington Secondary Trail to Cranston St; thence easterly on Cranston St to the Providence -
-
-- Cranston boundary line; thence northwesterly on the Providence -- Cranston boundary line to the
-
-Johnston -- Cranston boundary line; thence southwesterly on the Johnston -- Cranston boundary
-
-line to the Scituate -- Cranston boundary line; thence southerly on the Scituate -- Cranston boundary
-
-line to the Cranston -- Coventry boundary line; thence easterly on the Cranston -- Coventry
-
-boundary line to the Cranston -- West Warwick boundary line; thence easterly on the Cranston --
-
-West Warwick boundary line to the point of origin.
-
-Twenty-seventh district : The twenty-seventh senatorial district shall consist of all of that
-
-part of the city of Cranston bounded by a line beginning at Natick Ave and the Cranston -- West
-
-Warwick boundary line; thence northerly on Natick Ave to Phenix Ave; thence northeasterly on
-
-Phenix Ave to Park Ave; thence easterly on Park Ave to Pontiac Ave; thence southerly on Pontiac
-
-Ave to Rockland Ave; thence southeasterly on Rockland Ave to Forest Ave; thence southerly on
-
-Forest Ave to Mapleton St; thence southwesterly on Mapleton St to census block
-
-440070138004011; thence southeasterly on the boundary line between census blocks
-
-440070138004011 -- 440070138004010 and 440070138004022 -- 440070138004025 to the
-
-Pawtuxet River; thence southwesterly on the Pawtuxet River to State Highway 37; thence westerly
-
-on State Highway 37 to census block 440070142002008; thence southwesterly on the eastern
-
-boundary lines of census blocks 440070142002008, 440070142002019, and 440070142002028 to
-
-Pontiac Ave; thence southerly on Pontiac Ave to the Cranston -- Warwick boundary line; thence
-
-westerly on the Cranston -- Warwick boundary line to the Cranston -- West Warwick boundary
-
-line; thence westerly on the Cranston -- West Warwick boundary line to the point of origin.
-
-The twenty-seventh senatorial district shall also consist of all of that part of the town of
-
-West Warwick bounded by a line beginning at the Cranston -- West Warwick boundary line and
-
-Natick Rd; thence southerly on Natick Rd to Wakefield St; thence southeasterly on Wakefield St
-
-to Wilson St; thence southerly on Wilson St to Prospect Hill Ave; thence easterly on Prospect Hill
-
-Ave to Providence St; thence southerly on Providence St to the West Warwick -- Warwick
-
-boundary line; thence northeasterly on the West Warwick -- Warwick boundary line to the Cranston
-
--- West Warwick boundary line; thence westerly on the Cranston -- West Warwick boundary line
-
-to the point of origin.
-
-Twenty-eighth district : The twenty-eighth senatorial district shall consist of all of that
-
-part of the city of Cranston bounded by a line beginning at the Providence -- Cranston boundary
-
-line and I-95; thence northwesterly on the Providence -- Cranston boundary line to Cranston St;
-
-thence westerly on Cranston St to the Washington Secondary Trail; thence southwesterly on the
-
-Washington Secondary trail to Park Ave; thence easterly on Park Ave to Pontiac Ave; thence
-
-southerly on Pontiac Ave to Hodsell St; thence northeasterly on Hodsell St to Arthur St; thence
-
-easterly on Arthur St to Doric Ave; thence northerly on Doric Ave to Laurens St; thence easterly
-
-on Laurens St to I-95; thence southerly on I-95 to the Cranston -- Warwick boundary line; thence
-
-easterly on the Cranston -- Warwick boundary line to the East Providence -- Cranston boundary
-
-line; thence northerly on the East Providence -- Cranston boundary line to the Providence --
-
-Cranston boundary line; thence westerly and southerly on the Providence -- Cranston boundary line
-
-to the point of origin.
-
-The twenty-eighth senatorial district shall also consist of all of that part of the city of
-
-Providence bounded by a line beginning at the Providence -- Cranston boundary line and I-95;
-
-thence northeasterly on I-95 to Broad St; thence southwesterly on Broad St to Washington Ave;
-
-thence easterly on Washington Ave to Michigan Ave; thence northerly on Michigan Ave to census
-
-block 440070001011006; thence easterly and northerly on the boundary line between census blocks
-
-440070001011006 -- 440070001011007 to census block 440070001011008; thence northerly and
-
-easterly on the western boundary line of census block 440070001011008 to Shipyard St; thence
-
-northwesterly on Shipyard St to Ernest St; thence westerly on Ernest St to Allens Ave; thence
-
-northerly on Allens Ave to census block 440070006001096 thence easterly on the boundary line
-
-between census blocks 440070006001096 -- 440070001011001 on a line extending to the
-
-Providence -- East Providence boundary line; thence southerly on the Providence -- East
-
-Providence boundary line to the Providence -- Cranston boundary line; thence westerly, southerly
-
-and northerly on the Providence -- Cranston boundary line to the point of origin.
-
-Twenty-ninth district : The twenty-ninth senatorial district shall consist of all of that part
-
-of the city of Warwick bounded by a line beginning at State Highway 37 and Post Rd; thence
-
-northeasterly on Post Rd to Atlantic Ave; thence easterly on Atlantic Ave to Warwick Ave; thence
-
-southerly on Warwick Ave to Spring Green Pond; thence easterly on the unnamed river from Spring
-
-Green Pond to Narragansett Bay and the Warwick -- East Providence boundary line; thence
-
-southerly on the Warwick -- East Providence boundary line to the line extending from Park Ave;
-
-thence southwesterly on Park Ave to Elmdale Ave; thence northwesterly on Elmdale Ave to
-
-Longmeadow Ave; thence northerly on Longmeadow Ave to Draper Ave; thence northwesterly on
-
-Draper Ave to West Shore Rd; thence southerly and westerly on West Shore Rd to Groveland Ave;
-
-thence northerly on Groveland Ave, continuing on the boundary line between census blocks
-
-440030219013036 -- 440030219012003 to Main Ave; thence westerly on Main Ave to the Amtrak
-
-RR; thence northerly on Amtrak RR to State Highway 37; thence southeasterly on State Highway
-
-37 to the point of origin.
-
-Thirtieth district : The thirtieth senatorial district shall consist of all of that part of the city
-
-of Warwick bounded by a line beginning at the intersection of Centerville Rd and the Warwick --
-
-West Warwick boundary line; thence southerly on the Warwick -- West Warwick boundary line to
-
-the Warwick -- East Greenwich boundary line; thence easterly on the Warwick -- East Greenwich
-
-boundary line to Greenwich Bay; thence northerly and easterly around the shoreline to the line
-
-extending from Park Ave; thence southwesterly on Park Ave to Elmdale Ave; thence northwesterly
-
-on Elmdale Ave to Longmeadow Ave; thence northerly on Longmeadow Ave to Draper Ave;
-
-thence northwesterly on Draper Ave to West Shore Rd; thence southerly and westerly on West
-
-Shore Rd to Groveland Ave; thence northerly on Groveland Ave, continuing on the boundary lines
-
-between census blocks 440030219013036 -- 440030219012003 to Main Ave; thence westerly on
-
-Main Ave to the Amtrak RR; thence southerly on Amtrak RR to Post Rd; thence westerly on Post
-
-Rd to Veterans Memorial Dr; thence southwesterly on Veterans Memorial Dr to Centerville Rd;
-
-thence westerly on Centerville Rd to the point of origin.
-
-The thirtieth senatorial district shall also consist of all of that part of the city of Warwick
-
-known as Potowomut or Potowomut Neck.
-
-Thirty-first district : The thirty-first senatorial district shall consist of all of that part of the
-
-city of Warwick bounded by a line beginning at State Highway 37 and Post Rd; thence northeasterly
-
-on Post Rd to Atlantic Ave; thence easterly on Atlantic Ave to Warwick Ave; thence southerly on
-
-Warwick Ave to Spring Green Pond; thence easterly on the unnamed river from Spring Green Pond
-
-to Narragansett Bay and the Warwick -- East Providence boundary line; thence northerly on the
-
-Warwick -- East Providence boundary line to the Cranston -- Warwick boundary line; thence
-
-easterly and southerly on the Cranston -- Warwick boundary line to Warwick -- West Warwick
-
-boundary line; thence southwesterly and easterly on the Warwick -- West Warwick boundary line
-
-to Centerville Rd; thence easterly on Centerville Rd to Veterans Memorial Dr; thence northeasterly
-
-on Veterans Memorial Dr to Post Rd; thence easterly on Post Rd to Amtrak RR; thence northerly
-
-on Amtrak RR to State Highway 37; thence southeasterly on State Highway 37 to the point of
-
-origin.
-
-The thirty-first senatorial district shall also consist of all of that part of the city of Cranston
-
-bounded by a line beginning at the Cranston -- Warwick boundary line and I-95; thence northerly
-
-on I-95 to Laurens St; thence westerly on Laurens St to Doric Ave; thence southerly on Doric Ave
-
-to Arthur St; thence westerly on Arthur St to Hodsell St; thence southwesterly on Hodsell St to
-
-Pontiac Ave; thence southerly on Pontiac Ave to Rockland Ave; thence southeasterly on Rockland
-
-Ave to Forest Ave; thence southerly on Forest Ave to Mapleton St; thence southwesterly on
-
-Mapleton St to census block 440070138004011; thence southeasterly on the boundary line between
-
-census blocks 440070138004011 -- 440070138004010 and 440070138004022 --
-
-440070138004025 to the Pawtuxet River; thence southwesterly on the Pawtuxet River to State
-
-Highway 37; thence westerly on State Highway 37 to census block 440070142002008; thence
-
-southwesterly on the eastern boundary lines of census blocks 440070142002008,
-
-440070142002019, and 440070142002028 to Pontiac Ave; thence southerly on Pontiac Ave to the
-
-Cranston -- Warwick boundary line; thence easterly on the Cranston -- Warwick boundary line to
-
-the point of origin.
-
-Thirty-second district : The thirty-second senatorial district shall consist of all of the town
-
-of Barrington.
-
-The thirty-second senatorial district shall consist of all of that part of the city of East
-
-Providence bounded by a line beginning at the Rhode Island -- Massachusetts boundary line and
-
-Mink St; thence southerly on Mink St to Wampanoag Trl; thence southerly on Wampanoag Trl to
-
-Socony Rd; thence westerly on Socony Rd to census block 440070105024012; thence
-
-southwesterly on the eastern boundary line of census block 440070105024012 to census block
-
-440070105024016; thence southerly on the western boundary line of census block
-
-440070105024016 to Willett Ave; thence southeasterly on Willett Ave to Crescent View Ave;
-
-thence westerly on Crescent View Ave to Beach Rd; thence westerly on Beach Rd and its extension
-
-to Narragansett Bay; thence southerly and easterly on the shoreline to the East Providence --
-
-Barrington boundary line; thence northeasterly on the East Providence -- Barrington boundary line
-
-to the Rhode Island -- Massachusetts boundary line; thence northerly on the Rhode Island --
-
-Massachusetts boundary line to the point of origin.
-
-The thirty-second senatorial district shall also consist of all of that part of the town of
-
-Bristol bounded by a line beginning at the Bristol -- Warren boundary line and Hope St; thence
-
-southerly on Hope St to Tupelo St; thence easterly on Tupelo St to Metacom Ave; thence southerly
-
-on Metacom Ave to Chestnut St; thence westerly on Chestnut St to Hope St; thence southerly on
-
-Hope to State St; thence westerly on State St and its extension to Bristol Harbor; thence southerly
-
-on Bristol Harbor to the Bristol -- Portsmouth boundary line; thence westerly and northerly on the
-
-Bristol -- Portsmouth boundary line to the Bristol -- Barrington boundary line; thence northerly on
-
-the Bristol -- Barrington boundary line to the Bristol -- Warren boundary line; thence easterly on
-
-the Bristol -- Warren boundary line to the point of origin.
-
-Thirty-third district : The thirty-third senatorial district shall consist of all of that part of
-
-the town of Coventry bounded by line beginning where the Coventry -- West Greenwich boundary
-
-line and Victory Hwy; thence northerly on Victory Hwy to Harkney Hill Rd; thence easterly on
-
-Harkney Hill Rd to census block 440030207022041; thence northerly on the boundary line between
-
-census blocks 440030207022040 -- 440030207022041 to Washington Secondary Trail; thence
-
-easterly and northeasterly on Washington Secondary Trail to the eastern shore of Johnson's Pond;
-
-thence on the eastern shore of Johnson's Pond to the South Branch Pawtuxet River; thence easterly
-
-on the South Branch Pawtuxet River to the Mishnock River; thence southerly on the Mishnock
-
-River to Tiogue Ave; thence easterly on Tiogue Ave to S Main Street; thence northeasterly on S
-
-Main St to Rathbun St; thence easterly on Rathbun St to Wood St; thence southeasterly on Wood
-
-St to Sandy Bottom Rd; thence northerly on Sandy Bottom Rd to Main St; thence northeasterly on
-
-Main St to Knotty Oak Rd; thence northerly on Knotty Oak Rd to the Scituate -- Coventry boundary
-
-line; thence easterly on the Scituate -- Coventry boundary line to the Cranston -- Coventry boundary
-
-line; thence easterly on the Cranston -- Coventry boundary line to the Coventry -- West Warwick
-
-boundary line; thence southerly on the Coventry -- West Warwick boundary line to the Coventry -
-
-- East Greenwich boundary line; thence westerly on the Coventry -- East Greenwich boundary line
-
-to the Coventry -- West Greenwich boundary; thence westerly on the Coventry -- West Greenwich
-
-boundary line to the point of origin.
-
-The thirty-third senatorial district shall also consist of all of that part of the town of West
-
-Greenwich bounded by a line beginning at the West Greenwich -- Exeter boundary line and I-95;
-
-thence northeasterly on I-95 to Big River; thence northerly on Big River to the Coventry -- West
-
-Greenwich boundary line; thence easterly on the Coventry -- West Greenwich boundary line to the
-
-West Greenwich -- East Greenwich boundary line; thence southerly on the West Greenwich -- East
-
-Greenwich boundary line to the West Greenwich -- Exeter boundary line; thence westerly on the
-
-West Greenwich -- Exeter boundary line to the point of origin.
-
-Thirty-fourth district : The thirty-fourth senatorial district shall consist of all of the town
-
-of Exeter.
-
-The thirty-fourth senatorial district shall also consist of all of the town of Richmond.
-
-The thirty-fourth senatorial district shall also consist of all of the town of Hopkinton.
-
-The thirty-fourth senatorial district shall also consist of all of that part of the town of West
-
-Greenwich bounded by a line beginning at the Rhode Island -- Connecticut boundary line and
-
-Bailey Pond Rd; thence easterly on Bailey Pond Rd to Hazard Rd; thence northerly on Hazard Rd
-
-to Muddy Brook Rd; thence easterly on Muddy Brook Rd to Hudson Pond Rd; thence southeasterly
-
-on Hudson Pond Rd to Liberty Hill Rd; thence northeasterly on Liberty Hill Rd to Plain Meeting
-
-House Rd; thence easterly on Plain Meeting House Rd to Factory Brook; thence southeasterly on
-
-Factory Brook to Eisenhower Lake; thence southerly on Eisenhower Lake's eastern shore to
-
-Stuckey Lane; thence easterly on Stuckey Lane to Wheatley Rd; thence easterly on Wheatley Rd
-
-to Francis H. Horn Dr; thence northeasterly on Francis H. Horn Dr to Browns Corner Rd; thence
-
-northeasterly on Browns Corner Rd to Victory Hwy; thence southerly on Victory Hwy to Robin
-
-Hollow Rd: thence easterly on Robin Hollow Rd to I-95; thence southwesterly on I-95 to the West
-
-Greenwich -- Exeter boundary line; thence westerly on the West Greenwich -- Exeter boundary
-
-line to the Rhode Island -- Connecticut boundary line; thence northerly on the Rhode Island --
-
-Connecticut boundary line to the point of origin.
-
-The thirty-fourth senatorial district shall also consist of all of that part of the town
-
-Charlestown bounded by a line beginning at the Hopkinton -- Charlestown boundary line and
-
-Amtrak RR; thence northerly on Amtrak RR to Burdickville Rd; thence easterly on Burdickville
-
-Rd to Shumankanuc Hill Rd; thence southeasterly on Shumankanuc Hill Rd to Kings Factory Rd;
-
-thence easterly and southerly on Kings Factory Rd to Post Rd; thence easterly on Post Rd to the
-
-Charlestown -- South Kingstown boundary line; thence northerly on the Charlestown -- South
-
-Kingstown boundary line to the Richmond -- Charlestown boundary line; thence westerly on the
-
-Richmond -- Charlestown boundary line to the Hopkinton -- Charlestown boundary line; thence
-
-southerly on the Hopkinton -- Charlestown boundary line to the point of origin.
-
-Thirty-fifth district : The thirty-fifth senatorial district shall consist of all of the town of
-
-East Greenwich.
-
-The thirty-fifth senatorial district shall also consist of all of that part of the town of North
-
-Kingstown bounded by a line beginning at the Warwick -- North Kingstown boundary line and
-
-Potowomut Rd; thence southerly on Potowomut Rd to Essex Rd; thence easterly on Essex Rd to
-
-Potter Rd; thence southerly on Potter Rd to Sandhill Brook; thence southwesterly on Sandhill Brook
-
-to Chadsey Rd; thence northerly on Chadsey Rd to Post Rd; thence southerly on Post Rd to
-
-Cocumcussoc Brook; thence westerly on Cocumcussoc Brook to Amtrak RR; thence southerly on
-
-Amtrak RR to Colonel Rodman Highway; thence southerly on Colonel Rodman Highway to US
-
-Highway 1; thence southerly on US Highway 1 to State Route 138; thence easterly on State Route
-
-138 to the Mattatuxet River; thence southerly on the Mattatuxet River to the Pettaquamscutt River;
-
-thence southerly on the Pettaquamscut River to the North Kingstown -- South Kingstown boundary
-
-line; thence westerly on the North Kingstown -- South Kingstown boundary line to the Exeter --
-
-North Kingstown boundary line; thence northerly on the Exeter -- North Kingstown boundary line
-
-to the East Greenwich -- North Kingstown boundary line; thence easterly and northeasterly on the
-
-East Greenwich -- North Kingstown boundary line to the Warwick -- North Kingstown boundary
-
-line; thence easterly on the Warwick -- North Kingstown boundary line to the point of origin.
-
-The thirty-fifth senatorial district shall also consist of all of that part of the town of South
-
-Kingstown bounded by a line beginning at the North Kingstown -- South Kingstown boundary line
-
-and US Highway 1; thence southerly on US Highway 1 to Old Tower Hill Rd; thence westerly on
-
-Old Tower Hill Rd to Main St; thence westerly on Main St to Woodruff Ave; thence southerly on
-
-Woodruff Ave to the William C. O'Neill Bike Path; thence northwesterly on the William C. O'Neill
-
-Bike Path to Cemetery Ln; thence westerly on Cemetery Ln to High St; thence southerly on High
-
-St to Main St; thence northerly on Main St to the Saugatuck River; thence southerly on the
-
-Saugatuck River to census block 440090512021042; thence northerly on the western boundary line
-
-of census block 440090512021042 to Kenyon Ave; thence southeasterly on Kenyon Ave to Salt
-
-Pond Rd; thence southerly on Salt Pond Rd to US Highway 1; thence easterly on US Highway 1 to
-
-the South Kingstown -- Narragansett boundary line; thence northerly on the South Kingstown --
-
-Narragansett boundary line to the North Kingstown -- South Kingstown boundary line; thence
-
-westerly on the North Kingstown -- South Kingstown boundary line to the point of origin.
-
-Thirty-sixth district : The thirty-sixth senatorial district shall consist of all of the town of
-
-Narragansett.
-
-The thirty-sixth senatorial district shall also consist of all of the town of New Shoreham.
-
-The thirty-sixth senatorial district shall also consist of all of that part of the town of North
-
-Kingstown bounded by a line beginning at the Warwick -- North Kingstown boundary line and
-
-Potowomut Rd; thence southerly on Potowomut Rd to Essex Rd; thence easterly on Essex Rd to
-
-Potter Rd; thence southerly on Potter Rd to Sandhill Brook; thence southwesterly on Sandhill Brook
-
-to Chadsey Rd; thence northerly on Chadsey Rd to Post Rd; thence southerly on Post Rd to
-
-Cocumcussoc Brook; thence westerly on Cocumcussoc Brook to Amtrak RR; thence southerly on
-
-Amtrak RR to Colonel Rodman Highway; thence southerly on Colonel Rodman Highway to US
-
-Highway 1; thence southerly on US Highway 1 to State Route 138; thence easterly on State Route
-
-138 to the Mattatuxet River; thence southerly on the Mattatuxet River to the Pettaquamscutt River;
-
-thence southerly on the Pettaquamscut River to the North Kingstown -- Narragansett boundary line;
-
-thence easterly on the North Kingstown -- Narragansett boundary line to the North Kingstown --
-
-Jamestown boundary line; thence northerly on the North Kingstown -- Jamestown boundary line to
-
-the North Kingstown -- Portsmouth boundary line; thence northerly on the North Kingstown --
-
-Portsmouth boundary line to the Warwick -- North Kingstown boundary line; thence westerly on
-
-the Warwick -- North Kingstown boundary line to the point of origin.
-
-Thirty-seventh district : The thirty-seventh senatorial district shall consist of all of that
-
-part of the town of South Kingstown bounded by a line beginning at the place where the South
-
-Kingstown -- Narragansett boundary line and US Highway 1 and Upper Pond; thence southwesterly
-
-on the South Kingstown -- Narragansett boundary line and its extension to the point where Rhode
-
-Island bounds New Shoreham; thence northerly from the point where Rhode Island bounds New
-
-Shoreham to the line extending from the end of Green Hill Ocean Dr to the shore; thence easterly
-
-on Green Hill Ocean Dr to Green Hill Beach Rd; thence northerly on Green Hill Beach Rd to Post
-
-Rd; thence northeasterly on Post Rd to US Highway 1; thence easterly on US Highway 1 to
-
-Moonstone Beach Rd; thence northerly on Moonstone Beach Rd to Post Rd; thence easterly on
-
-Post Rd to Red House Rd; thence northerly on Red House Rd to Sands Plain Trl; thence westerly
-
-on Sands Plain Trl to census block 440090513041037; thence northerly, westerly and southerly on
-
-the northern boundary lines of census blocks 440090513041037 and 440090513041031 to the
-
-Charlestown -- South Kingstown boundary line; thence northerly on the Charlestown -- South
-
-Kingstown boundary line to the Richmond -- South Kingstown boundary line; thence northerly on
-
-the Richmond -- South Kingstown boundary line to the Exeter -- South Kingstown boundary line;
-
-thence southeasterly on the Exeter -- South Kingstown boundary line to the North Kingstown --
-
-South Kingstown boundary line; thence easterly on the North Kingstown -- South Kingstown
-
-boundary line to US Highway 1; thence southerly on US Highway 1 to Old Tower Hill Rd; thence
-
-westerly on Old Tower Hill Rd to Main St; thence westerly on Main St to Woodruff Ave; thence
-
-southerly on Woodruff Ave to the William C. O'Neill Bike Path; thence northwesterly on the
-
-William C. O'Neill Bike Path to Cemetery Ln; thence westerly on Cemetery Ln to High St; thence
-
-southerly on High St to Main St; thence northerly on Main St to the Saugatuck River; thence
-
-southerly on the Saugatuck River to census block 440090512021042; thence northerly on the
-
-western boundary line of census block 440090512021042 to Kenyon Ave; thence southeasterly on
-
-Kenyon Ave to Salt Pond Rd; thence southerly on Salt Pond Rd to US Highway 1; thence easterly
-
-on US Highway 1 to the point of origin.
-
-Thirty-eighth district : The thirty-eighth senatorial district shall consist of all the town of
-
-Westerly.
-
-The thirty-eighth senatorial district shall also consist of all of that part of the town of
-
-Charlestown bounded by a line beginning at the Hopkinton -- Charlestown boundary line and
-
-Amtrak RR; thence northerly on Amtrak RR to Burdickville Rd; thence easterly on Burdickville
-
-Rd to Shumankanuc Hill Rd; thence southeasterly on Shumankanuc Hill Rd to Kings Factory Rd;
-
-thence easterly and southerly on Kings Factory Rd to Post Rd thence easterly on Post Rd to the
-
-Charlestown -- South Kingstown boundary line; thence southerly on the Charlestown -- South
-
-Kingstown boundary line to the Atlantic Ocean; thence westerly on the town boundary line to the
-
-Westerly -- Charlestown boundary line; thence northerly on the Westerly -- Charlestown boundary
-
-line to the Hopkinton -- Charlestown boundary line; thence northerly on the Hopkinton --
-
-Charlestown boundary line to the point of origin.
-
-The thirty-eighth senatorial district shall also consist of all of that part of the town of South
-
-Kingstown bounded by a line beginning at the Charlestown -- South Kingstown boundary line and
-
-the Atlantic Ocean; thence northeasterly on the shoreline to the line extending from the end of
-
-Green Hill Ocean Dr to the shore; thence easterly on Green Hill Ocean Dr to Green Hill Beach Rd;
-
-thence northerly on Green Hill Beach Rd to Post Rd; thence northeasterly on Post Rd to US
-
-Highway 1; thence easterly on US Highway 1 to Moonstone Beach Rd; thence northerly on
-
-Moonstone Beach Rd to Post Rd; thence easterly on Post Rd to Red House Rd; thence northerly on
-
-Red House Rd to Sands Plain Trl; thence westerly on Sands Plain Trl to census block
-
-440090513041037; thence northerly, westerly and southerly on the northern boundary lines of
-
-census blocks 440090513041037 and 440090513041031 to the Charlestown -- South Kingstown
-
-boundary line; thence southerly on the Charlestown -- South Kingstown boundary line to the point
-
-of origin.
-
-22-1-5. Election duties of local officials.
-
-Wherever in the general laws or in any public law a duty is imposed upon the president of
-
-a city or town council or upon the local board of any city or town or upon a city or town clerk,
-
-sergeant, or constable in connection with the election of a senator, the duty in the case of a senatorial
-
-district comprising parts or the whole of more than one city or town shall be deemed to be imposed
-
-upon the president of the city or town council or local board or city or town clerk, sergeant, or
-
-constable of each or all of the cities or towns in which the senatorial district shall lie. Wherever in
-
-the general laws or in any public law a duty is imposed upon the city committee, town committee,
-
-or ward committee of a political party in connection with the election of a senator, that duty shall
-
-be deemed to be imposed upon the senatorial district committee of the party as the context shall
-
-require.
-
-22-1-6. Reference to senator from city or town.
-
-Wherever in the general laws or in any public law reference is made to a senator from any
-
-city or town, or to the election of a senator from any city or town, the reference shall mean and be
-
-deemed to refer to a senator from a senatorial district, or the election of a senator from a senatorial
-
-district, as the context may require.
-
-SECTION 3. Section 22-1-3 of the General Laws in Chapter 22-1 entitled "Composition
-
-of Senate" is hereby amended to read as follows:
-
-22-1-3. Construction of chapter -- Legislative purposes.
-
-This chapter and chapter 2 of this title shall be liberally construed to effectuate the purposes
-
-of them it and to apportion the state into senatorial or representative districts in compliance with
-
-the requirements of the United States Constitution. It is intended that the senatorial or representative
-
-districts described in these chapters this chapter completely encompass all the area within the state
-
-and contain all the citizens resident in the state. It is further intended that the apportionment and
-
-districting provided for in this chapter and chapter 2 of this title results in the creation of districts
-
-containing substantially equal population. It is also intended that no senatorial or representative
-
-district shall include any of the area included within the description of any other senatorial or
-
-representative district. If the districts described in this chapter and chapter 2 of this title do not carry
-
-out the purposes of them because of patent unintentional omissions, duplications, overlapping area,
-
-erroneous nomenclature, faulty description of boundary lines, street closings, changes in names of
-
-streets or of public places, alteration of the courses of rivers or streams, the filling in of lands under
-
-water, or changes in shorelines due to accretion, the secretary of state is authorized and empowered
-
-to correct the omissions, overlaps, erroneous nomenclature, or other defects in the description of
-
-districts so as to accomplish the purposes and objectives of this chapter and chapter 2 of this title .
-
-In making these corrections, the secretary of state shall be guided by the following standards:
-
-(1) Gaps in the description of any district shall be completed in a manner which results in
-
-a total description of the district in manner consonant with the description of adjacent districts.
-
-(2) Areas included within the descriptions of more than one district shall be allocated to
-
-the district having the lowest population.
-
-(3) Areas not included within the descriptions of any district shall be allocated to the
-
-adjacent district having the lowest population.
-
-SECTION 4. Section 17-4-2 of the General Laws in Chapter 17-4 entitled "Federal Elective
-
-Officers" is hereby repealed.
-
-17-4-2. Territory in first and second congressional districts.
-
-First district: The first congressional district shall consist of all of the towns of: North
-
-Smithfield; Smithfield; Lincoln; Cumberland; North Providence; Barrington; Warren; Bristol;
-
-Portsmouth; Tiverton; Little Compton; Middletown; and Jamestown and the cities of: Woonsocket;
-
-Central Falls; Pawtucket; East Providence; and Newport.
-
-The first congressional district shall also consist of all of the part of the city of Providence
-
-bounded by a line beginning at the Providence -- North Providence boundary line and Admiral St;
-
-thence southeasterly on Admiral St to Douglas Ave; thence southerly on Douglas Ave to Eaton St;
-
-thence westerly on Eaton St to Oakland Ave; thence southerly on Oakland Ave to Smith St; thence
-
-easterly on Smith St to Park St; thence southerly on Park St to Hayes St; thence easterly on Hayes
-
-St to Francis St; thence southerly on Francis St to Gaspee St; thence northeasterly on Gaspee St to
-
-Smith St; thence easterly on Smith St to the Amtrak RR; thence northwesterly on the Amtrak RR
-
-to I-95; thence northeasterly on I-95 to Chalkstone Ave; thence southeasterly on Chalkstone Ave
-
-to Ashburton St; thence easterly on Ashburton St to Randall St; thence northeasterly on Randall St
-
-to the Charles St ramp; thence southerly from the Charles St ramp to Stevens St; thence easterly on
-
-Stevens St to Hewes St; thence northerly on Hewes St to the west side of N Main St; thence
-
-southerly on the west side of N Main St to Mill St; thence southerly on Mill St to Smith St; thence
-
-westerly on Smith St to the Moshassuck River; thence southerly on the Moshassuck River to
-
-College St; thence westerly on College St to Westminster St; thence westerly on Westminster St to
-
-Memorial Blvd; thence southerly on Memorial Blvd to Dyer St; thence southerly on Dyer St to
-
-Pine St; thence southwesterly on Pine St to I-95; thence southeasterly on I-95 to Eddy St; thence
-
-southerly on Eddy St to Blackstone St; thence westerly on Blackstone St to Friendship St; thence
-
-northerly on Friendship St to census block 440070007002027; thence westerly on boundary line
-
-between census blocks 440070007002027 and 440070004001002 to Broad St; thence
-
-northwesterly on Broad St to Elmwood Ave; thence southerly on Elmwood Ave to Bridgham St;
-
-thence westerly on Bridgham St to Lester St; thence southwesterly on Lester St to Dexter St; thence
-
-northerly on Dexter St to Cranston St; thence southwesterly on Cranston St to census block
-
-440070013002004; thence westerly on the boundary line between census blocks 440070013002004
-
-and 440070013001006 to Chapin Ave; thence westerly on Chapin Ave to Messer St; thence
-
-southerly on Messer St to Union Ave; thence southwesterly on Union Ave to Waverly St; thence
-
-northwesterly on Waverly St to Ellery St; thence southerly on Ellery St to Althea St; thence easterly
-
-on Althea St to Union Ave; thence southwesterly on Union Ave to State Highway 10; thence
-
-southerly on State Highway 10 to the Providence -- Cranston boundary line; thence southerly and
-
-easterly on the Providence -- Cranston boundary line to the New York, New Haven and Hartford
-
-RR; thence northeasterly on the New York, New Haven and Hartford RR to Elmwood Ave; thence
-
-southeasterly on Elmwood Ave to Linden Ave; thence easterly and southerly on Linden Ave to
-
-Fredrick C. Greene Memorial Blvd; thence northeasterly on Fredrick C. Greene Memorial Blvd to
-
-Park Path; thence northeasterly on Park Path to Fredrick C. Greene Memorial Blvd; thence
-
-northeasterly on Fredrick C. Greene Memorial Blvd to Natural History Ave; thence southerly on
-
-Natural History Ave extending on the boundary line between census block 440070001022010 and
-
-census blocks 440070001024007 and 44070001023016 to Verndale Ave; thence southeasterly on
-
-Verndale Ave to Montgomery Ave; thence easterly on Montgomery Ave to the Providence --
-
-Cranston boundary line; thence easterly on the Providence -- Cranston boundary line to the
-
-Providence -- East Providence boundary line; thence northerly on the Providence -- East Providence
-
-boundary line to the Providence -- Pawtucket boundary line; thence westerly on the Providence --
-
-Pawtucket boundary line to the Providence -- North Providence boundary line; thence westerly and
-
-southwesterly on the Providence -- North Providence boundary line to the point of origin.
-
-Second district: The second congressional district shall consist of all of the towns of:
-
-Burrillville; Glocester; Foster; Scituate; Johnston; Coventry; West Warwick; West Greenwich; East
-
-Greenwich; Exeter; North Kingstown; Narragansett; New Shoreham; South Kingstown;
-
-Charlestown; Richmond; Hopkinton; and Westerly and the cities of: Cranston and Warwick.
-
-The second congressional district shall also consist of all of the part of the city of
-
-Providence bounded by a line beginning at the Providence -- North Providence boundary line and
-
-Admiral St; thence southeasterly on Admiral St to Douglas Ave; thence southerly on Douglas Ave
-
-to Eaton St; thence westerly on Eaton St to Oakland Ave; thence southerly on Oakland Ave to
-
-Smith St; thence easterly on Smith St to Park St; thence southerly on Park St to Hayes St; thence
-
-easterly on Hayes St to Francis St; thence southerly on Francis St to Gaspee St; thence northeasterly
-
-on Gaspee St to Smith St; thence easterly on Smith St to the Amtrak RR; thence northwesterly on
-
-the Amtrak RR to I-95; thence northeasterly on I-95 to Chalkstone Ave; thence southeasterly on
-
-Chalkstone Ave to Ashburton St; thence easterly on Ashburton St to Randall St; thence
-
-northeasterly on Randall St to the Charles St ramp; thence southerly from the Charles St ramp to
-
-Stevens St; thence easterly on Stevens St to Hewes St; thence northerly on Hewes St to the west
-
-side of N Main St; thence southerly on the west side of N Main St to Mill St; thence southerly on
-
-Mill St to Smith St; thence westerly on Smith St to the Moshassuck River; thence southerly on the
-
-Moshassuck River to College St; thence westerly on College St to Westminster St; thence westerly
-
-on Westminster St to Memorial Blvd; thence southerly on Memorial Blvd to Dyer St; thence
-
-southerly on Dyer St to Pine St; thence southwesterly on Pine St to I-95; thence southeasterly on I-
-
-95 to Eddy St; thence southerly on Eddy St to Blackstone St; thence westerly on Blackstone St to
-
-Friendship St; thence northerly on Friendship St to census block 440070007002027; thence
-
-westerly on boundary line between census blocks 440070007002027 and 440070004001002 to
-
-Broad St; thence northwesterly on Broad St to Elmwood Ave; thence southerly on Elmwood Ave
-
-to Bridgham St; thence westerly on Bridgham St to Lester St; thence southwesterly on Lester St to
-
-Dexter St; thence northerly on Dexter St to Cranston St; thence southwesterly on Cranston St to
-
-census block 440070013002004; thence westerly on the boundary line between census blocks
-
-440070013002004 and 440070013001006 to Chapin Ave; thence westerly on Chapin Ave to
-
-Messer St; thence southerly on Messer St to Union Ave; thence southwesterly on Union Ave to
-
-Waverly St; thence northwesterly on Waverly St to Ellery St; thence southerly on Ellery St to
-
-Althea St; thence easterly on Althea St to Union Ave; thence southwesterly on Union Ave to State
-
-Highway 10; thence southerly on State Highway 10 to the Providence -- Cranston boundary line;
-
-thence northerly and westerly on the Providence -- Cranston boundary line to the Providence --
-
-Johnston boundary line; thence northerly on the Providence -- Johnston boundary line to the
-
-Providence -- North Providence boundary line; thence northeasterly on the Providence -- North
-
-Providence boundary line to the point of origin.
-
-The second congressional district shall also consist of all of the part of the city of
-
-Providence bounded by a line beginning at Elmwood Ave and Linden Ave; thence easterly and
-
-southerly on Linden Ave to Fredrick C. Greene Memorial Blvd; thence northeasterly on Fredrick
-
-C. Greene Memorial Blvd to Park Path; thence northeasterly on Park Path to Fredrick C. Greene
-
-Memorial Blvd; thence northeasterly on Fredrick C. Greene Memorial Blvd to Natural History
-
-Ave; thence southerly on Natural History Ave extending on the boundary line between census block
-
-440070001022010 and census blocks 440070001024007 and 44070001023016 to Verndale Ave;
-
-thence southeasterly on Verndale Ave to Montgomery Ave; thence easterly on Montgomery Ave
-
-to the Providence -- Cranston boundary line; thence southerly, westerly, and northerly on the
-
-Providence -- Cranston boundary line to the point where census block 440070001024013 intersects
-
-with the New York, New Haven and Hartford RR; thence northeasterly on the New York, New
-
-Haven and Hartford RR to the eastern side of Elmwood Ave; thence southeasterly on the eastern
-
-side of Elmwood Ave to the point of origin.
-
-SECTION 5. Chapter 17-4 of the General Laws entitled "Federal Elective Officers" is
-
-hereby amended by adding thereto the following sections:
-
-17-4-2. Territory in first and second congressional districts.
-
-(1) It is understood and intended that for the purpose of this section a line described as
-
-running on, on, to or through any street (including road, avenue, lane, way, parkway, expressway,
-
-divided Highway, state route or interstate route, or trail), stream or river, is intended to mean the
-
-centerline of that street, stream or river, and a line described as the shoreline is intended to mean
-
-the line on the mean low water level, and a feature extension is intended to mean the imaginary
-
-straight-line extension from the end of a map feature, usually a street or road, to another feature as
-
-for example, from the end of a dead-end street to a nearby river, in all instances, unless the same
-
-shall be otherwise specified.
-
-(2) It is further understood and intended that for the purpose of this section, the districts
-
-described in this section shall be composed of United States census geography (tracts and blocks),
-
-as defined by the 2020 version of the "TIGER" files from the United States Census Bureau, whose
-
-boundaries correspond to the below metes and bounds set forth in this section and hereby made a
-
-part of this chapter. A listing of which census blocks are contained within each district shall be
-
-deemed to be incorporated by reference.
-
-(3)(i) It is further understood and intended that for the purpose of this section, the districts
-
-will be depicted on thirty-nine (39) maps known as Congress Plan B, compiled by Election Data
-
-Services, Inc. for each city and town, and hereinafter may be referred to as town maps.
-
-(ii) The secretary of state shall keep a copy of each set of the foregoing maps and a copy
-
-of the census tract and block listing available for inspection during ordinary business hours at his
-
-or her office. The secretary of state shall furnish each city and town a copy of the town map covering
-
-that particular city or town within ten (10) days from the date of passage of this act.
-
-(iii) For purposes of this title, references to "tract" or "CT" shall mean "census tract," as
-
-that demographic unit is established by the United States Bureau of the census for the 2020 census
-
-as described by maps and publications of the bureau. References to "block," "blocks," or "block
-
-groups," refer to those demographic units as established by the United States Census Bureau for
-
-the 2020 census as described by maps and publications of the bureau.
-
-(iv) Any reference to a "city or town," "city or town boundaries," or "city or town limits"
-
-shall refer to the boundaries or limits of the particular city or town as defined by the 2020 version
-
-of the "TIGER" files from the United States Census Bureau.
-
-(v) In the census tract and block listing, the first two (2) digits of a census description shall
-
-refer to the State of Rhode Island (44), the next three (3) digits of a census description shall refer
-
-to the county in which the district lies. Bristol county carries the code 001; Kent county carries the
-
-code 003; Newport county carries the code 005; Providence county carries the code 007 and
-
-Washington county carries the code 009. The next six (6) digits refer to the census tract within the
-
-county set forth in the description. The last four (4) digits refer to the census block within the census
-
-tract. "TIGER" is an acronym for the computer readable geographic data base that automates the
-
-mapping and related geographic activities required to support the United States' Census Bureau's
-
-census and survey programs and stands for "Topologically Integrated Geographic Encoding and
-
-Referencing."
-
-(vi) If any census tract, block, block group, or enumeration district is omitted, listed more
-
-than once, or is only partially provided for, it is intended that the districts be defined in such a
-
-manner as to not omit any area of Rhode Island from a district and to comply with the standard of
-
-Article I, Section 2 of the United States Constitution requiring that districts be reasonably equal. In
-
-order to carry out the intent of the general assembly as expressed in this section the secretary of
-
-state shall, if necessary, undertake measures to insure compliance with this section.
-
-(vii) In the event of a discrepancy between the metes and bounds description, the
-
-description by census tracts and blocks, and the maps which shall be on file with the secretary of
-
-state, then the listing of census tracts and blocks shall take precedence and be controlling.
-
-First district : The first congressional district shall consist of all of the towns of: North
-
-Smithfield; Smithfield; Lincoln; Cumberland; North Providence; Barrington; Warren; Bristol;
-
-Portsmouth; Tiverton; Little Compton; Middletown; and Jamestown and the cities of: Woonsocket;
-
-Central Falls; Pawtucket; East Providence; and Newport.
-
-The first congressional district shall also consist of all of the part of the city of Providence
-
-bounded by a line beginning at the Providence -- North Providence boundary line and State Route
-
-146; thence southerly on State Route 146 to Branch Ave; thence westerly on Branch Ave to Moy
-
-St; thence southerly on Moy St to Concannon St; thence westerly on Concannon St to Douglas
-
-Ave; thence southeasterly on Douglas Ave to Veazie St; thence southeasterly on Veazie St to Eva
-
-St; thence southerly on Eva St to Admiral St; thence easterly on Admiral St to Douglas Ave; thence
-
-southerly on Douglas Ave to Berkshire St; thence northeasterly on Berkshire St to March St; thence
-
-southeasterly on March St to Chad Brown St; thence northeasterly on Chad Brown St to census
-
-block 440070027003019; thence southeasterly on the line between census blocks
-
-440070027003019 -- 440070027003020 and 440070027003019 -- 440070027003021 to Fillmore
-
-St; thence southwesterly on Fillmore St to Douglas Ave; thence southeasterly on Douglas Ave to
-
-Chalkstone Ave; thence northeasterly on Chalkstone Ave to N Davis St; thence southerly on N
-
-Davis St to Douglas Ave; thence southeasterly on Douglas Ave to I-95; thence southerly on I-95 to
-
-Smith St; thence easterly on Smith St to Francis St; thence southerly on Francis St to Gaspee St;
-
-thence easterly on Gaspee St to the eastern boundary line of Providence Amtrak Station and the
-
-New York New Haven and Hartford RR; thence northerly on New York New Haven and Hartford
-
-RR to Smith St; thence easterly on Smith St to the Moshassuck River; thence southerly on the
-
-Moshassuck River to Washington Pl; thence southwesterly on Washington Pl to Memorial Blvd;
-
-thence southeasterly on Memorial Blvd to Dyer St; thence southerly on Dyer St to Eddy St; thence
-
-southeasterly on Eddy St to Elm St; thence southwesterly on Elm St to Richmond St; thence
-
-northwesterly on Richmond St to Ship St; thence westerly on Ship St to Clifford St; thence
-
-southwesterly on Clifford St to Chestnut St; thence northwesterly on Chestnut St to census block
-
-40070008003072; thence northeasterly and northerly on the boundary line between census blocks
-
-40070008003072 - 440070008003067 to Weybosset St; thence southwesterly on Weybosset St to
-
-Broad St; thence southwesterly on Broad St to I-95; thence southeasterly on I-95 to US Hwy 6;
-
-thence easterly on US Hwy 6 to Eddy St; thence southerly on Eddy St to Blackstone St; thence
-
-westerly on Blackstone St to Friendship St; thence southwesterly on Friendship St to Broad St;
-
-thence northerly on Broad St to Trinity Sq; thence southwesterly on Trinity Sq to Bridgham St;
-
-thence northwesterly on Bridgham St to Cranston St; thence southwesterly on Cranston St to
-
-Chapin Ave; thence westerly on Chapin Ave to Messer St; thence southerly on Messer St to
-
-Wendell St; thence westerly on Wendell St to Service Rd 1; thence southerly on Service Rd 1 to
-
-Union Ave; thence westerly on Union Ave to State Highway 10; thence southerly on State Highway
-
-10 to the Providence -- Cranston boundary line; thence southerly and easterly on the Providence --
-
-Cranston boundary line to the New York, New Haven and Hartford RR; thence northeasterly on
-
-the New York, New Haven and Hartford RR to Elmwood Ave; thence southeasterly on Elmwood
-
-Ave to Linden Ave; thence easterly and southerly on Linden Ave to Fredrick C. Greene Memorial
-
-Blvd; thence northeasterly on Fredrick C. Greene Memorial Blvd to Park Path; thence northeasterly
-
-on Park Path to Fredrick C. Greene Memorial Blvd; thence northeasterly, southerly, and easterly
-
-on Fredrick C. Greene Memorial Blvd to Montgomery Ave; thence easterly on Montgomery Ave
-
-to the Providence -- Cranston boundary line; thence easterly on the Providence -- Cranston
-
-boundary line to the Providence -- East Providence boundary line; thence northerly on the
-
-Providence -- East Providence boundary line to the Providence -- Pawtucket boundary line; thence
-
-westerly on the Providence -- Pawtucket boundary line to the Providence -- North Providence
-
-boundary line; thence westerly on the Providence -- North Providence boundary line to the point
-
-of origin.
-
-Second district : The second congressional district shall consist of all of the towns of:
-
-Burrillville; Glocester; Foster; Scituate; Johnston; Coventry; West Warwick; West Greenwich; East
-
-Greenwich; Exeter; North Kingstown; Narragansett; New Shoreham; South Kingstown;
-
-Charlestown; Richmond; Hopkinton; and Westerly and the cities of: Cranston and Warwick.
-
-The second congressional district shall also consist of all of the part of the city of
-
-Providence bounded by a line beginning at the Providence -- North Providence boundary line and
-
-State Route 146; thence southerly on State Route 146 to Branch Ave; thence westerly on Branch
-
-Ave to Moy St; thence southerly on Moy St to Concannon St; thence westerly on Concannon St to
-
-Douglas Ave; thence southeasterly on Douglas Ave to Veazie St; thence southeasterly on Veazie
-
-St to Eva St; thence southerly on Eva St to Admiral St; thence easterly on Admiral St to Douglas
-
-Ave; thence southerly on Douglas Ave to Berkshire St; thence northeasterly on Berkshire St to
-
-March St; thence southeasterly on March St to Chad Brown St; thence northeasterly on Chad Brown
-
-St to census block 440070027003019; thence southeasterly on the line between census blocks
-
-440070027003019 -- 440070027003020 and 440070027003019 -- 440070027003021 to Fillmore
-
-St; thence southwesterly on Fillmore St to Douglas Ave; thence southeasterly on Douglas Ave to
-
-Chalkstone Ave; thence northeasterly on Chalkstone Ave to N Davis St; thence southerly on N
-
-Davis St to Douglas Ave; thence southeasterly on Douglas Ave to I-95; thence southerly on I-95 to
-
-Smith St; thence easterly on Smith St to Francis St; thence southerly on Francis St to Gaspee St;
-
-thence easterly on Gaspee St to the eastern boundary line of Providence Amtrak Station and the
-
-New York New Haven and Hartford RR; thence northerly on New York New Haven and Hartford
-
-RR to Smith St; thence easterly on Smith St to the Moshassuck River; thence southerly on the
-
-Moshassuck River to Washington Pl; thence southwesterly on Washington Pl to Memorial Blvd;
-
-thence southeasterly on Memorial Blvd to Dyer St; thence southerly on Dyer St to Eddy St; thence
-
-southeasterly on Eddy St to Elm St; thence southwesterly on Elm St to Richmond St; thence
-
-northwesterly on Richmond St to Ship St; thence westerly on Ship St to Clifford St; thence
-
-southwesterly on Clifford St to Chestnut St; thence northwesterly on Chestnut St to census block
-
-40070008003072; thence northeasterly and northerly on the boundary line between census blocks
-
-40070008003072 -- 440070008003067 to Weybosset St; thence southwesterly on Weybosset St to
-
-Broad St; thence southwesterly on Broad St to I-95; thence southeasterly on I-95 to US Hwy 6;
-
-thence easterly on US Hwy 6 to Eddy St; thence southerly on Eddy St to Blackstone St; thence
-
-westerly on Blackstone St to Friendship St; thence southwesterly on Friendship St to Broad St;
-
-thence northerly on Broad St to Trinity Sq; thence southwesterly on Trinity Sq to Bridgham St;
-
-thence westerly and northwesterly on Bridgham St to Cranston St; thence southwesterly on
-
-Cranston St to Chapin Ave; thence westerly on Chapin Ave to Messer St; thence southerly on
-
-Messer St to Wendell St; thence westerly on Wendell St to Service Rd 1; thence southerly on
-
-Service Rd 1 to Union Ave; thence westerly on Union Ave to State Highway 10; thence southerly
-
-on State Highway 10 to the Providence -- Cranston boundary line; thence southerly and easterly on
-
-the Providence -- Cranston boundary line to the New York, New Haven and Hartford RR; thence
-
-northeasterly on the New York, New Haven and Hartford RR to Elmwood Ave; thence
-
-southeasterly on Elmwood Ave to Linden Ave; thence easterly and southerly on Linden Ave to
-
-Fredrick C. Greene Memorial Blvd; thence northeasterly on Fredrick C. Greene Memorial Blvd to
-
-Park Path; thence northeasterly on Park Path to Fredrick C. Greene Memorial Blvd; thence
-
-northeasterly, southerly, and easterly on Fredrick C. Greene Memorial Blvd to Montgomery Ave;
-
-thence easterly on Montgomery Ave to the Providence -- Cranston boundary line; thence westerly,
-
-southerly and northerly on the Providence -- Cranston boundary line to the Providence -- Johnston
-
-boundary line; thence northerly on the Providence -- Johnston boundary line to the Providence --
-
-North Providence boundary line; thence northeasterly on the Providence  -- North Providence
-
-boundary line to the point of origin.
-
-SECTION 6. Sections 22-2-1 and 22-2-2 of the General Laws in Chapter 22-2 entitled
-
-"Composition of House of Representatives" are hereby repealed.
-
-22-2-1. Composition of house of representatives.
-
-Commencing on the first Tuesday in January, 2003, the house of representatives shall
-
-consist of seventy-five (75) members, one representative being elected from each of the
-
-representative districts into which the state is divided in § 22-2-2.
-
-22-2-2. Districts.
-
-The state is hereby divided into seventy-five (75) representative districts bounded and
-
-described as follows:
-
-(1) It is understood and intended that for the purpose of this section a line described as
-
-running on, on, to or through any street (including road, avenue, lane, way, parkway, expressway,
-
-divided Highway, state route or interstate route, or trail), stream or river, is intended to mean the
-
-centerline of that street, stream or river, and a line described as the shoreline is intended to mean
-
-the line on the mean low water level, and a feature extension is intended to mean the imaginary
-
-straight-line extension from the end of a map feature, usually a street or road, to another feature as
-
-for example, from the end of a dead-end street to a nearby river, in all instances, unless the same
-
-shall be otherwise specified.
-
-(2) It is further understood and intended that for the purpose of this section, the districts
-
-described in this section shall be composed of United States census geography (tracts and blocks),
-
-as defined by the 2010 version of the "TIGER" files from the United States Census Bureau, whose
-
-boundaries correspond to the below metes and bounds set forth in this section and hereby made a
-
-part of this chapter. A listing of which census blocks are contained within each district shall be
-
-deemed to be incorporated by reference.
-
-(3)(i) It is further understood and intended that for the purpose of this section, the districts
-
-will be depicted on thirty-nine (39) maps, compiled by Election Data Services, Inc. for each city
-
-and town, and hereinafter may be referred to as town maps.
-
-(ii) The secretary of state shall keep a copy of each set of the foregoing maps and a copy
-
-of the census tract and block listing available for inspection during ordinary business hours at his
-
-or her office. The secretary of state shall furnish each city and town a copy of the town map covering
-
-that particular city or town within ten (10) days from the date of passage of this act.
-
-(iii) For purposes of this title, references to "tract" or "CT" shall mean "census tract," as
-
-that demographic unit is established by the United States Bureau of the census for the 2010 census
-
-as described by maps and publications of the bureau. References to "block," "blocks," or "block
-
-groups," refer to those demographic units as established by the United States Census Bureau for
-
-the 2010 census as described by maps and publications of the bureau.
-
-(iv) Any reference to a "city or town," "city or town boundaries," or "city or town limits"
-
-shall refer to the boundaries or limits of the particular city or town as defined by the 2010 version
-
-of the "TIGER" files from the United States Census Bureau.
-
-(v) In the census tract and block listing, the first two (2) digits of a census description shall
-
-refer to the State of Rhode Island (44), the next three (3) digits of a census description shall refer
-
-to the county in which the district lies. Bristol county carries the code 001; Kent county carries the
-
-code 003; Newport county carries the code 005; Providence county carries the code 007 and
-
-Washington county carries the code 009. The next six (6) digits refer to the census tract within the
-
-county set forth in the description. The last four (4) digits refer to the census block within the census
-
-tract. "TIGER" is an acronym for the computer readable geographic data base that automates the
-
-mapping and related geographic activities required to support the United States' Census Bureau's
-
-census and survey programs and stands for "Topologically Integrated Geographic Encoding and
-
-Referencing."
-
-(vi) If any census tract, block, block group, or enumeration district is omitted, listed more
-
-than once, or is only partially provided for, it is intended that the districts be defined in such a
-
-manner as to not omit any area of Rhode Island from a district and to comply with the standard of
-
-Articles VII and VIII of the Rhode Island Constitution requiring that districts be reasonably equal.
-
-In order to carry out the intent of the general assembly as expressed in this section the secretary of
-
-state, shall if necessary, undertake measures to insure compliance with this section.
-
-(vii) In the event of a discrepancy between the metes and bounds description, the
-
-description by census tracts and blocks, and the maps which shall be on file with the secretary of
-
-state, then the listing of census tracts and blocks shall take precedence and be controlling.
-
-First district: The first representative district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at the intersection of Smith St and Orms St; thence easterly
-
-on Orms St to State Highway 146; thence northerly on State Highway 146 to Douglas Ave; thence
-
-easterly on Douglas Ave to I-95; thence northerly on the west side of I-95 to the New York New
-
-Haven and Hartford RR; thence southerly on the New York New Haven and Hartford RR to the
-
-east side of I-95; thence northerly on the east side of I-95 to Ashburton St; thence southeasterly on
-
-Ashburton St to Chalkstone Ave; thence southeasterly on Chalkstone Ave to Ashburton St; thence
-
-easterly on Ashburton St to Randall St; thence northeasterly on Randall St to the Charles St ramp;
-
-thence southerly from the Charles St ramp to Stevens St; thence easterly on Stevens St to Hewes
-
-St; thence northerly on Hewes St to N Main St; thence southerly on the west side of N Main St to
-
-Olney St; thence easterly on Olney St to Arlington Ave; thence southerly on Arlington Ave to
-
-Laurel Ave; thence easterly on Laurel Ave to Taber Ave; thence northerly on Taber Ave to Hazard
-
-Ave; thence easterly on Hazard Ave to Elmgrove Ave; thence northerly on Elmgrove Ave to Upton
-
-Ave; thence easterly on Upton Ave to Grotto Ave; thence southerly on Grotto Ave to Loring Ave;
-
-thence easterly on Loring Ave to Gulf Ave; thence northerly, easterly, and southerly on Gulf Ave
-
-to Irving Ave; thence easterly on Irving Ave and its extension to the Providence -- East Providence
-
-boundary line; thence southerly on the Providence -- East Providence boundary line to the
-
-Henderson Expressway; thence westerly on the Henderson Expressway to River Rd; thence
-
-northerly on River Rd to Angell St; thence westerly on Angell St to Governor St; thence southerly
-
-on Governor St to Young Orchard Ave; thence westerly on Young Orchard Ave to Cooke St; thence
-
-southerly on Cooke St to Power St; thence westerly on Power St to S Main St; thence northerly on
-
-S Main St to N Main St; thence northerly on N Main St to Steeple St; thence westerly on Steeple
-
-St to the Moshassuck River; thence northerly on the Moshassuck River to Park Row W; thence
-
-westerly on Park Row W to Stillman St; thence southwesterly on Stillman St to Exchange St; thence
-
-southeasterly on Exchange St to the Woonasquatucket River; thence westerly on the
-
-Woonasquatucket River to Francis St; thence northerly and northwesterly on Francis St to Hayes
-
-St; thence westerly on Hayes St to Park St; thence northerly on Park St to Smith St; thence
-
-northwesterly on Smith St to the point of origin.
-
-Second district: The second representative district shall consist of all of that part of the city
-
-of Providence bounded by a line beginning at the intersection of Smith St and Orms St; thence
-
-southwesterly on Orms St to Dean St; thence southerly on Dean St to State Highway 10; thence
-
-easterly on State Highway 10 to I-95; thence southerly on I-95 to Westminster St; thence
-
-southwesterly on Westminster St to Cahir St; thence southeasterly on Cahir St to Stewart St; thence
-
-southeasterly on Stewart St to Friendship St; thence southwesterly on Friendship St to Lockwood
-
-St; thence easterly on Lockwood St to Prarie Ave; thence southerly on Prairie Ave to Blackstone
-
-St; thence easterly on Blackstone St to Eddy St; thence northerly on Eddy St to Point St; thence
-
-easterly on Point St to the midpoint of the Providence River; thence southerly on the midpoint of
-
-the Providence River to census block 440070006001097; thence northeasterly on the boundary line
-
-between census block 440070037002054 and census blocks 440070006001097 and
-
-440070006001098 to the Providence -- East Providence boundary line; thence northerly on the
-
-Providence -- East Providence boundary line to the Henderson Expressway; thence westerly on the
-
-Henderson Expressway to River Rd; thence northerly on River Rd to Angell St; thence westerly on
-
-Angell St to Governor St; thence southerly on Governor St to Young Orchard Ave; thence westerly
-
-on Young Orchard Ave to Cooke St; thence southerly on Cooke St to Power St; thence westerly on
-
-Power St to S Main St; thence northerly on S Main St to N Main St; thence northerly on N Main St
-
-to Steeple St; thence westerly on Steeple St to the Moshassuck River; thence northerly on the
-
-Moshassuck River to Park Row W; thence westerly on Park Row W to Stillman St; thence
-
-southwesterly on Stillman St to Exchange St; thence southeasterly on Exchange St to the
-
-Woonasquatucket River; thence westerly on the Woonasquatucket River to Francis St; thence
-
-northerly and northwesterly on Francis St to Hayes St; thence westerly on Hayes St to Park St;
-
-thence northerly on Park St to Smith St; thence northwesterly on Smith St to the point of origin.
-
-Third district: The third representative district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at the intersection of Branch Ave and Douglas Ave; thence
-
-southeasterly on Douglas Ave to Easton St; thence westerly on Easton St to Veazie St; thence
-
-southeasterly on Veazie St to Douglas Ave; thence southeasterly on Douglas Ave to Eaton St;
-
-thence westerly on Eaton St to Oakland Ave; thence southerly on Oakland Ave to Raymond St;
-
-thence southeasterly on Raymond St to Valley St; thence northeasterly on Valley St to Orms St;
-
-thence easterly on Orms St to State Highway 146; thence northerly on State Highway 146 to
-
-Douglas Ave; thence easterly on Douglas Ave to I-95; thence northerly on the west side of I-95 to
-
-Branch Ave; thence westerly on Branch Ave to Silver Spring St; thence northerly on Silver Spring
-
-St to Ledge St; thence westerly on Ledge St to Windmill St; thence northerly on Windmill St to
-
-Paul St; thence westerly on Paul St to Charles St; thence southerly on Charles St to Paul St; thence
-
-westerly on Paul St to Aventine Ave; thence southerly on Aventine Ave to Greeley St; thence
-
-southeasterly on Greeley St to Opper St; thence southerly on Opper St to Branch Ave; thence
-
-westerly on Branch Ave to the point of origin.
-
-Fourth district: The fourth representative district shall consist of all of that part of the city
-
-of Providence bounded by a line beginning at the intersection of the Pawtucket -- Providence
-
-boundary line and I-95; thence southerly on the west side of I-95 to the New York New Haven and
-
-Hartford RR; thence southerly on the New York New Haven and Hartford RR to the east side of I-
-
-95; thence northerly on the east side of I-95 to Ashburton St; thence southeasterly on Ashburton St
-
-to Chalkstone Ave; thence southeasterly on Chalkstone Ave to Ashburton St; thence easterly on
-
-Ashburton St to Randall St; thence northeasterly on Randall St to the Charles St ramp; thence
-
-southerly from the Charles St ramp to Stevens St; thence easterly on Stevens St to Hewes St; thence
-
-northerly on Hewes St to N Main St; thence southerly on the west side of N Main St to Olney St;
-
-thence easterly on Olney St to Arlington Ave; thence southerly on Arlington Ave to Laurel Ave;
-
-thence easterly on Laurel Ave to Taber Ave; thence northerly on Taber Ave to Hazard Ave; thence
-
-easterly on Hazard Ave to Elmgrove Ave; thence northerly on Elmgrove Ave to Upton Ave; thence
-
-easterly on Upton Ave to Grotto Ave; thence southerly on Grotto Ave to Loring Ave; thence
-
-easterly on Loring Ave to Gulf Ave; thence northerly, easterly, and southerly on Gulf Ave to Irving
-
-Ave; thence easterly on Irving Ave and its extension to the Providence -- East Providence boundary
-
-line; thence northerly on the Providence -- East Providence boundary line to the Pawtucket --
-
-Providence boundary line; thence westerly on the Pawtucket -- Providence boundary line to the
-
-point of origin.
-
-Fifth district: The fifth representative district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at the intersection of the Pawtucket -- Providence
-
-boundary line and I-95; thence southerly on I-95 to Branch Ave; thence westerly on Branch Ave to
-
-Silver Spring St; thence northerly on Silver Spring St to Ledge St; thence westerly on Ledge St to
-
-Windmill St; thence northerly on Windmill St to Paul St; thence westerly on Paul St to Charles St;
-
-thence southerly on Charles St to Paul St; thence westerly on Paul St to Aventine Ave; thence
-
-southerly on Aventine Ave to Greeley St; thence southeasterly on Greeley St to Opper St; thence
-
-southerly on Opper St to Branch Ave; thence westerly on Branch Ave to Douglas Ave; thence
-
-southeasterly on Douglas Ave to Easton St; thence westerly on Easton St to Veazie St; thence
-
-southeasterly on Veazie St to Douglas Ave; thence southeasterly on Douglas Ave to Eaton St;
-
-thence westerly on Eaton St to Oakland Ave; thence southerly on Oakland Ave to Smith St; thence
-
-northwesterly on Smith St to Nelson St; thence northerly on Nelson St to Salter St; thence easterly
-
-on Salter St to Jastram St; thence northerly on Jastram St to Walton St; thence easterly on Walton
-
-St to Sharon St; thence northerly on Sharon St to Admiral St; thence northwesterly on Admiral St
-
-to the North Providence -- Providence boundary line; thence northerly and easterly on the North
-
-Providence -- Providence boundary line to the Pawtucket -- Providence boundary line; thence
-
-easterly on the Pawtucket -- Providence boundary line to the point of origin.
-
-Sixth district: The sixth representative district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at the intersection of the Johnston -- Providence boundary
-
-line and Manton Ave; thence southerly on Johnston -- Providence boundary line, continuing on the
-
-Woonasquatucket River to Glenbridge Ave; thence southerly on Glenbridge Ave to US Highway
-
-6; thence easterly on US Highway 6 to the Woonasquatucket River; thence southeasterly on the
-
-Woonasquatucket River to census block 440070019003007; thence northeasterly on the boundary
-
-line between census blocks 440070019003004 and 440070019003007, continuing on the boundary
-
-line between census block 440070019003018 and census blocks 440070019003009 and
-
-440070019003010 to Bosworth St; thence northeasterly on Bosworth St to Manton Ave; thence
-
-northwesterly on Manton Ave to Steere Ave; thence northeasterly on Steere Ave to Amherst St;
-
-thence westerly on Amherst St to Hannah St; thence northerly on Hannah St to Atwells Ave; thence
-
-westerly on Atwells Ave to Sisson St; thence northerly on Sisson St to Actinia St; thence westerly
-
-on Actinia St to Imera St; thence northerly on Imera St to Chalkstone Ave, continuing north on the
-
-boundary line between census block 440070024005009 and census blocks 440070020004004,
-
-440070020004003, and 440070020004002 to Galileo Ave; thence northeasterly on Galileo Ave to
-
-Standish Ave; thence northerly on Standish Ave to Metropolitan Rd; thence easterly on
-
-Metropolitan Rd to Mount Pleasant Ave; thence northerly on Mount Pleasant Ave to Cathedral
-
-Ave; thence northeasterly on Cathedral Ave to Smith St; thence southeasterly on Smith St to Nelson
-
-St; thence northerly on Nelson St to Salter St; thence easterly on Salter St to Jastram St; thence
-
-northerly on Jastram St to Walton St; thence easterly on Walton St to Sharon St; thence northerly
-
-on Sharon St to Admiral St; thence northwesterly on Admiral St to the North Providence --
-
-Providence boundary line; thence southwesterly on the North Providence -- Providence boundary
-
-line to the Johnston -- Providence boundary line; thence southeasterly on the Johnston -- Providence
-
-boundary line to the point of origin.
-
-The sixth representative district shall also consist of all of that part of the town of North
-
-Providence bounded by a line beginning at the North Providence -- Providence boundary line and
-
-Wanskuck Ave; thence westerly on Wanskuck Ave to Hillside Dr; thence westerly on Hillside Dr
-
-to Longwood Ave; thence northwesterly on Longwood Ave to Woodbine St; thence northerly on
-
-Woodbine St to Bellevue Ave; thence easterly on Bellevue Ave to Link St; thence northerly on
-
-Link St to Wendell St; thence westerly on Wendell St to Woodbine St; thence southerly on
-
-Woodbine St to Sherman Ave; thence westerly on Sherman Ave to High Service Ave; thence
-
-northerly on High Service Ave to Superior View Blvd; thence westerly on Superior View Blvd to
-
-Lookout Ave; thence southerly on Lookout Ave to Smith St; thence southeasterly on Smith St to
-
-Homewood Ave; thence southerly on Homewood Ave to Olney Ave; thence westerly on Olney
-
-Ave to Fruit Hill Ave; thence southwesterly on Fruit Hill Ave to Humbert St; thence westerly on
-
-Humbert St to Greenville Ave; thence southerly on Greenville Ave to Lyman Ave; thence westerly
-
-on Lyman Ave to Woonasquatucket Ave; thence northerly on Woonasquatucket Ave to Oak St;
-
-thence westerly on Oak St and its extension to the Johnston -- North Providence boundary line;
-
-thence southeasterly on the Johnston -- North Providence boundary line to the North Providence -
-
-- Providence boundary line; thence northeasterly on the North Providence -- Providence boundary
-
-line to the point of origin.
-
-Seventh district: The seventh representative district shall consist of all of that part of the
-
-city of Providence bounded by a line beginning at the intersection of Cathedral Ave and Smith St;
-
-thence southeasterly on Smith St to Oakland Ave; thence southerly on Oakland Ave to Chalkstone
-
-Ave; thence westerly on Chalkstone Ave to Bergen St; thence southerly on Bergen St to Regent
-
-Ave; thence easterly on Regent Ave to Harold St; thence southerly on Harold St to Allston St;
-
-thence westerly on Allston St continuing on the line between census block 440070022003000 and
-
-census blocks 440070022002012, 440070022002013, 440070022002014, 440070022002017,
-
-440070022002018, and 440070022003006 to Academy Ave; thence southerly on Academy Ave to
-
-Atwells Ave; thence westerly on Atwells Ave to Sisson St; thence northerly on Sisson St to Actinia
-
-St; thence westerly on Actinia St to Imera St; thence northerly on Imera St to Chalkstone Ave,
-
-continuing north on the boundary line between census block 440070024005009 and census blocks
-
-440070020004004, 440070020004003, and 440070020004002 to Galileo Ave; thence
-
-northeasterly on Galileo Ave to Standish Ave; thence northerly on Standish Ave to Metropolitan
-
-Rd; thence easterly on Metropolitan Rd to Mount Pleasant Ave; thence northerly on Mount Pleasant
-
-Ave to Cathedral Ave; thence northeasterly on Cathedral Ave to the point of origin.
-
-Eighth district: The eighth representative district shall consist of all of that part of the city
-
-of Providence bounded by a line beginning at the intersection of Oakland Ave and Chalkstone Ave;
-
-thence westerly on Chalkstone Ave to Bergen St; thence southerly on Bergen St to Regent Ave;
-
-thence easterly on Regent Ave to Harold St; thence southerly on Harold St to Allston St; thence
-
-westerly on Allston St continuing on the line between census block 440070022003000 and census
-
-blocks 440070022002012, 440070022002013, 440070022002014, 440070022002017,
-
-440070022002018, and 440070022003006 to Academy Ave; thence southerly on Academy Ave to
-
-Atwells Ave; thence westerly on Atwells Ave to Hannah St; thence southerly on Hannah St to
-
-Amherst St; thence easterly on Amherst Ave to Steere Ave; thence southwesterly on Steere Ave to
-
-Manton Ave; thence southeasterly on Manton Ave to Westminster St; thence easterly on
-
-Westminster St to Parade St; thence southerly on Parade St to Hollywood Rd; thence easterly on
-
-Hollywood Rd to Dexter St; thence northerly on Dexter St to Powhatan St; thence easterly on
-
-Powhatan St to Harrison St; thence northerly on Harrison St to Westminster St; thence easterly on
-
-Westminster St to I-95; thence northerly on I-95 to US Highway 6; thence westerly on US Highway
-
-6 to Dean St; thence northerly on Dean St to Raymond St; thence northerly on Raymond St to the
-
-point of origin.
-
-Ninth district: The ninth representative district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at the intersection of Bosworth St and Manton Ave; thence
-
-southeasterly on Manton Ave to Westminster St; thence easterly on Westminster St to Parade St;
-
-thence southerly on Parade St to Hollywood Rd; thence easterly on Hollywood Rd to Dexter St;
-
-thence northerly on Dexter St to Powhatan St; thence easterly on Powhatan St to Harrison St; thence
-
-northerly on Harrison St to Westminster St; thence easterly on Westminster St to Cahir St; thence
-
-southeasterly on Cahir St to Stewart St; thence southeasterly on Stewart St to Friendship St; thence
-
-southwesterly on Friendship St to Lockwood St; thence easterly on Lockwood St to Prairie Ave;
-
-thence southerly on Prairie Ave to Blackstone St; thence westerly on Blackstone St to Friendship
-
-St; thence northerly on Friendship St to census block 440070007002027; thence westerly on
-
-boundary line between census blocks 440070007002027 and 440070004001002 to Broad St;
-
-thence northwesterly on Broad St to Elmwood Ave; thence southerly on Elmwood Ave to
-
-Bridgham St; thence westerly on Bridgham St to Kendall St; thence southwesterly on Kendall St
-
-to Gilmore St; thence southerly on Gilmore St to Wilson St; thence westerly on Wilson St to Dexter
-
-St; thence southerly on Dexter St to Sprague St; thence southwesterly on Sprague St to Superior
-
-St; thence northwesterly on Superior St to Wendell St; thence westerly on Wendell St to Service
-
-Rd 1; thence southerly on Service Rd 1 to Union Ave; thence westerly on Union Ave to State
-
-Highway 10; thence southerly on State Highway 10 to the Providence -- Cranston boundary line;
-
-thence northerly and westerly on the Providence -- Cranston boundary line to Webster Ave; thence
-
-northerly on Webster Ave to Magnolia St; thence easterly on Magnolia St to Bancroft St; thence
-
-northwesterly on Bancroft St to Pocasset Ave; thence northeasterly on Pocasset Ave to Plainfield
-
-St; thence westerly on Plainfield St to Gifford St; thence northerly on Gifford St to Whittier Ave;
-
-thence westerly on Whittier Ave to Heath St; thence northerly on Heath St to Eastwood Ave; thence
-
-westerly on Eastwood Ave to Laurel Hill Ave; thence northerly on Laurel Hill Ave to Hartford
-
-Ave; thence westerly on Hartford Ave to Flower St; thence northerly on Flower St to Dresser St;
-
-thence westerly on Dresser St to Ponagansett Ave; thence northerly on Ponagansett Ave to the
-
-Woonasquatucket River; thence northwesterly on the Woonasquatucket River to US Highway 6;
-
-thence easterly on US Highway 6 to the Woonasquatucket River; thence southeasterly on the
-
-Woonasquatucket River to census block 440070019003007; thence northeasterly on the boundary
-
-line between census blocks 440070019003004 and 440070019003007, continuing on the boundary
-
-line between census block 440070019003018 and census blocks 440070019003009 and
-
-440070019003010 to Bosworth St; thence northeasterly on Bosworth St to the point of origin.
-
-Tenth district: The tenth representative district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at the intersection of Dexter St and Sprague St; thence
-
-southwesterly on Sprague St to Superior St; thence northwesterly on Superior St to Wendell St;
-
-thence westerly on Wendell St to Service Rd 1; thence southerly on Service Rd 1 to Union Ave;
-
-thence westerly on Union Ave to State Highway 10; thence southerly on State Highway 10 to the
-
-Providence -- Cranston boundary line; thence southerly, easterly, and northerly on the Providence
-
--- Cranston boundary line to Montgomery Ave; thence westerly on Montgomery Ave to Verndale
-
-Ave; thence westerly on Verndale Ave to census block 440070001022010; thence northerly on the
-
-boundary line between census block 440070001022010 and census blocks 440070001022046,
-
-440070001023016, and 440070001024007 to Natural History Ave; thence northerly on Natural
-
-History Ave to Fredrick C. Greene Memorial Blvd; thence southwesterly on Fredrick C. Greene
-
-Memorial Blvd to Park Path; thence northwesterly on Park Path to Fredrick C. Greene Memorial
-
-Blvd; thence southwesterly on Fredrick C. Greene Memorial Blvd to Linden Ave; thence
-
-northwesterly on Linden Ave to Elmwood Ave; thence northerly on Elmwood Ave to Woodman
-
-St; thence westerly on Woodman St to Bucklin St; thence northerly on Bucklin St to Dexter St;
-
-thence northerly on Dexter St to the point of origin.
-
-Eleventh district: The eleventh representative district shall consist of all of that part of the
-
-city of Providence bounded by a line beginning at the intersection of Elmwood Ave and Broad St;
-
-thence southeasterly on Broad St to Montgomery Ave; thence westerly on Montgomery Ave to
-
-Verndale Ave; thence westerly on Verndale Ave to census block 440070001022010; thence
-
-northerly on the boundary line between census block 440070001022010 and census blocks
-
-440070001022046, 440070001023016, and 440070001024007 to Natural History Ave; thence
-
-northerly on Natural History Ave to Fredrick C. Greene Memorial Blvd; thence southwesterly on
-
-Fredrick C. Greene Memorial Blvd to Park Path; thence northwesterly on Park Path to Fredrick C.
-
-Greene Memorial Blvd; thence southwesterly on Fredrick C. Greene Memorial Blvd to Linden
-
-Ave; thence northwesterly on Linden Ave to Elmwood Ave; thence northerly on Elmwood Ave to
-
-Woodman St; thence westerly on Woodman St to Bucklin St; thence northerly on Bucklin St to
-
-Dexter St; thence northerly on Dexter St to Wilson St; thence easterly on Wilson St to Gilmore St;
-
-thence northerly on Gilmore St to Kendall St; thence easterly on Kendall St to Bridgham St; thence
-
-easterly on Bridgham St to Elmwood Ave; thence northerly on Elmwood Ave to the point of origin.
-
-Twelfth district: The twelfth representative district shall consist of all of that part of the
-
-city of Providence bounded by a line beginning at the intersection of Eddy St and Blackstone St;
-
-thence westerly on Blackstone St to Friendship St; thence northerly on Friendship St to census
-
-block 440070007002027; thence westerly on boundary line between census blocks
-
-440070007002027 and 440070004001002 to Broad St; thence southerly on Broad St to the
-
-Providence -- Cranston boundary line; thence easterly on the Providence -- Cranston boundary line
-
-to the Providence -- East Providence boundary line; thence northerly on the Providence -- East
-
-Providence boundary line to the Providence River; thence northerly on the Providence River to the
-
-Point St Bridge; thence westerly on the Point St Bridge to Point St; thence westerly on Point St to
-
-Eddy St; thence southerly on Eddy St to the point of origin.
-
-Thirteenth district: The thirteenth representative district shall consist of all of that part of
-
-the city of Providence bounded by a line beginning at the Johnston -- Providence boundary line and
-
-Plainfield St; thence northerly on Plainfield St to Murray St; thence easterly on Murray St to Ethan
-
-St; thence southerly on Ethan St to Union Ave; thence easterly on Union Ave to Pocasset Ave;
-
-thence northerly on Pocasset Ave to Hillhurst Ave; thence easterly on Hillhurst Ave to Laurel Hill
-
-Ave; thence northerly on Laurel Hill Ave to Shafter St; thence easterly on Shafter St to Terrace
-
-Ave; thence southerly on Terrace Ave to Elmdale Ave; thence easterly on Elmdale Ave to Webster
-
-Ave; thence northerly on Webster Ave to Magnolia St; thence easterly on Magnolia St to Bancroft
-
-St; thence northwesterly on Bancroft St to Pocasset Ave; thence northeasterly on Pocasset Ave to
-
-Plainfield St; thence westerly on Plainfield St to Gifford St; thence northerly on Gifford St to
-
-Whittier Ave; thence westerly on Whittier Ave to Heath St; thence northerly on Heath St to
-
-Eastwood Ave; thence westerly on Eastwood Ave to Laurel Hill Ave; thence northerly on Laurel
-
-Hill Ave to Hartford Ave; thence westerly on Hartford Ave to Flower St; thence northerly on
-
-Flower St to Dresser St; thence westerly on Dresser St to Ponagansett Ave; thence northerly on
-
-Ponagansett Ave to the Woonasquatucket River; thence northwesterly on the Woonasquatucket
-
-River to US Highway 6; thence westerly on US Highway 6 to Glenbridge Ave; thence northerly on
-
-Glenbridge Ave to the Woonasquatucket River; thence westerly on the Woonasquatucket River to
-
-the Johnston -- Providence boundary line; thence westerly and southerly on the Johnston --
-
-Providence boundary line to the point of origin.
-
-The thirteenth representative district shall also consist of all of that part of the town of
-
-Johnston bounded by a line beginning at the Johnston -- Providence boundary line and Plainfield
-
-St; thence southwesterly on Plainfield St to Morgan Ave; thence westerly and northerly on Morgan
-
-Ave to Downing Dr; thence northerly on Downing Dr to Pinewood Ave; thence easterly on
-
-Pinewood Ave to Corrine Dr; thence northerly on Corrine Dr to Harrington Dr; thence westerly on
-
-Harrington Dr to Richardson Dr; thence northerly and easterly on Richardson Dr to Mongone Dr;
-
-thence northwesterly on Mongone Dr to Central Ave; thence northeasterly on Central Ave to
-
-Winaka Ct; thence northeasterly on Winaka Ct to census block 440070124021008; thence
-
-northwesterly on the boundary line between census block 440070124021008 and census blocks
-
-440070124021021 and 440070124021015 to US Highway 6; thence northeasterly on US Highway
-
-6 to the Johnston -- Providence boundary line; thence southerly on the Johnston -- Providence
-
-boundary line to the point of origin.
-
-Fourteenth district: The fourteenth representative district shall consist of all of that part of
-
-the city of Cranston bounded by a line beginning at the Cranston -- Providence boundary line and
-
-Frankfort St; thence southwesterly on Frankfort St to Eldridge St; thence northwesterly on Eldridge
-
-St to Hornbine St; thence southwesterly on Hornbine St to Legion Way; thence westerly on Legion
-
-Way to Crescent Ave; thence northwesterly on Crescent Ave to Crawford St; thence southwest on
-
-Crawford St to Gansett Ave; thence northerly on Gansett Ave to the bike path on the former
-
-Hartford RR; thence southwesterly on the bike path to Park Ave; thence westerly on Park Ave to
-
-Cranston St; thence northerly on Cranston St to Randall St; thence westerly on Randall St to
-
-Atwood Ave; thence northerly on Atwood Ave to Walnut Grove Ave; thence westerly on Walnut
-
-Grove Ave to Elena St; thence westerly on Elena St to Yard St; thence northerly on Yard St to
-
-Cannon St; thence westerly on Cannon St to Royal Ave; thence northerly on Royal Ave to Atwood
-
-Ave; thence westerly on Atwood Ave to Transit St; thence northeasterly on Transit St to Fletcher
-
-Ave; thence northwesterly on Fletcher Ave to the Johnston -- Cranston boundary line; thence
-
-northeasterly on the Johnston -- Cranston boundary line to the Providence -- Cranston boundary
-
-line; thence easterly and southerly on the on the Providence -- Cranston boundary line to the point
-
-of origin.
-
-The fourteenth representative district shall also consist of all of that part of the city of
-
-Providence bounded by a line beginning at the Johnston -- Providence boundary line and Plainfield
-
-St; thence northerly on Plainfield St to Murray St; thence easterly on Murray St to Ethan St; thence
-
-southerly on Ethan St to Union Ave; thence easterly on Union Ave to Pocasset Ave; thence
-
-northerly on Pocasset Ave to Hillhurst Ave; thence easterly on Hillhurst Ave to Laurel Hill Ave;
-
-thence northerly on Laurel Hill Ave to Shafter St; thence easterly on Shafter St to Terrace Ave;
-
-thence southerly on Terrace Ave to Elmdale Ave; thence easterly on Elmdale Ave to Webster Ave;
-
-thence southerly on Webster Ave to the Providence -- Cranston boundary line; thence westerly on
-
-the Providence -- Cranston boundary line to the Johnston -- Providence boundary line; thence
-
-northwesterly on the Johnston -- Providence boundary line to the point of origin.
-
-Fifteenth district: The fifteenth representative district shall consist of all of that part of the
-
-city of Cranston bounded by a line beginning at the Johnston -- Cranston boundary line and
-
-Comstock Pkwy; thence southerly on Comstock Pkwy to Tomahawk Trail; thence southerly on
-
-Tomahawk Trail to Agawam Trail; thence westerly on Agawam Trail to Mohawk Trail; thence
-
-southeasterly on Mohawk Trail to Thunder Trail; thence southerly on Thunder Trail to Anthony
-
-Dr; thence westerly on Anthony Dr to Robinlyn Dr; thence southerly on Robinlyn Dr to census
-
-block 440070145013012; thence westerly on the boundary line between census blocks
-
-440070145013000 and 440070145013012 to Furnace Hill Brook; thence northwesterly on Furnace
-
-Hill Brook to Pippin Orchard Rd; thence southerly on Pippin Orchard Rd to Hope Rd; thence
-
-southwesterly on Hope Rd to Lippitt Ave; thence southerly on Lippitt Ave to the Cranston-
-
-Coventry boundary line; thence easterly on the Cranston-Coventry boundary line to the Cranston -
-
-- West Warwick boundary line; thence easterly on the Cranston -- West Warwick boundary line to
-
-Cranston -- Warwick boundary line; thence easterly on the Cranston -- Warwick boundary line to
-
-Pontiac Ave; thence northerly on Pontiac Ave to East St; thence southeasterly on East St to Foster
-
-Rd; thence northwesterly on Foster Rd to West Rd; thence northeasterly on West Rd to Howard
-
-Ave; thence northwesterly on Howard Ave to New London Ave; thence northeasterly on New
-
-London Ave to State Highway 37; thence westerly on State Highway 37 to Cranston St; thence
-
-northerly on Cranston St to the I-295 North ramp; thence northerly on the I-295 North ramp to I-
-
-295; thence northwesterly on I-295 to census block 440070145021020; thence northeasterly and
-
-westerly on the boundary line between census block 440070145021020 and census blocks
-
-440070145021019, 440070145021011, and 440070145021012 to census block 440070145021013;
-
-thence northerly on the boundary line between census blocks 440070145021013 and
-
-440070145021012 to Scituate Ave; thence westerly on Scituate Ave to I-295; thence northerly on
-
-I-295 to the Johnston -- Cranston boundary line; thence westerly on the Johnston -- Cranston
-
-boundary line to the point of origin.
-
-Sixteenth district: The sixteenth representative district shall consist of all of that part of the
-
-city of Cranston bounded by a line beginning at Cranston -- Warwick boundary line and State
-
-Highway 37; thence westerly on State Highway 37 to Cranston St; thence northerly on Cranston St
-
-to the I-295 North ramp; thence northerly on the I-295 North ramp to I-295; thence northerly on I-
-
-295 to Phenix Ave; thence northerly on Phenix Ave to Atwood Ave; thence southeasterly on
-
-Atwood Ave to Oaklawn Ave; thence southerly on Oaklawn Ave to Baldwin Orchard Dr; thence
-
-easterly on Baldwin Orchard Dr to Meshanticut Valley Pkwy; thence southerly on Mashanticut
-
-Valley Pkwy to Greening Ln; thence easterly on Greening Ln to Brettonwoods Dr; thence northerly
-
-on Brettonwoods Dr to Little Rd; thence easterly on Little Rd to Glen Ridge Rd; thence northerly
-
-on Glen Ridge Rd to Crestwood Rd; thence easterly on Crestwood Rd to Budlong Rd; thence
-
-northerly on Budlong Rd to Coulters Rd; thence easterly on Coulters Rd to Reservoir Ave; thence
-
-northerly on Reservoir Ave to the Pocasset River; thence easterly on the Pocasset River to census
-
-block 440070138005012; thence easterly on the boundary line between census blocks
-
-44070138005001 and 440070138005012 to Davis Ct; thence easterly on Davis Ct to Davis Ave;
-
-thence northerly on Davis Ave to Myrtle Ave; thence easterly on Myrtle Ave to Autumn St; thence
-
-northerly on Autumn St to Waldrone Ave; thence westerly on Waldron Ave to Aqueduct Rd; thence
-
-easterly on Aqueduct Rd to Colonial Ave; thence easterly on Colonial Ave to Pontiac Ave; thence
-
-northerly on Pontiac Ave to Laurens St; thence easterly on Laurens St and its extension to the New
-
-York New Haven and Hartford RR; thence southerly on the New York New Haven and Hartford
-
-RR to census block 440070136002029; thence easterly and southerly on the boundary line between
-
-census blocks 440070136002000 and 440070136002029 to Elmwood Ave; thence northerly on
-
-Elmwood Ave to Alton St; thence easterly on Alton St to Holly St; thence southerly on Holly St to
-
-Sharon St; thence easterly on Sharon St to Evergreen St; thence southerly on Evergreen St to
-
-Evergreen Ct; thence southerly on Evergreen Ct to census block 440070136002007; thence
-
-southwesterly on the boundary line between census blocks 440070136002007 and
-
-440070136002006 and census blocks 440070136002004 and 4470136002005 to Perkins Ave;
-
-thence southerly on Perkins Ave to the Cranston -- Warwick boundary line; thence westerly,
-
-northerly and southerly on the Cranston -- Warwick boundary line to the point of origin.
-
-Seventeenth district: The seventeenth representative district shall consist of all of that part
-
-of the city of Cranston bounded by a line beginning at the Cranston -- Providence boundary line
-
-and Frankfort St; thence southwesterly on Frankfort St to Eldridge St; thence northwesterly on
-
-Eldridge St to Hornbine St; thence southwesterly on Hornbine St to Legion Way; thence westerly
-
-on Legion Way to Crescent Ave; thence northwesterly on Crescent Ave to Crawford St; thence
-
-southwest on Crawford St to Gansett Ave; thence northerly on Gansett Ave to the bike path on the
-
-former Hartford RR; thence southwesterly on the bike path to Park Ave; thence westerly on Park
-
-Ave to Cranston St; thence northerly on Cranston St to Randall St; thence westerly on Randall St
-
-to Atwood Ave; thence northerly on Atwood Ave to Walnut Grove Ave; thence westerly on Walnut
-
-Grove Ave to Elena St; thence westerly on Elena St to census block 440070148003004; thence
-
-southeasterly on the boundary line between census block 440070148003004 and census blocks
-
-440070148003003, 440070148003002, 440070148003018, 440070148003020,
-
-440070148003019, 440070148003030, 44070148003029, 440070148003027, and
-
-440070148003007 to Jessica Ct; thence northerly on Jessica Ct to Traymore St; thence westerly on
-
-Traymore St to Village Ave; thence northerly on Village Ave to Harcourt St; thence southwesterly
-
-on Harcourt St to Marlow St; thence westerly and northerly on Marlow St to Stony Brook Dr;
-
-thence westerly on Stone Brook Dr to Woodland Ave; thence southerly and westerly on Woodland
-
-Ave to Stony Acre Dr; thence southerly on Stony Acre Dr to Mockingbird Dr; thence easterly,
-
-southerly, and westerly on Mockingbird Dr to Pheasant Dr; thence westerly and northwesterly on
-
-Pheasant Dr to Elton Cir; thence southerly and easterly on Elton Cir to Arrow Way; thence
-
-southerly on Arrow Way to census block 440070145021026; thence southwesterly on the boundary
-
-line between census blocks 440070148002011 and 440070145021026 to Scituate Ave; thence
-
-southeasterly on Scituate Ave to census block 440070145021012; thence southerly on the boundary
-
-line between census blocks 440070145021012 and 440070145021013; thence easterly and
-
-southerly on the boundary line between census block 440070145021020 and census blocks
-
-440070145021012, 440070145021011, and 440070145021019 to I-295; thence southeasterly on I-
-
-295 to Phenix Ave; thence northerly on Phenix Ave to Atwood Ave; thence southeasterly on
-
-Atwood Ave to Oaklawn Ave; thence southerly on Oaklawn Ave to Baldwin Orchard Dr; thence
-
-easterly on Baldwin Orchard Dr to Meshanticut Valley Pkwy; thence southerly on Mashanticut
-
-Valley Pkwy to Greening Ln; thence easterly on Greening Ln to Brettonwoods Dr; thence northerly
-
-on Brettonwoods Dr to Little Rd; thence easterly on Little Rd to Glen Ridge Rd; thence northerly
-
-on Glen Ridge Rd to Crestwood Rd; thence easterly on Crestwood Rd to Budlong Rd; thence
-
-northerly on Budlong Rd to Coulters Rd; thence easterly on Coulters Rd to Reservoir Ave; thence
-
-northerly on Reservoir Ave to the Pocasset River; thence easterly on the Pocasset River to census
-
-block 440070138005012; thence easterly on the boundary line between census blocks
-
-44070138005001 and 440070138005012 to Davis Ct; thence easterly on Davis Ct to Davis Ave;
-
-thence northerly on Davis Ave to Myrtle Ave; thence easterly on Myrtle Ave to Autumn St; thence
-
-northerly on Autumn St to Waldron Ave; thence westerly on Waldron Ave to Aqueduct Rd; thence
-
-easterly on Aqueduct Rd to Colonial Ave; thence easterly on Colonial Ave to Pontiac Ave; thence
-
-northerly on Pontiac Ave to Hayward St; thence northerly on Hayward St to Park Ave; thence
-
-westerly on Park Ave to Reservoir Ave; thence northeasterly on Reservoir Ave to the Providence -
-
-- Cranston boundary line; thence northwesterly on the Providence -- Cranston boundary line to the
-
-point of origin.
-
-Eighteenth district: The eighteenth representative district shall consist of all of that part of
-
-the city of Cranston bounded by a line beginning at the Cranston -- Providence boundary line and
-
-Reservoir Ave; thence southwesterly on Reservoir Ave to Park Ave; thence southeasterly on Park
-
-Ave to Hayward St; thence southerly on Hayward St to Pontiac Ave; thence southerly on Pontiac
-
-Ave to Laurens St; thence easterly on Laurens St and its extension to the New York New Haven
-
-and Hartford RR; thence southerly on the New York New Haven and Hartford RR to census block
-
-440070136002029; thence easterly and southerly on the boundary line between census blocks
-
-440070136002000 and 440070136002029 to Elmwood Ave; thence northerly on Elmwood Ave to
-
-Alton St; thence easterly on Alton St to Holly St; thence southerly on Holly St to Sharon St; thence
-
-easterly on Sharon St to Evergreen St; thence southerly on Evergreen St to Evergreen Ct; thence
-
-southerly on Evergreen Ct to census block 440070136002007; thence southeasterly on the
-
-boundary line between census blocks 440070136002007 and 440070136002006 and census blocks
-
-440070136002004 and 4470136002005 to Perkins Ave; thence southerly on Perkins Ave and its
-
-extension to the Cranston -- Warwick boundary line; thence northeasterly on the Cranston --
-
-Warwick boundary line to Warwick Ave; thence northeasterly on Warwick Ave to Park Ave;
-
-thence easterly on Park Ave to Broad St; thence southeasterly on Broad St to Stratford Rd; thence
-
-easterly on Stratford Rd to Selkirk Rd; thence southerly on Selkirk Rd to Circuit Dr; thence easterly
-
-on Circuit Dr to Narragansett Blvd; thence easterly on Narragansett Blvd to Ocean Ave; thence
-
-easterly on Ocean Ave to Narragansett Bay and the Cranston-East Providence boundary line; thence
-
-northerly on the Cranston-East Providence boundary line to the Cranston-Providence boundary
-
-line; thence westerly, southerly, and northerly on the Providence -- Cranston boundary line to the
-
-point of origin.
-
-Nineteenth district: The nineteenth representative district shall consist of all of that part of
-
-the city of Warwick bounded by a line beginning at the Cranston -- Warwick boundary line and
-
-Warwick Ave; thence southwesterly on the Cranston -- Warwick boundary line to Cranberry Bog
-
-Brook; thence southerly on Cranberry Bog Brook to Pawtuxet Ave; thence easterly on Pawtuxet
-
-Ave to George St; thence southerly on George St to Post Rd; thence southwesterly on Post Rd to
-
-Fairfax Dr; thence easterly and southerly on Fairfax Dr to Pilgrim Pkwy; thence easterly on Pilgrim
-
-Pkwy to Warwick Ave; thence southerly on Warwick Ave to census block 440030213002017;
-
-thence easterly on the unnamed stream between census block 440030213002017 and census blocks
-
-440030213002016, 440030213002015, 440030213002014, and 440030213002002, continuing
-
-easterly on the boundary line between census block 440030213002002 and census blocks
-
-440030213002018, 440030213002019, and 440030213002020 to the Narragansett Bay; thence
-
-northerly on the shoreline to census block 440030213001002; thence easterly on the boundary line
-
-between census blocks 440030213001002 and 440030213002000 to the Warwick-East Providence
-
-boundary line; thence northwesterly on the Warwick-East Providence boundary line to the
-
-Warwick-Cranston boundary line; thence northwesterly on the Cranston -- Warwick boundary line
-
-to the point of origin.
-
-The nineteenth representative district shall also consist of all of that part of the city of
-
-Cranston bounded by a line beginning at the Cranston -- Warwick boundary line and Warwick Ave;
-
-thence northeasterly on Warwick Ave to Park Ave; thence easterly on Park Ave to Broad St; thence
-
-southeasterly on Broad St to Stratford Rd; thence easterly on Stratford Rd to Selkirk Rd; thence
-
-southerly on Selkirk Rd to Circuit Dr; thence easterly on Circuit Dr to Narragansett Blvd; thence
-
-easterly on Narragansett Blvd to Ocean Ave; thence easterly to Ocean Ave to Narragansett Bay and
-
-the Cranston-East Providence boundary line; thence southerly on the Cranston-East Providence
-
-boundary line to the Cranston-Warwick boundary line; thence northwesterly on the Cranston --
-
-Warwick boundary line to the point of origin.
-
-Twentieth district: The twentieth representative district shall consist of all of that part of
-
-the city of Warwick bounded by a line beginning at the Cranston -- Warwick boundary line and
-
-State Highway 37; thence northeasterly on the Cranston -- Warwick boundary line to Cranberry
-
-Bog Brook; thence southerly on Cranberry Bog Brook to Pawtuxet Ave; thence easterly on
-
-Pawtuxet Ave to George St; thence southerly on George St to Post Rd; thence southwesterly on
-
-Post Rd to Airport Connector Rd; thence easterly on Airport Connector Rd to census block
-
-440039800001009; thence easterly on the boundary line between census blocks 440039800001009
-
-and 440039800001020, continuing southerly on the boundary line between census blocks
-
-440039800001019 and 440039800001000 to Strawberry Field Rd; thence easterly on Strawberry
-
-Field Rd to census block 440039800001000; thence southerly on the boundary line between census
-
-blocks 440039800001018 and 440039800001000 to Main Ave; thence westerly on Main Ave to
-
-the New York New Haven and Hartford RR; thence southerly on the New York New Haven and
-
-Hartford RR to Greenwich Bay; thence southeasterly on the boundary line between census block
-
-440030220003000 and census blocks 440030220001011 and 440030220003020 to census block
-
-440030220003011; thence northeasterly on the boundary line between census blocks
-
-440030220003011 and 440030220003015 to the New York New Haven and Hartford RR; thence
-
-northerly on the New York New Haven and Hartford RR to Dale Ave; thence westerly on Dale
-
-Ave to Clyde Ave; thence southwesterly on Clyde Ave to Post Rd; thence northerly on Post Rd to
-
-Greenwich Ave; thence northwesterly on Greenwich Ave to East Ave; thence westerly on East Ave
-
-to I-95; thence northerly on I-95 to census block 440030221001065; thence westerly on the
-
-boundary line between census blocks 440030221001065 and 440030223003057, continuing on the
-
-boundary line between census blocks 440030221001066 and 440030223003055 to the Pawtuxet
-
-River; thence northwesterly on the Pawtuxet River to Greenwich Ave; thence northwesterly on
-
-Greenwich Ave to Lambert Lind Highway; thence northwesterly on the Lambert Lind Highway to
-
-the Cranston -- Warwick boundary line; thence easterly and northeasterly on the Cranston --
-
-Warwick boundary line to the point of origin.
-
-The twentieth representative district shall also consist of all of that part of the city of
-
-Cranston bounded by a line beginning at the Cranston -- Warwick boundary line and Pontiac Ave;
-
-thence northerly on Pontiac Ave to East St; thence southwesterly on East St to Foster Rd; thence
-
-northwesterly on Foster Rd to West Rd; thence northeasterly on West Rd to Howard Ave; thence
-
-northwesterly on Howard Ave to New London Ave; thence northeasterly on New London Ave to
-
-State Highway 37; thence easterly on State Highway 37 to the Cranston -- Warwick boundary line;
-
-thence southwesterly on the Cranston -- Warwick boundary line to the point of origin.
-
-Twenty-first district: The twenty-first representative district shall consist of all of that part
-
-of the city of Warwick bounded by a line beginning at the intersection of Post Rd and Fairfax Dr;
-
-thence easterly and southerly on Fairfax Dr to Pilgrim Pkwy; thence easterly on Pilgrim Pkwy to
-
-Warwick Ave; thence southerly on Warwick Ave to census block 440030213002017; thence
-
-easterly on the unnamed stream between census block 440030213002017 and census blocks
-
-440030213002016, 440030213002015, 440030213002014, and 440030213002002, continuing
-
-easterly on the boundary line between census block 440030213002002 and census blocks
-
-440030213002018, 440030213002019, and 440030213002020 to the Narragansett Bay; thence
-
-northeasterly on the shoreline to census block 440030213001002; thence easterly on boundary line
-
-between census blocks 440030213001002 and 440030213002000 to the Warwick-East Providence
-
-boundary line; thence southerly on the Warwick-East Providence boundary line to the Warwick-
-
-Barrington boundary line; thence southerly on the Warwick-Barrington boundary line to census
-
-block 440030215021000; thence westerly on the boundary line between census blocks
-
-440030215014001 and 440030215021000 and census blocks 440030215014014 and
-
-440030215021001 to Lockwood Brook; thence westerly on Lockwood Brook to Tidewater Dr;
-
-thence northwesterly on Tidewater Dr to W Shore Rd; thence easterly on W Shore Rd to Damon
-
-Ave; thence northwesterly on Damon Ave to Winter Ave; thence northeasterly on Winter Ave to
-
-Ardway Ave; thence northwesterly on Ardway Ave to Brightside Ave; thence southwesterly on
-
-Brightside Ave to Overbrook Ave; thence southwesterly on Overbrook Ave to Church Ave; thence
-
-westerly on Church Ave to Warwick Ave; thence southeasterly on Warwick Ave to Buckeye
-
-Brook; thence westerly on Buckeye Brook to census block 440039800001000; thence southerly
-
-and westerly and northerly on the boundary line between census block 440039800001000 and
-
-census blocks 440030214011028 and 440030219021003 to Buckeye Brook; thence westerly on
-
-Buckeye Brook to census block 440039800001000; thence southerly on the boundary line between
-
-census blocks 440039800001000 and 440030219021001 to Warwick Industrial Dr; thence
-
-southerly on Warwick Industrial Dr to Main Ave; thence westerly on Main Ave to census block
-
-440039800001018; thence northerly on the boundary line between census blocks
-
-440039800001018 and 440039800001000 to Strawberry Field Rd; thence westerly on Strawberry
-
-Field Rd to census block 440039800001019; thence northerly on the boundary line between census
-
-blocks 440039800001019 and 440039800001000 and census blocks 440039800001009 and
-
-440039800001020 to Airport Connector Rd; thence westerly on Airport Connector Rd to Post Rd;
-
-thence northeasterly on Post Rd to the point of origin.
-
-Twenty-second district: The twenty-second representative district shall consist of all of that
-
-part of the city of Warwick bounded by a line beginning at the place where Lockwood Brook enters
-
-Narragansett Bay; thence westerly on Lockwood Brook to Tidewater Dr; thence northwesterly on
-
-Tidewater Dr to W Shore Rd; thence easterly on W Shore Rd to Damon Ave; thence northwesterly
-
-on Damon Ave to Winter Ave; thence northeasterly on Winter Ave to Ardway Ave; thence
-
-northwesterly on Ardway Ave to Brightside Ave; thence southwesterly on Brightside Ave to
-
-Overbrook Ave; thence southwesterly on Overbrook Ave to Church Ave; thence westerly on
-
-Church Ave to Warwick Ave; thence southeasterly on Warwick Ave to Sandy Ln; thence
-
-southwesterly on Sandy Ln to Wilde Field Dr; thence southerly on Wilde Field Dr to census block
-
-440030218002000; thence southerly on the boundary line between census blocks
-
-4400302180002002 and 440030218002000 to Waterview Ave; thence westerly on Waterview Ave
-
-to Sefton Ave; thence southerly on Sefton Ave to W Shore Rd; thence easterly on W Shore Rd to
-
-Horseneck Rd; thence southeasterly on Horseneck Rd to Gordon Ave; thence westerly on Gordon
-
-Ave to Elliot Ave; thence southeasterly on Elliot Ave to Sea View Dr; thence southwesterly on Sea
-
-View Dr to census block 440030217002002; thence southwesterly on the boundary line between
-
-census blocks 440030217004028 and 440030217002002 to Greenwich Bay; thence southerly, on
-
-the shoreline to census block 440030217002018; thence southerly on the boundary line between
-
-census block 440030217002018 and census blocks 440030217002000, 440030219031014, and
-
-440030219032000 and census blocks 440030216002016 and 440030224001000 and census blocks
-
-440030216002015 and 440030224001021 to the Warwick-North Kingstown boundary line; thence
-
-easterly on the Warwick-North Kingstown boundary line to the Warwick-Portsmouth boundary
-
-line; thence northeasterly on the Warwick-Portsmouth boundary line to the Barrington-Warwick
-
-boundary line; thence northerly on the Barrington-Warwick boundary line to census block
-
-440030215014001; thence westerly on the boundary line between census blocks 440030215014001
-
-and 440030215021000 and census blocks 440030215014014 and 440030215021001 to the point
-
-of origin.
-
-Twenty-third district: The twenty-third representative district shall consist of all of that part
-
-of the city of Warwick bounded by a line beginning at the place where Buckeye Brook crosses
-
-Warwick Ave; thence westerly on Buckeye Brook to census block 440039800001000; thence
-
-southerly and westerly and northerly on the boundary line between census block 440039800001000
-
-and census blocks 440030214011028 and 440030219021003 to Buckeye Brook; thence westerly
-
-on Buckeye Brook to census block 440039800001000; thence southerly on the boundary line
-
-between census blocks 440039800001000 and 440030219021001 to Warwick Industrial Dr; thence
-
-southerly on Warwick Industrial Dr to Main Ave; thence westerly on Main Ave to New York, New
-
-Haven and Hartford RR; thence southerly on New York, New Haven and Hartford RR to
-
-Greenwich Bay and census block 440030220003000; thence southeasterly on the boundary line
-
-between census block 440030220001011 and census blocks 440030220003000 and
-
-440030220003020 and census block 440030219032000 and census blocks 4400030220003020 and
-
-440030224001000 and 440030217002018 and census blocks 440030219031014 and
-
-440030217002018 to census block 440030217002000 and the shoreline; thence northerly around
-
-the shoreline to census block 440030217004028; thence northeasterly on the boundary line between
-
-census blocks 440030217004028 and 440030217002002 to Sea View Dr; thence northeasterly on
-
-Sea View Dr to Elliot Ave; thence northerly on Elliot Ave to Gordon Ave; thence easterly on
-
-Gordon Ave to Horseneck Rd; thence northwesterly on Horseneck Rd to W Shore Rd; thence
-
-westerly on W Shore Rd to Sefton Ave; thence northerly on Sefton Ave to Waterview Ave; thence
-
-easterly on Waterview Ave to census block 440030218002000; thence northerly on the boundary
-
-line between census blocks 440030218002002 and 440030218002000 to Wilde Field Dr; thence
-
-northerly on Wilde Field Dr to Sandy Ln; thence northeasterly on Sandy Ln to Warwick Ave;
-
-thence northerly on Warwick Ave to the point of origin.
-
-Twenty-fourth district: The twenty-fourth representative district shall consist of all of that
-
-part of the city of Warwick bounded by a line beginning at the intersection of Greenwich Ave and
-
-East Ave; thence westerly on East Ave to I-95; thence southerly on I-95 to Centerville Rd; thence
-
-westerly on Centerville Rd to the Warwick -- West Warwick boundary line; thence southerly on
-
-the Warwick -- West Warwick boundary line to the Warwick -- East Greenwich boundary line;
-
-thence easterly and southerly on the Warwick-East Greenwich boundary line to the Warwick-North
-
-Kingstown boundary line; thence northeasterly on the Warwick-East Greenwich boundary line to
-
-Narragansett Bay and census block 440030216002015; thence northerly on the boundary line
-
-between census blocks 440030224001021 and 440030216002015 and census block
-
-440030224001000 and census blocks 440030216002016 and 440030219032000 and census block
-
-440030220003020 and census blocks 440030220001011 and 440030220003000 to the shoreline;
-
-thence northwesterly on the boundary line between census blocks 440030220003011 and
-
-440030220003015 to the New York New Haven and Hartford RR; thence northerly on the New
-
-York New Haven and Hartford RR to Dale Ave; thence westerly on Dale Ave to Clyde Ave; thence
-
-southwesterly on Clyde Ave to Post Rd; thence northerly on Post Rd to Greenwich Ave; thence
-
-northwesterly on Greenwich Ave to the point of origin.
-
-The twenty-fourth representative district shall also consist of all that part of the city of
-
-Warwick known as Potowomut or Potowomut Neck.
-
-Twenty-fifth district: The twenty-fifth representative district shall consist of all of that part
-
-of the town of West Warwick bounded by a line beginning at the Coventry -- West Warwick
-
-boundary line and Fairview Ave; thence northeasterly on Fairview Ave to the Pawtuxet River;
-
-thence southeasterly on the Pawtuxet River to Main St; thence southerly on Main St to E Main St;
-
-thence easterly on E Main St to Junior St; thence northerly on Junior St to census block
-
-44003202001005; thence easterly on boundary line between census blocks 440030202001005 and
-
-440030202001003 and census block 440030202001006 to Junior St; thence easterly on Junior St
-
-to Providence St; thence easterly on Providence St to the Pawtuxet River; thence southerly on the
-
-Pawtuxet River to Factory St; thence easterly on Factory St to Border St; thence northerly on Border
-
-St to 1st St; thence easterly on 1st St to Earl St; thence southerly on Earl St to Factory St; thence
-
-easterly on Factory St to Queen Ave; thence southerly on Queen Ave to Park Blvd; thence easterly
-
-on Park Blvd to the West Warwick -- Warwick boundary line; thence southerly and easterly on the
-
-West Warwick -- Warwick boundary line to Revere Ave; thence southerly on Revere Ave to
-
-Buckley Ave; thence westerly on Buckley Ave to Dawes St; thence westerly on Dawes St to Church
-
-St; thence northerly on Church St to Nestor St; thence westerly on Nestor St to New London
-
-Turnpike; thence southerly on New London Turnpike to Pulaski St; thence westerly and northerly
-
-on Pulaski St to Windsor Park Dr; thence westerly on Windsor Park Dr to the Coventry -- West
-
-Warwick boundary line; thence northerly on the Coventry -- West Warwick boundary line to the
-
-point of origin.
-
-The twenty-fifth representative district shall also consist of all of that part of the town of
-
-Coventry bounded by a line beginning at the Coventry -- West Warwick boundary line and Hillside
-
-Ave; thence westerly on Hillside Ave to Brown St; thence northerly on Brown St to Hill St; thence
-
-westerly on Hill St to Blackrock Rd; thence southerly on Blackrock Rd to Fairview Ave; thence
-
-southerly on Fairview Ave to the Pawtuxet River; thence southeasterly on the Pawtuxet River to
-
-the Coventry -- West Warwick boundary line; thence northerly on the Coventry -- West Warwick
-
-boundary line to the point of origin.
-
-Twenty-sixth district: The twenty-sixth representative district shall consist of all of that
-
-part of the town of Coventry bounded by a line beginning at the Coventry -- West Warwick
-
-boundary line and Hillside Ave; thence westerly on Hillside Ave to Brown St; thence northerly on
-
-Brown St to Hill St; thence westerly on Hill St to Blackrock Rd; thence southerly on Blackrock Rd
-
-to Gervais St; thence westerly on Gervais St to Knotty Oak Rd; thence northerly on Knotty Oak Rd
-
-to the Scituate -- Coventry boundary line; thence easterly on the Scituate -- Coventry boundary line
-
-to the Cranston -- Coventry boundary line; thence easterly on the Cranston -- Coventry boundary
-
-line to the Coventry -- West Warwick boundary line; thence southerly on the Coventry -- West
-
-Warwick boundary line to the point of origin.
-
-The twenty-sixth representative district shall also consist of all of that part of the town of
-
-West Warwick bounded by a line beginning at the Coventry -- West Warwick boundary line and
-
-Fairview Ave; thence northeasterly on Fairview Ave to the Pawtuxet River; thence southeasterly
-
-on the Pawtuxet River to Main St; thence southerly on Main St to E Main St; thence easterly on E
-
-Main St to Junior St; thence northerly on Junior St to census block 44003202001005; thence
-
-easterly on boundary line between census blocks 440030202001005 and 440030202001003 and
-
-census block 440030202001006 to Junior St; thence easterly on Junior St to Providence St; thence
-
-easterly on Providence St to the Pawtuxet River; thence southerly on the Pawtuxet River to Factory
-
-St; thence easterly on Factory St to Border St; thence northerly on Border St to 1st St; thence
-
-easterly on 1st St to Earl St; thence southerly on Earl St to Factory St; thence easterly on Factory
-
-St to Queen Ave; thence southerly on Queen Ave to Park Blvd; thence easterly on Park Blvd to the
-
-West Warwick -- Warwick boundary line; thence northeasterly on the West Warwick -- Warwick
-
-boundary line to the Cranston -- West Warwick boundary line; thence westerly on the Cranston --
-
-West Warwick boundary line to the Coventry -- West Warwick boundary line; thence southerly on
-
-the Coventry -- West Warwick boundary line to the point of origin.
-
-The twenty-sixth representative district shall also consist of all of that part of the city of
-
-Warwick bounded by a line beginning at the Warwick -- West Warwick boundary line and Toll
-
-Gate Rd; thence easterly on Toll Gate Rd to I-95; thence northerly on I-95 to census block
-
-440030221001065; thence westerly on the boundary line between census blocks 440030221001065
-
-and 440030223003057, continuing on the boundary line between census blocks 440030221001066
-
-and 440030223003055 to the Pawtuxet River; thence northwesterly on the Pawtuxet River to
-
-Greenwich Ave; thence northwesterly on Greenwich Ave to the Lambert Lind Highway; thence
-
-northwesterly on the Lambert Lind Highway to the Cranston -- Warwick boundary line; thence
-
-westerly on the Cranston -- Warwick boundary line to the Warwick -- West Warwick boundary
-
-line; thence southwesterly on the Warwick -- West Warwick boundary line to the point of origin.
-
-Twenty-seventh district: The twenty-seventh representative district shall consist of all of
-
-that part of the town of Coventry bounded by a line beginning at the Coventry -- East Greenwich
-
-boundary line and New London Turnpike; thence northeasterly on New London Turnpike to Arnold
-
-Rd; thence northwesterly on Arnold Rd to census block 440030206031018; thence easterly on the
-
-boundary line between census blocks 440030206031018 and 440030206031052 to Tiogue Lake;
-
-thence northerly and easterly on the shoreline to census block 440030206031013; thence northerly
-
-on the boundary line between census blocks 440030206031014 and 440030206031013 to Tiogue
-
-Ave; thence southeasterly on Tiogue Ave to the Coventry -- West Warwick boundary line; thence
-
-southerly on the Coventry -- West Warwick boundary line to the Coventry -- East Greenwich
-
-boundary line; thence westerly on the Coventry -- East Greenwich boundary line to the point of
-
-origin.
-
-The twenty-seventh representative district shall also consist of all of that part of the town
-
-of West Warwick bounded by a line beginning at the Warwick -- West Warwick boundary line and
-
-Revere Ave; thence southerly on Revere Ave to Buckley Ave; thence westerly on Buckley Ave to
-
-Dawes St; thence westerly on Dawes St to Church St; thence northerly on Church St to Nestor St;
-
-thence westerly on Nestor St to New London Turnpike; thence southerly on New London Turnpike
-
-to Pulaski St; thence westerly and northerly on Pulaski St to Windsor Park Dr; thence westerly on
-
-Windsor Park Dr to the Coventry -- West Warwick boundary line; thence southerly on the Coventry
-
--- West Warwick boundary line to the West Warwick -- East Greenwich boundary line; thence
-
-easterly on the West Warwick -- East Greenwich boundary line to the West Warwick -- Warwick
-
-boundary line; thence northerly and westerly on the West Warwick -- Warwick boundary line to
-
-the point of origin.
-
-The twenty-seventh representative district shall also consist of all of that part of the city of
-
-Warwick bounded by a line beginning at the intersection of I-95 and Toll Gate Rd; thence
-
-northwesterly on Toll Gate Rd to the West Warwick -- Warwick boundary line; thence
-
-southwesterly and easterly on the West Warwick -- Warwick boundary line to Centerville Rd;
-
-thence easterly on Centerville Rd to I-95; thence northerly on I-95 to the point of origin.
-
-Twenty-eighth district: The twenty-eighth representative district shall consist of all of that
-
-part of the town of Coventry bounded by a line beginning at the Scituate-Coventry boundary line
-
-and Knotty Oak Rd; thence southerly on Knotty Oak Rd to Gervais St; thence easterly on Gervais
-
-St to Blackrock Rd; thence southerly on Blackrock Rd to Fairview Ave; thence southerly on
-
-Fairview Ave to Washington St; thence southwesterly on Washington St to Sandy Bottom Rd;
-
-thence southerly on Sandy Bottom Rd to Wood St; thence northwesterly on Wood St to Rathbun
-
-St; thence southwesterly on Rathbun St to S Main St; thence southwesterly on S Main St to Tiogue
-
-Ave; thence westerly on Tiogue Ave to Reservoir Rd; thence northerly on Reservoir Rd to Doric
-
-Ct; thence westerly and southerly on Doric Ct to Eastgate Dr; thence southerly on Eastgate Dr to
-
-Club House Rd; thence westerly on Club House Rd to Island Dr; thence southerly on Island Dr to
-
-Osprey Dr; thence southwesterly on Osprey Dr to Kingfisher Dr; thence southerly on Kingfisher
-
-Dr to Flat River Reservoir and the Big River; thence southerly on the Big River to Harkney Hill
-
-Rd; thence northwesterly on Harkney Hill Rd to census block 440030207022047; thence northerly
-
-on the unnamed stream between census blocks 440030207022047 and 440030207022048 to the
-
-Washington Secondary Track; thence westerly on the Washington Secondary Track to Victory
-
-Highway; thence northerly on the Victory Highway to the Foster -- Coventry boundary line; thence
-
-easterly on the Foster -- Coventry boundary line to the Scituate -- Coventry boundary line; thence
-
-easterly on the Scituate -- Coventry boundary line to the point of origin.
-
-Twenty-ninth district: The twenty-ninth representative district shall consist of all of that
-
-part of the town of Coventry bounded by a line beginning at the Coventry -- East Greenwich
-
-boundary line and New London Turnpike; thence northeasterly on New London Turnpike to Arnold
-
-Rd; thence northwesterly on Arnold Rd to census block 44030206031018; thence easterly on the
-
-boundary line between census blocks 440030206031018 and 440030206031052 to Tiogue Lake;
-
-thence northerly and easterly on the shoreline to census block 440030206031013; thence northerly
-
-on the boundary line between census blocks 440030206031014 and 440030206031013 to Tiogue
-
-Ave; thence southeasterly on Tiogue Ave to the Coventry -- West Warwick boundary line; thence
-
-northerly on the Coventry -- West Warwick boundary line to the Pawtuxet River; thence
-
-northwesterly on the Pawtuxet River to census block 440030206043006; thence northwesterly on
-
-the boundary line between census blocks 440030206043006 and 440030206043005 to Washington
-
-St; thence southwesterly on Washington St to Sandy Bottom Rd; thence southerly on Sandy Bottom
-
-Rd to Wood St; thence northwesterly on Wood St to Rathbun St; thence southwesterly on Rathbun
-
-St to S Main St; thence southwesterly on S Main St to Tiogue Ave; thence westerly on Tiogue Ave
-
-to Reservoir Rd; thence northerly on Reservoir Rd to Doric Ct; thence westerly and southerly on
-
-Doric Ct to Eastgate Dr; thence southerly on Eastgate Dr to Club House Rd; thence westerly on
-
-Club House Rd to Island Dr; thence southerly on Island Dr to Osprey Dr; thence southwesterly on
-
-Osprey Dr to Kingfisher Dr; thence southerly on Kingfisher Dr to Flat River Reservoir and the Big
-
-River; thence southerly on the Big River to the Coventry -- West Greenwich boundary line; thence
-
-easterly on the Coventry -- West Greenwich boundary line to the Coventry -- East Greenwich
-
-boundary line; thence northerly and easterly on the Coventry -- East Greenwich boundary line to
-
-the point of origin.
-
-The twenty-ninth representative district shall also consist of all of that part of the town of
-
-West Greenwich bounded by a line beginning at the West Greenwich -- East Greenwich boundary
-
-line and I-95; thence southwesterly on I-95 to the Nooseneck River; thence westerly on the
-
-Nooseneck River to Fry Pond Rd; thence southerly on Fry Pond Rd to Robin Hollow Rd; thence
-
-northwesterly on Robin Hollow Rd to Tanglewood Dr; thence southerly on Tanglewood Dr to Old
-
-Raccoon Hill Rd; thence westerly on Old Raccoon Hill Rd to Victory Highway; thence
-
-southeasterly on Victory Highway to I-95; thence southerly on I-95 to the West Greenwich -- Exeter
-
-boundary line; thence westerly on the West Greenwich -- Exeter boundary line to the Rhode Island
-
--- Connecticut boundary line; thence northerly on the Rhode Island -- Connecticut boundary line
-
-to the Foster -- West Greenwich boundary line; thence easterly on the Foster -- West Greenwich
-
-boundary line to the West Greenwich -- East Greenwich boundary line; thence southerly on the
-
-West Greenwich -- East Greenwich boundary line to the point of origin.
-
-Thirtieth district: The thirtieth representative district shall consist of all of the town of East
-
-Greenwich.
-
-The thirtieth representative district shall also consist of all of that part of the town of West
-
-Greenwich bounded by a line beginning at the West Greenwich -- East Greenwich boundary line
-
-and I-95; thence southwesterly on I-95 to the Nooseneck River; thence westerly on the Nooseneck
-
-River to Fry Pond Rd; thence southerly on Fry Pond Rd to Robin Hollow Rd; thence northwesterly
-
-on Robin Hollow Rd to Tanglewood Dr; thence southerly on Tanglewood Dr to Old Racoon Hill
-
-Rd; thence westerly on Old Raccoon Hill Rd to Victory Highway; thence southeasterly on Victory
-
-Highway to I-95; thence southerly on I-95 to the West Greenwich -- Exeter boundary line; thence
-
-easterly on the West Greenwich -- Exeter boundary line to the West Greenwich -- East Greenwich
-
-boundary line; thence northerly on the West Greenwich -- East Greenwich boundary line to the
-
-point of origin.
-
-Thirty-first district: The thirty-first representative district shall consist of all of that part of
-
-the town of North Kingstown bounded by a line beginning at the Exeter -- North Kingstown
-
-boundary line and the Amtrak RR; thence northeasterly on the Amtrak RR to Stony Ln; thence
-
-easterly on Stony Ln to Sedgefield Rd; thence northerly on Sedgefield Rd to Trowbridge Rd; thence
-
-easterly on Trowbridge Rd, continuing on the boundary line between census blocks
-
-440090501022000 and 440090501022023 to Post Rd; thence northerly on Post Rd to Seaview RR;
-
-thence northeasterly on Seaview RR to Roger Williams Way; thence southeasterly on Roger
-
-Williams Way to Narragansett Bay; thence westerly on the shoreline to census block
-
-440090501021034; thence southerly on the boundary line between census blocks
-
-440090501021034 and 440090501032006 and census blocks 440099901000004 and
-
-440099901000003 to census block 440099901000006; thence easterly on the boundary line
-
-between census blocks 440099901000006 and 440099901000003 to the North Kingstown-
-
-Jamestown boundary line; thence northerly on the North Kingstown-Jamestown boundary line to
-
-the North Kingstown-Portsmouth boundary line; thence northerly on the North Kingstown-
-
-Portsmouth boundary line to the Warwick -- North Kingstown boundary line; thence southwesterly
-
-on the Warwick -- North Kingstown boundary line to the East Greenwich -- North Kingstown
-
-boundary line; thence southwesterly and westerly on the East Greenwich -- North Kingstown
-
-boundary line to the Exeter -- North Kingstown boundary line; thence southerly on the Exeter --
-
-North Kingstown boundary line to the point of origin.
-
-The thirty-first representative district shall also consist of all of that part of the town of
-
-Exeter bounded by a line beginning at the Exeter -- North Kingstown boundary line and Victory
-
-Highway (also known as Ten Rod Rd); thence westerly on Victory Highway (also known as Ten
-
-Rod Rd) to South Rd; thence southerly on South Rd to Slocumville Rd; thence southeasterly on
-
-Slocumville Rd to South County Trail; thence southwesterly on South County Trail to the Exeter -
-
-- South Kingstown boundary line; thence easterly on the Exeter -- South Kingstown boundary line
-
-to the Exeter -- North Kingstown boundary line; thence northwesterly on the Exeter -- North
-
-Kingstown boundary line to the point of origin.
-
-Thirty-second district: The thirty-second district shall consist of all of that part of the town
-
-of North Kingstown bounded by a line beginning at the Exeter -- North Kingstown boundary line
-
-and the Amtrak RR; thence northeasterly on the Amtrak RR to Stony Ln; thence easterly on Stony
-
-Ln to Sedgefield Rd; thence northerly on Sedgefield Rd to Trowbridge Rd; thence easterly on
-
-Trowbridge Rd, continuing on the boundary line between census blocks 440090501022000 and
-
-440090501022023 to Post Rd; thence northerly on Post Rd to Seaview RR; thence northeasterly
-
-on Seaview RR to Roger Williams Way; thence southeasterly on Roger Williams Way to
-
-Narragansett Bay; thence southerly on the shoreline to census block 440090501021034; thence
-
-southerly on the boundary line between census blocks 440090501021034 and 440090501032006
-
-and census blocks 440099901000004 and 440099901000003 to census block 440099901000006;
-
-thence easterly on the boundary line between census blocks 440099901000006 and
-
-440099901000003 to the North Kingstown-Jamestown boundary line; thence southerly on the
-
-North Kingstown-Jamestown boundary line to the North Kingstown -- Narragansett boundary line;
-
-thence westerly on the North Kingstown -- Narragansett boundary line to the North Kingstown --
-
-South Kingstown boundary line; thence westerly on the North Kingstown -- South Kingstown
-
-boundary line to the Exeter -- North Kingstown boundary line; thence northwesterly on the Exeter
-
--- North Kingstown boundary line to the point of origin.
-
-Thirty-third district: The thirty-third representative district shall consist of that part of the
-
-town of Narragansett bounded by a line beginning at the South Kingstown -- Narragansett boundary
-
-line and Mumford Rd; thence southeasterly on Mumford Rd to census block 440090515031022;
-
-thence southeasterly on the boundary line between census block 440090515031001 and census
-
-blocks 440090515031022 and 440090515031021 and census blocks 440090515031019 and
-
-440090515031020 to Kingstown Rd; thence easterly on Kingstown Rd to Strathmore Rd; thence
-
-northerly on Strathmore Rd to Wanda St; thence easterly on Wanda St to Narragansett Ave; thence
-
-easterly on Narragansett Ave and its extension to the Atlantic Ocean and Narragansett boundary
-
-line; thence northerly on the Narragansett boundary line to the North Kingstown -- Narragansett
-
-boundary line; thence westerly on the North Kingstown -- Narragansett boundary line to the South
-
-Kingstown -- Narragansett boundary line; thence southwesterly on the South Kingstown --
-
-Narragansett boundary line to the point of origin.
-
-The thirty-third representative district shall also consist of that part of the town of South
-
-Kingstown bounded by a line beginning at the Exeter -- South Kingstown boundary line and Old
-
-North Rd; thence southerly on Old North Rd to Kingstown Rd; thence westerly on Kingstown Rd
-
-to South Rd; thence southerly on South Rd to the William C. O'Neill bike path; thence easterly on
-
-the William C. O'Neill bike path to Curtis Corner Rd; thence northeasterly on Curtis Corner Rd to
-
-Saugatucket Rd; thence easterly on Saugatucket Rd to Broad Rock Rd; thence southerly on Broad
-
-Rock Rd to Oakwoods Dr; thence westerly and southerly on Oakwoods Dr to Kingstown Rd; thence
-
-southeasterly on Kingstown Rd to the South Kingstown -- Narragansett boundary line; thence
-
-easterly and northerly on the South Kingstown -- Narragansett boundary line to the point of origin.
-
-Thirty-fourth district: The thirty-fourth representative district shall consist of all of that part
-
-of the town of South Kingstown bounded by a line beginning at the intersection of Curtis Corner
-
-Rd and the William C. O'Neill bike path; thence northeasterly on Curtis Corner Rd to Saugatucket
-
-Rd; thence easterly on Saugatucket Rd to Broad Rock Rd; thence southerly on Broad Rock Rd to
-
-Oakwoods Dr; thence westerly and southerly on Oakwoods Dr to Kingstown Rd; thence
-
-southeasterly on Kingstown Rd to the South Kingstown -- Narragansett boundary line; thence
-
-southerly on the South Kingstown -- Narragansett boundary line to census block
-
-440090513026008; thence northwesterly on the boundary line between census blocks
-
-440090512021045 and 440090513026008 and census blocks 440090512021046 and
-
-440090513026000 to Commodore Perry Highway; thence westerly on the Commodore Perry
-
-Highway to Post Rd; thence northerly on Post Rd to Old Post Rd; thence northerly on Old Post Rd
-
-to Benefit Rd; then westerly on Benefit Rd to South Rd; thence northerly on South Rd to Allen
-
-Ave; thence easterly on Allen Ave to Rodman St; thence northerly on Rodman St to the William
-
-C. O'Neill bike path; thence northwesterly on the William C. O'Neill bike path to the point of origin.
-
-The thirty-fourth representative district shall also consist of all of that part of the town of
-
-Narragansett bounded by a line beginning at the South Kingstown -- Narragansett boundary line
-
-and Mumford Rd; thence southeasterly on Mumford Rd to census block 440090515031022; thence
-
-southeasterly on the boundary line between census block 440090515031001 and census blocks
-
-440090515031022 and 440090515031021 and census blocks 440090515031019 and
-
-440090515031020 to Kingstown Rd; thence easterly on Kingstown Rd to Strathmore Rd; thence
-
-northerly on Strathmore Rd to Wanda St; thence easterly on Wanda St to Narragansett Ave; thence
-
-easterly on Narragansett Ave and its extension to the Narragansett boundary line; thence southerly
-
-and westerly on the Narragansett boundary line to the South Kingstown -- Narragansett boundary
-
-line; thence northerly on the South Kingstown boundary line to the point of origin.
-
-Thirty-fifth district: The thirty-fifth representative district shall consist of all of that part of
-
-the town of South Kingstown bonded by a line beginning at the Charlestown -- South Kingstown
-
-boundary line and Shannock Rd; thence easterly on Shannock Rd to Gravelly Hill Rd; thence
-
-easterly on Gravelly Hill Rd to Sand Plains Rd; thence northerly and easterly on Sand Plains Rd to
-
-Red House Rd; thence northeasterly on Red House Rd to Ministerial Rd; thence northerly on
-
-Ministerial Rd to Alewife Brook; thence easterly on Alewife Brook to Tucker Pond continuing on
-
-the boundary line between census blocks 440090513041014, 440090513041006, and
-
-440090513041043 and census block 440090513041038 to White Pond Rd; thence southeasterly on
-
-White Pond Rd to US Highway 1; thence southwesterly on US Highway 1 to census block
-
-440090513021007; thence southerly on the boundary line between census blocks
-
-440090513021001 and 440090513021007 to Potter Pond; continuing on the shoreline to Point
-
-Judith Pond and census block 440090513026034; thence southeasterly on the shoreline to the South
-
-Kingstown -- Narragansett boundary line; thence northerly on the South Kingstown -- Narragansett
-
-boundary line to census block 440090512021045; thence northwesterly on the boundary line
-
-between census blocks 440090512021045 and 440090513026008 and census blocks
-
-440090512021046 and 440090513026000 to the Commodore Perry Highway; thence westerly on
-
-the Commodore Perry Highway to Post Rd; thence northerly on Post Rd to Old Post Rd; thence
-
-northerly on Old Post Rd to Benefit Rd; then westerly on Benefit Rd to South Rd; thence northerly
-
-on South Rd to Allen Ave; thence easterly on Allen Ave to Rodman St; thence northerly on Rodman
-
-St to the William C. O'Neill bike path; thence northwesterly on the William C. O'Neill bike path to
-
-South Rd; thence northerly on South Rd to Kingstown Rd; thence easterly on Kingstown Rd to Old
-
-North Rd; thence northerly on Old North Rd to the Exeter -- South Kingstown boundary line; thence
-
-westerly on the Exeter -- South Kingstown boundary line to the Richmond -- South Kingstown
-
-boundary line; thence southerly on the Richmond -- South Kingstown boundary line to the
-
-Charlestown -- South Kingstown boundary line; thence southerly on the Charlestown -- South
-
-Kingstown boundary line to the point of origin.
-
-Thirty-sixth district: The thirty-sixth representative district shall consist of all of the town
-
-of Charlestown.
-
-The thirty-sixth representative district shall also consist of all of the town of New
-
-Shoreham.
-
-The thirty-sixth representative district shall also consist of all of that part of the town of
-
-South Kingstown bounded by a line beginning at the Charlestown -- South Kingstown boundary
-
-line and Shannock Rd; thence easterly on Shannock Rd to Gravelly Hill Rd; thence easterly on
-
-Gravelly Hill Rd to Sand Plains Rd; thence northerly and easterly on Sand Plains Rd to Red House
-
-Rd; thence northeasterly on Red House Rd to Ministerial Rd; thence northerly on Ministerial Rd to
-
-Alewife Brook; thence easterly on Alewife Brook to Tucker Pond continuing on the boundary line
-
-between census blocks 440090513041014, 440090513041006, and 440090513041043 and census
-
-block 440090513041038 to White Pond Rd; thence southeasterly on White Pond Rd to US
-
-Highway 1; thence southwesterly on US Highway 1 to census block 440090513021007; thence
-
-southerly on the boundary line between census blocks 440090513021001 and 440090513021007
-
-to Potter Pond; continuing on the shoreline to Point Judith Pond and census block
-
-440090513026034; thence southeasterly on the shoreline to the South Kingstown -- Narragansett
-
-boundary line; thence southerly on the South Kingstown -- Narragansett boundary line to the
-
-Atlantic Ocean; thence westerly on the South Kingstown boundary line to the Charlestown -- South
-
-Kingstown boundary line; thence northerly on the Charlestown -- South Kingstown boundary line
-
-to the point of origin.
-
-The thirty-sixth representative district shall also consist of all of that part of the town of
-
-Westerly bounded by a line beginning at the Westerly -- Charlestown boundary line and Post Rd;
-
-thence westerly on Post Rd to Dunns Corner Rd; thence northerly on Dunns Corner Rd to census
-
-block 440090509012015; thence westerly on the boundary line between census blocks
-
-440090509012015 and 440090509012005 to Blue Sky Dr; thence southerly and westerly around
-
-Blue Sky Dr to census block 440090509012014; thence easterly on the boundary line between
-
-census blocks 440090509012014 and 440090509012006 and northerly on the boundary line
-
-between census block 440090509012011 and census blocks 440090509012014 and
-
-440090509012005 to Dunns Corner Rd; thence northerly on Dunns Corner Rd to Pound Rd; thence
-
-westerly and northerly on Pound Rd to Hesspar Dr; thence circling around Hesspar Dr back to
-
-Pound Rd; thence northerly on Pound Rd to Lakeside Dr; thence westerly on Lakeside Dr and its
-
-extension to Chapman Pond; thence northerly on the eastern shoreline through Aguntaug Brook to
-
-the Amtrak RR; thence easterly and northerly on the Amtrak RR to S Main St; thence southerly on
-
-S Main St to Bradford Rd; thence southwesterly on Bradford Rd to Woody Hill Rd; thence
-
-southeasterly on Woody Hill Rd to Woody Hill Rd Extension; thence southerly on Woody Hill Rd
-
-Extension to census block 440090509022003; thence easterly on the boundary line between census
-
-blocks 440090509022002 and 440090509022003 to Woody Hill Rd Extension; thence easterly on
-
-Woody Hill Rd Extension to census block 440090509022007; thence southerly on the boundary
-
-line between census blocks 440090509022007 and 440090509022003 to the Westerly --
-
-Charlestown boundary line; thence southerly on the Westerly -- Charlestown boundary line to the
-
-point of origin.
-
-Thirty-seventh district: The thirty-seventh representative district shall consist of all of that
-
-part of the town of Westerly bounded by a line beginning at the Westerly -- Charlestown boundary
-
-line and Post Rd; thence westerly on Post Rd to Dunns Corner Rd; thence northerly on Dunns
-
-Corner Rd to census block 440090509012015; thence westerly on the boundary line between
-
-census blocks 440090509012015 and 440090509012005 to Blue Sky Dr; thence southerly and
-
-westerly around Blue Sky Dr to census block 440090509012014; thence easterly on the boundary
-
-line between census blocks 440090509012014 and 440090509012006 and northerly on the
-
-boundary line between census block 440090509012011 and census blocks 440090509012014 and
-
-440090509012005 to Dunns Corner Rd; thence northerly on Dunns Corner Rd to Pound Rd; thence
-
-westerly and northerly on Pound Rd to Hesspar Dr; thence circling around Hesspar Dr back to
-
-Pound Rd; thence northerly on Pound Rd to Lakeside Dr; thence westerly on Lakeside Dr and its
-
-extension to Chapman Pond; thence northerly on the eastern shoreline through the Aguntaug Brook
-
-to the Amtrak RR; thence westerly on the Amtrak RR to the Connecticut -- Rhode Island boundary
-
-line; thence southerly and westerly on the Connecticut -- Rhode Island boundary line to the Atlantic
-
-Ocean; thence easterly on the Westerly boundary line to the Westerly -- Charlestown boundary
-
-line; thence northerly on the Westerly -- Charlestown boundary line to the point of origin.
-
-Thirty-eighth district: The thirty-eighth representative district shall consist of all of that
-
-part of the town of Westerly bounded by a line beginning at the Connecticut -- Rhode Island
-
-boundary line and the Amtrak RR; thence easterly and northerly on the Amtrak RR to S Main St;
-
-thence southerly on S Main St to Bradford Rd; thence southwesterly on Bradford Rd to Woody Hill
-
-Rd; thence southeasterly on Woody Hill Rd to Woody Hill Rd Extension; thence southerly on
-
-Woody Hill Rd Extension to census block 440090509022003; thence easterly on the boundary line
-
-between census blocks 440090509022002 and 440090509022003 to Woody Hill Rd Extension;
-
-thence easterly on Woody Hill Rd Extension to census block 440090509022007; thence southerly
-
-on the boundary line between census blocks 440090509022007 and 440090509022003 to the
-
-Westerly -- Charlestown boundary line; thence northerly on the Westerly -- Charlestown boundary
-
-line to the Hopkinton boundary line; thence westerly and northerly on the Hopkinton -- Westerly
-
-boundary line to the Connecticut -- Rhode Island boundary line; thence westerly and southerly on
-
-the Connecticut -- Rhode Island boundary line to the point of origin.
-
-The thirty-eighth representative district shall also consist of all of that part of the town of
-
-Hopkinton bounded by a line beginning at the Connecticut -- Rhode Island boundary line and Camp
-
-Yawgoog Rd; thence easterly and southerly on Camp Yawgoog Rd to Spring St; thence southerly
-
-on Spring St to Wincheck Pond Rd; thence southerly and easterly on Wincheck Pond Rd to Spring
-
-St; thence easterly on Spring St to Woody Hill Rd; thence northerly on Woody Hill Rd to Moscow
-
-Brook; thence northeasterly on Moscow Brook to Sawmill Rd; thence northerly on Sawmill Rd to
-
-Dye Hill Rd; thence easterly on Dye Hill Rd to Fairview Ave; thence southeasterly on Fairview
-
-Ave to Main St; thence southwesterly on Main St to census block 440090507001041; thence
-
-southerly on the unnamed stream and pond between census blocks 440090507001041 and
-
-440090507001043 and census block 440090507001042 to the Hopkinton -- Richmond boundary
-
-line; thence southerly on the Hopkinton -- Richmond boundary line to the Hopkinton --
-
-Charlestown boundary line; thence southerly on the Hopkinton -- Charlestown boundary line to the
-
-Hopkinton -- Westerly boundary line; thence westerly and northerly on the Hopkinton -- Westerly
-
-boundary line to the Connecticut -- Rhode Island boundary line; thence northerly on the
-
-Connecticut -- Rhode Island boundary line to the point of origin.
-
-Thirty-ninth district: The thirty-ninth representative district shall consist of all of the town
-
-of Richmond.
-
-The thirty-ninth representative district shall also consist of all of that part of the town of
-
-Hopkinton bounded by a line beginning at the Connecticut -- Rhode Island boundary line and Camp
-
-Yawgoog Rd; thence easterly and southerly on Camp Yawgoog Rd to Spring St; thence southerly
-
-on Spring St to Wincheck Pond Rd; thence southerly and easterly on Wincheck Pond Rd to Spring
-
-St; thence easterly on Spring St to Woody Hill Rd; thence northerly on Woody Hill Rd to Moscow
-
-Brook; thence northeasterly on Moscow Brook to Sawmill Rd; thence northerly on Sawmill Rd to
-
-Dye Hill Rd; thence easterly on Dye Hill Rd to Fairview Ave; thence southeasterly on Fairview
-
-Ave to Main St; thence southwesterly on Main St to census block 440090507001041; thence
-
-southerly on the unnamed stream and pond between census blocks 440090507001041 and
-
-440090507001043 and census block 440090507001042 to the Hopkinton -- Richmond boundary
-
-line; thence northerly on the Hopkinton -- Richmond boundary line to the Exeter -- Hopkinton
-
-boundary line; thence westerly on the Hopkinton -- Richmond boundary line to the Connecticut --
-
-Rhode Island border; thence southerly on the Connecticut -- Rhode Island border to the point of
-
-origin.
-
-The thirty-ninth representative district shall also consist of all of that part of the town of
-
-Exeter bounded by a line beginning at the Exeter -- North Kingstown boundary line and Victory
-
-Highway (also known as Ten Rod Road); thence westerly on Victory Highway (also known as Ten
-
-Rod Road) to South Rd; thence southerly on South Rd to Slocumville Rd; thence southeasterly on
-
-Slocumville Rd to South County Trail; thence southwesterly on SouthCounty Trail to the Exeter -
-
-- South Kingstown boundary line; thence westerly on the Exeter -- South Kingstown boundary line
-
-to the Exeter -- Richmond boundary line; thence northerly and westerly on the Exeter -- Richmond
-
-boundary line to the Exeter -- Hopkinton boundary line; thence westerly on the Exeter -- Hopkinton
-
-boundary line to the Connecticut -- Rhode Island boundary line; thence northerly on the
-
-Connecticut -- Rhode Island boundary line to the West Greenwich -- Exeter boundary line; thence
-
-easterly on the West Greenwich -- Exeter boundary line to the East Greenwich -- Exeter boundary
-
-line; thence easterly on the East Greenwich -- Exeter boundary line to the Exeter -- North
-
-Kingstown boundary line; thence southerly on the Exeter -- North Kingstown boundary line to the
-
-point of origin.
-
-Fortieth district: The fortieth representative shall consist of all of the town of Foster.
-
-The fortieth representative district shall also consist of all of that part of the town of
-
-Coventry bounded by a line beginning at the Foster -- Coventry boundary line and Victory
-
-Highway; thence southerly on the Victory Highway to the Washington Secondary Track; thence
-
-easterly on the Washington Secondary Track to census block 440030207022048; thence southerly
-
-on the unnamed stream between census blocks 440030207022047 and 440030207022048 to
-
-Harkney Hill Rd; thence southeasterly on Harkney Hill Rd to the Big River; thence southerly on
-
-the Big River to the Coventry -- West Greenwich boundary line; thence westerly on the Coventry
-
--- West Greenwich boundary line to the Connecticut -- Rhode Island boundary line; thence
-
-northerly on the Connecticut -- Rhode Island boundary line to the Foster -- Coventry boundary line;
-
-thence easterly on the Foster -- Coventry boundary line to the point of origin.
-
-The fortieth representative district shall also consist of all of that part of the town of
-
-Glocester bounded by a line beginning at the Burrillville -- Glocester boundary line and Reservoir
-
-Rd; thence southerly on Reservoir Rd to Putnam Pike; thence westerly on Putnam Pike to Sunset
-
-Cove Rd; thence westerly on Sunset Cove Rd to Putnam Pike; thence northwesterly on Putman
-
-Pike Rd to Airy Acres Dr; thence northwesterly on Airy Acres Dr to Hutter Dr; thence southerly
-
-on Hutter Dr to Putnam Pike; thence northwesterly on Putnam Pike to Bowdish Way; thence
-
-northwesterly on Bowdish Way to Richardson Clearing Trail; thence southerly on Richardson
-
-Clearing Trail to Putnam Pike; thence westerly on Putnam Pike to the Connecticut -- Rhode Island
-
-boundary line; thence southerly on the Connecticut -- Rhode Island boundary line to the Glocester
-
--- Foster boundary line; thence easterly on the Glocester -- Foster boundary line to the Glocester -
-
-- Scituate boundary line; thence easterly the Glocester -- Scituate boundary line to Saw Mill Rd;
-
-thence northerly on Saw Mill Rd to Snake Hill Rd; thence westerly on Snake Hill Rd to Tourtellot
-
-Hill Rd; thence northwesterly on Tourtellot Hill Rd to Chestnut Oak Rd; thence easterly on
-
-Chestnut Oak Rd to Putnam Pike; thence easterly on Putnam Pike to Farnum Rd; thence
-
-northeasterly on Farnum Rd to Evans Rd; thence northwesterly on Evans Rd to Eddy Rd; thence
-
-northwesterly on Eddy Rd to Long Entry Rd; thence westerly on Long Entry Rd to census block
-
-440070131022002; thence northerly on the unnamed stream between census blocks
-
-440070131022002 and 440070131022001 to the Burrillville -- Glocester boundary line; thence
-
-westerly on the Burrillville -- Glocester boundary line to the point of origin.
-
-Forty-first district: The forty-first representative district shall consist of all of the town of
-
-Scituate.
-
-The forty-first representative district shall also consist of all of that part of the city of
-
-Cranston bounded by a line beginning at the Johnston -- Cranston boundary line and Comstock
-
-Pkwy; thence southerly on Comstock Pkwy to Tomahawk Trail; thence southwesterly on
-
-Tomahawk Trail to Agawam Trail; thence westerly on Agawam Trail to Mohawk Trail; thence
-
-southeasterly on Mohawk Trail to Thunder Trail; thence southerly on Thunder Trail to Anthony
-
-Dr; thence westerly on Anthony Dr to Robinlyn Dr; thence southerly on Robinlyn Dr to census
-
-block 440070145013012; thence westerly on the boundary line between census blocks
-
-440070145013000 and 440070145013012 to Furnace Hill Brook; thence northwesterly on Furnace
-
-Hill Brook to Pippin Orchard Rd; thence southerly on Pippin Orchard Rd to Hope Rd; thence
-
-southwesterly on Hope Rd to Lippit Ave; thence southerly on Lippit Ave to the Cranston --
-
-Coventry boundary line; thence westerly on the Cranston -- Coventry boundary line to the Scituate
-
--- Cranston boundary line; thence northerly on the Scituate -- Cranston boundary line to the
-
-Johnston -- Cranston boundary line; thence easterly on the Johnston -- Cranston boundary line to
-
-the point of origin.
-
-Forty-second district: The forty-second representative district shall consist of all of that
-
-part of the town of Johnston bounded by a line beginning at the Scituate -- Johnston boundary line
-
-and Hartford Ave; thence easterly on Hartford Ave to US Highway 6; thence westerly on US
-
-Highway 6 to census block 440070124021016; thence southerly on the boundary line between
-
-census blocks 440070124021016 and 440070124021003 and census blocks 440070124021015 and
-
-440070124021008, continuing southeasterly on the boundary line between census blocks
-
-440070124021008 and 440070124021021 to Winaka Ct; thence southwesterly on Winaka Ct to
-
-Central Ave; thence westerly on Central Ave to Mongone Dr; thence southerly on Mongone Dr to
-
-Richardson Dr; thence westerly and southerly on Richardson Dr to Harrington Dr; thence easterly
-
-on Harrington Dr to Corrine Dr; thence southerly on Corrine Dr to Pinewood Ave; thence westerly
-
-on Pinewood Ave to Downing Dr; thence southerly on Downing Dr to Morgan Ave; thence easterly
-
-and southerly on Morgan Ave to Plainfield St; thence northeasterly on Plainfield St to the Johnston
-
--- Providence boundary line; thence southerly on the Johnston -- Providence boundary line to the
-
-Johnston -- Cranston boundary line; thence southwesterly and westerly on the Johnston -- Cranston
-
-boundary line to the Scituate -- Johnston boundary line; thence northerly on the Scituate -- Johnston
-
-boundary line to the point of origin.
-
-The forty-second representative district shall also consist of all of that part of the city of
-
-Cranston bounded by a line beginning at the Johnston -- Cranston boundary line and I-295; thence
-
-southerly on I-295 to Scituate Ave; thence easterly on Scituate Ave to census block
-
-440070145021026; thence easterly on the boundary line between census blocks 440070145021026
-
-and 440070148002011 to Arrow Way; thence northerly on Arrow Way to Elton Cir; thence
-
-northwesterly on Elton Cir to Pheasant Dr; thence southeasterly on Pheasant Dr to Mockingbird
-
-Dr; thence easterly and circling Mockingbird Dr to Stony Acre Dr; thence northerly on Stony Acre
-
-Dr to Woodland Ave; thence easterly and northerly on Woodland Ave to Stony Brook Dr; thence
-
-easterly on Stony Brook Dr to Marlow St; thence southerly and easterly on Marlow St to Harcourt
-
-St; thence easterly on Harcourt St to Village Ave; thence southeasterly on Village Ave to Traymore
-
-St; thence easterly on Traymore St to Jessica Ct; thence southerly on Jessica Ct, continuing on the
-
-boundary line between census block 440070148003004 and census blocks 440070148003003,
-
-440070148003002, 440070148003018, 440070148003020, 440070148003019,
-
-440070148003030, 44070148003029, 440070148003027, and 440070148003007 to Yard St;
-
-thence northerly on Yard St to Cannon St; thence westerly on Cannon St to Royal Ave; thence
-
-northerly on Royal Ave to Atwood Ave; thence westerly on Atwood Ave to Transit St; thence
-
-northeasterly on Transit St to Fletcher Ave; thence westerly on Fletcher Ave to the Johnston --
-
-Cranston boundary line; thence southwesterly on the Johnston -- Cranston boundary line to the
-
-point of origin.
-
-Forty-third district: The forty-third representative district shall consist of all of that part of
-
-the town of Johnston bounded by a line beginning at the Smithfield -- Johnston boundary line and
-
-Sanderson Rd; thence southerly on Sanderson Rd to Brown Ave; thence southwesterly on Brown
-
-Ave to Hartford Ave; thence southeasterly on Hartford Ave to US Highway 6; thence easterly on
-
-US Highway 6 to the Johnston -- Providence boundary line; thence northerly on the Johnston --
-
-Providence boundary line to the Smithfield -- Johnston boundary line; thence westerly on the
-
-Smithfield -- Johnston boundary line to the point of origin.
-
-Forty-fourth district: The forty-fourth representative district shall consist of all of that part
-
-of the town of Lincoln bounded by a line beginning at the Smithfield -- Lincoln boundary line and
-
-Limerock Rd; thence easterly on Limerock Rd to Jenckes Hill Rd; thence southerly on Jenckes Hill
-
-Rd to Harris Ave; thence easterly on Harris Ave to the former Woonsocket Street Trolley right of
-
-way; thence southeasterly on the former Woonsocket Street Trolley right of way to Old
-
-Louisquisset Pike; thence southerly on Old Louisquisset Pike to census block 440070116004088;
-
-thence easterly on the unnamed stream between census blocks 440070116004062 and
-
-440070116004088 to Eddie Dowling Highway; thence southerly on the Eddie Dowling Highway
-
-to the Lincoln -- North Providence boundary line; thence westerly on the Lincoln -- North
-
-Providence boundary line to the Smithfield -- Lincoln boundary line; thence northerly on the
-
-Smithfield -- Lincoln boundary line to the point of origin.
-
-The forty-fourth representative district shall also consist of all of that part of the town of
-
-Smithfield bounded by a line beginning at the Smithfield -- Johnston boundary line and Steere Ave;
-
-thence northerly on Steere Ave to Smith Ave; thence northeasterly on Smith Ave to Putnam Pike;
-
-thence easterly on Putnam Pike to Cedar Swamp Rd; thence northwesterly on Cedar Swamp Rd to
-
-Walter Carey Rd; thence northeasterly on Walter Carey Rd to Mountaindale Rd; thence easterly on
-
-Mountaindale Rd to Wolf Hill Rd; thence northeasterly on Wolf Hill Rd, continuing on the
-
-boundary line between census blocks 440070126012013 and 440070126012041, and continuing
-
-on the boundary line between census blocks 440070126012036 and 440070126012040 to I-295;
-
-thence northeasterly on I-295 to Douglas Pike; thence southeasterly on Douglas Pike to Limerock
-
-Rd; thence northeasterly on Limerock Rd to Orchard Meadow Dr; thence southerly and
-
-southeasterly on Orchard Meadow Dr to Cedar Meadow Dr; thence southerly on Cedar Meadow
-
-Dr, continuing on the boundary line between census block 440070126025020 and census blocks
-
-440070126025013, 440070126025015 and 440070126025021 to Karen Ann Dr; thence easterly on
-
-Karen Ann Dr to Maureen Dr; thence northerly on Maureen Dr to Clark Rd; thence easterly on
-
-Clark Rd to census block 440070126025023; thence easterly on the boundary line between census
-
-blocks 440070126025027 and 440070126025023 to the West River; thence northeasterly on the
-
-West River to the Smithfield -- Lincoln boundary line; thence southerly on the Smithfield -- Lincoln
-
-boundary line to the Smithfield -- North Providence boundary line; thence westerly on the
-
-Smithfield -- North Providence boundary line to the Smithfield -- Johnston boundary line; thence
-
-westerly on the Smithfield -- Johnston boundary line to the point of origin.
-
-The forty-fourth representative district shall also consist of all of that part of the town of
-
-Johnston bounded by a line beginning at the Smithfield -- Johnston boundary line and Sanderson
-
-Rd; thence southerly on Sanderson Rd to Brown Ave; thence southwesterly on Brown Ave to
-
-Hartford Ave; thence westerly on Hartford Ave to the Scituate -- Johnston boundary line; thence
-
-northerly on the Scituate -- Johnston boundary line to the Smithfield -- Johnston boundary line;
-
-thence easterly on the Smithfield -- Johnston boundary line to the point of origin.
-
-Forty-fifth district: The forty-fifth representative district shall consist of all of that part of
-
-the town of Lincoln bounded by a line beginning at the North Smithfield -- Lincoln boundary line
-
-and Sayles Hill Rd; thence northeasterly on Sayles Hill Rd to High St; thence southerly on High St
-
-to Reservoir Ave; thence easterly on Reservoir Ave to Valley St; thence southerly on Valley St to
-
-Rutland St; thence easterly on Rutland St to Old River Rd; thence southeasterly on Old River Rd
-
-to Kirkbrae Dr; thence easterly on Kirkbrae Dr to Timberland Dr; thence easterly on Timberland
-
-Dr to the Lincoln -- Cumberland boundary line; thence northwesterly on the Lincoln -- Cumberland
-
-boundary line to the North Smithfield -- Lincoln boundary line; thence southerly on the North
-
-Smithfield -- Lincoln boundary line to the point of origin.
-
-The forty-fifth representative district shall also consist of all of that part of the town of
-
-Cumberland bounded by a line beginning at the Lincoln -- Cumberland boundary line and George
-
-Washington Highway; thence easterly on the George Washington Highway to Mendon Rd; thence
-
-southerly on Mendon Rd to Angell Rd; thence northeasterly on Angell Rd to census block
-
-440070114012019; thence northwesterly on the boundary line between census blocks
-
-440070114012020 and 440070114012019, census blocks 440070114013016 and
-
-440070114013018, census blocks 440070114013003 and 440070114013017, census blocks
-
-440070114015015 and 440070114015025, census blocks 440070114015017 and
-
-440070114015015, and census blocks 440070114022067 and 440070114022054 to Nate Whipple
-
-Highway; thence westerly on the Nate Whipple Highway to Mendon Rd; thence northerly on
-
-Mendon Rd to W Wrentham Rd; thence northeasterly on W Wrentham Rd to census block
-
-440070114031011; thence northwesterly on the boundary line between census blocks
-
-440070114031002 and 440070114031011 and census blocks 440070114031001 and
-
-440070114031000 to the Woonsocket -- Cumberland boundary line; thence southwesterly on the
-
-Woonsocket -- Cumberland boundary line to the Lincoln -- Cumberland boundary line; thence
-
-southeasterly on the Lincoln -- Cumberland boundary line to the point of origin.
-
-Forty-sixth district: The forty-sixth representative district shall consist of all of that part of
-
-the town of Lincoln bounded by a line beginning at the North Smithfield -- Lincoln boundary line
-
-and Sayles Hill Rd; thence northeasterly on Sayles Hill Rd to High St; thence southerly on High St
-
-to Reservoir Ave; thence easterly on Reservoir Ave to Valley St; thence southerly on Valley St to
-
-Rutland St; thence easterly on Rutland St to Old River Rd; thence southeasterly on Old River Rd
-
-to Kirkbrae Dr; thence easterly on Kirkbrae Dr to Timberland Dr; thence easterly on Timberland
-
-Dr to the Lincoln -- Cumberland boundary line; thence southerly on the Lincoln -- Cumberland
-
-boundary line to the Lincoln -- Central Falls boundary line; thence westerly and southerly on the
-
-Lincoln -- Central Falls boundary line to the Lincoln -- Pawtucket boundary line; thence westerly
-
-on the Lincoln -- Pawtucket boundary line to the Lincoln -- North Providence boundary line thence
-
-westerly on the Lincoln -- North Providence boundary line to Eddie Dowling Highway; thence
-
-northerly on the Eddie Dowling Highway to census block 440070116004062; thence westerly on
-
-the unnamed stream between census blocks 440070116004062 and 440070116004088 to Old
-
-Louisquisset Pike; thence northerly on Old Louisquisset Pike to the former Woonsocket Street
-
-Trolley right of way; thence northwesterly on the former Woonsocket Street Trolley right of way
-
-to Harris Ave; thence southwesterly on Harris Ave to Jenckes Hill Rd; thence northwesterly on
-
-Jenckes Hill Rd to Limerock Rd; thence westerly on Limerock Rd to the Smithfield -- Lincoln
-
-boundary line; thence northerly on the Smithfield -- Lincoln boundary line to the North Smithfield
-
--- Lincoln boundary line; thence northerly on the North Smithfield -- Lincoln boundary line to the
-
-point of origin.
-
-The forty-sixth representative district shall also consist of all of that part of the city of
-
-Pawtucket bounded by a line beginning at the Lincoln -- Pawtucket boundary line and Smithfield
-
-Ave; thence southerly on Smithfield Ave to Weeden St; thence easterly on Weeden St to Columbia
-
-Ave; thence southerly on Columbia Ave to Owen Ave; thence easterly on Owen Ave to Fairlawn
-
-Ave; thence southerly on Fairlawn Ave to Mineral Spring Ave; thence easterly on Mineral Spring
-
-Ave to the MoshassuckValley RR; thence northerly on the Moshassuck Valley RR to Weeden St;
-
-thence easterly on Weeden St to the MoshassuckValley Industrial Highway; thence northerly on
-
-the Moshassuck Valley Industrial Highway to the Lincoln -- Pawtucket boundary line; thence
-
-westerly on the Lincoln -- Pawtucket boundary line to the point of origin.
-
-Forty-seventh district: The forty-seventh representative district shall consist of all of that
-
-part of the town of Burrillville bounded by a line beginning at the Massachusetts -- Rhode Island
-
-boundary line and Ironmine Rd; thence southerly on Ironmine Rd to Douglas Turnpike; thence
-
-southeasterly on Douglas Turnpike to E Hill St; thence westerly on E Hill St to Reynolds St; thence
-
-southerly on Reynolds St to Reynolds Mill St; thence easterly on Reynolds Mill St to Douglas
-
-Turnpike; thence southerly on Douglas Turnpike to Broncos Highway; thence southwesterly on
-
-Broncos Highway to Joslin Rd; thence southerly on Joslin Rd to Victory Highway; thence easterly
-
-on Victory Highway to Snake Hill Rd; thence southerly on Snake Hill Rd to census block
-
-440070130021081; thence westerly on the boundary line between census blocks440070130021081
-
-and 440070130021084 to the Branch River; thence southwesterly on the Branch River to census
-
-block 440070130024039; thence southerly on unnamed stream between census blocks
-
-440070130024039 and 440070130024041 and census block 440070130021089 to Main St; thence
-
-easterly on Main St to Tarklin Rd; thence easterly on Tarklin Rd to Hillside Dr; thence southerly
-
-on Hillside Dr and westerly on Hillside Dr to Cooper Hill Rd; thence southerly on Cooper Hill Rd
-
-to the Burrillville -- Glocester boundary line; thence westerly on the Burrillville -- Glocester
-
-boundary line to the Connecticut -- Rhode Island boundary line; thence northerly on the
-
-Connecticut -- Rhode Island boundary line to the Massachusetts -- Rhode Island boundary line;
-
-thence easterly on the Massachusetts -- Rhode Island boundary line to the point of origin.
-
-The forty-seventh representative district shall also consist of all of that part of the town of
-
-Glocester bounded by a line beginning at the Burrillville -- Glocester boundary line and Reservoir
-
-Rd; thence southerly on Reservoir Rd to Putnam Pike; thence westerly on Putnam Pike to Sunset
-
-Cove Rd; thence westerly on Sunset Cove Rd to Putnam Pike; thence northwesterly on Putnam
-
-Pike Rd to Airy Acres Dr; thence northwesterly on Airy Acres Dr to Hutter Dr; thence southerly
-
-on Hutter Dr to Putnam Pike; thence northwesterly on Putnam Pike to Bowdish Way; thence
-
-northwesterly on Bowdish Way to Richardson Clearing Trail; thence southerly on Richardson
-
-Clearing Trail to Putnam Pike; thence westerly on Putnam Pike to the Connecticut -- Rhode Island
-
-boundary line; thence northerly on the Connecticut -- Rhode Island boundary line to the Burrillville
-
--- Glocester boundary line; thence easterly on the Burrillville -- Glocester boundary line to the point
-
-of origin.
-
-Forty-eighth district: The forty-eighth representative district shall consist of all of the town
-
-of North Smithfield.
-
-The forty-eighth representative district shall also consist of all of that part of the town of
-
-Burrillville bounded by a line beginning at the Massachusetts -- Rhode Island boundary line and
-
-Ironmine Rd; thence southerly on Ironmine Rd to Douglas Turnpike; thence southeasterly on
-
-Douglas Turnpike to E Hill St; thence westerly on E Hill St to Reynolds St; thence southerly on
-
-Reynolds St to Reynolds Mill St; thence easterly on Reynolds Mill St to Dougas Turnpike; thence
-
-southerly on Douglas Turnpike to Broncos Highway; thence southwesterly on Broncos Highway
-
-to Joslin Rd; thence southerly on Joslin Rd to Victory Highway; thence easterly on Victory
-
-Highway to Snake Hill Rd; thence southerly on Snake Hill Rd to census block 440070130021081;
-
-thence westerly on the boundary line between census blocks 440070130021081 and
-
-440070130021084 to the Branch River; thence southwesterly on the Branch River to census block
-
-440070130024039; thence southerly on unnamed stream between census blocks 440070130024039
-
-and 440070130024041 and census block 440070130021089 to Main St; thence easterly on Main
-
-St to Tarklin Rd; thence easterly on Tarklin Rd to Hillside Dr; thence southerly on Hillside Dr and
-
-westerly on Hillside Dr to Cooper Hill Rd; thence southerly on Cooper Hill Rd to the Burrillville -
-
-- Glocester boundary line; thence easterly on the Burrillville -- Glocester boundary line to the
-
-Burrillville -- North Smithfield boundary line; thence northerly on the Burrillville -- North
-
-Smithfield boundary line to the Massachusetts -- Rhode Island boundary line; thence westerly on
-
-the Massachusetts -- Rhode Island boundary line to the point of origin.
-
-Forty-ninth district: The forty-ninth representative district shall consist of all of that part of
-
-the city of Woonsocket bounded by a line beginning at the Massachusetts -- Rhode Island boundary
-
-line and Rathbun St; thence southerly on Rathbun St to Diamond Hill Rd; thence easterly on
-
-Diamond Hill Rd to Social St; thence southerly on Social St to Elm St; thence southeasterly on Elm
-
-St to Kendrick Ave; thence westerly on Kendrick Ave to census block 440070183001016; thence
-
-southeasterly on the unnamed street between census blocks 440070183001016 and
-
-440070183001007 to Wood Ave; thence southerly on Wood Ave to Cass Ave; thence westerly on
-
-Cass Ave to Cumberland St; thence southerly on Cumberland St to Hamlet Ave; thence westerly
-
-on Hamlet Ave to the Blackstone River; thence southerly and westerly on the Blackstone river to
-
-S Main St; thence southwesterly on S Main St to Pleasant St; thence southerly on Pleasant St to
-
-Mason St; thence northwesterly on Mason St to the RR tracks; thence southwesterly on the RR
-
-tracks to the North Smithfield -- Woonsocket boundary line; thence northerly and easterly on the
-
-North Smithfield -- Woonsocket boundary line to the Massachusetts -- Rhode Island boundary line;
-
-thence easterly on the Massachusetts -- Rhode Island boundary line to the point of origin.
-
-Fiftieth district: The fiftieth representative district shall consist of all of that part of the city
-
-of Woonsocket bounded by a line beginning at the Woonsocket -- Cumberland boundary line and
-
-Cumberland Hill Rd; thence northwesterly on Cumberland Hill Rd to Hamlet Ave; thence westerly
-
-on Hamlet Ave to the Blackstone River; thence southerly and westerly on the Blackstone river to
-
-S Main St; thence southwesterly on S Main St to Pleasant St; thence southerly on Pleasant St to
-
-Mason St; thence northwesterly on Mason St to the RR tracks; thence southwesterly on the RR
-
-tracks to the North Smithfield -- Woonsocket boundary line; thence southeasterly on the North
-
-Smithfield -- Woonsocket boundary line to the Woonsocket -- Cumberland boundary line; thence
-
-northeasterly on the Woonsocket -- Cumberland boundary line to the point of origin.
-
-Fifty-first district: The fifty-first representative district shall consist of all of that part of the
-
-city of Woonsocket bounded by a line beginning at the Massachusetts -- Rhode Island boundary
-
-line and Rathbun St; thence southerly on Rathbun St to Diamond Hill Rd; thence easterly on
-
-Diamond Hill Rd to Social St; thence southerly on Social St to Elm St; thence southeasterly on Elm
-
-St to Kendrick Ave; thence westerly on Kendrick Ave to census block 440070183001016; thence
-
-southeasterly on the unnamed street between census blocks 440070183001016 and
-
-440070183001007 to Wood Ave; thence southerly on Wood Ave to Cass Ave; thence westerly on
-
-Cass Ave to Cumberland St; thence southerly on Cumberland St to Cumberland Hill Rd; thence
-
-southeasterly on Cumberland Hill Rd to the Woonsocket -- Cumberland boundary line; thence
-
-northeasterly on the Woonsocket -- Cumberland boundary line to the Massachusetts -- Rhode Island
-
-boundary line; thence westerly on the Massachusetts -- Rhode Island boundary line to the point of
-
-origin.
-
-The fifty-first representative district shall also consist of all of that part of the town of
-
-Cumberland bounded by a line beginning at the Woonsocket -- Cumberland boundary line and the
-
-boundary line between census blocks 440070114031000 and 440070114031001; thence
-
-southeasterly on the boundary line between census blocks 440070114031000 and
-
-440070114031001 and census blocks 440070114031002 and 440070114031011 to W Wrentham
-
-Rd; thence northerly on W Wrentham Rd to Tower Hill Rd; thence easterly on Tower Hill Rd to
-
-Eleanor Dr; thence northerly on Eleanor Dr to Austin Dr; thence easterly on Austin Dr to Diamond
-
-Hill Rd; thence northerly on Diamond Hill Rd to Pine Swamp Rd; thence westerly on Pine Swamp
-
-Rd to census block 440070114021030; thence northeast on the boundary line between census
-
-blocks 440070114021030 and 440070114021055 to Cook Rd; thence northwesterly on Cook Rd
-
-to the Massachusetts -- Rhode Island boundary line; thence westerly on the Massachusetts -- Rhode
-
-Island boundary line to the Woonsocket -- Cumberland boundary line; thence southwesterly on the
-
-Woonsocket -- Cumberland boundary line to the point of origin.
-
-Fifty-second district: The fifty-second representative district shall consist of all of that part
-
-of the town of Cumberland bounded by a line beginning at the Massachusetts -- Rhode Island
-
-boundary line and Dexter St; thence westerly on Dexter St to High St; thence northerly on High St
-
-to Hines Rd; thence northeasterly on Hines Rd to Iroquois Rd; thence northerly on Iroquois Rd. to
-
-Phillip Ave; thence westerly on Phillip Ave to Diamond Hill Rd; thence northwesterly on Diamond
-
-Hill Rd to Angell Rd; thence westerly on Angell Rd to census block 44007014012020; thence
-
-northwesterly on the boundary line between census blocks 440070114012020 and
-
-440070114012019, census blocks 440070114013016 and 440070114013018, census blocks
-
-440070114013003 and 440070114013017, census blocks 440070114015015 and
-
-440070114015025, census blocks 440070114015017 and 440070114015015, and census blocks
-
-440070114022067 and 440070114022054 to Nate Whipple Highway; thence westerly on the Nate
-
-Whipple Highway to Mendon Rd; thence northerly on Mendon Rd to W Wrentham Rd; thence
-
-northeasterly on W Wrentham Rd to Tower Hill Rd; thence easterly on Tower Hill Rd to Eleanor
-
-Dr; thence northerly on Eleanor Dr to Austin Dr; thence easterly on Austin Dr to Diamond Hill Rd;
-
-thence northerly on Diamond Hill Rd to Pine Swamp Rd; thence westerly on Pine Swamp Rd to
-
-census block 440070114021030; thence northeast on the boundary line between census blocks
-
-440070114021030 and 440070114021055 to Cook Rd; thence northwesterly on Cook Rd to the
-
-Massachusetts -- Rhode Island boundary line; thence easterly and southerly on the Massachusetts
-
--- Rhode Island boundary line to the point of origin.
-
-Fifty-third district: The fifty-third representative district shall consist of all of that part of
-
-the town of Smithfield bounded by a line beginning at the Smithfield -- Johnston boundary line and
-
-Steere Ave; thence northerly on Steere Ave to Smith Ave; thence northeasterly on Smith Ave to
-
-Putnam Pike; thence easterly on Putnam Pike to Cedar Swamp Rd; thence northwesterly on Cedar
-
-Swamp Rd to Walter Carey Rd; thence northeasterly on Walter Carey Rd to Mountaindale Rd;
-
-thence easterly on Mountaindale Rd to Wolf Hill Rd; thence northeasterly on Wolf Hill Rd,
-
-continuing on the boundary line between census blocks 440070126012013 and 440070126012041,
-
-and continuing on the boundary line between census blocks 440070126012036 and
-
-440070126012040 to I-295; thence northeasterly on I-295 to Douglas Pike; thence southeasterly
-
-on Douglas Pike to Limerock Rd; thence northeasterly on Limerock Rd to Orchard Meadow Dr;
-
-thence southerly and southeasterly on Orchard Meadow Dr to Cedar Meadow Dr; thence southerly
-
-on Cedar Meadow Dr, continuing on the boundary line between census block 440070126025020
-
-and census blocks 440070126025013, 440070126025015 and 440070126025021 to Karen Ann Dr;
-
-thence easterly on Karen Ann Dr to Maureen Dr; thence northerly on Maureen Dr to Clark Rd;
-
-thence easterly on Clark Rd to census block 440070126025023; thence easterly on the boundary
-
-line between census blocks 440070126025027 and 440070126025023 to the West River; thence
-
-northeasterly on the West River to the Smithfield -- Lincoln boundary line; thence northerly on the
-
-Smithfield -- Lincoln boundary line to the North Smithfield -- Smithfield boundary line; thence
-
-westerly on the North Smithfield -- Smithfield boundary line to the Glocester -- Smithfield
-
-boundary line; thence southerly on the Glocester -- Smithfield boundary line to the Smithfield --
-
-Johnston boundary line; thence easterly on the Smithfield -- Johnston boundary line to the point of
-
-origin.
-
-The fifty-third representative district shall also consist of all of that part of the town of
-
-Glocester bounded by a line beginning at the Glocester -- Scituate boundary line and Saw Mill Rd;
-
-thence northerly on Saw Mill Rd to Snake Hill Rd; thence westerly on Snake Hill Rd to Tourtellot
-
-Hill Rd; thence northwesterly on Tourtellot Hill Rd to Chestnut Oak Rd; thence easterly on
-
-Chestnut Oak Rd to Putnam Pike; thence easterly on Putnam Pike to Farnum Rd; thence
-
-northeasterly on FarnumRd to Evans Rd; thence northwesterly on Evans Rd to Eddy Rd; thence
-
-northwesterly on Eddy Rd to Long Entry Rd; thence westerly on Long Entry Rd to census block
-
-440070131022002; thence northerly on the unnamed stream between census blocks
-
-440070131022002 and 440070131022001 to the Burrillville -- Glocester boundary line; thence
-
-easterly on the Burrillville -- Glocester boundary line to the Glocester -- Smithfield boundary line;
-
-thence southerly on the Glocester -- Smithfield boundary line to the Glocester -- Scituate boundary
-
-line; thence westerly on the Glocester -- Scituate boundary line to the point of origin.
-
-Fifty-fourth district: The fifty-fourth representative district shall consist of all of that part
-
-of the town of North Providence bounded by a line beginning at the Lincoln -- North Providence
-
-boundary line and Douglas Ave; thence southeasterly on Douglas Ave to Wenscott Ln; thence
-
-southwesterly on Wenscott Ln to Meadow View Blvd; thence easterly and southwesterly on
-
-Meadow View Blvd to Rayna Rd; thence southerly on Rayna Rd to Smithfield Rd; thence
-
-southeasterly on Smithfield Rd to Mineral Spring Ave; thence easterly on Mineral Spring Ave to
-
-Andover St; thence southwesterly on Andover St to Smithfield Rd; thence southeasterly on
-
-Smithfield Rd to the North Providence -- Providence boundary line; thence westerly on the North
-
-Providence -- Providence boundary line to Wanskuck Ave; thence westerly on Wanskuck Ave to
-
-Hillside Dr; thence westerly on Hillside Dr to Longwood Ave; thence northwesterly on Longwood
-
-Ave to Woodbine St; thence northerly on Woodbine St to Bellevue Ave; thence easterly on
-
-Bellevue Ave to Link St; thence northerly on Link St to Wendell St; thence westerly on Wendell
-
-St to Woodbine St; thence southerly on Woodbine St to Sherman Ave; thence westerly on Sherman
-
-Ave to High Service Ave; thence northerly on High Service Ave to Superior View Blvd; thence
-
-westerly on Superior View Blvd to Lookout Ave; thence southerly on Lookout Ave to Smith St;
-
-thence southeasterly on Smith St to Homewood Ave; thence southerly on Homewood Ave to Olney
-
-Ave; thence westerly on Olney Ave to Fruit Hill Ave; thence southwesterly on Fruit Hill Ave to
-
-Humbert St; thence westerly on Humbert St to Greenville Ave; thence southerly on Greenville Ave
-
-to Lyman Ave; thence westerly on Lyman Ave to Woonasquatucket Ave; thence northerly on
-
-Woonasquatucket Ave to Oak St; thence westerly on Oak St to the Johnston -- North Providence
-
-boundary line; thence northerly on the Johnston -- North Providence boundary line to the Smithfield
-
--- North Providence boundary line; thence easterly on the Smithfield -- North Providence boundary
-
-line to the Lincoln-North Providence boundary line; thence easterly on the Lincoln-North
-
-Providence boundary line to the point of origin.
-
-Fifty-fifth district: The fifty-fifth representative district shall consist of all of that part of
-
-the town of North Providence bounded by a line beginning at the Lincoln -- North Providence
-
-boundary line and Douglas Ave; thence southeasterly on Douglas Ave to Wenscott Ln; thence
-
-southwesterly on Wenscott Ln to Meadow View Blvd; thence easterly and southwesterly on
-
-Meadow View Blvd to Rayna Rd; thence southerly on Rayna Rd to Smithfield Rd; thence
-
-southeasterly on Smithfield Rd to Mineral Spring Ave; thence easterly on Mineral Spring Ave to
-
-Andover St; thence southwesterly on Andover St to Smithfield Rd; thence southeasterly on
-
-Smithfield Rd to the North Providence -- Providence boundary line; thence northeasterly and
-
-easterly on the North Providence -- Providence boundary line to the North Providence -- Pawtucket
-
-boundary line; thence northerly on the North Providence -- Pawtucket boundary line to the Lincoln
-
--- North Providence boundary line; thence westerly on the Lincoln -- North Providence boundary
-
-line to the point of origin.
-
-Fifty-sixth district: The fifty-sixth representative district shall consist of all of that part of
-
-the city of Central Falls bounded by a line beginning at the Central Falls -- Pawtucket boundary
-
-line and the Amtrak RR; thence westerly on the Amtrak RR to High St; thence northerly on High
-
-St to Blackstone St; thence westerly on Blackstone St to the New York New Haven and Hartford
-
-RR; thence northerly on the New YorkNew Haven and Hartford RR to census block
-
-440070109001007; thence westerly on the boundary line between census blocks 440070109001007
-
-and 440070109001012 to Tremont St; thence westerly on Tremont St to Broad St; thence northerly
-
-on Broad St to Cottage St; thence westerly on Cottage St to Hunt St; thence southwesterly on Hunt
-
-St to Dexter St; thence southeasterly on Dexter St to Moore St; thence southwesterly on Moore St
-
-to Pine St; thence southeasterly on Pine St to Kendall St; thence westerly on Kendall St to Lonsdale
-
-Ave; thence southerly on Lonsdale Ave to Orchard St; thence westerly and southerly on Orchard
-
-St to Brook St; thence westerly on Brook St to Oakland St; thence southerly on Oakland St and its
-
-extension to the unnamed pond; thence northerly and westerly on the northern shoreline of the
-
-unnamed pond to the Central Falls -- Lincoln boundary line; thence southerly on the Central Falls
-
--- Lincoln boundary line to the Central Falls -- Pawtucket boundary line; thence easterly and
-
-northerly on the Central Falls -- Pawtucket boundary line to the point of origin.
-
-Fifty-seventh district: The fifty-seventh representative district shall consist of all of that
-
-part of the town of Cumberland bounded by a line beginning at the Massachusetts -- Rhode Island
-
-boundary line and Dexter St; thence westerly on Dexter St to High St; thence northerly on High St
-
-to Hines Rd; thence northeasterly on Hines Rd to Iroquois Rd; thence northerly on Iroquois Rd. to
-
-Phillip Ave; thence westerly on Phillip Ave to Diamond Hill Rd; thence northwesterly on Diamond
-
-Hill Rd to Angell Rd; thence westerly on Angell Rd to Mendon Rd; thence northerly on Mendon
-
-Rd to George Washington Highway; thence westerly on George Washington Highway to the
-
-Lincoln -- Cumberland boundary line; thence southeasterly on the Lincoln -- Cumberland boundary
-
-line to the Cumberland -- Central Falls boundary line; thence easterly and southerly on the
-
-Cumberland -- Central Falls boundary line to the Massachusetts -- Rhode Island boundary line;
-
-thence northerly on the Massachusetts -- Rhode Island boundary line to the point of origin.
-
-The fifty-seventh representative district shall also consist of all of that part of the city of
-
-Central Falls bounded by a line beginning at the Central Falls -- Pawtucket boundary line and the
-
-Amtrak RR; thence westerly on the Amtrak RR to High St; thence northerly on High St to
-
-Blackstone St; thence westerly on Blackstone St to the New YorkNew Haven and Hartford RR;
-
-thence northerly on the New York New Haven and Hartford RR to census block 440070109001007;
-
-thence westerly on the boundary line between census blocks 440070109001007 and
-
-440070109001012 to Tremont St; thence westerly on Tremont St to Broad St; thence northerly on
-
-Broad St to Cottage St; thence westerly on Cottage St to Hunt St; thence southwesterly on Hunt St
-
-to Dexter St; thence southeasterly on Dexter St to Moore St; thence southwesterly on Moore St to
-
-Pine St; thence southeasterly on Pine St to Kendall St; thence westerly on Kendall St to Lonsdale
-
-Ave; thence southerly on Lonsdale Ave to Orchard St; thence westerly and southerly on Orchard
-
-St to Brook St; thence westerly on Brook St to Oakland St; thence southerly on Oakland St and its
-
-extension to the unnamed pond; thence northerly and westerly on the northern shoreline of the
-
-unnamed pond to the Central Falls -- Lincoln boundary line; thence northerly and easterly on the
-
-Central Falls -- Lincoln boundary line to the Cumberland -- Central Falls boundary line; thence
-
-easterly and southerly on the Cumberland -- Central Falls boundary line to the Central Falls --
-
-Pawtucket boundary line; thence southerly on the Central Falls -- Pawtucket boundary line to the
-
-point of origin.
-
-Fifty-eighth district: The fifty-eighth representative district shall consist of all of that part
-
-of the city of Pawtucket bounded by a line beginning at the Lincoln -- Pawtucket boundary line and
-
-Smithfield Ave; thence southerly on Smithfield Ave to Weeden St; thence easterly on Weeden St
-
-to Columbia Ave; thence southerly on Columbia Ave to Owen Ave; thence easterly on Owen Ave
-
-to Fairlawn Ave; thence southerly on Fairlawn Ave to Mineral Spring Ave; thence easterly on
-
-Mineral Spring Ave to the Moshassuck Valley RR; thence northerly on the Moshassuck Valley RR
-
-to Weeden St; thence easterly on Weeden St to Moshassuck Valley Industrial Highway; thence
-
-northerly on the Moshassuck Valley Industrial Highway to the Lincoln -- Pawtucket boundary line;
-
-thence easterly on the Lincoln -- Pawtucket boundary line to the Central Falls -- Pawtucket
-
-boundary line; thence easterly on the Central Falls -- Pawtucket boundary line to Pine St; thence
-
-southerly on Pine St to Conant St; thence southwesterly and southeasterly on Conant St to Mineral
-
-Spring Ave; thence westerly on Mineral Spring Ave to Bagley St; thence southerly on Bagley St,
-
-extending across I-95 to Main St; thence southwesterly on Main St to Brown St; thence easterly on
-
-Brown St to White St; thence southerly on White St to Hilton St; thence easterly on Hilton St to
-
-Randall St; thence easterly on Randall St to Knowles St; thence southerly on Knowles St to Magill
-
-St; thence westerly on Magill St to Main St; thence southerly on Main St to the Pawtucket --
-
-Providence boundary line; thence westerly on the Pawtucket -- Providence boundary line to the
-
-North Providence -- Pawtucket boundary line; thence northerly on the North Providence --
-
-Pawtucket boundary line to the Lincoln -- Pawtucket boundary line; thence easterly on the Lincoln
-
--- Pawtucket boundary line to the point of origin.
-
-Fifty-ninth district: The fifty-ninth representative district shall consist of all of that part of
-
-the city of Pawtucket bounded by a line beginning at the Central Falls -- Pawtucket boundary line
-
-and Pine St; thence southerly on Pine St to Conant St; thence southwesterly and southeasterly on
-
-Conant St to Mineral Spring Ave; thence westerly on Mineral Spring Ave to Bagley St; thence
-
-southerly on Bagley St, extending across I-95 to Main St; thence southwesterly on Main St to
-
-Brown St; thence easterly on Brown St to White St; thence southerly on White St to Hilton St;
-
-thence easterly on Hilton St to Randall St; thence easterly on Randall St to Knowles St; thence
-
-southerly on Knowles St to Magill St; thence westerly on Magill St to Main St; thence southerly
-
-on Main St to the Pawtucket -- Providence boundary line; thence easterly on the Pawtucket --
-
-Providence boundary line to the Seekonk River; thence northerly on the Seekonk River to the
-
-Blackstone River; thence northerly on the Blackstone River to the Central Falls -- Pawtucket
-
-boundary line; thence westerly on the Central Falls -- Pawtucket boundary line to the point of
-
-origin.
-
-Sixtieth district: The sixtieth representative district shall consist of all of that part of the
-
-city of Pawtucket bounded by a line beginning at the Central Falls -- Pawtucket boundary line and
-
-Blackstone River; thence southerly on the Blackstone River to Broadway; thence easterly on
-
-Broadway to Walcott St; thence easterly on Walcott St to Denver St; thence southerly on Denver
-
-St to Johnson St; thence easterly on Johnson St to S Bend St; thence southerly on S Bend St to
-
-Division St; thence easterly on Division St to York Ave; thence northerly on York Ave to Central
-
-Ave; thence easterly on Central Ave to Willard St; thence northerly on Willard St to Darlingdale
-
-Ave; thence easterly on Darlingdale Ave to Norris Ave; thence northerly on Norris Ave to Bucklin
-
-St; thence easterly on Bucklin St to Tweed St; thence northerly on Tweed St to Benefit St; thence
-
-westerly on Benefit St to Cottage St; thence northeasterly on Cottage St to Newport Ave; thence
-
-northerly on Newport Ave to the Massachusetts -- Rhode Island boundary line; thence westerly on
-
-the Massachusetts -- Rhode Island boundary line to the Central Falls -- Pawtucket boundary line;
-
-thence southerly on the Central Falls -- Pawtucket boundary line to the point of origin.
-
-Sixty-first district: The sixty-first representative district shall consist of all of that part of
-
-the city of Pawtucket bounded by a line beginning at the Massachusetts -- Rhode Island boundary
-
-line and Newport Ave; thence southerly on Newport Ave to Cottage St; thence southwesterly on
-
-Cottage St to Benefit St; thence easterly on Benefit St to Tweed St; thence southerly on Tweed St
-
-to Bucklin St; thence westerly on Bucklin St to Norris Ave; thence southerly on Norris Ave to
-
-Darlingdale Ave; thence westerly on Darlingdale Ave to Willard St; thence southerly on Willard
-
-St to Central Ave; thence westerly on Central Ave to York Ave; thence southerly on York Ave to
-
-Balch St; thence easterly on Balch St to Burgess Ave; thence northerly on Burgess Ave to Empire
-
-St; thence easterly on Empire St to Bloomfield St; thence southerly on Bloomfield St to Federal St;
-
-thence easterly on Federal St to Gates St; thence easterly on Gates St to Oswald St; thence northerly
-
-on Oswald St to Armistice Blvd; thence southeasterly on Armistice Blvd to the Massachusetts --
-
-Rhode Island boundary line; thence northerly and westerly on the Massachusetts -- Rhode Island
-
-boundary line to the point of origin.
-
-Sixty-second district: The sixty-second representative district shall consist of all of that
-
-part of the city of Pawtucket bounded by a line beginning at the Blackstone River and Broadway;
-
-thence easterly on Broadway to Walcott St; thence easterly on Walcott St to Denver St; thence
-
-southerly on Denver St to Johnson St; thence easterly on Johnson St to S Bend St; thence southerly
-
-on S Bend St to Division St; thence easterly on Division St to York Ave; thence southerly on York
-
-Ave to Balch St; thence easterly on Balch St to Burgess Ave; thence northerly on Burgess Ave to
-
-Empire St; thence easterly on Empire St to Bloomfield St; thence southerly on Bloomfield St to
-
-Federal St; thence easterly on Federal St to Gates St; thence easterly on Gates St to Oswald St;
-
-thence northerly on Oswald St to Armistice Blvd; thence southeasterly on Armistice Blvd to the
-
-Massachusetts -- Rhode Island boundary line; thence southerly on the Massachusetts -- Rhode
-
-Island boundary line to the Pawtucket -- Providence boundary line; thence westerly on the
-
-Pawtucket -- Providence boundary line to the Seekonk River; thence northerly on the Seekonk
-
-River to the Blackstone River; thence northerly on the Blackstone River to the point of origin.
-
-Sixty-third district: The sixty-third representative district shall consist of all of that part of
-
-the city of East Providence bounded by a line beginning at the Providence -- East Providence
-
-boundary line and the Henderson Expressway; thence easterly on the Henderson Expressway to the
-
-New York New Haven and Hartford RR; thence southerly on the New York New Haven and
-
-Hartford RR to Waterman Ave; thence easterly on Waterman Ave to Massasoit Ave; thence
-
-northerly on Massasoit Ave to Central Ave; thence easterly on Central Ave to Cooper St; thence
-
-northerly on Cooper St to Sutton Ave; thence easterly on Sutton Ave to N Broadway; thence
-
-southerly on N Broadway to Broadway; thence southerly on Broadway to I-195; thence easterly on
-
-I-195 to Pawtucket Ave; thence southerly on Pawtucket Ave to Baldwin St; thence easterly on
-
-Baldwin St to Dover Ave; thence southerly on Dover Ave to Mayflower St thence easterly on
-
-Mayflower St to Burroughs St; thence southerly on Burroughs St to Rowley St; thence easterly on
-
-Rowley St and extending to Shore Expy; thence southerly on Shore Expy to census block
-
-440070105011028; thence easterly on the boundary line between census blocks 440070105011028
-
-and 440070105011012 and census blocks 440070105011029 and 440070105011011 to Boyd Ave;
-
-thence northerly on Boyd Ave to Hatton St; thence easterly on Hatton St to Evergreen Dr; thence
-
-easterly and southerly on Evergreen Dr to Jordan St; thence easterly on Jordan St to Catamore Blvd;
-
-thence southerly on Catamore Blvd to Vision Blvd; thence easterly on Vision Blvd to the
-
-Massachusetts -- Rhode Island boundary line; thence northerly on the Massachusetts -- Rhode
-
-Island boundary line to the Pawtucket -- East Providence boundary line; thence westerly on the
-
-Pawtucket -- East Providence boundary line to the Providence -- East Providence boundary line;
-
-thence southerly on the Providence -- East Providence boundary line to the point of origin.
-
-Sixty-fourth district: The sixty-fourth representative district shall consist of all of that part
-
-of the city of East Providence bounded by a line beginning at the Providence -- East Providence
-
-boundary line and the Henderson Expressway; thence easterly on the Henderson Expressway to the
-
-New York New Haven and Hartford RR; thence southerly on the New York New Haven and
-
-Hartford RR to Waterman Ave; thence easterly on Waterman Ave to Massasoit Ave; thence
-
-northerly on Massasoit Ave to Central Ave; thence easterly on Central Ave to Cooper St; thence
-
-northerly on Cooper St to Sutton Ave; thence easterly on Sutton Ave to N Broadway; thence
-
-southerly on N Broadway to Broadway; thence southerly on Broadway to I-195; thence easterly on
-
-I-195 to Pawtucket Ave; thence southerly on Pawtucket Ave to Veterans Memorial Pkwy; thence
-
-northerly on Veterans Memorial Pkwy to census block 440070105021020; thence westerly on the
-
-unnamed road between census blocks 440070105021020 and 440070105021028 to Squantum Rd;
-
-thence westerly and southwesterly on Squantum Rd to the Providence -- East Providence boundary
-
-line; thence northerly on the Providence -- East Providence boundary line to the point of origin.
-
-Sixty-fifth district: The sixty-fifth representative district shall consist of all of that part of
-
-the city of East Providence bounded by a line beginning at the Providence -- East Providence
-
-boundary line and Squantum Rd; thence northeasterly on Squantum Rd to census block
-
-440070105021020; thence easterly on the unnamed toad between census blocks 440070105021020
-
-and 440070105021028 to Veterans Memorial Pkwy; thence southerly on Veterans Memorial Pkwy
-
-to Pawtucket Ave; thence northerly on Pawtucket Ave to Baldwin St; thence easterly on Baldwin
-
-St to Dover Ave; thence southerly on Dover Ave to Mayflower St; thence easterly on Mayflower
-
-St to Burroughs St; thence southerly on Burroughs St to Rowley St; thence easterly on Rowley St
-
-and extending to Shore Expy; thence southerly on Shore Expy to census block 440070105011028;
-
-thence easterly on the boundary line between census blocks 440070105011028 and
-
-440070105011012 and census blocks 440070105011029 and 440070105011011 to Boyd Ave;
-
-thence northerly on Boyd Ave to Hatton St; thence easterly on Hatton St to Evergreen Dr; thence
-
-easterly and southerly on Evergreen Dr to Jordan St; thence easterly on Jordan St to Catamore Blvd;
-
-thence southerly on Catamore Blvd to Vision Blvd; thence easterly on Vision Blvd to the
-
-Massachusetts -- Rhode Island boundary line; thence southerly on the Massachusetts -- Rhode
-
-Island boundary line to the East Providence -- Barrington boundary line; thence southwesterly on
-
-the East Providence -- Barrington boundary line to Wampanoag Trail; thence northerly on the
-
-Wampanoag Trail to Forbes St; thence westerly and southerly on Forbes St to Willet Ave; thence
-
-southerly on Willet Ave to Kingsford Ave; thence easterly on Kingsford Ave to Somerset Ave;
-
-thence southerly on Somerset Ave to Burnside Ave; thence easterly on Burnside Ave to
-
-Meadowcrest Dr; thence southerly on Meadowcrest Dr to Willet Ave; thence southerly on Willet
-
-Ave to Rounds Ave; thence easterly on Rounds Ave to Holland Ave; thence southerly on Holland
-
-Ave to Harrington St; thence easterly on Harrington St to Hilton Ave; thence southerly on Hilton
-
-Ave to Willet Ave; thence westerly on Willet Ave to Crescent View Ave; thence westerly on
-
-Crescent View Ave to Bullocks Cove; thence southerly on the shoreline to the East Providence-
-
-Barrington boundary line; thence southerly on the East Providence-Barrington boundary line to the
-
-Warwick-East Providence boundary line; thence northerly on the Warwick-East Providence
-
-boundary line to the Cranston-East Providence boundary line; thence northerly on the Cranston-
-
-East Providence boundary line to the Providence-East Providence boundary line; thence easterly
-
-and northerly on the Providence-East Providence boundary line to the point of origin.
-
-Sixty-sixth district: The sixty-sixth representative district shall consist of all of that part of
-
-the town of Barrington bounded by a line beginning at the East Providence -- Barrington -- Warwick
-
-boundary line; thence southerly on the Barrington -- Warwick boundary line to census block
-
-440010304003028; thence northerly on the boundary line between census blocks
-
-440010304003027 and 440010304003028 to the shoreline; thence easterly on the shoreline to Bluff
-
-Rd; thence northerly on Bluff Rd to Governor Bradford Dr; thence easterly on Governor Bradford
-
-Dr to Wildflower Rd; thence northerly on Wildflower Rd to Ferry Ln; thence easterly on Ferry Ln
-
-to Matthewson Rd; thence northwesterly on Matthewson Rd to County Rd, extending on the
-
-shoreline to EastBay Bike Path; thence westerly on the EastBay Bike Path to Kirby St; thence
-
-northerly on Kirby St to Maple Ave; thence easterly on Maple Ave to Centennial Ave; thence
-
-northerly on Centennial Ave to Foote St; thence easterly on Foote St to Princes Hill Ave; thence
-
-northerly on Princes Hill Ave to County Rd; thence northwesterly on County Rd to Massasoit Ave;
-
-thence easterly on Massasoit Ave to the Barrington River; thence northerly on the shoreline to the
-
-East Providence -- Barrington boundary line; thence southwesterly on the East Providence --
-
-Barrington boundary line to the point of origin.
-
-The sixty-sixth representative district shall also consist of all of that part of the city of East
-
-Providence bounded by a line beginning at the East Providence -- Barrington boundary line and
-
-Wampanoag Trail; thence northerly on the Wampanoag Trail to Forbes St; thence westerly and
-
-southerly on Forbes St to Willet Ave; thence southerly on Willet Ave to Kingsford Ave; thence
-
-easterly on Kingsford Ave to Somerset Ave; thence southerly on Somerset Ave to Burnside Ave;
-
-thence easterly on Burnside Ave to Meadowcrest Dr; thence southerly on Meadowcrest Dr to Willet
-
-Ave; thence southerly on Willet Ave to Rounds Ave; thence easterly on Rounds Ave to Holland
-
-Ave; thence southerly on Holland Ave to Harrington St; thence easterly on Harrington St to Hilton
-
-Ave; thence southerly on Hilton Ave to Willet Ave; thence westerly on Willet Ave to Crescent
-
-View Ave; thence westerly on Crescent View Ave to Bullock Cove; thence southerly on the
-
-shoreline to the East Providence -- Barrington boundary line; thence northeasterly on the East
-
-Providence -- Barrington boundary line to the point of origin.
-
-Sixty-seventh district: The sixty-seventh representative district shall consist of all of that
-
-part of the town of Barrington bounded by a line beginning at Narragansett Bay and Bluff Rd;
-
-thence northerly on Bluff Rd to Governor Bradford Dr; thence easterly on Governor Bradford Dr
-
-to Wildflower Rd; thence northerly on Wildflower Rd to Ferry Ln; thence easterly on Ferry Ln to
-
-Matthewson Rd; thence northwesterly on Matthewson Rd to County Rd, extending on the shoreline
-
-to EastBay Bike Path; thence westerly on the EastBay Bike Path to Kirby St; thence northerly on
-
-Kirby St to Maple Ave; thence easterly on Maple Ave to Centennial Ave; thence northerly on
-
-Centennial Ave to Foote St; thence easterly on Foote St to Princes Hill Ave; thence northerly on
-
-Princes Hill Ave to County Rd; thence northwesterly on County Rd to Massasoit Ave; thence
-
-easterly on Massasoit Ave to the Barrington River; thence northerly on the shoreline to the East
-
-Providence -- Barrington boundary line; thence northeasterly on the East Providence -- Barrington
-
-boundary line to the Massachusetts -- Rhode Island boundary line; thence southeasterly on the
-
-Massachusetts -- Rhode Island boundary line to the Barrington -- Warren boundary line; thence
-
-southerly on the Barrington-Warren boundary line to the Barrington -- Bristol boundary line; thence
-
-southwesterly on the Barrington -- Bristol boundary line to the Barrington -- Portsmouth boundary
-
-line; thence northerly on the Barrington -- Portsmouth boundary line to the Warwick -- Barrington
-
-boundary line; thence northerly on the Warwick -- Barrington boundary line to census block
-
-440010304003027; thence northerly on the boundary line between census blocks
-
-440010304003027 and 440010304003028 to the shoreline; thence easterly on the shoreline to the
-
-point of origin.
-
-The sixty-seventh representative district shall also consist of all of that part of the town of
-
-Warren bounded by a line beginning at Kickemuit River and Patterson Ave; thence westerly on
-
-Patterson Ave to Metacom Ave; thence northerly on Metacom Ave to Franklin St; thence westerly
-
-on Franklin St to Napoleon St; thence northerly on Napoleon St to the New York New Haven and
-
-Hartford RR; thence northerly on the New York New Haven and Hartford RR to Child St; thence
-
-westerly on Child St to Main St; thence northerly on Main St to Baker St; thence westerly on Baker
-
-St to the shoreline and the Barrington -- Warren boundary line; thence northerly on the Barrington
-
--- Warren boundary line to the Massachusetts -- Rhode Island boundary line; thence southeasterly
-
-on the Massachusetts -- Rhode Island boundary line to the Warren -- Tiverton boundary line; thence
-
-southerly on the Warren -- Tiverton boundary line to the Warren -- Bristol boundary line; thence
-
-westerly and northerly on the Warren -- Bristol boundary line to the shoreline; thence northerly on
-
-the shoreline to the point of origin.
-
-Sixty-eighth district: The sixty-eighth representative district shall consist of all of that part
-
-of the town of Bristol bounded by a line beginning at Kickemuit River and Smith St; thence
-
-westerly on Smith St to Birchwood Dr; thence northerly on Birchwood Dr to Michael Dr; thence
-
-westerly on Michael Dr to Metacom Ave; thence southerly on Metacom Ave to Chestnut St; thence
-
-westerly on Chestnut St to Sherry Ave; thence southerly on Sherry Ave to Perry St; thence westerly
-
-on Perry St to Wood St; thence southerly on Wood St to Union St; thence westerly on Union St to
-
-High St; thence northerly on High St to Constitution St; thence westerly on Constitution St to
-
-census block 440010307004006; thence southerly on the boundary line between census blocks
-
-440010307004006 and 440010308003003 to Bristol Harbor; thence westerly on the boundary line
-
-between census blocks 440010307004005 and 440010308003009 to census block
-
-440010309023053; thence southerly on the boundary line between census block 440010309023053
-
-and census blocks 440010308003009 and 440010308003010 to the Bristol -- Portsmouth boundary
-
-line; thence westerly and northerly on the Bristol -- Portsmouth boundary line to the Barrington --
-
-Bristol boundary line; thence northeasterly on the Barrington -- Bristol boundary line to the Warren
-
--- Bristol boundary line; thence easterly and southerly on the Warren -- Bristol boundary line to the
-
-point of origin.
-
-The sixty-eighth representative district shall also consist of all of that part of the town of
-
-Warren bounded by a line beginning at Kickemuit River and Patterson Ave; thence westerly on
-
-Patterson Ave to Metacom Ave; thence northerly on Metacom Ave to Franklin St; thence westerly
-
-on Franklin St to Napoleon St; thence northerly on Napoleon St to the New York New Haven and
-
-Hartford RR; thence northerly on the New York New Haven and Hartford RR to Child St; thence
-
-westerly on Child St to Main St; thence northerly on Main St to Baker St; thence westerly on Baker
-
-St to the shoreline and the Barrington -- Warren boundary line; thence southerly on the Barrington
-
--- Warren boundary line to the Warren -- Bristol boundary line; thence easterly on the Warren --
-
-Bristol boundary line to the Kickemuit River; thence northerly on the shoreline to the point of
-
-origin.
-
-Sixty-ninth district: The sixty-ninth representative district shall consist of all of that part of
-
-the town of Bristol bounded by a line beginning at Kickemuit River and Smith St; thence westerly
-
-on Smith St to Birchwood Dr; thence northerly on Birchwood Dr to Michael Dr; thence westerly
-
-on Michael Dr to Metacom Ave; thence southerly on Metacom Ave to Chestnut St; thence westerly
-
-on Chestnut St to Sherry Ave; thence southerly on Sherry Ave to Perry St; thence westerly on Perry
-
-St to Wood St; thence southerly on Wood St to Union St; thence westerly on Union St to High St;
-
-thence northerly on High St to Constitution St; thence westerly on Constitution St to census block
-
-440010307004006; thence southerly on the boundary line between census blocks
-
-440010307004006 and 440010308003003 to Bristol Harbor; thence westerly on the boundary line
-
-between census blocks 440010307004005 and 440010308003009 to census block
-
-440010309023053; thence southerly on the boundary line between census block 440010309023053
-
-and census blocks 440010308003009 and 440010308003010 to the Bristol -- Portsmouth boundary
-
-line; thence easterly on the Bristol -- Portsmouth boundary line to the Bristol -- Tiverton boundary
-
-line; thence northeasterly on the Bristol -- Tiverton boundary line to the Bristol -- Warren boundary
-
-line; thence westerly on the Bristol -- Warren boundary line to the point of origin.
-
-The sixty-ninth representative district shall also consist of all of that part of the town of
-
-Portsmouth bounded by a line beginning at the intersection of the Mount Hope Bridge and the New
-
-York New Haven and Hartford RR; thence northerly on the New York New Haven and Hartford
-
-RR to Bristol Ferry Rd; thence southerly on Bristol Ferry Rd to W Main Rd; thence southwesterly
-
-on W Main Rd to Willow Ln; thence westerly on Willow Ln to the shoreline; thence southerly on
-
-the shoreline to the Portsmouth -- Middletown boundary line; thence northwesterly on the
-
-Portsmouth -- Middletown boundary line to the Portsmouth -- Jamestown boundary line; thence
-
-northwesterly on the Portsmouth -- Jamestown boundary line to the North Kingstown -- Portsmouth
-
-boundary line; thence northerly on the North Kingstown-Portsmouth boundary line to the Warwick
-
--- Portsmouth boundary line; thence northeasterly on the Warwick -- Portsmouth boundary line to
-
-the Barrington -- Portsmouth boundary line; thence southerly on the Barrington -- Portsmouth
-
-boundary line to the Bristol -- Portsmouth boundary line; thence southerly and easterly on the
-
-Bristol -- Portsmouth boundary line to the Mount Hope Bridge; thence southerly on the Mount
-
-Hope Bridge to the point of origin.
-
-The sixty-ninth representative district shall also consist of all of that part of Portsmouth
-
-known as Prudence Island; Patience Island; Hog Island; Hope Island; Gooseberry Island; Dyer
-
-Island and Despair Island.
-
-Seventieth district: The seventieth representative district shall consist of all of that part of
-
-the town of Tiverton bounded by a line beginning at the Massachusetts -- Rhode Island boundary
-
-line and Sherwood Ave; thence westerly on Sherwood Ave to Bulgarmarsh Rd; thence westerly on
-
-Bulgarmarsh Rd to Main Rd; thence northwesterly on Main Rd to census block 440050416021031;
-
-thence westerly on the boundary line between census blocks 440050416021031 and
-
-440050417023000 to Nannaquaket Pond; thence northwesterly through Nannaquaket Pond to the
-
-Portsmouth -- Tiverton boundary line; thence northerly on the Portsmouth -- Tiverton boundary
-
-line to the Bristol -- Tiverton boundary line; thence northerly on the Bristol -- Tiverton boundary
-
-line to the Warren -- Tiverton boundary line; thence northerly on the Warren -- Tiverton boundary
-
-line to the Massachusetts -- Rhode Island boundary line; thence easterly and southerly on the
-
-Massachusetts -- Rhode Island boundary line to the point of origin.
-
-The seventieth representative district shall also consist of all of that part of the town of
-
-Portsmouth bounded by a line beginning at the intersection of Anthony Rd and Boyds Ln; thence
-
-southeasterly on Boyds Ln to E Main; thence southerly on E Main to Park Ave; thence easterly on
-
-Park Ave to census block 440050401011021; thence southeasterly on the boundary line between
-
-census blocks 440050401023000 and 440050401011021 to the shoreline; thence easterly on the
-
-shoreline to the Portsmouth -- Tiverton boundary line; thence northerly on the Portsmouth --
-
-Tiverton boundary line to the Bristol -- Portsmouth boundary line; thence southwesterly on the
-
-Bristol -- Portsmouth boundary line to census block 440059900000005; thence southeasterly on
-
-the boundary line between census blocks 440059900000002 and 440059900000005 and census
-
-blocks 440050401013000 and 440050401013043 to Town Pond; thence southerly through Town
-
-Pond to Anthony Rd; thence southerly on Anthony Rd to the point of origin.
-
-Seventy-first district: The seventy-first representative district shall consist of all of that part
-
-of the town of Portsmouth bounded by a line beginning at the intersection of Anthony Rd and Boyds
-
-Ln; thence southeasterly on Boyds Ln to E Main; thence southerly on E Main to Park Ave; thence
-
-easterly on Park Ave to census block 440050401011021; thence southeasterly on the boundary line
-
-between census blocks 440050401023000 and 440050401011021 to the shoreline; thence easterly
-
-on the shoreline to the Portsmouth -- Tiverton boundary line; thence southerly on the Portsmouth -
-
-- Tiverton boundary line to census block 440059900000060; thence westerly on the boundary line
-
-between census blocks 440059900000061 and 440059900000060 and census blocks
-
-440050401023003 and 440050401023060 to the shoreline; thence northerly on the shoreline to
-
-census block 440050401023004; thence westerly on the boundary line between census blocks
-
-440050401023004 and 440050401023039 to Hargraves Dr; thence westerly on Hargraves Dr to E
-
-Main Rd; thence southerly on E Main Rd to Town Access Rd; thence westerly and southerly on
-
-Town Access Rd to Hedly St; thence westerly on Hedly St to W Main Rd; thence southerly on W
-
-Main Rd to census block 440050401034063; thence southerly and westerly on the boundary line
-
-between census blocks 440050401034063 and 440050401034064 to Bradford Ave; thence
-
-southeasterly on Bradford Ave to W Main Rd; thence southerly on W Main Rd to Lawton Brook;
-
-thence northwesterly on Lawton Brook to census block 440050401034021; thence westerly on the
-
-boundary line between census blocks 440050401034021 and 440050401034022 to the shoreline;
-
-thence northerly on the shoreline to Willow Ln; thence easterly on Willow Ln to W Main Rd;
-
-thence northerly on W Main Rd to Bristol Ferry Rd; thence northerly on Bristol Ferry Rd to the
-
-New York New Haven and Hartford RR; thence southwesterly on the New York New Haven and
-
-Hartford RR to the Mount Hope Bridge; thence northerly on the Mount Hope Bridge to the
-
-Portsmouth -- Bristol boundary line; thence northeasterly on the Portsmouth -- Bristol boundary
-
-line to census block 440059900000002; thence southeasterly on the boundary line between census
-
-blocks 440059900000002 and 440059900000005 and census blocks 440050401013000 and
-
-440050401013043 to Town Pond; thence southerly through Town Pond to Anthony Rd; thence
-
-southerly on Anthony Rd to the point of origin.
-
-The seventy-first representative district shall also consist of all of that part of Portsmouth
-
-known as Gould Island.
-
-The seventy-first representative district shall also consist of all of that part of the town of
-
-Tiverton bounded by a line beginning at the Massachusetts -- Rhode Island boundary line and
-
-Sherwood Ave; thence westerly on Sherwood Ave to Bulgarmarsh Rd; thence westerly on
-
-Bulgarmarsh Rd to Main Rd; thence northwesterly on Main Rd to census block 440050416021031;
-
-thence westerly on the boundary line between census blocks 440050416021031 and
-
-440050417023000 to Nannaquaket Pond; thence northwesterly and southerly through Nannaquaket
-
-Pond to the Portsmouth -- Tiverton boundary line; thence southerly on the Portsmouth -- Tiverton
-
-boundary line to the Tiverton -- Little Compton boundary line; thence easterly on the Tiverton --
-
-Little Compton boundary line to the Massachusetts -- Rhode Island boundary line; thence northerly
-
-on the Massachusetts -- Rhode Island boundary line to the point of origin.
-
-The seventy-first representative district shall also consist of all of the town of Little
-
-Compton.
-
-Seventy-second district: The seventy-second representative district shall consist of all of
-
-that part of the town of Portsmouth bounded by a line beginning at the Sakonnet River and census
-
-block 440050401023039; thence westerly on the boundary line between census blocks
-
-440050401023039 and 440050401023004 to Hargraves Dr; thence westerly on Hargraves Dr to E
-
-Main Rd; thence southerly on E Main Rd to Town Access Rd; thence westerly and southerly on
-
-Town Access Rd to Hedly St; thence westerly on Hedly St to W Main Rd; thence southerly on W
-
-Main Rd to census block 440050401034063; thence southerly and westerly on the boundary line
-
-between census blocks 440050401034063 and 440050401034064 to Bradford Ave; thence
-
-southeasterly on Bradford Ave to W Main Rd; thence southerly on W Main Rd to Lawton Brook;
-
-thence northwesterly on Lawton Brook to census block 440050401034021; thence westerly on the
-
-boundary line between census blocks 440050401034021 and 440050401034022 to the shoreline;
-
-thence southerly on the shoreline to the Portsmouth -- Middletown boundary line; thence
-
-southeasterly on the Portsmouth -- Middletown boundary line to the Portsmouth-Little Compton
-
-boundary line; thence northerly on the Portsmouth-Little Compton boundary line to the
-
-Portsmouth-Tiverton boundary line; thence northerly on the Portsmouth-Tiverton boundary line to
-
-the census block 440059900000061; thence westerly on the boundary line between census blocks
-
-440059900000061 and 440059900000060 and census blocks 4400504012023003 and
-
-440050401023060 to the shoreline; thence northerly on the shoreline to the point of origin.
-
-The seventy-second representative district shall also consist of all of that part of the town
-
-of Middletown bounded by a line beginning at the Portsmouth -- Middletown boundary line and E
-
-Main Rd; thence southerly on E Main Rd to Aquidneck Ave; thence southerly on Aquidneck Ave
-
-to Wolcott Ave; thence southerly on Wolcott Ave to Reservoir Rd; thence westerly on Reservoir
-
-Rd to Aquidneck Ave; thence southwesterly on Aquidneck Ave to Wave Ave; thence southwesterly
-
-on Wave Ave to Purgatory Rd; thence westerly on Purgatory Rd to the Middletown -- Newport
-
-boundary line; thence southerly on the Middletown -- Newport boundary line to the Atlantic Ocean;
-
-thence southeasterly on the Middletown boundary line to the Middletown-Little Compton boundary
-
-line; thence northerly on the Middletown-Little Compton boundary line to the Portsmouth --
-
-Middletown boundary line; thence northwesterly on the Portsmouth -- Middletown boundary line
-
-to the point of origin.
-
-Seventy-third district: The seventy-third representative district shall consist of all of that
-
-part of the town of Middletown bounded by a line beginning at the Middletown -- Newport
-
-boundary line and Purgatory Rd; thence easterly on Purgatory Rd to Wave Ave; thence
-
-northeasterly on Wave Ave to Aquidneck Ave; thence northerly on Aquidneck Ave to Reservoir
-
-Rd; thence easterly on Reservoir Rd to Wolcott Ave; thence northerly on Wolcott Ave to
-
-Aquidneck Ave; thence northerly on Aquidneck Ave to census block 440050404002010; thence
-
-southwesterly on the unnamed stream between census blocks 440050404002010 and
-
-440050404002020 to Valley Rd; thence northerly on Valley Rd to census block 440050403021025;
-
-thence westerly and southerly on the unnamed road between census blocks 440050403021025 and
-
-440050403021023 and census blocks 44050403021028, 440050403021027, and
-
-440050403021026 to Adelaide Ave; thence westerly on Adelaide Ave to Boulevard; thence
-
-westerly on Boulevard to W Main Rd; thence northerly on W Main Rd to Coddington Highway;
-
-thence westerly on Coddington Highway to the Middletown -- Newport boundary line; thence
-
-southeasterly on the Middletown -- Newport boundary line to the point of origin.
-
-The seventy-third representative district shall also consist of all of that part of the city of
-
-Newport bounded by a line beginning at the Newport -- Jamestown boundary line and the Newport
-
-Bridge; thence easterly on the Newport Bridge to State Highway 138 to the Conrail RR; thence
-
-southerly on the Conrail RR to Van Zandt Ave; thence easterly on Van Zandt Ave to Tilley Ave;
-
-thence southerly on Tilley Ave to Gould St; thence southerly on Gould St to Warner St; thence
-
-westerly on Warner St to Pond Ave; thence southerly on Pond Ave to Equality Park Pl; thence
-
-southerly on Equality Park Pl to Broadway; thence northerly on Broadway to Calvert St; thence
-
-easterly and northerly on Calvert St to Cranston Ave; thence easterly on Cranston Ave to Kay St;
-
-thence northerly on Kay St to Prairie Ave; thence southerly on Prairie Ave to Ellery Rd; thence
-
-easterly on Ellery Rd to Eustis Ave; thence southerly on Eustis Ave to Champlin St; thence easterly
-
-on Champlin St to Easton Pond; thence southerly and easterly around the shoreline to the
-
-Middletown -- Newport boundary line; thence northwesterly on the Middletown -- Newport
-
-boundary line to the Jamestown -- Newport boundary line; thence southwesterly on the Jamestown
-
--- Newport boundary line to the point of origin.
-
-The seventy-third representative district shall also consist of all of that part of the city of
-
-Newport known as Coasters Harbor Island (U.S. Naval Station).
-
-Seventy-fourth district: The seventy-fourth representative district shall consist of all of the
-
-town of Jamestown.
-
-The seventy-fourth representative district shall also consist of all of that part of the town
-
-of Middletown bounded by a line beginning at the Portsmouth -- Middletown boundary line and E
-
-Main Rd; thence southerly on E Main Rd to Aquidneck Ave; thence southerly on Aquidneck Ave
-
-to census block 440050404002020; thence southwesterly on the unnamed stream between census
-
-blocks 440050404002010 and 440050404002020 to Valley Rd; thence northerly on Valley Rd to
-
-census block 440050403021025; thence westerly and southerly on the unnamed road between
-
-census blocks 440050403021025 and 440050403021023 and census blocks 44050403021028,
-
-440050403021027, and 440050403021026 to Adelaide Ave; thence westerly on Adelaide Ave to
-
-Boulevard; thence westerly on Boulevard to W Main Rd; thence northerly on W Main Rd to
-
-Coddington Highway; thence westerly on Coddington Highway to the Middletown -- Newport
-
-boundary line; thence northwesterly on the Middletown -- Newport boundary line to the
-
-Jamestown-Newport boundary line; thence northerly on the Jamestown-Newport boundary line to
-
-the Portsmouth -- Middletown boundary line; thence southeasterly on the Portsmouth --
-
-Middletown boundary line to the point of origin.
-
-Seventy-fifth district: The seventy-fifth representative district shall consist of all of that
-
-part of the city of Newport bounded by a line beginning at the Newport -- Jamestown boundary
-
-line and the Newport Bridge; thence easterly on the Newport Bridge to State Highway 138 to the
-
-Conrail RR; thence southerly on the Conrail RR to Van Zandt Ave; thence easterly on Van Zandt
-
-Ave to Tilley Ave; thence southerly on Tilley Ave to Gould St; thence southerly on Gould St to
-
-Warner St; thence westerly on Warner St to Pond Ave; thence southerly on Pond Ave to Equality
-
-Park Pl; thence southerly on Equality Park Pl to Broadway; thence northerly on Broadway to
-
-Calvert St; thence easterly and northerly on Calvert St to Cranston Ave; thence easterly on Cranston
-
-Ave to Kay St; thence northerly on Kay St to Prairie Ave; thence southerly on Prairie Ave to Ellery
-
-Rd; thence easterly on Ellery Rd to Eustis Ave; thence southerly on Eustis Ave to Champlin St;
-
-thence easterly on Champlin St to Easton Pond; thence southerly and easterly around the shoreline
-
-to the Middletown -- Newport boundary line; thence southerly on the Middletown- Newport
-
-boundary line to the Atlantic Ocean; thence westerly and southerly on the Newport boundary line
-
-to the Jamestown -- Newport boundary line; thence northerly on the Jamestown -- Newport
-
-boundary line to the point of origin.
-
-SECTION 7. Chapter 22-2 of the General Laws entitled "Composition of House of
-
-Representatives" is hereby amended by adding thereto the following sections:
-
-22-2-1. Composition of house of representatives.
-
-Commencing on the first Tuesday in January, 2023, the house of representatives shall
-
-consist of seventy-five (75) members, one representative being elected from each of the
-
-representative districts into which the state is divided in § 22-2-2.
-
-22-2-2. Districts.
-
-The state is hereby divided into seventy-five (75) representative districts bounded and
-
-described as follows:
-
-(1) It is understood and intended that for the purpose of this section a line described as
-
-running on, on, to or through any street (including road, avenue, lane, way, parkway, expressway,
-
-divided Highway, state route or interstate route, or trail), stream or river, is intended to mean the
-
-centerline of that street, stream or river, and a line described as the shoreline is intended to mean
-
-the line on the mean low water level, and a feature extension is intended to mean the imaginary
-
-straight-line extension from the end of a map feature, usually a street or road, to another feature as
-
-for example, from the end of a dead-end street to a nearby river, in all instances, unless the same
-
-shall be otherwise specified.
-
-(2) It is further understood and intended that for the purpose of this section, the districts
-
-described in this section shall be composed of United States census geography (tracts and blocks),
-
-as defined by the 2020 version of the "TIGER" files from the United States Census Bureau, whose
-
-boundaries correspond to the below metes and bounds set forth in this section and hereby made a
-
-part of this chapter. A listing of which census blocks are contained within each district shall be
-
-deemed to be incorporated by reference.
-
-(3)(i) It is further understood and intended that for the purpose of this section, the districts
-
-will be depicted on thirty-nine (39) maps known as House Plan D -- Substitute A, compiled by
-
-Election Data Services, Inc. for each city and town, and hereinafter may be referred to as town
-
-maps.
-
-(ii) The secretary of state shall keep a copy of each set of the foregoing maps and a copy
-
-of the census tract and block listing available for inspection during ordinary business hours at his
-
-or her office. The secretary of state shall furnish each city and town a copy of the town map covering
-
-that particular city or town within ten (10) days from the date of passage of this act.
-
-(iii) For purposes of this title, references to "tract" or "CT" shall mean "census tract," as
-
-that demographic unit is established by the United States Bureau of the census for the 2020 census
-
-as described by maps and publications of the bureau. References to "block," "blocks," or "block
-
-groups," refer to those demographic units as established by the United States Census Bureau for
-
-the 2020 census as described by maps and publications of the bureau.
-
-(iv) Any reference to a "city or town," "city or town boundaries," or "city or town limits"
-
-shall refer to the boundaries or limits of the particular city or town as defined by the 2020 version
-
-of the "TIGER" files from the United States Census Bureau.
-
-(v) In the census tract and block listing, the first two (2) digits of a census description shall
-
-refer to the State of Rhode Island (44), the next three (3) digits of a census description shall refer
-
-to the county in which the district lies. Bristol county carries the code 001; Kent county carries the
-
-code 003; Newport county carries the code 005; Providence county carries the code 007 and
-
-Washington county carries the code 009. The next six (6) digits refer to the census tract within the
-
-county set forth in the description. The last four (4) digits refer to the census block within the census
-
-tract. "TIGER" is an acronym for the computer readable geographic data base that automates the
-
-mapping and related geographic activities required to support the United States' Census Bureau's
-
-census and survey programs and stands for "Topologically Integrated Geographic Encoding and
-
-Referencing."
-
-(vi) If any census tract, block, block group, or enumeration district is omitted, listed more
-
-than once, or is only partially provided for, it is intended that the districts be defined in such a
-
-manner as to not omit any area of Rhode Island from a district and to comply with the standard of
-
-Articles VII and VIII of the Rhode Island Constitution requiring that districts be reasonably equal.
-
-In order to carry out the intent of the general assembly as expressed in this section the secretary of
-
-state, shall if necessary, undertake measures to insure compliance with this section.
-
-(vii) In the event of a discrepancy between the metes and bounds description, the
-
-description by census tracts and blocks, and the maps which shall be on file with the secretary of
-
-state, then the listing of census tracts and blocks shall take precedence and be controlling
-
-First district : The first representative district shall consist of all that part of the city of
-
-Providence bounded by a line beginning at Power St and S Main St; thence easterly on Power St to
-
-Cooke St; thence northerly on Cooke St to Angell St; thence easterly on Angell St to River Rd;
-
-thence southerly on River Rd to the Henderson Expressway; thence easterly on the Henderson
-
-Expressway to the Providence -- East Providence boundary line; thence northeasterly on the
-
-Providence -- East Providence boundary line to the line extending from Irving Ave; thence westerly
-
-on Irving Ave to Gulf Ave; thence northwesterly on Gulf Ave to Loring Ave; thence westerly on
-
-Loring Ave to Grotto Ave; thence northerly on Grotto Ave to Laurel Ave; thence westerly on Laurel
-
-Ave to Arlington Ave; thence northwesterly on Arlington Ave to Olney St; thence westerly on
-
-Olney St to N Main St; thence northerly on N Main St to Hewes St; thence southwesterly on Hewes
-
-St to Stevens St; thence westerly on Stevens St to Charles St; thence southerly on Charles St to the
-
-Moshassuck River; thence southerly on the Moshassuck River to Smith St; thence westerly on
-
-Smith St to New York New Haven and Hartford RR; thence northerly on New York New Haven
-
-and Hartford RR to I-95; thence southwesterly on I-95 to Smith St; thence easterly on Smith St to
-
-Francis St; thence southerly on Francis St to Gaspee St; thence easterly on Gaspee St to the
-
-Providence Amtrak Station; thence southeasterly on the eastern boundary line of the Providence
-
-Amtrak Station to Railroad St; thence southeasterly on Railroad St to Park Row W; thence easterly
-
-on Park Row W to Park Row; thence easterly on Park Row to N Main St; thence southerly on N
-
-Main St to S Main St; thence southeasterly on S Main St to the point of origin.
-
-Second district : The second representative district shall consist of all of the part of the city
-
-of Providence bounded by a line beginning at Smith St and Orms St; thence westerly on Orms St
-
-to Valley St; thence southwesterly on Valley St to Pleasant Valley Pkwy; thence southeasterly on
-
-Pleasant Valley Pkwy to Dean St; thence southerly on Dean St to State Highway 10; thence easterly
-
-on State Highway 10 to I-95; thence southerly on I-95 to I-195; thence easterly on I-195 to the
-
-Providence River; thence southeasterly on the Providence River to the Providence -- East
-
-Providence boundary line; thence northeasterly on the Providence -- East Providence boundary line
-
-to the Henderson Expressway; thence westerly on Henderson Expressway to River Rd; thence
-
-northerly on River Rd to Angell St; thence westerly on Angell St to Cooke St; thence southerly on
-
-Cooke St to Power St; thence westerly on Power St to S Main St; thence northwesterly on S Main
-
-St to N Main St; thence northwesterly on N Main St to Park Row; thence westerly on Park Row to
-
-Park Row W; thence westerly on Park Row W to Railroad St; thence northwesterly on Railroad St
-
-to the Providence Amtrak Station; thence northwesterly on the eastern boundary line of the
-
-Providence Amtrak Station to Gaspee St; thence southwesterly on Gaspee St to Francis St; thence
-
-northwesterly on Francis St to Smith St; thence westerly on Smith St to the point of origin.
-
-Third district : The third representative district shall consist of all that part of the city of
-
-Providence bounded by a line beginning at Valley St and Raymond St; thence northeasterly on
-
-Valley St to Orms St; thence easterly on Orms St to Smith St; thence southeasterly on Smith St to
-
-I-95; thence northerly on I-95 to the Pawtucket -- Providence boundary line; thence westerly on the
-
-Pawtucket -- Providence boundary line to Smithfield Ave; thence southerly on Smithfield Ave to
-
-Silver Spring St; thence southerly on Silver Spring St, to Ledge St; thence westerly on Ledge St to
-
-Charles St; thence northerly on Charles St to Paul St; thence westerly on Paul St to Aventine Ave;
-
-thence southerly on Aventine Ave to Greeley St; thence southeasterly on Greeley St to Opper St;
-
-thence southwesterly on Opper St to Branch Ave; thence northwesterly on Branch Ave to Moy St;
-
-thence southerly on Moy St to Concannon St; thence westerly on Concannon St to Douglas Ave;
-
-thence southeasterly on Douglas Ave to Veazie St; thence southerly on Veazie St to Eva St; thence
-
-southerly on Eva St to Admiral St; thence easterly on Admiral St to Douglas Ave; thence southerly
-
-on Douglas Ave to Eaton St; thence westerly on Eaton St to Oakland Ave; thence southerly on
-
-Oakland Ave to Raymond St; thence southeasterly on Raymond St to the point of origin.
-
-Fourth district : The fourth representative district shall consist of all that part of the city
-
-of Providence bounded by a line beginning at the Pawtucket -- Providence boundary line and I-95;
-
-thence southwesterly on I-95 to New York New Haven and Hartford RR; thence southeasterly on
-
-New York New Haven and Hartford RR to Smith St; thence easterly on Smith St to the Moshassuck
-
-River; thence northerly on the Moshassuck River to Charles St; thence northerly on Charles St to
-
-Stevens St; thence easterly on Stevens St to Hewes St; thence northerly on Hewes St to N Main St;
-
-thence southerly on N Main St to Olney St; thence easterly on Olney St to Arlington Ave; thence
-
-southeasterly on Arlington Ave to Laurel Ave; thence northeasterly on Laurel Ave to Grotto Ave;
-
-thence southerly on Grotto Ave to Loring Ave; thence easterly on Loring Ave to Gulf Ave; thence
-
-southeasterly on Gulf Ave to Irving Ave; thence easterly on Irving Ave and its extension to the
-
-Providence -- East Providence boundary line; thence northerly on the Providence -- East Providence
-
-boundary line to the Pawtucket -- Providence boundary line; thence westerly on the Pawtucket --
-
-Providence boundary line to the point of origin.
-
-Fifth district : The fifth representative district shall consist of all that part of the city of
-
-Providence bounded by a line beginning at Smith St and Oakland Ave; thence northerly on Oakland
-
-Ave to Eaton St; thence easterly on Eaton St to Douglas Ave; thence northerly on Douglas Ave to
-
-Admiral St; thence westerly on Admiral St to Eva St; thence northerly on Eva St to Veazie St;
-
-thence northwesterly on Veazie St to Douglas Ave; thence northwesterly on Douglas Ave to
-
-Concannon St; thence easterly on Concannon St to Moy St; thence northerly on Moy St to Branch
-
-Ave; thence easterly on Branch Ave to Opper St; thence northeasterly on Opper St to Greeley St;
-
-thence northwesterly on Greeley St to Aventine Ave; thence northerly on Aventine Ave to Paul St;
-
-thence easterly on Paul St to Charles St; thence southerly on Charles St to Ledge St; thence
-
-northeasterly on Ledge St to Silver Spring St; thence northerly on Silver Spring St to Smithfield
-
-Ave; thence northerly on Smithfield Ave to the Pawtucket -- Providence boundary line; thence
-
-westerly on the Pawtucket -- Providence boundary line to the North Providence -- Pawtucket
-
-boundary line; thence westerly and southwesterly on the North Providence -- Providence boundary
-
-line to Admiral St; thence southeasterly on Admiral St to Sharon St; thence southerly on Sharon St
-
-to La Salle Dr; thence easterly on La Salle Dr to census block 440070024002020; thence continuing
-
-northerly, easterly and southerly on the boundary line between census blocks 440070024002020 -
-
-- 440070024002018 and 440070024002020 -- 440070024002023 to Joy St; thence easterly on Joy
-
-St to River Ave; thence southerly on River Ave to Smith St; thence southeasterly on Smith St to
-
-the point of origin.
-
-Sixth district : The sixth representative district shall consist of all of that part of the city of
-
-Providence bounded by a line beginning at Hannah St and Atwells Ave; thence westerly on Atwells
-
-Ave to Manton Ave; thence westerly on Manton Ave to Rushmore Ave; thence northerly on
-
-Rushmore Ave to Actina St; thence easterly on Actinia St to Imera St; thence northerly on Imera
-
-St to the eastern boundary line of Triggs Memorial Golf Course; thence northerly on the eastern
-
-boundary line of Triggs Memorial Golf Course to Galileo Ave; thence northeasterly on Galileo Ave
-
-to Standish Ave; thence northerly on Standish Ave to Rialto St; thence easterly on Rialto St to
-
-Mount Pleasant Ave; thence northerly on Mount Pleasant Ave to the northern boundary line of
-
-census block 440070024006022; thence easterly on the northern boundary line of census block
-
-440070024006022 to Elmcroft Ave; thence easterly on Elmcroft Ave to Whitford Ave; thence
-
-easterly on Whitford Ave to Academy Ave; thence northerly on Academy Ave to Smith St; thence
-
-southeasterly on Smith St to River Ave; thence northerly on River Ave to Joy St; thence westerly
-
-on Joy St to census block 440070024002020; thence northerly, westerly and southerly on the
-
-boundary line of census block 440070024002020 to La Salle Dr; thence westerly on La Salle Dr to
-
-Sharon St; thence northerly on Sharon St to Admiral St; thence northwesterly on Admiral St to the
-
-North Providence -- Providence boundary line; thence southwesterly on the North Providence
-
-boundary line to the Johnston -- Providence boundary line and the Woonasquatucket River; thence
-
-southeasterly and easterly on the Woonasquatucket River to census block 440070019003012;
-
-thence northeasterly from the point of the Woonasquatucket River and census block
-
-440070019003012 to the line extending from the eastern segment of Bosworth St; thence
-
-northeasterly on Bosworth St to Curtis St; thence northwesterly on Curtis St to the western segment
-
-of Bosworth St; thence northeasterly on Bosworth St to Manton Ave; thence northwesterly on
-
-Manton Ave to Steere Ave; thence northeasterly on Steere Ave to Amherst St; thence westerly on
-
-Amherst St to Hannah St; thence northerly on Hannah St to the point of origin.
-
-The sixth representative district shall also consist of all of that part of the town of North
-
-Providence bounded by a line beginning at the North Providence -- Providence boundary line and
-
-Hillside Dr; thence westerly on Hillside Dr to Longwood Ave; thence northwesterly on Longwood
-
-Ave to Woodbine St; thence northerly on Woodbine St to Sherman Ave; thence westerly on
-
-Sherman Ave to High Service Ave; thence northerly on High Service Ave to Superior View Blvd;
-
-thence westerly on Superior View Blvd to Lookout Ave; thence southerly on Lookout Ave to Smith
-
-St; thence southeasterly on Smith St to Homewood Ave; thence southerly on Homewood Ave to
-
-Olney Ave; thence westerly on Olney Ave to Belcourt Ave; thence southerly on Belcourt Ave to
-
-the northern boundary line of Rhode Island College; thence westerly on the northern boundary line
-
-of Rhode Island College to Fruit Hill Ave; thence southwesterly on Fruit Hill Ave to Lyman Ave;
-
-thence westerly on Lyman Ave to Woonasquatucket Ave; thence northwesterly on
-
-Woonasquatucket Ave to Testa Dr; thence westerly on Testa Dr and its extension to the Johnston -
-
-- North Providence boundary line; thence southeasterly on the Johnston -- North Providence
-
-boundary line to the North Providence -- Providence boundary line; thence northeasterly on the
-
-North Providence -- Providence boundary line to the point of origin.
-
-Seventh district : The seventh representative district shall consist of all of that part of the
-
-city of Providence bounded by a line beginning at Atwells Ave and Academy Ave; thence northerly
-
-on Academy Ave to Kepler St; thence easterly on Kepler St to census block 440070022003011;
-
-thence northerly and easterly on the northern boundary line of census block 440070022003011 to
-
-Allston St; thence northerly on Allston St to census block 440070022002014; thence northerly on
-
-the eastern boundary line of census block 440070022003000 to Allston St; thence northeasterly on
-
-Allston St to Harold St; thence northerly on Harold St to Berkley St; thence northeasterly on
-
-Berkley St to River Ave; thence northwesterly on River Ave to Chalkstone Ave; thence
-
-northeasterly on Chalkstone Ave to Rosebank Ave; thence northwesterly on Rosebank Ave to
-
-Pleasant Valley Pkwy; thence westerly on Pleasant Valley Pkwy to census block
-
-440070023002007; thence northerly on the western boundary line of census block
-
-440070023002002 to Smith St; thence northwesterly on Smith St to Academy Ave; thence
-
-southerly on Academy Ave to Whitford Ave; thence westerly on Whitford Ave to Elmcroft Ave;
-
-thence westerly on Elmcroft Ave to census block 440070024006018; thence westerly on the
-
-northern boundary line of census block 440070024006022 to Mount Pleasant Ave; thence southerly
-
-on Mount Pleasant Ave to Rialto St; thence westerly on Rialto St to Standish Ave; thence southerly
-
-on Standish Ave to Galileo Ave; thence westerly on Galileo Ave to the eastern boundary line of
-
-Triggs Memorial Golf Course; thence southwesterly on the eastern boundary line of Triggs
-
-Memorial Golf Course to Imera St; thence southerly on Imera St to Actina St; thence westerly on
-
-Actinia St to Rushmore Ave; thence southerly on Rushmore Ave to Manton Ave; thence easterly
-
-on Manton Ave to Atwells Ave; thence easterly on Atwells Ave to the point of origin.
-
-Eighth district : The eighth representative district shall consist of all of that part of the city
-
-of Providence bounded by a line beginning at Oakland Ave and Smith St; thence northwesterly on
-
-Smith St to census block 440070023002000; thence southerly and easterly on the western boundary
-
-line of census block 440070023002002 to Pleasant Valley Pkwy; thence easterly on Pleasant Valley
-
-Pkwy to Rosebank Ave; thence southeasterly on Rosebank Ave to Chalkstone Ave; thence westerly
-
-on Chalkstone Ave to River Ave; thence southeasterly on River Ave to Berkley St; thence
-
-southwesterly on Berkley St to Harold St; thence southerly on Harold St to Allston St; thence
-
-southerly on the eastern boundary line of census block 440070022003000 to Allston St; thence
-
-southerly on Allston St to census block 440070022003011; thence westerly and southerly on the
-
-northern boundary line of census block 440070022003011 to Kepler St; thence westerly on Kepler
-
-St to Academy Ave; thence southerly on Academy Ave to Atwells Ave; thence westerly on Atwells
-
-Ave to Hannah St; thence southerly on Hannah St to Amherst St; thence easterly on Amherst St to
-
-Pope St; thence southerly on Pope St to Kossuth St; thence easterly on Kossuth St to Bowdoin St;
-
-thence southerly on Bowdoin St to Appleton St; thence northwesterly on Appleton St to Julian St;
-
-thence southwesterly on Julian St to Manton Ave; thence southeasterly on Manton Ave to
-
-Olneyville Sq; thence southerly on Olneyville Sq to Westminster St; thence easterly on
-
-Westminster St to I-95; thence northerly on I-95 to State Highway 10; thence westerly on State
-
-Highway 10 to Dean St; thence northerly on Dean St to Pleasant Valley Pkwy; thence northwesterly
-
-on Pleasant Valley Pkwy to Raymond St; thence northwesterly on Raymond St to Oakland Ave;
-
-thence northerly on Oakland Ave to the point of origin.
-
-Ninth district : The ninth representative district shall consist of all of that part of the city
-
-of Providence bounded by a line beginning at Manton Ave and San Souci Dr; thence southerly on
-
-Manton Ave to Olneyville Sq; thence southerly on Olneyville Sq to Westminster St; thence easterly
-
-on Westminster St to I-95; thence southeasterly on I-95 to Point St; thence westerly on Point St to
-
-Prairie Ave; thence southerly on Prairie Ave to Blackstone St; thence westerly on Blackstone St to
-
-Friendship St; thence southwesterly on Friendship St to Broad St; thence northerly on Broad St to
-
-Trinity Sq; thence southwesterly on Trinity Sq to Elmwood Ave; thence southwesterly on Elmwood
-
-Ave to Arch St; thence westerly on Arch St to Gilmore St; thence southerly on Gilmore St to Wilson
-
-St; thence westerly on Wilson St to Harrison St; thence southerly on Harrison St to Sprague St;
-
-thence westerly on Sprague St to Diamond St; thence northerly on Diamond St to Hollis St; thence
-
-westerly on Hollis St to Parade St; thence northerly on Parade St to Chapin Ave; thence westerly
-
-on Chapin Ave to Messer St; thence southerly on Messer St to Wendell St; thence westerly on
-
-Wendell St to Service Rd 1; thence southerly on Service Rd 1 to Union Ave; thence westerly on
-
-Union Ave to State Highway 10; thence southerly on State Highway 10 to the Providence --
-
-Cranston boundary line; thence northwesterly and westerly on the Providence -- Cranston boundary
-
-line to Webster Ave; thence northerly on Webster Ave to Magnolia St; thence easterly on Magnolia
-
-St to Judith St; thence northwesterly on Judith St to US Highway 6 on-ramp; thence westerly on
-
-US Highway 6 on-ramp to Plainfield St; thence southwesterly on Plainfield St to Gifford St; thence
-
-northerly on Gifford St to Whittier Ave; thence westerly on Whittier Ave to Heath St; thence
-
-northerly on Heath St to Eastwood Ave; thence westerly on Eastwood Ave to Laurel Hill Ave;
-
-thence northerly on Laurel Hill Ave to Hartford Ave; thence westerly on Hartford Ave to Flower
-
-St; thence northerly on Flower St to Dresser St; thence northwesterly on Dresser St to Merino Park;
-
-thence northerly and westerly on the southern boundary line of Merino Park to Melissa St; thence
-
-northerly on Melissa St to Merino Park; thence northerly on the western boundary line of Merino
-
-Park to the Woonasquatucket River; thence southeasterly and easterly on the Woonasquatucket
-
-River to census block 440070019003012; thence northeasterly from the point of the
-
-Woonasquatucket River and census block 440070019003012 to the line extending from the eastern
-
-segment of Bosworth St; thence northeasterly on Bosworth St to Curtis St; thence northwesterly on
-
-Curtis St to the western segment of Bosworth St; thence northeasterly on Bosworth St to Manton
-
-Ave; thence northwesterly on Manton Ave to Steere Ave; thence northeasterly on Steere Ave to
-
-Amherst St; thence easterly on Amherst St to Pope St; thence southerly on Pope St to Kossuth St;
-
-thence easterly on Kossuth St to Bowdoin St; thence southerly on Bowdoin St to Appleton St;
-
-thence northwesterly on Appleton St to Julian St; thence southwesterly on Julian St to Manton Ave;
-
-thence southeasterly on Manton Ave to the point of origin.
-
-Tenth district : The tenth representative district shall consist of all of that part of the city
-
-of Providence bounded by a line beginning at Dexter St and Sprague St; thence westerly on Sprague
-
-St to Diamond St; thence northerly on Diamond St to Hollis St; thence westerly on Hollis St to
-
-Parade St; thence northerly on Parade St to Chapin Ave; thence westerly on Chapin Ave to Messer
-
-St; thence southerly on Messer St to Wendell St; thence westerly on Wendell St to Service Rd 1;
-
-thence southerly on Service Rd 1 to Union Ave; thence westerly on Union Ave to State Highway
-
-10; thence southerly on State Highway 10 to the Providence -- Cranston boundary line; thence
-
-southerly, easterly and northerly on the Providence -- Cranston boundary line to Montgomery Ave;
-
-thence westerly on Montgomery Ave to Fredrick C. Greene Memorial Blvd; thence northwesterly
-
-on Fredrick C. Greene Memorial Blvd to census block 440070001024000; thence westerly on the
-
-boundary line between census blocks 440070001024000 -- 440070001024001 and
-
-440070001024000 -- 440070001024002 to Fredrick C. Greene Memorial Blvd; thence
-
-southwesterly on Fredrick C. Greene Memorial Blvd to Linden Ave; thence westerly on Linden
-
-Ave to Elmwood Ave; thence northerly on Elmwood Ave to Bellevue Ave; thence westerly on
-
-Bellevue Ave to Bucklin St; thence northerly on Bucklin St to Dexter St; thence northerly on Dexter
-
-St to the point of origin.
-
-Eleventh district : The eleventh representative district shall consist of all of that part of the
-
-city of Providence bounded by a line beginning at Elmwood Ave and Broad St; thence southeasterly
-
-on Broad St to Montgomery Ave; thence westerly on Montgomery Ave to Fredrick C. Greene
-
-Memorial Blvd; thence northwesterly on Fredrick C. Greene Memorial Blvd to census block
-
-440070001024000; thence westerly on the boundary line between census blocks 440070001024000
-
--- 440070001024001 and 440070001024000 -- 440070001024002 to Fredrick C. Greene Memorial
-
-Blvd; thence southwesterly on Fredrick C. Greene Memorial Blvd to Linden Ave; thence
-
-northwesterly on Linden Ave to Elmwood Ave; thence northerly on Elmwood Ave to Bellevue St;
-
-thence westerly on Bellevue St to Bucklin St; thence northerly on Bucklin St to Dexter St; thence
-
-northerly on Dexter St to Sprague St; thence easterly on Sprague St to Harrison St; thence northerly
-
-on Harrison St to Wilson St; thence easterly on Wilson St to Gilmore St; thence northerly on
-
-Gilmore St to Arch St; thence easterly on Arch St to Elmwood Ave; thence northerly on Elmwood
-
-Ave to the point of origin.
-
-Twelfth district : The twelfth representative district shall consist of all of that part of the
-
-city of Providence bounded by a line beginning at Prairie Ave and Point St; thence southerly on
-
-Prairie Ave to Blackstone St; thence westerly on Blackstone St to Friendship St; thence southerly
-
-on Friendship St to Broad St; thence southerly on Broad St to the Providence -- Cranston boundary
-
-line; thence easterly on the Providence -- Cranston boundary line to the Providence -- East
-
-Providence boundary line; thence northerly on the Providence -- East Providence boundary line to
-
-the Providence River; thence northerly on the Providence River to US Highway 6; thence westerly
-
-on US Highway 6 to Point St; thence westerly on Point St to the point of origin.
-
-Thirteenth district : The thirteenth representative district shall consist of all of that part of
-
-the city of Providence bounded by a line beginning at the Johnston -- Providence boundary line and
-
-Plainfield St; thence northeasterly on Plainfield St to Murray St; thence southeasterly on Murray
-
-St to Pocasset Ave; thence southwesterly on Pocasset Ave to Hillhurst Ave; thence easterly on
-
-Hillhurst Ave to Laurel Hill Ave; thence northerly on Laurel Hill Ave to Shafter St; thence easterly
-
-on Shafter St to Terrace Ave; thence southerly on Terrace Ave to the Cranston -- Providence
-
-boundary line; thence easterly on the Cranston -- Providence boundary line to Webster Ave; thence
-
-northerly on Webster Ave to Magnolia St; thence easterly on Magnolia St to Judith St; thence
-
-northwesterly on Judith St to US Highway 6 on-ramp; thence westerly on US Highway 6 on-ramp
-
-to Plainfield St; thence southwesterly on Plainfield St to Gifford St; thence northerly on Gifford St
-
-to Whittier Ave; thence westerly on Whittier Ave to Heath St; thence northerly on Heath St to
-
-Eastwood Ave; thence westerly on Eastwood Ave to Laurel Hill Ave; thence northerly on Laurel
-
-Hill Ave to Hartford Ave; thence westerly on Hartford Ave to Flower St; thence northerly on
-
-Flower St to Dresser St; thence northwesterly on Dresser St to Merino Park; thence northerly and
-
-westerly on the southern boundary line of Merino Park to Melissa St; thence northerly on Melissa
-
-St to Merino Park; thence northerly on the western boundary line of Merino Park to the
-
-Woonasquatucket River; thence northwesterly on Woonasquatucket River to the Johnston --
-
-Providence boundary line; thence westerly and southerly on the Johnston -- Providence boundary
-
-line to the point of origin.
-
-The thirteenth representative district shall also consist of all of that part of the town of
-
-Johnston bounded by a line beginning at the Johnston -- Providence boundary line and Plainfield
-
-St; thence southwesterly on Plainfield St to Morgan Ave; thence westerly on Morgan Ave to School
-
-St; thence southerly on School St to census block 440070125001021; thence westerly and northerly
-
-on the boundary line between census blocks 440070125001021 -- 440070125001009,
-
-440070125001021 -- 440070125001024 and 440070125001013 -- 440070125001014, to Morgan
-
-Ave and Downing Dr; thence northerly on Downing Dr to Central Ave; thence northeasterly on
-
-Central Ave to Alden St; thence northwesterly on Alden St to Boundary Ave; thence easterly on
-
-Boundary Ave to Harding Ave; thence northerly on Harding Ave to York Rd; thence easterly on
-
-York Rd to census block 440070124021024; thence northerly and easterly on the boundary line
-
-between census blocks 440070124021024 -- 440070124021025 and 440070124021024 --
-
-440070124021027 to the Johnston -- Providence boundary line; thence southerly on the Johnston -
-
-- Providence boundary line to the point of origin.
-
-Fourteenth district : The fourteenth representative district shall consist of all of that part
-
-of the city of Cranston bounded by a line beginning at Park Ave and Cranston St; thence northerly
-
-on Cranston St to Randall St; thence westerly on Randall St to Atwood Ave; thence northerly on
-
-Atwood Ave to Walnut Grove Ave; thence westerly on Walnut Grove Ave to Elena St; thence
-
-westerly on Elena St to Yard St; thence northerly on Yard St to Cannon St; thence westerly on
-
-Cannon St to Royal Ave; thence northerly on Royal Ave to Atwood Ave; thence westerly on
-
-Atwood Ave to the Johnston -- Cranston boundary line; thence northeasterly on the Johnston --
-
-Cranston boundary line to the Providence -- Cranston boundary line; thence easterly and southerly
-
-on the Providence -- Cranston boundary line to Frankfurt St; thence southwesterly on Frankfort St
-
-to Speck Ave; thence westerly on Speck Ave to Hornbine St; thence northwesterly on Hornbine St
-
-to Gleason St; thence westerly on Gleason St to Midwood St; thence southerly on Midwood St to
-
-Harmon Ave; thence northwesterly and northeasterly on Harmon Ave to Wayne Ave; thence
-
-northeasterly on Wayne Ave to Burnham Ave; thence northwesterly on Burnham Ave to
-
-Washington Secondary Trail; thence southwesterly on Washington Secondary Trail to Park Ave;
-
-thence westerly on Park Ave to the point of origin.
-
-The fourteenth representative district shall also consist of all of that part of the city of
-
-Providence bounded by a line beginning at the Johnston -- Providence boundary line and Plainfield
-
-St; thence northeasterly on Plainfield St to Murray St; thence southeasterly on Murray St to
-
-Pocasset Ave; thence southwesterly on Pocasset Ave to Hillhurst Ave; thence easterly on Hillhurst
-
-Ave to Laurel Hill Ave; thence northerly on Laurel Hill Ave to Shafter St; thence easterly on Shafter
-
-St to Terrace Ave; thence southerly on Terrace Ave to the Providence -- Cranston boundary line;
-
-thence westerly on the Providence -- Cranston boundary line to the Johnston -- Providence
-
-boundary line; thence northwesterly on the Johnston -- Providence boundary line to the point of
-
-origin.
-
-Fifteenth district : The fifteenth representative district shall consist of all of that part of the
-
-city of Cranston bounded by a line beginning at the Johnston -- Cranston boundary line and
-
-Comstock Pkwy; thence southerly on Comstock Pkwy to S Comstock Pkwy; thence southerly on
-
-S Comstock Pkwy to census block 440070145012036; thence southwesterly on the boundary line
-
-between census blocks 440070145012036 -- 440070145012014 and 440070145012036 --
-
-440070145012037 to 440070145013004; thence southerly and southwesterly on the eastern
-
-boundary line of census block 440070145013004 to Furnace Hill Brook; thence southeasterly on
-
-Furnace Hill Brook to census block 440070145013048; thence southerly on the boundary line
-
-between census blocks 440070145013048 -- 440070145013025 to Hope Rd; thence southwesterly
-
-on Hope Rd to Burlingame Rd; thence easterly on Burlingame Rd to Lippitt Brook; thence
-
-southerly on Lippitt Brook to the Cranston -- Coventry boundary line; thence easterly on the
-
-Cranston -- Coventry boundary line to the Cranston -- West Warwick boundary line; thence easterly
-
-on the Cranston -- West Warwick boundary line to the Cranston -- Warwick boundary line; thence
-
-easterly on the Cranston -- Warwick boundary line to Pontiac Ave; thence northerly on Pontiac
-
-Ave to East St; thence southwesterly on East St to Foster Rd; thence northwesterly on Foster Rd to
-
-West Rd; thence northeasterly on West Rd to Keene Ave; thence northwesterly on Keene Ave to
-
-census block 440070142002014; thence southwesterly, northwesterly, and northeasterly on the
-
-boundary line between census blocks 440070142002014 -- 440070142002011 to Howard Ave;
-
-thence northwesterly on Howard Ave to New London Ave; thence northeasterly on New London
-
-Ave to State Highway 37; thence westerly on State Highway 37 to Washington Secondary Trail;
-
-thence northerly on Washington Secondary Trail to Dean St; thence westerly on Dean St to the
-
-eastern boundary line of Meshanticut Park; thence northerly on the eastern boundary line of
-
-Meshanticut Park to Curtis St; thence westerly on Curtis St to Phenix Ave; thence southerly on
-
-Phenix Ave to I-295; thence northwesterly on I-295 to Meshanticut Brook; thence easterly on
-
-Meshanticut Brook to census block 440070148002024; thence northerly on the boundary line
-
-between census blocks 440070148002024 -- 440070148002027, 440070148002024 --
-
-440070148002025, 440070148002025 -- 440070148002014 and 440070148002025 --
-
-440070148002011 to the Johnston -- Cranston boundary line; thence westerly on the Johnston --
-
-Cranston boundary line to the point of origin.
-
-Sixteenth district : The sixteenth representative district shall consist of all of that part of
-
-the city of Cranston bounded by a line beginning at the Cranston -- Warwick boundary line and
-
-State Highway 37; thence westerly on State Highway 37 to Pontiac Ave; thence northerly on
-
-Pontiac Ave to Sockanosset Cross Rd; thence northwesterly on Sockanosset Cross Rd to New
-
-London Ave; thence northerly on New London Ave to Reservoir Ave; thence northeasterly on
-
-Reservoir Ave to Leyden St; thence westerly on Leyden St to Capital Way; thence northerly on
-
-Capital Way to Park Ave; thence westerly on Park Ave to Washington Secondary Trail; thence
-
-northeasterly on Washington Secondary Trail to Burnham Ave; thence southeasterly on Burnham
-
-Ave to Wayne Ave; thence southwesterly on Wayne Ave to Harmon Ave; thence southerly and
-
-southeasterly on Harmon Ave to Midwood St; thence northerly on Midwood St to Gleason St;
-
-thence easterly on Gleason St to Hornbine St; thence southeasterly on Hornbine St to Speck Ave;
-
-thence easterly on Speck Ave to Frankfurt St; thence northeasterly on Frankfort St to the Cranston
-
--- Providence boundary line; thence southeasterly on the Cranston -- Providence boundary line to
-
-Reservoir Ave; thence southwesterly on Reservoir Ave to Park Ave; thence southeasterly on Park
-
-Ave to Pontiac Ave; thence southwesterly and southerly on Pontiac Ave to Hodsell St; thence
-
-easterly on Hodsell St to Arthur St; thence southeasterly on Arthur St to Doric Ave; thence northerly
-
-on Doric Ave to Laurens St; thence easterly on Laurens St to I-95; thence southerly on I-95 to the
-
-Cranston -- Warwick boundary line; thence westerly and southwesterly on the Cranston -- Warwick
-
-boundary line to the point of origin.
-
-Seventeenth district : The seventeenth representative district shall consist of all of that part
-
-of the city of Cranston bounded by a line beginning at State Highway 37 and New London Ave;
-
-thence southwesterly on New London Ave to Howard Ave; thence southeasterly on Howard Ave
-
-to census block 440070142002014; thence southwesterly, southeasterly and northeasterly on the
-
-boundary line between census blocks 440070142002014 -- 440070142002011 to Keene Ave;
-
-thence southeasterly on Keene Ave to West Rd; thence southwesterly on West Rd to Foster Rd;
-
-thence southeasterly on Foster Rd to East St; thence northeasterly on East St to Pontiac Ave; thence
-
-northeasterly on Pontiac Ave to census block 440070142002029; thence northerly on the boundary
-
-line between census blocks 440070142002028 -- 440070142002029, 440070142002019 --
-
-440070142002021, 440070142002008 -- 440070142002009 to State Highway 37; thence easterly
-
-on State Highway 37 to Pontiac Ave; thence northerly on Pontiac Ave to Sockanosset Cross Rd;
-
-thence northwesterly on Sockanosset Cross Rd to New London Ave; thence northerly on New
-
-London Ave to Reservoir Ave; thence northeasterly on Reservoir Ave to Leyden St; thence
-
-westerly on Leyden St to Capital Way; thence northerly on Capital Way to Park Ave; thence
-
-westerly on Park Ave to Cranston St; thence northerly on Cranston St to Randall St; thence westerly
-
-on Randall St to Atwood Ave; thence northerly on Atwood Ave to Walnut Grove Ave; thence
-
-westerly on Walnut Grove Ave to Elena St; thence westerly on Elena St to Village Ave; thence
-
-northwesterly on Village Ave to Harcourt St; thence southwesterly on Harcourt St to Marlow St
-
-and census block 440070148003010; thence westerly and southerly on the northern and western
-
-boundary line of census block 440070148003010 to census block 440070148003022; thence
-
-westerly on the northern boundary line of census blocks 440070148003022 and 440070148003032
-
-to Arrow Way; thence southerly on Arrow Way to Scituate Ave; thence westerly on Scituate Ave
-
-to I-295; thence southeasterly on I-295 to Phenix Ave; thence northerly on Phenix Ave to Curtis
-
-St; thence easterly on Curtis St to the eastern boundary line of Meshanticut Park; thence southerly
-
-on the eastern boundary line of Meshanticut Park to Dean St; thence easterly on Dean St to
-
-Washington Secondary Trail; thence southerly on Washington Secondary Trail to State Highway
-
-37; thence easterly on State Highway 37 to the point of origin.
-
-Eighteenth district : The eighteenth representative district shall consist of all of that part
-
-of the city of Cranston bounded by a line beginning at the Cranston -- Warwick boundary line and
-
-I-95; thence northeasterly on the Cranston -- Warwick boundary line to Warwick Ave; thence
-
-northeasterly on Warwick Ave to Norwood Ave; thence northeasterly on Norwood Ave to
-
-Narragansett Bay and the Cranston -- East Providence boundary line; thence northerly on the
-
-Cranston -- East Providence boundary line to the Cranston -- Providence boundary line; thence
-
-westerly, southerly and northerly on the Cranston -- Providence boundary line to Reservoir Ave;
-
-thence southwesterly on Reservoir Ave to Park Ave; thence southeasterly on Park Ave to Pontiac
-
-Ave; thence southwesterly and southerly on Pontiac Ave to Hodsell St; thence easterly on Hodsell
-
-St to Arthur St; thence southeasterly on Arthur St to Doric Ave; thence northerly on Doric Ave to
-
-Laurens St; thence easterly on Laurens St to I-95; thence southerly on I-95 to the point of origin.
-
-Nineteenth district : The nineteenth representative district shall consist of all of that part
-
-of the city of Warwick bounded by a line beginning at the Cranston -- Warwick boundary line and
-
-Warwick Ave; thence southwesterly on the Cranston -- Warwick boundary line to Cranberry Bog
-
-Brook; thence southerly on Cranberry Bog Brook to Pawtuxet Ave; thence easterly on Pawtuxet
-
-Ave to George St; thence southerly on George St to Post Rd; thence northeasterly on Post Rd to
-
-Atlantic Ave; thence easterly on Atlantic Ave to Warwick Ave; thence southerly on Warwick Ave
-
-to Spring Green Pond; thence easterly on the unnamed river from Spring Green Pond to
-
-Narragansett Bay and the Warwick -- East Providence boundary line; thence northwesterly on the
-
-Warwick -- East Providence boundary line to the Cranston -- Warwick boundary line; thence
-
-northwesterly on the Cranston -- Warwick boundary line to the point of origin.
-
-The nineteenth representative district shall also consist of all of that part of the city of
-
-Cranston bounded by a line beginning at the Cranston -- Warwick boundary line and Warwick Ave;
-
-thence northeasterly on Warwick Ave to Norwood Ave; thence northeasterly on Norwood Ave to
-
-Narragansett Bay and the Cranston -- East Providence boundary line; thence southerly on the
-
-Cranston -- East Providence boundary line to the Cranston -- Warwick boundary line; thence
-
-northwesterly on the Cranston -- Warwick boundary line to the point of origin.
-
-Twentieth district : The twentieth representative district shall consist of all of that part of
-
-the city of Warwick bounded by a line beginning at Centerville Rd and I-95; thence westerly on
-
-Centerville Rd to Bald Hill Rd; thence northerly on Bald Hill Rd to Tollgate Rd; thence westerly
-
-on Tollgate Rd to the Warwick -- West Warwick boundary line; thence northerly on the Warwick
-
--- West Warwick Boundary line to the Washington Secondary Trail; thence northerly on
-
-Washington Secondary Trail to East Ave; thence northwesterly on East Ave to the Warwick -- West
-
-Warwick boundary line; thence northerly on the Warwick -- West Warwick boundary line to the
-
-Cranston -- Warwick boundary line; thence northeasterly on the Cranston -- Warwick boundary
-
-line to Cranberry Bog Brook; thence southerly on Cranberry Bog Brook to Pawtuxet Ave; thence
-
-easterly on Pawtuxet Ave to George St; thence southerly on George St to Post Rd; thence
-
-southwesterly on Post Rd to Strawberry Field Rd; thence southeasterly on Strawberry Field Rd to
-
-the western boundary line of Rhode Island TF Green International Airport; thence southerly on the
-
-western boundary line of Rhode Island TF Green International Airport to Main Ave; thence
-
-westerly on Main Ave to the Amtrak RR; thence southerly on the Amtrak RR to Apponaug Cove;
-
-thence southeasterly on Apponaug Cove to the line extending from Masthead Dr; thence westerly
-
-on Masthead Dr to Post Rd; thence northerly on Post Rd to Greenwich Ave; thence northwesterly
-
-on Greenwich Ave to census block 440030221003016; thence southeasterly on the northern
-
-boundary line of census block 440030221003024 to I-95; thence southerly on I-95 to the point of
-
-origin.
-
-The twentieth representative district shall also consist of all of that part of the city of
-
-Cranston bounded by a line beginning at the Cranston -- Warwick boundary line and Pontiac Ave;
-
-thence northerly and northeasterly on Pontiac Ave to census block 440070142002029; thence
-
-northerly on the boundary line between census blocks 440070142002028 -- 440070142002029,
-
-440070142002019 -- 440070142002021 and 440070142002008 -- 440070142002009 to State
-
-Highway 37; thence easterly on State Highway 37 to the Cranston -- Warwick boundary line; thence
-
-southwesterly on the Cranston -- Warwick boundary line to the point of origin.
-
-Twenty-first district : The twenty-first representative district shall consist of all of that
-
-part of the city of Warwick bounded by a line beginning at Post Rd and Atlantic Ave; thence
-
-easterly on Atlantic Ave to Warwick Ave; thence southerly on Warwick Ave to Spring Green Pond;
-
-thence easterly on the unnamed river from Spring Green Pond to Narragansett Bay and the Warwick
-
--- East Providence boundary line; thence southerly on the Warwick -- East Providence boundary
-
-line to the Warwick -- Barrington boundary line; thence southerly on the Warwick -- Barrington
-
-boundary line to the point extending from Symonds Ave; thence westerly on the line extending
-
-from Symonds Ave to Symonds Ave; thence southwesterly on Symonds Ave to Bush Ave; thence
-
-northwesterly on Bush Ave to West Shore Rd; thence northerly on West Shore Rd to Winter Ave;
-
-thence southwesterly on Winter Ave to Green River Ave; thence southeasterly on Green River Ave
-
-to Obidiah Ave; thence southwesterly on Obidiah Ave to Church Ave; thence northwesterly on
-
-Church Ave to Warwick Ave; thence southerly on Warwick Ave to Sevilla Ave; thence
-
-southwesterly on Sevilla Ave to Julian Rd; thence southerly on Julian Rd to Rodney Rd; thence
-
-southwesterly on Rodney Rd to census block 440030214011006; thence southwesterly on the
-
-boundary line between census blocks 440030214011006 -- 440030214011012 to Buckeye Brook;
-
-thence westerly on Buckeye Brook to the eastern boundary line of Rhode Island TF Green
-
-International Airport; thence southwesterly and northwesterly on the eastern boundary line of
-
-Rhode Island TF Green International Airport to Warwick Industrial Dr; thence southerly on
-
-Warwick Industrial Dr to Main Ave; thence westerly on Main Ave to the western boundary line of
-
-Rhode Island TF Green International Airport; thence northerly on the western boundary line of
-
-Rhode Island TF Green International Airport to Strawberry Field Rd; thence northwesterly on
-
-Strawberry Field Rd to Post Rd; thence northeasterly on Post Rd to the point of origin.
-
-Twenty-second district : The twenty-second representative district shall consist of all of
-
-that part of the city of Warwick bounded by a line beginning at Church Ave and Warwick Ave;
-
-thence southeasterly on Warwick Ave to Sandy Ln; thence southwesterly on Sandy Ln to Wilde
-
-Field Dr; thence southerly on Wilde Field Dr to census block 440030218002000; thence southerly
-
-on the boundary line between census blocks 440030218002004 -- 440030218002000 to Waterview
-
-Ave; thence westerly on Waterview Ave to Sefton Ave; thence southerly on Sefton Ave to West
-
-Shore Rd; thence easterly on West Shore Rd to Horseneck Rd; thence southeasterly on Horseneck
-
-Rd to Gordon Ave; thence westerly on Gordon Ave to Elliot Ave; thence southeasterly on Elliot
-
-Ave to Sea View Dr; thence southwesterly on Sea View Dr to census block 440030217003007;
-
-thence southwesterly on the boundary line between census blocks 440030217003007 --
-
-440030217004029 to Greenwich Bay; thence southerly, easterly and northerly on the shoreline to
-
-the line extending from Symonds Ave; thence southwesterly on Symonds Ave to Bush Ave; thence
-
-northwesterly on Bush Ave to West Shore Rd; thence northerly on West Shore Rd to Winter Ave;
-
-thence southwesterly on Winter Ave to Green River Ave; thence southeasterly on Green River Ave
-
-to Obidiah Ave; thence southwesterly on Obidiah Ave to Church Ave; thence westerly on Church
-
-Ave to the point of origin.
-
-Twenty-third district : The twenty-third representative district shall consist of all of that
-
-part of the city of Warwick bounded by a line beginning at Warwick Ave and Sevilla Ave; thence
-
-southwesterly on Sevilla Ave to Julian Rd; thence southerly on Julian Rd to Rodney Rd; thence
-
-southwesterly on Rodney Rd to census block 440030214011006; thence southwesterly on the
-
-boundary line between census blocks 440030214011006 -- 440030214011012 to Buckeye Brook;
-
-thence westerly on Buckeye Brook to the eastern boundary line of Rhode Island TF Green
-
-International Airport; thence southerly on the eastern boundary line of Rhode Island TF Green
-
-International Airport to Warwick Industrial Dr; thence southerly on Warwick Industrial Dr to Main
-
-Ave; thence westerly on Main Ave to Amtrak RR; thence southerly on Amtrak RR to Apponaug
-
-Cove and census block 440030220002045; thence southeasterly on Apponaug Cove to Greenwich
-
-Bay; thence easterly on the shoreline of Greenwich Bay to Brush Neck Cove; thence northerly on
-
-Brush Neck Cove to census block 440030217004029; thence northeasterly on the boundary line
-
-between census blocks 440030217003007 -- 440030217004029 to Sea View Dr; thence
-
-northeasterly on Sea View Dr to Elliot Ave; thence northerly on Elliot Ave to Gordon Ave; thence
-
-easterly on Gordon Ave to Horseneck Rd; thence northwesterly on Horseneck Rd to West Shore
-
-Rd; thence westerly on West Shore Rd to Sefton Ave; thence northerly on Sefton Ave to Waterview
-
-Ave; thence easterly on Waterview Ave to census block 440030218002000; thence northerly on
-
-the boundary line between census blocks 440030218002004 -- 440030218002000 to Wilde Field
-
-Dr; thence northerly on Wilde Field Dr to Sandy Ln; thence northeasterly on Sandy Ln to Warwick
-
-Ave; thence northerly on Warwick Ave to the point of origin.
-
-Twenty-fourth district : The twenty-fourth representative district shall consist of all of
-
-that part of the city of Warwick bounded by a line beginning at I-95 and Centerville Rd; thence
-
-westerly on Centerville Rd to the Warwick -- West Warwick boundary line; thence southerly on
-
-the Warwick -- West Warwick boundary line to the Warwick -- East Greenwich boundary line;
-
-thence easterly on the Warwick -- East Greenwich boundary to Greenwich Bay; thence northerly
-
-on Greenwich Bay to the point extending from Masthead Dr; thence westerly on Masthead Dr to
-
-Post Rd; thence northerly on Post Rd to Greenwich Ave; thence northwesterly on Greenwich Ave
-
-to census block 440030221003016; thence southwesterly on the northern boundary line of census
-
-block 440030221003024 to I-95; thence southerly on I-95 to the point of origin.
-
-The twenty-fourth representative district shall also consist of all that part of the city of
-
-Warwick known as Potowomut or Potowomut Neck.
-
-The twenty-fourth representative district shall also consist of all that part of the town of
-
-East Greenwich bounded by a line beginning at South Pierce Rd and Post Rd; thence northwesterly
-
-on South Pierce Rd to Westwood Dr; thence northeasterly on Westwood Dr to Lebaron Dr; thence
-
-northwesterly on Lebaron Dr to Middle Rd; thence northeasterly on Middle Rd to Kenyon Ave;
-
-thence northerly on Kenyon Ave to census block 440030209013022; thence southeasterly and
-
-northerly on the boundary line between census blocks 440030209013022 -- 440030209013023,
-
-440030209013022 -- 440030209013027 and 440030209013022 -- 440030209013028 to First Ave;
-
-thence southeasterly on First Ave to Main St; thence southerly on Main St to Post Rd; thence
-
-southerly on Post Rd to Old Forge Rd; thence easterly on Old Forge Rd to the Warwick -- East
-
-Greenwich boundary line; thence southerly and westerly on the Warwick -- East Greenwich
-
-boundary line to Post Rd; thence northerly on Post Rd to the point of origin.
-
-Twenty-fifth district : The twenty-fifth representative district shall consist of all of that
-
-part of the town of West Warwick bounded by a line beginning at the Coventry -- West Warwick
-
-boundary line and Hillside Ave; thence easterly on Hillside Ave to Fairview Ave; thence
-
-northeasterly on Fairview Ave to the Pawtuxet River; thence easterly on the Pawtuxet River to the
-
-Pawtuxet River South Branch; thence southerly on the Pawtuxet River South Branch to census
-
-block 440030202001033; thence southeasterly on the boundary line between census blocks
-
-440030202001033 -- 440030202001027, 440030202001033 -- 440030202001024 and
-
-440030202001033 -- 440030202001020 to the West Warwick -- Warwick boundary line; thence
-
-southerly and easterly on the West Warwick -- Warwick boundary line to Revere Ave; thence
-
-southerly on Revere Ave to Buckley Ave; thence westerly on Buckley Ave to Dawes St; thence
-
-westerly on Dawes St to Church St; thence northerly on Church St to Nestor St; thence westerly on
-
-Nestor St to New London Turnpike; thence southerly on New London Turnpike to Pulaski St;
-
-thence westerly and northerly on Pulaski St to Windsor Park Dr; thence westerly on Windsor Park
-
-Dr to the Coventry -- West Warwick boundary line; thence northerly on the Coventry -- West
-
-Warwick boundary line to the point of origin.
-
-The twenty-fifth representative district shall also consist of all of that part of the town of
-
-Coventry bounded by a line beginning at the Coventry -- West Warwick boundary line and Hillside
-
-Ave; thence westerly on Hillside Ave to Brown St; thence northerly on Brown St to Hill St; thence
-
-westerly on Hill St to Blackrock Rd; thence southerly on Blackrock Rd to Fairview Ave; thence
-
-southerly on Fairview Ave to the Pawtuxet River South Branch; thence southeasterly on the
-
-Pawtuxet River South Branch to the Coventry -- West Warwick boundary line; thence northerly on
-
-the Coventry -- West Warwick boundary line to the point of origin.
-
-Twenty-sixth district : The twenty-sixth representative district shall consist of all of that
-
-part of the town of Coventry bounded by a line beginning at the Coventry -- West Warwick
-
-boundary line and Hillside Ave; thence westerly on Hillside Ave to Brown St; thence northerly on
-
-Brown St to Hill St; thence westerly on Hill St to Blackrock Rd; thence southerly on Blackrock Rd
-
-to Gervais St; thence westerly on Gervais St to Knotty Oak Rd; thence northerly on Knotty Oak Rd
-
-to Hunters Crossing Dr; thence westerly on Hunters Crossing Dr to Colvintown Rd; thence
-
-northerly on Colvintown Rd to the Scituate -- Coventry boundary line; thence easterly on the
-
-Scituate -- Coventry boundary line to the Cranston -- Coventry boundary line; thence easterly on
-
-the Cranston -- Coventry boundary line to the Coventry -- West Warwick boundary line; thence
-
-southerly on the Coventry -- West Warwick boundary line to the point of origin.
-
-The twenty-sixth representative district shall also consist of all of that part of the town of
-
-West Warwick bounded by a line beginning at the Coventry -- West Warwick boundary line and
-
-Hillside Ave; thence easterly on Hillside Ave to Fairview Ave; thence northeasterly on Fairview
-
-Ave to the Pawtuxet River; thence easterly on Pawtuxet River to the Pawtuxet River South Branch;
-
-thence southerly on the Pawtuxet River South Branch to census block 440030202001033; thence
-
-southeasterly on the boundary line between census blocks 440030202001033 -- 440030202001027,
-
-440030202001033 -- 440030202001024 and 440030202001033 -- 440030202001020 to the West
-
-Warwick -- Warwick boundary line; thence northeasterly on the West Warwick -- Warwick
-
-boundary line to the Cranston -- West Warwick boundary line; thence westerly on the Cranston --
-
-West Warwick boundary line to the Coventry -- West Warwick boundary line; thence southerly on
-
-the Coventry -- West Warwick boundary line to the point of origin.
-
-The twenty-sixth representative district shall also consist of all of that part of the city of
-
-Warwick bounded by a line beginning at the Warwick -- West Warwick boundary line and
-
-Centerville Rd; thence easterly on Centerville Rd to Bald Hill Rd; thence northerly on Bald Hill
-
-Rd to Tollgate Rd; thence westerly on Tollgate Rd to the Warwick -- West Warwick boundary line;
-
-thence northerly on the Warwick -- West Warwick boundary line to the Washington Secondary
-
-Trail; thence northerly on Washington Secondary Trail to East Ave; thence northwesterly on East
-
-Ave to the Warwick -- West Warwick boundary line; thence southwesterly on the Warwick -- West
-
-Warwick boundary line to the point of origin.
-
-Twenty-seventh district : The twenty-seventh representative district shall consist of all of
-
-that part of the town of Coventry bounded by a line beginning at the Coventry -- East Greenwich
-
-boundary line and Arnold Rd; thence easterly on Coventry -- East Greenwich boundary line to the
-
-Coventry -- West Warwick boundary line; thence northerly on the Coventry -- West Warwick
-
-boundary line to the Pawtuxet River South Branch; thence northwesterly on the Pawtuxet River
-
-South Branch to Washington Secondary Trail; thence westerly on Washington Secondary Trail to
-
-Laurel Ave; thence southerly on Laurel Ave to Pilgrim Ave; thence southerly on Pilgrim Ave to
-
-Tiogue Ave; thence westerly on Tiogue Ave to Arnold Rd; thence southeasterly on Arnold Rd to
-
-the point of origin.
-
-The twenty-seventh representative district shall also consist of all of that part of the town
-
-of West Warwick bounded by a line beginning at the Warwick -- West Warwick boundary line and
-
-Revere Ave; thence southerly on Revere Ave to Buckley Ave; thence westerly on Buckley Ave to
-
-Dawes St; thence westerly on Dawes St to Church St; thence northerly on Church St to Nestor St;
-
-thence westerly on Nestor St to Main St; thence southerly on Main St to Pulaski St; thence westerly
-
-on Pulaski St to Windsor Park Dr; thence westerly on Windsor Park Dr to the Coventry -- West
-
-Warwick boundary line; thence southerly on the Coventry -- West Warwick boundary line to the
-
-West Warwick -- East Greenwich boundary line; thence easterly on the West Warwick -- East
-
-Greenwich boundary line to the Warwick -- West Warwick boundary line; thence northerly and
-
-westerly on the Warwick -- West Warwick boundary line to the point of origin.
-
-Twenty-eighth district : The twenty-eighth representative district shall consist of all of
-
-that part of the town of Coventry bounded by a line beginning at the intersection of the Coventry -
-
-- West Greenwich boundary line and Victory Hwy; thence easterly on the Coventry -- West
-
-Greenwich boundary line to Big River; thence northerly on the Big River and Flat River Reservoir
-
-to the line extending from Kingfisher Dr; thence northerly on Kingfisher Dr to Osprey Dr; thence
-
-northeasterly on Osprey Dr to Island Dr; thence northerly on Island Dr to Club House Rd; thence
-
-easterly on Club House Rd to Eastgate Dr; thence northerly on Eastgate Dr to Doric Ct; thence
-
-northerly and easterly on Doric Ct to Reservoir Rd; thence southeasterly on Reservoir Rd to Tiogue
-
-Ave; thence easterly on Tiogue Ave to Mishnock River; thence northeasterly on Mishnock River
-
-to Pawtuxet River South Branch; thence easterly on Pawtuxet River South Branch to Sandy Bottom
-
-Rd; thence northerly on Sandy Bottom Rd to Washington St; thence easterly on Washington St to
-
-Washington Secondary Trail; thence easterly on Washington Secondary Trail to the Pawtuxet
-
-River; thence northwesterly on the Pawtuxet River to Fairview Ave; thence northerly on Fairview
-
-Ave to Blackrock Rd; thence northerly on Blackrock Rd to Gervais St; thence westerly on Gervais
-
-St to Knotty Oak Rd; thence northerly on Knotty Oak Rd to Hunters Crossing Dr; thence westerly
-
-on Hunters Crossing Dr to Colvintown Rd; thence northerly on Colvintown Rd to the Scituate --
-
-Coventry boundary line; thence westerly on the Scituate -- Coventry boundary line to the Foster --
-
-Coventry boundary line; thence westerly on the Foster -- Coventry boundary line to Victory Hwy;
-
-thence southerly on Victory Hwy to the point of origin.
-
-Twenty-ninth district : The twenty-ninth representative district shall consist of all of that
-
-part of the town of Coventry bounded by a line beginning at the Coventry -- East Greenwich
-
-boundary line and Arnold Rd; thence westerly on the Coventry -- East Greenwich boundary line to
-
-the Coventry -- West Greenwich boundary line; thence westerly on the Coventry -- West
-
-Greenwich boundary line to Big River; thence northerly on the Big River and Flat River Reservoir
-
-to the line extending from Kingfisher Dr; thence northerly on Kingfisher Dr to Osprey Dr; thence
-
-northeasterly on Osprey Dr to Island Dr; thence northerly on Island Dr to Club House Rd; thence
-
-easterly on Club House Rd to Eastgate Dr; thence northerly on Eastgate Dr to Doric Ct; thence
-
-northerly and easterly on Doric Ct to Reservoir Rd; thence southeasterly on Reservoir Rd to Tiogue
-
-Ave; thence easterly on Tiogue Ave to Mishnock River; thence northeasterly on Mishnock River
-
-to the Pawtuxet River South Branch; thence easterly on Pawtuxet River South Branch to Sandy
-
-Bottom Rd; thence northerly on Sandy Bottom Rd to Washington St; thence easterly on
-
-Washington St to Washington Secondary Trail; thence easterly on Washington Secondary Trail to
-
-Laurel Ave; thence southerly on Laurel Ave to Pilgrim Ave; thence southwesterly on Pilgrim Ave
-
-to Tiogue Ave; thence westerly on Tiogue Ave to Arnold Rd; thence southeasterly on Arnold Rd
-
-to the point of origin.
-
-The twenty-ninth representative district shall also consist of all of that part of the town of
-
-West Greenwich bounded by a line beginning at the West Greenwich -- East Greenwich boundary
-
-line and I-95; thence southwesterly on I-95 to the West Greenwich -- Exeter boundary line; thence
-
-westerly on the West Greenwich -- Exeter boundary line to the Rhode Island -- Connecticut
-
-boundary line; thence northerly on the Rhode Island - Connecticut boundary line to the Coventry -
-
-- West Greenwich boundary line; thence easterly on the Coventry -- West Greenwich boundary line
-
-to the West Greenwich -- East Greenwich boundary line; thence southerly on the West Greenwich
-
--- East Greenwich boundary line to the point of origin.
-
-Thirtieth district : The thirtieth representative district shall consist of all that part of the
-
-town of East Greenwich bounded by a line beginning at the intersection of South Pierce Rd and
-
-Post Rd; thence northwesterly on South Pierce Rd to Westwood Dr; thence northeasterly on
-
-Westwood Dr to Lebaron Dr; thence northwesterly on Lebaron Dr to Middle Rd; thence
-
-northeasterly on Middle Rd to Kenyon Ave; thence northerly on Kenyon Ave to census block
-
-440030209013022; thence southeasterly and northerly on the boundary line between census blocks
-
-440030209013022 -- 440030209013023, 440030209013022 -- 440030209013027 and
-
-440030209013022 -- 440030209013028 to First Ave; thence southeasterly on First Ave to Main
-
-St; thence southerly on Main St to Post Rd; thence southerly on Post Rd to Old Forge Rd; thence
-
-easterly on Old Forge Rd to the Warwick -- East Greenwich boundary line; thence northerly and
-
-easterly on the Warwick -- East Greenwich boundary line to the West Warwick -- East Greenwich
-
-boundary line; thence westerly on the West Warwick -- East Greenwich boundary line to the
-
-Coventry -- East Greenwich boundary line; thence westerly on the Coventry -- East Greenwich
-
-boundary line to the West Greenwich -- East Greenwich boundary line; thence southerly on the
-
-West Greenwich -- East Greenwich boundary line to the East Greenwich -- Exeter boundary line;
-
-thence easterly on the East Greenwich -- Exeter boundary line to the East Greenwich -- North
-
-Kingstown boundary line; thence easterly and northerly on the east Greenwich -- North Kingstown
-
-boundary line to Post Rd; thence northerly on Post Rd to the point of origin.
-
-The thirtieth representative district shall also consist of all of that part of the town of West
-
-Greenwich bounded by a line beginning at the West Greenwich -- East Greenwich boundary line
-
-and I-95; thence southwesterly on I-95 to the West Greenwich -- Exeter boundary line; thence
-
-easterly on the West Greenwich -- Exeter boundary line to the West Greenwich -- East Greenwich
-
-boundary line; thence northerly on the West Greenwich -- East Greenwich boundary line to the
-
-point of origin.
-
-Thirty-first district : The thirty-first district shall consist of all of that part of the town of
-
-North Kingstown bounded by a line beginning at the Exeter -- North Kingstown boundary line and
-
-the Amtrak RR; thence northeasterly on the Amtrak RR to census block 440090503012001; thence
-
-easterly on the boundary line between census blocks 440090503012001 -- 440090503012016 to
-
-Cocumcussoc Brook; thence northerly, easterly and southeasterly on Cocumcussoc Brook to Post
-
-Rd; thence northerly on Post Rd to Seaview RR; thence northeasterly on Seaview RR to Roger
-
-Williams Way; thence southeasterly on Roger Williams Way and its extension to Narragansett Bay
-
-and the North Kingstown -- Jamestown boundary line; thence northerly on the North Kingstown -
-
-- Jamestown boundary line to the North Kingstown-Portsmouth boundary line; thence northerly on
-
-the North Kingstown -- Portsmouth boundary line to the Warwick -- North Kingstown boundary
-
-line; thence southwesterly on the Warwick -- North Kingstown boundary line to the East Greenwich
-
--- North Kingstown boundary line; thence southwesterly and westerly on the East Greenwich --
-
-North Kingstown boundary line to the Exeter -- North Kingstown boundary line; thence southerly
-
-on the Exeter -- North Kingstown boundary line to the point of origin.
-
-The thirty-first district shall also consist of all of that part of the town of Exeter bounded
-
-by a line beginning at the Exeter -- South Kingstown boundary line and South County Trail; thence
-
-northerly on South County Trail to South Rd; thence northerly on South Rd to census block
-
-440090505003086; thence southeasterly on the northern boundary lines of census blocks
-
-440090505003092 and 440090505003091 to the Exeter -- North Kingstown boundary line; thence
-
-southerly on the Exeter -- North Kingstown boundary line to the Exeter -- South Kingstown
-
-boundary line; thence westerly on the Exeter -- South Kingstown boundary line to the point of
-
-origin.
-
-Thirty-second district : The thirty-second district shall consist of all of that part of the
-
-town of North Kingstown bounded by a line beginning at the Exeter -- North Kingstown boundary
-
-line and the Amtrak RR; thence northeasterly on the Amtrak RR to census block
-
-440090503012001; thence easterly on the boundary line between census blocks 440090503012001
-
--- 440090503012016 to Cocumcussoc Brook; thence northerly, easterly and southeasterly on
-
-Cocumcussoc Brook to Post Rd; thence northerly on Post Rd to Seaview RR; thence northeasterly
-
-on Seaview RR to Roger Williams Way; thence southeasterly on Roger Williams Way and its
-
-extension to Narragansett Bay and the North Kingstown -- Jamestown boundary line; thence
-
-southerly on the North Kingstown -- Jamestown boundary line to the North Kingstown --
-
-Narragansett boundary line; thence westerly on the North Kingstown -- Narragansett boundary line
-
-to the North Kingstown -- South Kingstown boundary line; thence westerly on the North Kingstown
-
--- South Kingstown boundary line to the Exeter -- North Kingstown boundary line; thence
-
-northwesterly on the Exeter -- North Kingstown boundary line to the point of origin.
-
-Thirty-third district : The thirty-third representative district shall consist of that part of
-
-the town of Narragansett bounded by a line beginning at the South Kingstown -- Narragansett
-
-boundary line and Mumford Rd; thence southeasterly on Mumford Rd to Kingstown Rd; thence
-
-easterly on Kingstown Rd to Strathmore Rd; thence northerly on Strathmore Rd to census block
-
-440090515031005; thence westerly on the boundary line between census blocks 440090515031005
-
--- 440090515031044 to Little Neck Pond; thence northerly on Little Neck Pond to Anne Hoxie Ln;
-
-thence easterly on Anne Hoxie Ln to Boston Neck Rd; thence southerly on Boston Neck Rd to
-
-Narragansett Ave; thence easterly on the extension of Narragansett Ave to the Atlantic Ocean and
-
-the Narragansett boundary line; thence northerly on the Narragansett boundary line to the North
-
-Kingstown -- Narragansett boundary line; thence westerly on the North Kingstown -- Narragansett
-
-boundary line to the South Kingstown -- Narragansett boundary line; thence southwesterly on the
-
-South Kingstown -- Narragansett boundary line to the point of origin.
-
-The thirty-third representative district shall also consist of that part of the town of South
-
-Kingstown bounded by a line beginning at the Exeter -- South Kingstown boundary line and Old
-
-North Rd; thence southerly on Old North Rd to Kingstown Rd; thence westerly on Kingstown Rd
-
-to South Rd; thence southerly on South Rd to the William C. O'Neill Bike Path; thence easterly on
-
-the William C. O'Neill Bike Path to Curtis Corner Rd; thence northeasterly on Curtis Corner Rd to
-
-Saugatucket Rd; thence easterly on Saugatucket Rd to North Rd; thence southerly on North Rd to
-
-Kingstown Rd; thence southeasterly on Kingstown Rd to the South Kingstown -- Narragansett
-
-boundary line; thence easterly and northerly on the South Kingstown -- Narragansett boundary line
-
-to the point of origin.
-
-Thirty-fourth district : The thirty-fourth representative district shall consist of that part of
-
-the town of South Kingstown bounded by a line beginning at Curtis Corner Rd and William C.
-
-O'Neill Bike Path; thence northeasterly on Curtis Corner Rd to Saugatucket Rd; thence easterly on
-
-Saugatucket Rd to North Rd; thence southerly on North Rd to Kingstown Rd; thence southeasterly
-
-on Kingstown Rd to the South Kingstown -- Narragansett boundary line; thence southerly on the
-
-South Kingstown -- Narragansett boundary line to the line extending from Smelt Brook; thence
-
-northwesterly on Smelt Brook to Browns Brook; thence northerly on Browns Brook to Commodore
-
-Perry Highway; thence easterly on Commodore Perry Highway to Post Rd; thence northerly on
-
-Post Rd to South Rd; thence northwesterly on South Rd to Allen Ave; thence easterly on Allen Ave
-
-to Rodman St; thence northerly on Rodman St to the William C. O'Neill Bike Path; thence westerly
-
-on William C. O'Neill Bike Path to census block 440090512012016; thence westerly between the
-
-boundary lines of census blocks 440090512012016 -- 440090512012015 and 440090512012005 -
-
-- 440090512012014 to census block 440090512012005; thence northwesterly on the eastern
-
-boundary line of census block 440090512012005 to Curtis Corner Rd; thence northeasterly on
-
-Curtis Corner Rd to the point of origin.
-
-The thirty-fourth representative district shall consist of that part of the town of South
-
-Kingstown known as Gardner Island, Plato Island and Beef Island.
-
-The thirty-fourth representative district shall also consist of that part of the town of
-
-Narragansett bounded by a line beginning at the South Kingstown -- Narragansett boundary line
-
-and Mumford Rd; thence southeasterly on Mumford Rd to Kingstown Rd; thence easterly on
-
-Kingstown Rd to Strathmore Rd; thence northerly on Strathmore Rd to census block
-
-440090515031005; thence westerly on the boundary line between census blocks 440090515031005
-
--- 440090515031044 to Little Neck Pond; thence northerly on Little Neck Pond to Anne Hoxie Ln;
-
-thence easterly on Anne Hoxie Ln to Boston Neck Rd; thence southerly on Boston Neck Rd to
-
-Narragansett Ave; thence easterly on the extension of Narragansett Ave to the Atlantic Ocean and
-
-the Narragansett boundary line; thence southerly and westerly on the Narragansett boundary line
-
-to the South Kingstown -- Narragansett boundary line; thence northerly on the South Kingstown -
-
-- Narragansett boundary line to the point of origin.
-
-Thirty-fifth district : The thirty-fifth representative district shall consist of all of that part
-
-of the town of South Kingstown bounded by a line beginning at the Exeter -- Richmond -- South
-
-Kingstown boundary point; thence southerly on the Richmond -- South Kingstown boundary line
-
-to the Charlestown -- South Kingstown boundary line; thence southerly on the Charlestown -- South
-
-Kingstown boundary line to census block 440090513041031; thence northeasterly and easterly, on
-
-the northern boundary line of census block 440090513041031 to census block 440090513041037;
-
-thence easterly and southerly on the northern and eastern boundary line of census block
-
-440090513041037 to Sand Plains Trl; thence easterly on Sand Plains Trl to Red House Rd; thence
-
-northeasterly on Red House Rd to Ministerial Rd; thence northerly on Ministerial Rd to Alewife
-
-Brook; thence easterly on Alewife Brook to Tucker Pond continuing on the southern boundary of
-
-census block 440090513041018 to census block 440090513041017; thence southeasterly on the
-
-southern boundary line of census block 440090513041017 to US Highway 1; thence southwesterly
-
-on US Highway 1 to Matunuck Beach Rd; thence southerly on Matunuck Beach Rd to Sycamore
-
-Ln; thence easterly on Sycamore Ln to census block 440090513021017; thence easterly on the
-
-boundary line between census blocks 440090513021003 -- 440090513021017 to Potters Pond;
-
-thence southerly on Potters Pond to census block 440090513021041; thence southerly on the
-
-boundary line between census blocks 440090513021041 -- 440090513021044 to the Atlantic
-
-Ocean; thence easterly on the shoreline to South Kingstown -- Narragansett boundary line; thence
-
-northeasterly on the South Kingstown -- Narragansett boundary line to the line extending from
-
-Smelt Brook; thence northwesterly on Smelt Brook to Browns Brook; thence northerly on Browns
-
-Brook to Commodore Perry Highway; thence easterly on Commodore Perry Highway to Post Rd;
-
-thence northerly on Post Rd to South Rd; thence northwesterly on South Rd to Allen Ave; thence
-
-easterly on Allen Ave to Rodman St; thence northerly on Rodman St to the William C. O'Neill Bike
-
-Path; thence westerly on William C. O'Neill Bike Path to census block 440090512012016; thence
-
-westerly between the boundary line of census blocks 440090512012016 -- 440090512012015 and
-
-440090512012005 -- 440090512012014 to census block 440090512012005; thence northwesterly
-
-on the eastern boundary line of census block 440090512012005 to Curtis Corner Rd; thence
-
-northeasterly on Curtis Corner Rd to the William C. O'Neill Bike Path; thence westerly on the
-
-William C. O'Neill Bike Path to South Rd; thence northerly on South Rd to Kingstown Rd; thence
-
-easterly on Kingstown Rd to Old North Rd; thence northerly on Old North Rd to the Exeter -- South
-
-Kingstown boundary line; thence westerly on the Exeter -- South Kingstown boundary line to the
-
-point of origin.
-
-Thirty-sixth district : The thirty-sixth representative district shall consist of all of that part
-
-of the town of Westerly bounded by a line beginning at the Westerly -- Charlestown boundary line
-
-and Post Rd; thence westerly on Post Rd to Dunns Corner Rd; thence northerly on Dunns Corner
-
-Rd to census block 440090509012064; thence westerly and southerly on the boundary line between
-
-census blocks 440090509012064 - 440090509012063 to census block 40090509012057; thence
-
-southerly, westerly, and northerly on the boundary line between census blocks 440090509012057
-
-–440090509012025, 440090509012057 -- 440090509012027, 440090509012057 --
-
-440090509012061 and 440090509012057 -- 440090509012062 to Dunns Corner Rd; thence
-
-northerly on Dunns Corner Rd to Pound Rd; thence westerly and northerly on Pound Rd to census
-
-block 440090509012009; thence northerly on the boundary line between census blocks
-
-440090509012009 -- 440090509012008 to Chapman Pond; thence northerly on the eastern
-
-shoreline of Chapman Pond through Aguntaug Brook to the Amtrak RR; thence northeasterly on
-
-the Amtrak RR to S Main St; thence southerly on S Main St to Bradford Rd; thence southwesterly
-
-on Bradford Rd to Woody Hill Rd; thence southeasterly on Woody Hill Rd to Woody Hill Rd
-
-Extension; thence southerly on Woody Hill Rd Extension to census block 440090509022007;
-
-thence easterly on the northern boundary line of census block 440090509022007 to Church St;
-
-thence southerly on Church St to the Westerly -- Charlestown boundary line; thence southerly on
-
-the Westerly -- Charlestown boundary line to the point of origin.
-
-The thirty-sixth representative district shall also consist of all of that part of the town of
-
-South Kingstown bounded by a line beginning at the Charlestown -- South Kingstown boundary
-
-line and Shannock Rd; thence northerly on the Charlestown -- South Kingstown boundary line to
-
-census block 440090513041026; thence northeasterly and easterly on the northern boundary line
-
-of census block 440090513041031 to census block 440090513041037; thence easterly and
-
-southerly on the northern and eastern boundary line of census block 440090513041037 to Sand
-
-Plains Trl; thence easterly on Sand Plains Trl to Red House Rd; thence northeasterly on Red House
-
-Rd to Ministerial Rd; thence northerly on Ministerial Rd to Alewife Brook; thence easterly on
-
-Alewife Brook to Tucker Pond continuing on the southern boundary of census block
-
-440090513041018 to census block 440090513041017; thence southeasterly on the southern
-
-boundary line of census block 440090513041017 to US Highway 1; thence southwesterly on US
-
-Highway 1 to Matunuck Beach Rd; thence southerly on Matunuck Beach Rd to Sycamore Ln;
-
-thence easterly on Sycamore Ln to census block 440090513021017; thence easterly on the
-
-boundary line between census blocks 440090513021003 -- 440090513021017 to Potters Pond;
-
-thence southerly on Potters Pond to census block 440090513021041; thence southerly on the
-
-boundary line between census blocks 440090513021041 -- 440090513021044 to the Atlantic
-
-Ocean; thence southwesterly on the shoreline to the Charlestown -- South Kingstown boundary
-
-line; thence northerly on the Charlestown -- South Kingstown boundary line to the point of origin.
-
-The thirty-sixth district shall also consist of all of the town Charlestown.
-
-The thirty-sixth district shall also consist of all of the town of New Shoreham.
-
-Thirty-seventh district : The thirty-seventh representative district shall consist of all of
-
-that part of the town of Westerly bounded by a line beginning at the Westerly -- Charlestown
-
-boundary line and Post Rd; thence westerly on Post Rd to Dunns Corner Rd; thence northerly on
-
-Dunns Corner Rd to census block 440090509012064; thence westerly and southerly on the
-
-boundary line between census blocks 440090509012064 -- 440090509012063 to census block
-
-44090509012057; thence southerly, westerly, and northerly on the boundary line between census
-
-blocks 440090509012057 –440090509012025, 440090509012057 -- 440090509012027,
-
-440090509012057 -- 440090509012061 and 440090509012057 -- 440090509012062 to Dunns
-
-Corner Rd; thence northerly on Dunns Corner Rd to Pound Rd; thence westerly and northerly on
-
-Pound Rd to census block 440090509012009; thence northerly on the boundary line between
-
-census blocks 440090509012009 -- 440090509012008 to Chapman Pond; thence northerly on the
-
-eastern shoreline of Chapman Pond through Aguntaug Brook to the Amtrak RR; thence westerly
-
-on the Amtrak RR to the Rhode Island -- Connecticut boundary line; thence southerly and westerly
-
-on the Rhode Island -- Connecticut boundary line to the Atlantic Ocean; thence easterly on the
-
-Westerly boundary line to the Westerly -- Charlestown boundary line; thence northerly on the
-
-Westerly -- Charlestown boundary line to the point of origin.
-
-Thirty-eighth district : The thirty-eighth representative district shall consist of all of that
-
-part of the town of Westerly bounded by a line beginning at the Rhode Island -- Connecticut
-
-boundary line and the Amtrak RR; thence easterly and northerly on the Amtrak RR to S Main St;
-
-thence southerly on S Main St to Bradford Rd; thence southwesterly on Bradford Rd to Woody Hill
-
-Rd; thence southeasterly on Woody Hill Rd to Woody Hill Rd Extension; thence southerly on
-
-Woody Hill Rd Extension to census block 440090509022007; thence easterly on the northern
-
-boundary line of census block 440090509022007 to Church St; thence southerly on Church St to
-
-the Westerly -- Charlestown boundary line; thence northerly on the Westerly -- Charlestown
-
-boundary line to the Hopkinton -- Westerly boundary line; thence westerly and northerly on the
-
-Hopkinton -- Westerly boundary line to the Rhode Island -- Connecticut boundary line; thence
-
-westerly and southerly on the Rhode Island -- Connecticut boundary line to the point of origin.
-
-The thirty-eighth representative district shall also consist of all of that part of the town of
-
-Hopkinton bounded by a line beginning at the Rhode Island -- Connecticut boundary line and Camp
-
-Yawgoog Rd; thence easterly, southerly and northeasterly on Camp Yawgoog Rd to Spring St;
-
-thence southerly on Spring St to Wincheck Pond Rd; thence southerly and easterly on Wincheck
-
-Pond Rd to Spring St; thence easterly on Spring St to Sawmill Rd; thence northerly on Sawmill Rd
-
-to Dye Hill Rd; thence easterly on Dye Hill Rd to Fairview Ave; thence southeasterly on Fairview
-
-Ave to Bank St; thence southwesterly on Bank St to Main St; thence southwesterly on Main St to
-
-Brushy Brook; thence southerly on Brushy Brook to the Hopkinton -- Richmond boundary line;
-
-thence southerly on the Hopkinton -- Richmond boundary line to the Hopkinton -- Charlestown
-
-boundary line; thence southerly on the Hopkinton -- Charlestown boundary line to the Hopkinton
-
--- Westerly boundary line; thence westerly and northerly on the Hopkinton -- Westerly boundary
-
-line to the Rhode Island -- Connecticut boundary line; thence northerly on the Rhode Island --
-
-Connecticut boundary line to the point of origin.
-
-Thirty-ninth district : The thirty-ninth district shall consist of all of the town of Richmond.
-
-The thirty-ninth district shall also consist of all of that part of the town of Hopkinton
-
-bounded by a line beginning at the Rhode Island -- Connecticut boundary line and Camp Yawgoog
-
-Rd; thence easterly, southerly and northeasterly on Camp Yawgoog Rd to Spring St; thence
-
-southerly on Spring St to Wincheck Pond Rd; thence southerly and easterly on Wincheck Pond Rd
-
-to Spring St; thence easterly on Spring St to Sawmill Rd; thence northerly on Sawmill Rd to Dye
-
-Hill Rd; thence easterly on Dye Hill Rd to Fairview Ave; thence southeasterly on Fairview Ave to
-
-Bank St; thence southwesterly on Bank St to Main St; thence southwesterly on Main St to Brushy
-
-Brook; thence southerly on Brushy Brook to the Hopkinton -- Richmond boundary line; thence
-
-northerly on the Hopkinton -- Richmond boundary line to the Exeter -- Hopkinton boundary line;
-
-thence westerly on the Hopkinton -- Richmond boundary line to the Rhode Island -- Connecticut
-
-boundary line; thence southerly on the Rhode Island -- Connecticut boundary line to the point of
-
-origin.
-
-The thirty-ninth district shall also consist of all of that part of the town of Exeter bounded
-
-by a line beginning at the Exeter -- South Kingstown boundary line and South County Trail; thence
-
-northerly on South County Trail to South Rd; thence northerly on South Rd to census block
-
-440090505003086; thence southeasterly on the northern boundary line of census blocks
-
-440090505003092 and 440090505003091 to the Exeter -- North Kingstown boundary line; thence
-
-northerly on the Exeter -- North Kingstown boundary line to the East Greenwich -- Exeter boundary
-
-line; thence westerly on the East Greenwich -- Exeter boundary line to the West Greenwich --
-
-Exeter boundary line; thence westerly on the West Greenwich -- Exeter boundary line to the Rhode
-
-Island -- Connecticut boundary line; thence southerly on the Rhode Island - Connecticut boundary
-
-line to the Exeter -- Hopkinton boundary line; thence easterly on the Exeter -- Hopkinton boundary
-
-line to the Exeter -- Richmond boundary line; thence easterly and southerly on the Exeter --
-
-Richmond boundary line to the Exeter -- South Kingstown boundary line; thence easterly on the
-
-Exeter -- South Kingstown boundary line to the point of origin.
-
-Fortieth district : The fortieth representative district shall consist of all of the town of
-
-Foster.
-
-The fortieth representative district shall also consist of all of that part of the town of
-
-Glocester bounded by a line beginning at the Glocester -- Scituate boundary line and Sawmill Rd;
-
-thence northerly on Sawmill Rd to Putnam Pike; thence southeasterly on Putnam Pike to the
-
-Glocester -- Smithfield boundary line; thence northerly on the Glocester -- Smithfield boundary
-
-line to the Burrillville -- Glocester boundary line; thence westerly on the Burrillville -- Glocester
-
-boundary line to Reservoir Rd; thence southerly on Reservoir Rd to Putnam Pike; thence westerly
-
-on Putnam pike to the Rhode Island -- Connecticut boundary line; thence southerly on the Rhode
-
-Island -- Connecticut boundary line to the Glocester -- Foster boundary line; thence easterly on the
-
-Glocester -- Foster boundary line to the Glocester -- Scituate boundary line; thence easterly on the
-
-Glocester -- Scituate boundary line to the point of origin.
-
-The fortieth representative district shall also consist of all of that part of the town of
-
-Coventry bounded by a line beginning at the Foster -- Coventry boundary line and Victory
-
-Highway; thence southerly on Victory Highway to the Coventry -- West Greenwich boundary line;
-
-thence westerly on the Coventry -- West Greenwich boundary line to the Rhode Island --
-
-Connecticut boundary line; thence northerly on the Rhode Island -- Connecticut boundary line to
-
-the Foster -- Coventry boundary line; thence easterly on the Foster -- Coventry boundary line to the
-
-point of origin.
-
-Forty-first district : The forty-first representative district shall consist of all of that part of
-
-the city of Cranston bounded by a line beginning at the Johnston -- Cranston boundary line and
-
-Comstock Pkwy; thence southerly on Comstock Pkwy to S Comstock Pkwy; thence southerly on
-
-S Comstock Pkwy to census block 440070145012036; thence southwesterly on the boundary line
-
-between census blocks 440070145012036 -- 440070145012014 and 440070145012036 --
-
-440070145012037 to 440070145013004; thence southerly and southwesterly on the eastern
-
-boundary line of census block 440070145013004 to Furnace Hill Brook; thence southeasterly on
-
-Furnace Hill Brook to census block 440070145013048; thence southerly on the boundary line
-
-between census blocks 440070145013048 -- 440070145013025 to Hope Rd; thence southwesterly
-
-on Hope Rd to Burlingame Rd; thence easterly on Burlingame Rd to Lippitt Brook; thence
-
-southerly on Lippitt Brook to the Cranston -- Coventry boundary line; thence westerly on the
-
-Cranston -- Coventry boundary line to the Scituate -- Cranston boundary line; thence northerly on
-
-the Scituate -- Cranston boundary line to the Johnston -- Cranston boundary line; thence easterly
-
-on the Johnston -- Cranston boundary line to the point of origin.
-
-The forty-first representative district shall also consist of all of the town of Scituate.
-
-Forty-second district : The forty-second representative district shall consist of all of that
-
-part of the town of Johnston bounded by a line beginning at the Johnston -- Providence boundary
-
-line and Plainfield St; thence southerly on Plainfield St to Morgan Ave; thence westerly on Morgan
-
-Ave to School St; thence southwesterly on School St to census block 440070125001021; thence
-
-northerly on the eastern boundary line of census blocks 440070125001021 and 440070125001014
-
-to Downing Dr; thence northerly on Downing Dr to Central Ave; thence northeasterly on Central
-
-Ave to Alden St; thence northerly on Alden St to Boundary Ave; thence easterly on Boundary Ave
-
-to Harding Ave; thence northerly on Harding Ave to York Rd; thence easterly on York Rd to census
-
-block 440070124021024; thence northerly and easterly on the boundary line between census blocks
-
-440070124021024 -- 440070124021025 and 440070124021024 -- 440070124021027 to the
-
-Providence -- Johnston boundary line; thence northerly on the Johnston -- Providence boundary
-
-line to Hartford Ave; thence northwesterly on Hartford Ave to the Scituate -- Johnston boundary
-
-line; thence southerly on the Scituate -- Johnston boundary line to the Johnston -- Cranston
-
-boundary line; thence easterly and northeasterly on the Johnston -- Cranston boundary line to the
-
-Providence -- Johnston boundary line; thence northwesterly on the Providence -- Johnston
-
-boundary line to the point of origin.
-
-The forty-second representative district shall also consist of all of that part of the town of
-
-Cranston bounded by a line beginning at the Johnston -- Cranston boundary line and Atwood Ave;
-
-thence southeasterly on Atwood Ave to Royal Ave; thence southerly on Royal Ave to Cannon St;
-
-thence easterly on Cannon St to Yard St; thence southerly on Yard St to Elena St; thence westerly
-
-on Elena St to Village Ave; thence northwesterly on Village Ave to Harcourt St; thence
-
-southwesterly on Harcourt St to census block 440070148003010; thence westerly and southerly on
-
-the northern and western boundary line of census block 440070148003010 to census block
-
-440070148003022; thence westerly on the northern boundary line of census blocks
-
-440070148003022 and 440070148003032 to Arrow Way; thence southerly on Arrow Way to
-
-Scituate Ave; thence westerly on Scituate Ave to I-295; thence northerly on I-295 to Meshanticut
-
-Brook; thence easterly on Meshanticut Brook to census block 440070148002024; thence northerly
-
-on the boundary line between census blocks 440070148002024 -- 440070148002027,
-
-440070148002024 -- 440070148002025, 440070148002025 -- 440070148002014 and
-
-440070148002025 -- 440070148002011 to the Johnston -- Cranston boundary line; thence easterly
-
-on the Johnston -- Cranston boundary line to the point of origin.
-
-Forty-third district : The forty-third representative district shall consist of all of that part
-
-of the town of Johnston bounded by a line beginning at the Smithfield -- Johnston boundary line
-
-and Sanderson Rd; thence southerly on Sanderson Rd to Brown Ave; thence southwesterly on
-
-Brown Ave to Hartford Ave; thence easterly on Hartford Ave to the Johnston -- Providence
-
-boundary line; thence northerly and easterly on the Johnston -- Providence boundary line to the
-
-North Providence -- Johnston boundary line; thence northerly on the North Providence -- Johnston
-
-boundary line to the Smithfield -- Johnston boundary line; thence westerly on the Smithfield --
-
-Johnston boundary line to the point of origin.
-
-Forty-fourth district : The forty-fourth representative district shall consist of all of that
-
-part of the town of Lincoln bounded by a line beginning at the Smithfield -- Lincoln boundary line
-
-and Limerock Rd; thence easterly on Limerock Rd to Wilbur Rd; thence northeasterly on Wilbur
-
-Rd to State Route 146; thence southerly on State Route 146 to the Lincoln -- North Providence
-
-boundary line; thence westerly on the Lincoln -- North Providence boundary line to the Smithfield
-
--- Lincoln boundary line; thence northerly on the Smithfield -- Lincoln boundary line to the point
-
-of origin.
-
-The forty-fourth representative district shall also consist of all of that part of the town of
-
-Johnston bounded by a line beginning at the Smithfield -- Johnston boundary line and Sanderson
-
-Rd; thence southerly on Sanderson Rd to Brown Ave; thence southwesterly on Brown Ave to
-
-Hartford Ave; thence westerly on Hartford Ave to the Scituate -- Johnston boundary line; thence
-
-northerly on the Scituate -- Johnston boundary line to the Smithfield -- Johnston boundary line;
-
-thence easterly on the Smithfield -- Johnston boundary line to the point of origin.
-
-The forty-fourth representative district shall also consist of all of that part of the town of
-
-Smithfield bounded by a line beginning at the Smithfield -- Johnston boundary line and the
-
-Glocester -- Smithfield boundary line; thence northerly on the Glocester -- Smithfield boundary
-
-line to Smith Ave; thence northeasterly on Smith Ave to Putnam Pike; thence easterly on Putnam
-
-Pike to I-295; thence northerly on I-295 to Douglas Pike; thence southeasterly on Douglas Pike to
-
-Limerock Rd; thence northeasterly on Limerock Rd to the Smithfield -- Lincoln boundary line;
-
-thence southerly on the Smithfield -- Lincoln boundary line to the Smithfield -- North Providence
-
-boundary line; thence westerly on the Smithfield -- North Providence boundary line to the
-
-Smithfield -- Johnston boundary line: thence westerly on the Smithfield -- Johnston boundary line
-
-to the point of origin.
-
-Forty-fifth district : The forty-fifth representative district shall consist of all of that part of
-
-the town of Lincoln bounded by a line beginning at the intersection of the North Smithfield --
-
-Lincoln boundary line and Sayles Hill Rd; thence northeasterly on Sayles Hill Rd to Old River Rd;
-
-thence southeasterly on Old River Rd to I-295; thence easterly on I-295 to the Lincoln --
-
-Cumberland boundary line; thence northerly on the Lincoln -- Cumberland boundary line to the
-
-North Smithfield -- Lincoln boundary line; thence southerly on the North Smithfield -- Lincoln
-
-boundary line to the point of origin.
-
-The forty-fifth representative district shall also consist of all of that part of the town of
-
-Cumberland bounded by a line beginning at the Lincoln -- Cumberland boundary line and George
-
-Washington Highway; thence easterly on the George Washington Highway to Mendon Rd; thence
-
-southerly on Mendon Rd to Angell Rd; thence northeasterly on Angell Rd to census block
-
-440070114051005; thence northwesterly on the boundary line between census blocks
-
-440070114051005 -- 40070114051006 to census block 440070114051004; thence easterly on the
-
-boundary line between census blocks 440070114051005 -- 440070114051004 to the utility right
-
-of way; thence northwesterly on the utility right of way to Pound Rd; thence easterly on Pound Rd
-
-to Little Pond County Rd; thence northerly on Little Pond County Rd to Nate Whipple Highway;
-
-thence westerly on Nate Whipple Highway to Mendon Rd; thence northerly on Mendon Rd to W
-
-Wrentham Rd; thence northeasterly on W Wrentham Rd to the utility right of way; thence
-
-northwesterly on the utility right of way to the Woonsocket -- Cumberland boundary line; thence
-
-southwesterly on the Woonsocket -- Cumberland boundary line to the Lincoln -- Cumberland
-
-boundary line; thence southeasterly on the Lincoln -- Cumberland boundary line to the point of
-
-origin.
-
-Forty-sixth district : The forty-sixth district shall consist of all of that part of the town of
-
-Lincoln bounded by a line beginning at the intersection of the Lincoln -- North Providence
-
-boundary line and the State Route 146; thence northerly on the State Route 146 to Wilbur Rd;
-
-thence southwesterly on Wilbur Rd to the Smithfield -- Lincoln boundary line; thence northerly on
-
-the Smithfield -- Lincoln boundary line to the North Smithfield -- Lincoln boundary line; thence
-
-northerly on the North Smithfield -- Lincoln boundary line to Sayles Hill Rd; thence northeasterly
-
-on Sayles Hill Rd to Old River Rd; thence southeasterly on Old River Rd to I-295; thence easterly
-
-on 1-295 to the Lincoln -- Cumberland boundary line; thence southerly on the Lincoln --
-
-Cumberland boundary line to the Lincoln -- Central Falls boundary line; thence westerly and
-
-southerly on the Lincoln -- Central Falls boundary line to the Lincoln -- Pawtucket boundary line;
-
-thence westerly on the Lincoln -- Pawtucket boundary line to the Lincoln -- North Providence
-
-boundary line; thence westerly on the Lincoln -- North Providence boundary line to the point of
-
-origin.
-
-The forty-sixth representative district shall also consist of all of that part of the city of
-
-Pawtucket bounded by a line beginning at the Lincoln -- Pawtucket boundary line and Smithfield
-
-Ave; thence southerly on Smithfield Ave to Chandler Ave; thence easterly on Chandler Ave to
-
-Fairlawn Ave; thence southerly on Fairlawn Ave to Mineral Spring Ave; thence easterly on Mineral
-
-Spring Ave to the Moshassuck River; thence northerly on the Moshassuck River to the Lincoln --
-
-Pawtucket boundary line; thence westerly on the Lincoln -- Pawtucket boundary line to the point
-
-of origin.
-
-Forty-seventh district : The forty-seventh representative district shall consist of all of that
-
-part of the town of Burrillville bounded by a line beginning at the Rhode Island -- Massachusetts
-
-boundary line and Sherman Farm Rd; thence westerly on the Rhode Island -- Massachusetts
-
-boundary line to the Rhode Island -- Connecticut boundary line; thence southerly on the Rhode
-
-Island -- Connecticut boundary line to the Burrillville -- Glocester boundary line; thence easterly
-
-on the Burrillville -- Glocester boundary line to Cooper Hill Rd; thence northwesterly on Cooper
-
-Hill Rd to census block 440070130024026; thence northerly on the boundary line between census
-
-blocks 440070130024026 -- 440070130024017 to Tarklin Rd; thence westerly on Tarklin Rd to
-
-Mapleville Main St; thence westerly on Mapleville Main St to Clear River; thence northerly on
-
-Clear River and Branch River to Victory Hwy; thence southwesterly on Victory Hwy to Joslin Rd;
-
-thence northerly on Joslin Rd to Spring Lake Rd; thence northwesterly on Spring Lake Rd to W
-
-Ironstone Rd; thence westerly on W Ironstone Rd to Sherman Farm Rd; thence northeasterly on
-
-Sherman Farm Rd to the point of origin.
-
-The forty-seventh representative district shall consist of all of that part of the town of
-
-Glocester bounded by a line beginning at the Burrillville -- Glocester boundary line and Reservoir
-
-Rd; thence westerly on the Burrillville -- Glocester boundary line to the Rhode Island -- Connecticut
-
-boundary line; thence southerly on the Rhode Island -- Connecticut boundary line to Putnam Pike;
-
-thence easterly on Putnam Pike to Reservoir Rd; thence northerly on Reservoir Rd to the point of
-
-origin.
-
-Forty-eighth district : The forty-eighth representative district shall consist of all of that
-
-part of the town of North Smithfield bounded by a line beginning at the Rhode Island --
-
-Massachusetts boundary line and St Paul St; thence westerly on the Rhode Island -- Massachusetts
-
-boundary line to the Burrillville -- North Smithfield boundary line; thence southerly on the
-
-Burrillville -- North Smithfield boundary line to the North Smithfield -- Smithfield boundary line;
-
-thence easterly on the North Smithfield -- Smithfield boundary line to the North Smithfield --
-
-Lincoln boundary line; thence northerly on the North Smithfield -- Lincoln boundary line to the
-
-North Smithfield -- Woonsocket boundary line; thence northwesterly on the North Smithfield --
-
-Woonsocket boundary line to Great Rd; thence northwesterly on Great Rd to St Paul St; thence
-
-northeasterly on St Paul St to the point of origin.
-
-The forty-eighth representative district shall also consist of all of that part of the town of
-
-Burrillville bounded by a line beginning at the Rhode Island -- Massachusetts boundary line and
-
-Sherman Farm Rd; thence southerly on Sherman Farm Rd to W Ironstone Rd; thence easterly on
-
-W Ironstone Rd to Spring Lake Rd; thence southerly on Spring Lake Rd to Joslin Rd; thence
-
-southerly on Joslin Rd to Victory Hwy; thence northeasterly on Victory Hwy to Branch River;
-
-thence southerly on Branch River and Clear River to Mapleville Main St; thence easterly on
-
-Mapleville Main St to Tarklin Rd; thence easterly on Tarklin Rd to census block
-
-440070130024017; thence southerly on the boundary line between census blocks
-
-440070130024017 -- 440070130024026 to Cooper Hill Rd; thence southerly on Cooper Hill Rd to
-
-the Burrillville -- Glocester boundary line; thence easterly on the Burrillville -- Glocester boundary
-
-line to the Burrillville -- North Smithfield boundary line; thence northerly on the Burrillville --
-
-North Smithfield boundary line to the Rhode Island -- Massachusetts boundary line; thence easterly
-
-on the Rhode Island -- Massachusetts boundary line to the point of origin.
-
-Forty-ninth district : The forty-ninth representative district shall consist of all of that part
-
-of the city of Woonsocket bounded by a line beginning at the Rhode Island -- Massachusetts
-
-boundary line and Rathbun St; thence westerly on the Rhode Island -- Massachusetts boundary line
-
-to the North Smithfield -- Woonsocket boundary line; thence southerly and westerly on the North
-
-Smithfield -- Woonsocket boundary line to railroad tracks; thence northeasterly on railroad tracks
-
-to Olo St; thence easterly on Olo St to Center St; thence southerly on Center St to South St; thence
-
-southeasterly on South St to S Main St; thence northeasterly on S Main St to the Blackstone River;
-
-thence easterly and northeasterly on the Blackstone River to Court St; thence southeasterly on Court
-
-St to Hamlet Ave; thence easterly on Hamlet Ave to Cumberland St; thence northwesterly on
-
-Cumberland St to Cass Ave; thence easterly on Cass Ave to Dulude Ave; thence northerly on
-
-Dulude Ave to census block 440070183001006; thence easterly on the boundary line between
-
-census blocks 440070183001017 -- 440070183001006 and 440070183001017 --
-
-440070183001005 to Heroux Ave; thence northerly on Heroux Ave to Elm St; thence westerly and
-
-northwesterly on Elm St to E School St; thence westerly on E School St to Rathbun St; thence
-
-northerly on Rathbun St to the point of origin.
-
-The forty-ninth representative district shall also consist of all of that part of the town of
-
-North Smithfield bounded by a line beginning at the Rhode Island -- Massachusetts boundary line
-
-and Saint Paul St; thence southwesterly on Saint Paul St to Great Rd; thence southeasterly on Great
-
-Rd to the North Smithfield -- Woonsocket boundary line; thence northerly on the North Smithfield
-
--- Woonsocket boundary line to the Rhode Island -- Massachusetts boundary line; thence westerly
-
-on the Rhode Island -- Massachusetts boundary line to the point of origin.
-
-Fiftieth district : The fiftieth representative district shall consist of all of that part of the
-
-city of Woonsocket bounded by a line beginning at the intersection of the Woonsocket --
-
-Cumberland boundary line and Mendon Rd; thence northwesterly on Mendon Rd to Cumberland
-
-Hill Rd; thence northwesterly on Cumberland Hill Rd to Hamlet Ave; thence westerly on Hamlet
-
-Ave to Court St; thence westerly on Court St to the Blackstone River; thence southerly and westerly
-
-on the Blackstone River to S Main St; thence southwesterly on S Main St to South St; thence
-
-northwesterly on South St to Center St; thence northerly on Center St to Olo St; thence westerly on
-
-Olo St to railroad tracks; thence southwesterly on railroad tracks to the North Smithfield --
-
-Woonsocket boundary line; thence southeasterly on the North Smithfield -- Woonsocket boundary
-
-line to the Woonsocket -- Cumberland boundary line; thence northeasterly on the on the
-
-Woonsocket -- Cumberland boundary line to the point of origin.
-
-Fifty-first district : The fifty-first representative district shall consist of all of that part of
-
-the city of Woonsocket bounded by a line beginning at the Rhode Island -- Massachusetts boundary
-
-line and Rathbun St; thence southerly on Rathbun St to East School St; thence easterly on East
-
-School St to Elm St; thence southeasterly on Elm St to Heroux Ave; thence southerly on Heroux
-
-Ave to census block 440070183001017; thence westerly on the boundary line between census
-
-blocks 440070183001017 -- 440070183001006 and 440070183001017 -- 440070183001005 to
-
-Dulude Ave; thence southerly on Dulude Ave to Cass Ave; thence westerly on Cass Ave to
-
-Cumberland St; thence southerly on Cumberland St to Cumberland Hill Rd; thence southeasterly
-
-on Cumberland Hill Rd to the Woonsocket -- Cumberland boundary line; thence northeasterly on
-
-the Woonsocket -- Cumberland boundary line to the Rhode Island -- Massachusetts boundary line;
-
-thence westerly on the Rhode Island -- Massachusetts boundary line to the point of origin.
-
-The fifty-first representative district shall also consist of all of that part of the town of
-
-Cumberland bounded by a line beginning at the Rhode Island -- Massachusetts boundary line and
-
-the Woonsocket -- Cumberland boundary line; thence southwesterly on the Woonsocket --
-
-Cumberland boundary line to the utility right of way; thence southeasterly on the utility right of
-
-way to W Wrentham Rd; thence northerly on W Wrentham Rd to Pine Swamp Rd; thence easterly
-
-on Pine Swamp Rd to Little St; thence northerly on Little St to Grants Mill Rd; thence easterly on
-
-Grants Mill Rd to Cook Rd; thence northeasterly on Cook Rd to the Rhode Island -- Massachusetts
-
-boundary line; thence westerly on the Rhode Island -- Massachusetts boundary line to the point of
-
-origin.
-
-Fifty-second district : The fifty-second representative district shall consist of all of that
-
-part of the town of Cumberland bounded by a line beginning at the Rhode Island -- Massachusetts
-
-boundary line and Dexter St; thence westerly on Dexter St to High St; thence northerly on High St
-
-to Diamond Hill Rd; thence northerly on Diamond Hill Rd to I-295; thence westerly on I-295 to
-
-the utility right of way; thence northwesterly on the utility right of way to Pound Rd; thence easterly
-
-on Pound Rd to Little Pond County Rd; thence northerly on Little Pond County Rd to Nate Whipple
-
-Highway; thence westerly on Nate Whipple Highway to Mendon Rd; thence northerly on Mendon
-
-Rd to W Wrentham Rd; thence northerly on W Wrentham Rd to Pine Swamp Rd; thence easterly
-
-on Pine Swamp Rd to Little St; thence northerly on Little St to Grants Mill Rd; thence easterly on
-
-Grants Mill Rd to Cook Rd; thence northerly on Cook Rd to the Rhode Island -- Massachusetts
-
-boundary line; thence easterly and southerly on the Rhode Island -- Massachusetts boundary line
-
-to the point of origin.
-
-Fifty-third district : The fifty-third representative district shall consist of all of that part of
-
-the town of Glocester bounded by a line beginning at the Glocester -- Scituate boundary line and
-
-Sawmill Rd; thence northerly on Sawmill Rd to Putnam Pike; thence southeasterly on Putnam Pike
-
-to the Glocester -- Smithfield boundary line; thence southerly on the Glocester -- Smithfield
-
-boundary line to the Glocester -- Scituate boundary line; thence westerly on the Glocester --
-
-Scituate boundary line to the point of origin.
-
-The fifty-third representative district shall also consist of all of that part of the town of
-
-Smithfield bounded by a line beginning at the Glocester -- Smithfield boundary line and Smith
-
-Ave; thence northeasterly on Smith Ave to Putnam Pike; thence easterly on Putnam Pike to I-295;
-
-thence northerly on I-295 to Douglas Pike; thence southeasterly on Douglas Pike to Limerock Rd;
-
-thence northeasterly on Limerock Rd to the Smithfield -- Lincoln boundary line; thence northerly
-
-on the Smithfield -- Lincoln boundary line to the North Smithfield -- Smithfield boundary line;
-
-thence westerly on the North Smithfield -- Smithfield boundary line to line to the Glocester --
-
-Smithfield boundary line; thence southerly on the Glocester -- Smithfield boundary line point of
-
-origin.
-
-Fifty-fourth district : The fifty-fourth representative district shall also consist of all of that
-
-part of the town of North Providence bounded by a line beginning at the North Providence --
-
-Providence boundary line and Hillside Dr; thence westerly on Hillside Dr to Longwood Ave; thence
-
-northwesterly on Longwood Ave to Woodbine St; thence northerly on Woodbine St to Sherman
-
-Ave; thence westerly on Sherman Ave to High Service Ave; thence northerly on High Service Ave
-
-to Superior View Blvd; thence westerly on Superior View Blvd to Lookout Ave; thence southerly
-
-on Lookout Ave to Smith St; thence southeasterly on Smith St to Homewood Ave; thence southerly
-
-on Homewood Ave to Olney Ave; thence westerly on Olney Ave to Belcourt Ave; thence southerly
-
-on Belcourt Ave to the northern boundary line of Rhode Island College; thence westerly on the
-
-northern boundary line of Rhode Island College to Fruit Hill Ave; thence southwesterly on Fruit
-
-Hill Ave to Lyman Ave; thence westerly on Lyman Ave to Woonasquatucket Ave; thence
-
-northwesterly on Woonasquatucket Ave to Testa Dr; thence westerly on Testa Dr and its extension
-
-to the Johnston -- North Providence boundary line; thence northwesterly on the Johnston -- North
-
-Providence boundary line to the Smithfield -- North Providence boundary line; thence northeasterly
-
-on the Smithfield -- North Providence boundary line to the Lincoln -- North Providence boundary
-
-line; thence northeasterly on the Lincoln -- North Providence boundary line to Douglas Ave; thence
-
-southeasterly on Douglas Ave to Wenscott Ln; thence southwesterly on Wenscott Ln to Meadow
-
-View Blvd; thence easterly and southwesterly on Meadow View Blvd to Rayna Rd; thence
-
-southerly on Rayna Rd to Smithfield Rd; thence southeasterly on Smithfield Rd to the North
-
-Providence -- Providence boundary line; thence westerly on the North Providence -- Providence
-
-boundary line to the point of origin.
-
-Fifty-fifth district : The fifty-fifth representative district shall consist of all of that part of
-
-the town of North Providence bounded by a line beginning at the Lincoln -- North Providence
-
-boundary line and Douglas Ave; thence southeasterly on Douglas Ave to Wenscott Ln; thence
-
-southwesterly on Wenscott Ln to Meadow View Blvd; thence easterly and southwesterly on
-
-Meadow View Blvd to Rayna Rd; thence southerly on Rayna Rd to Smithfield Rd; thence
-
-southeasterly on Smithfield Rd to the North Providence -- Providence boundary line; thence
-
-northeasterly on the North Providence boundary line to the North Providence -- Pawtucket
-
-boundary line; thence northerly on North Providence -- Pawtucket boundary line to the Lincoln --
-
-North Providence boundary line; thence westerly on the Lincoln -- North Providence boundary line
-
-to the point of origin.
-
-Fifty-sixth district : The fifty-sixth representative district shall consist of all of that part of
-
-the city of Central Falls bounded by a line beginning at the Central Falls -- Pawtucket boundary
-
-line and Roosevelt Ave; thence southerly on Roosevelt Ave to Charles St; thence westerly on
-
-Charles St to Sacred Heart Ave; thence westerly on Sacred Heart Ave to Railroad St; thence
-
-northerly on Railroad St to Foundry St; thence westerly on Foundry St to Broad St; thence northerly
-
-on Broad St to Cowden St; thence westerly on Cowden St to Washington St; thence northwesterly
-
-on Washington St to Hunt St; thence southwesterly on Hunt St to W Hunt St; thence westerly on
-
-W Hunt St to Lonsdale Ave; thence southerly on Lonsdale Ave to Cleveland St; thence westerly
-
-on Cleveland St to the Central Falls -- Lincoln boundary line; thence southerly on the Central Falls
-
--- Lincoln boundary line to the Central Falls -- Pawtucket boundary line; thence easterly and
-
-northerly on the Central Falls -- Pawtucket boundary line to the point of origin.
-
-Fifty-seventh district : The fifty-seventh representative district shall consist of all of that
-
-part of the town of Cumberland bounded by a line beginning at the Rhode Island -- Massachusetts
-
-boundary line and Dexter St; thence westerly on Dexter St to High St; thence northerly on High St
-
-to Diamond Hill Rd; thence northerly on Diamond Hill Rd to I-295; thence westerly on I-295 to
-
-the utility right of way; thence southeasterly on the utility right of way to census block
-
-440070114051005; thence westerly and southerly on the boundary line between census blocks
-
-440070114051005 -- 440070114051004 and 440070114051005 -- 440070114051006 to Angell
-
-Rd; thence southwesterly on Angell Rd to Mendon Rd; thence northerly on Mendon Rd to George
-
-Washington Highway; thence westerly on George Washington Highway to the Lincoln --
-
-Cumberland boundary line; thence southeasterly on the Lincoln -- Cumberland boundary line to
-
-the Cumberland -- Central Falls boundary line; thence easterly and southerly on the Cumberland -
-
-- Central Falls boundary line to the Rhode Island -- Massachusetts boundary line; thence northerly
-
-on the Rhode Island -- Massachusetts boundary line to the point of origin.
-
-The fifty-seventh representative district shall also consist of all of that part of the city of
-
-Central Falls bounded by a line beginning at the Central Falls -- Pawtucket boundary line and the
-
-Amtrak RR; thence southwesterly on the Amtrak RR to High St; thence northerly on High St to
-
-Blackstone St; thence westerly on Blackstone St to Broad St; thence northerly on Broad St to
-
-Cottage St; thence westerly on Cottage St to Hunt St; thence southwesterly on Hunt St to W Hunt
-
-St; thence southwesterly on W Hunt St to Lonsdale Ave; thence southerly on Lonsdale Ave to
-
-Cleveland St; thence westerly on Cleveland St to the Central Falls -- Lincoln boundary line; thence
-
-northerly and easterly on the Central Falls -- Lincoln boundary line to the Cumberland -- Central
-
-Falls boundary line; thence easterly and southerly on the Cumberland -- Central Falls boundary line
-
-to the Central Falls -- Pawtucket boundary line; thence southerly on the Central Falls -- Pawtucket
-
-boundary line to the point of origin.
-
-Fifty-eighth district : The fifty-eighth representative district shall consist of all of that part
-
-of the city of Pawtucket bounded by a line beginning at the Lincoln -- Pawtucket boundary line and
-
-Smithfield Ave; thence southerly on Smithfield Ave to Chandler Ave; thence easterly on Chandler
-
-Ave to Fairlawn Ave; thence southerly on Fairlawn Ave to Mineral Spring Ave; thence easterly on
-
-Mineral Spring Ave to the Moshassuck River; thence northerly on the Moshassuck River to the
-
-Lincoln -- Pawtucket boundary line; thence easterly on the Lincoln -- Pawtucket boundary line to
-
-the Central Falls -- Pawtucket boundary line; thence easterly on the Central Falls -- Pawtucket
-
-boundary line to the Blackstone River; thence southerly on the Blackstone River to I-95; thence
-
-westerly on I-95 to George St; thence northerly on George St to Church St; thence westerly on
-
-Church St; to Mineral Spring Ave; thence westerly on Mineral Spring Ave to Lonsdale Ave; thence
-
-southerly on Lonsdale Ave to Thurston St; thence southwesterly on Thurston St to I-95; thence
-
-southwesterly on I-95 to the Pawtucket -- Providence boundary line; thence westerly on the
-
-Pawtucket -- Providence boundary line to the Pawtucket -- North Providence boundary line; thence
-
-northerly on the Pawtucket -- North Providence boundary line to the Lincoln -- Pawtucket boundary
-
-line; thence easterly on the Lincoln -- Pawtucket boundary line to the point of origin.
-
-Fifty-ninth district : The fifty-ninth representative district shall consist of all of that part
-
-of the city of Pawtucket bounded by a line beginning at the intersection of Pawtucket -- Providence
-
-boundary line and I-95; thence easterly on the Pawtucket -- Providence boundary line to the
-
-Seekonk River; thence northerly on the Seekonk River to I-95; thence westerly on I-95 to George
-
-St; thence northerly on George St to Church St; thence westerly on Church St to Mineral Spring
-
-Ave; thence westerly on Mineral Spring Ave to Lonsdale Ave; thence southerly on Lonsdale Ave
-
-to Thurston St; thence southwesterly on Thurston St to I-95; thence southwesterly on I-95 to the
-
-point of origin.
-
-Sixtieth district : The sixtieth representative district shall consist of all of that part of the
-
-city of Pawtucket bounded by a line beginning at the Rhode Island -- Massachusetts boundary line
-
-and Newport Ave; thence southerly on Newport Ave to Cottage St; thence southwesterly on
-
-Cottage St to Mendon Ave; thence southerly on Mendon Ave to Central Ave; thence easterly on
-
-Central Ave to York Ave; thence southerly on York Ave to Armistice Blvd; thence westerly on
-
-Armistice Blvd to George Bennett Hwy; thence northerly on George Bennett Hwy to Central Ave;
-
-thence southwesterly on Central Ave to Cottage St; thence southwesterly on Cottage St to Exchange
-
-St; thence westerly on Exchange St to Broadway; thence southwesterly on Broadway to the
-
-Blackstone River; thence northerly on the Blackstone River to the Central Falls -- Pawtucket
-
-boundary line; thence northerly on the Central Falls -- Pawtucket boundary line to the Rhode Island
-
--- Massachusetts boundary line; thence easterly on the Rhode Island -- Massachusetts boundary
-
-line to the point of origin.
-
-The sixtieth representative district shall also consist of all of that part of the city of Central
-
-Falls bounded by a line beginning at the Central Falls -- Pawtucket boundary line and the Amtrak
-
-RR; thence southwesterly on the Amtrak RR to High St; thence northerly on High St to Blackstone
-
-St; thence westerly on Blackstone St to Broad St; thence northerly on Broad St to Cottage St; thence
-
-westerly on Cottage St to Hunt St; thence southwesterly on Hunt St to Washington St; thence
-
-southeasterly on Washington St to Cowden St; thence easterly on Cowden St to Broad St; thence
-
-southerly on Broad St to Foundry St; thence easterly on Foundry St to Railroad St; thence southerly
-
-on Railroad St to Sacred Heart Ave; thence easterly on Sacred Heart Ave to Charles St; thence
-
-easterly on Charles St to Roosevelt Ave; thence northerly on Roosevelt Ave to the Central Falls --
-
-Pawtucket boundary line; thence northerly on the Central Falls -- Pawtucket boundary line to the
-
-point of origin.
-
-Sixty-first district : The sixty-first representative district shall consist of all of that part of
-
-the city of Pawtucket bounded by a line beginning at the Rhode Island -- Massachusetts boundary
-
-line and Newport Ave; thence southerly on Newport Ave to Cottage St; thence southwesterly on
-
-Cottage St to Mendon Ave; thence southerly on Mendon Ave to Central Ave; thence easterly on
-
-Central Ave to York Ave; thence southerly on York Ave to Balch St; thence easterly on Balch St
-
-to Burgess Ave; thence northerly on Burgess Ave to Empire St; thence easterly on Empire St to
-
-Bloomfield St; thence southerly on Bloomfield St to Federal St; thence easterly on Federal St to
-
-Gates St; thence easterly on Gates St to Oswald St; thence northerly on Oswald St to Armistice
-
-Blvd; thence southeasterly on Armistice Blvd to the Rhode Island -- Massachusetts boundary line;
-
-thence northerly and westerly on the Rhode Island -- Massachusetts boundary line to the point of
-
-origin.
-
-Sixty-second district : The sixty-second representative district shall consist of all of that
-
-part of the city of Pawtucket bounded by a line beginning at I-95 and Prospect St; thence
-
-southeasterly on Prospect St to census block 440070171003019 and the utility right of way; thence
-
-northeasterly on the utility right of way to the railroad tracks; thence southerly on the railroad tracks
-
-to the Pawtucket -- East Providence boundary line; thence easterly on the Pawtucket -- East
-
-Providence boundary line to Ten Mile River; thence northerly on the Ten Mile River to Armistice
-
-Blvd; thence northwesterly on Armistice Blvd to Oswald St; thence southerly on Oswald St to
-
-Gates St; thence westerly on Gates St to Federal St; thence westerly on Federal St to Bloomfield
-
-St; thence northerly on Bloomfield St to Empire St; thence westerly on Empire St to Burgess Ave;
-
-thence southerly on Burgess Ave to Balch St; thence westerly on Balch St to York Ave; thence
-
-northerly on York Ave to Armistice Blvd; thence westerly on Armistice Blvd to George Bennett
-
-Hwy; thence northerly on George Bennett Hwy to Central Ave; thence southwesterly on Central
-
-Ave to Cottage St; thence southwesterly on Cottage St to Exchange St; thence westerly on
-
-Exchange St to Broadway; thence southwesterly on Broadway to the Blackstone River; thence
-
-southerly on the Blackstone River and the Seekonk River to I-95; thence northeasterly on I-95 to
-
-the point of origin.
-
-Sixty-third district : The sixty-third representative district shall consist of all of that part
-
-of the city of East Providence bounded by a line beginning at the Rhode Island -- Massachusetts
-
-boundary line and I-195; thence westerly on I-195 to Broadway; thence northerly on Broadway to
-
-N Broadway; thence northerly on N Broadway to Central Ave; thence northwesterly on Central
-
-Ave to Massasoit Ave; thence northeasterly on Massasoit Ave to Dexter Rd; thence northwesterly
-
-on Dexter Rd to the railroad tracks; thence northeasterly on the railroad tracks to Omega Pond;
-
-thence northwesterly on Omega Pond to the New York New Haven and Hartford RR; thence
-
-northerly on the New York New Haven and Hartford RR to the Pawtucket -- East Providence
-
-boundary line; thence easterly on the Pawtucket -- East Providence boundary line to the Rhode
-
-Island -- Massachusetts boundary line; thence southerly on the Rhode Island -- Massachusetts
-
-boundary line to the point of origin.
-
-The sixty-third representative district shall also consist of all of that part of the city of
-
-Pawtucket bounded by a line beginning at the Rhode Island -- Massachusetts boundary line and the
-
-Pawtucket -- East Providence boundary line; thence westerly on the Pawtucket -- East Providence
-
-boundary line to Ten Mile River; thence northerly on the Ten Mile River to Armistice Blvd; thence
-
-southeasterly on Armistice Blvd to the Rhode Island -- Massachusetts boundary line; thence
-
-southerly on the Rhode Island -- Massachusetts boundary line to the point of origin.
-
-Sixty-fourth district : The sixty-fourth representative district shall consist of all of the part
-
-of the city of East Providence bounded by a line beginning at Veterans Memorial Pkwy and S
-
-Broadway; thence northerly on S Broadway to Martin St; thence easterly on Martin St to Maxfield
-
-Ave; thence southerly on Maxfield Ave to Hazard Ave; thence easterly on Hazard Ave to Pawtucket
-
-Ave; thence northerly on Pawtucket Ave to I-195; thence westerly on I-195 to Broadway; thence
-
-northerly on Broadway to N Broadway; thence northerly on N Broadway to Central Ave; thence
-
-northwesterly on Central Ave to Massasoit Ave; thence northeasterly on Massasoit Ave to Dexter
-
-Rd; thence northwesterly on Dexter Rd to the railroad tracks; thence northeasterly on the railroad
-
-tracks to Omega Pond; thence northwesterly on Omega Pond to New York New Haven and
-
-Hartford RR; thence northerly on the New York New Haven and Hartford RR to the Pawtucket --
-
-East Providence boundary line; thence westerly on the Pawtucket -- East Providence boundary line
-
-to the Seekonk River; thence southerly on the Seekonk River to the Providence -- East Providence
-
-boundary line; thence southerly on the Providence -- East Providence boundary line to the line
-
-extending from Watchemoket Cove; thence northerly on the line extending from Watchemoket
-
-Cove to Veterans Memorial Pkwy; thence southeasterly on Veterans Memorial Pkwy to the point
-
-of origin.
-
-The sixty-fourth representative district shall also consist of all of that part of the city of
-
-Pawtucket bounded by a line beginning at I-95 and Prospect St; thence southeasterly on Prospect
-
-St to census block 440070171003019 and the utility right of way; thence northeasterly on the utility
-
-right of way to the railroad tracks; thence southerly on the railroad tracks to the Pawtucket -- East
-
-Providence Boundary line; thence westerly on the Pawtucket -- East Providence boundary line to
-
-the Seekonk River; thence northerly on the Seekonk River to I-95; thence northeasterly on I-95 to
-
-the point of origin.
-
-Sixty-fifth district : The sixty-fifth representative district shall consist of all of the part of
-
-the city of East Providence bounded by a line beginning at Veterans Memorial Pkwy and S
-
-Broadway; thence northeasterly on S Broadway to Martin St; thence easterly on Martin St to
-
-Maxfield Ave; thence southerly on Maxfield Ave to Hazard Ave; thence easterly on Hazard Ave
-
-to Pawtucket Ave; thence northerly on Pawtucket Ave to I-195; thence easterly on I-195 to the
-
-Rhode Island -- Massachusetts boundary line; thence southerly on the Rhode Island --
-
-Massachusetts boundary line to Mink St; thence southerly on Mink St to Wampanoag Trl; thence
-
-southerly on Wampanoag Trl to Socony Rd; thence westerly on Socony Rd to census block
-
-440070105024012; thence southwesterly on the eastern boundary line of census block
-
-440070105024012 to census block 440070105024016; thence southerly on the western boundary
-
-line of census block 440070105024016 to Willett Ave; thence southeasterly on Willett Ave to
-
-Crescent View Ave; thence southwesterly on Crescent View Ave to Bullocks Cove; thence
-
-southerly on the shoreline to the East Providence -- Barrington boundary line; thence southerly on
-
-the East Providence -- Barrington boundary line to the Warwick -- East Providence boundary line;
-
-thence northerly on the Warwick -- East Providence boundary line to the Cranston -- East
-
-Providence boundary line; thence northerly on the Cranston -- East Providence boundary line to
-
-the Providence -- East Providence boundary line; thence northerly on the Providence -- East
-
-Providence boundary line to the line extending from Watchemoket Cove; thence northerly on the
-
-line extending from Watchemoket Cove to Veterans Memorial Pkwy; thence southeasterly on
-
-Veterans Memorial Pkwy to the point of origin.
-
-Sixty-sixth district : The sixty-sixth representative district shall consist of all of that part
-
-of the town of Barrington bounded by a line beginning at Hundred Acre Cove and the East
-
-Providence -- Barrington boundary line; thence southwesterly on the East Providence -- Barrington
-
-boundary line to the East Providence -- Barrington -- Warwick boundary line; thence southeasterly
-
-on the Barrington -- Warwick boundary line to Nayatt Point Lighthouse; thence easterly on the
-
-shoreline to the line extending from Watson Ave; thence northerly on the line extending from
-
-Watson Ave to Watson Ave; thence northerly on Watson Ave to Nayatt Rd; thence easterly on
-
-Nayatt Rd to Rumstick Rd; thence southerly on Rumstick Rd to Ferry Ln; thence easterly on Ferry
-
-Ln to Owings Stone Rd; thence northerly on Owings Stone Rd to Mathewson Ln; thence northerly
-
-on Mathewson Ln to Mathewson Rd; thence northerly on Mathewson Rd to County Rd; thence
-
-northwesterly on County Rd to Maple Ave; thence westerly on Maple Ave to Centennial Ave;
-
-thence northerly on Centennial Ave to Foote St; thence easterly on Foote St to Princes Hill Ave;
-
-thence northerly on Princes Hill Ave to County Rd; thence northwesterly on County Rd to
-
-Massasoit Ave; thence easterly on Massasoit Ave to the Barrington River; thence northwesterly on
-
-the Barrington River to Hundred Acre Cove; thence northerly on Hundred Acre Cove to the point
-
-of origin.
-
-The sixty-sixth representative district shall also consist of all of the part of the city of East
-
-Providence bounded by a line beginning at the intersection of the East Providence -- Barrington
-
-boundary line and the Rhode Island -- Massachusetts boundary line; thence northerly on the Rhode
-
-Island -- Massachusetts boundary line to Mink St; thence southerly on Mink St to Wampanoag Trl;
-
-thence southerly on Wampanoag Trl to Socony Rd; thence westerly on Socony Rd to census block
-
-440070105024012; thence southwesterly on the eastern boundary line of census block
-
-440070105024012 to census block 440070105024016; thence southerly on the western boundary
-
-line of census block 440070105024016 to Willett Ave; thence southeasterly on Willett Ave to
-
-Crescent View Ave; thence southwesterly on Crescent View Ave to Bullocks Cove; thence
-
-southerly on the shoreline to the East Providence -- Barrington boundary line; thence northeasterly
-
-on the East Providence -- Barrington boundary line to the point of origin.
-
-Sixty-seventh district : The sixty-seventh representative district shall consist of all of that
-
-part of the town of Barrington bounded by a line beginning at Hundred Acre Cove and the East
-
-Providence -- Barrington boundary line; thence northeasterly on the East Providence -- Barrington
-
-boundary line to the Rhode Island -- Massachusetts boundary line; thence southeasterly on the
-
-Rhode Island -- Massachusetts boundary line to the Barrington -- Warren boundary line; thence
-
-southerly on the Barrington -- Warren boundary line to Rumstick Point; thence northwesterly on
-
-the shoreline to the line extending from Watson Ave; thence northerly on line extending from
-
-Watson Ave to Watson Ave; thence northerly on Watson Ave to Nayatt Rd; thence easterly on
-
-Nayatt Rd to Rumstick Rd; thence southerly on Rumstick Rd to Ferry Ln; thence easterly on Ferry
-
-Ln to Owings Stone Rd; thence northerly on Owings Stone Rd to Mathewson Ln; thence northerly
-
-on Mathewson Ln to Mathewson Rd; thence northerly on Mathewson Rd to County Rd; thence
-
-northwesterly on County Rd to Maple Ave; thence westerly on Maple Ave to Centennial Ave;
-
-thence northerly on Centennial Ave to Foote St; thence easterly on Foote St to Princes Hill Ave;
-
-thence northerly on Princes Hill Ave to County Rd; thence northwesterly on County Rd to
-
-Massasoit Ave; thence easterly on Massasoit Ave to the Barrington River; thence northwesterly on
-
-the Barrington River to Hundred Acre Cove; thence northerly on Hundred Acre Cove to the point
-
-of origin.
-
-The sixty-seventh representative district shall also consist of all of that part of the town of
-
-Warren bounded by a line beginning at Child St and Metacom Ave; thence southerly on Metacom
-
-Ave to Patterson Ave; thence easterly on Patterson Ave and it's extension to the Kickemuit River;
-
-thence southerly on the Kickemuit River to the Warren -- Bristol boundary line; thence
-
-southeasterly on the Warren -- Bristol boundary line to the Warren -- Tiverton boundary line; thence
-
-northerly on the Warren -- Tiverton boundary line to the Rhode Island -- Massachusetts boundary
-
-line; thence northwesterly on the Rhode Island -- Massachusetts boundary line to the Barrington --
-
-Warren boundary line; thence southerly on the Barrington -- Warren line to Main St; thence
-
-southeasterly on Main St to Water St; thence southerly on Water St to Miller St; thence easterly on
-
-Miller St to Main St; thence southerly on Main St to Child St; thence easterly on Child St to the
-
-point of origin.
-
-Sixty-eighth district : The sixty-eighth representative district shall consist of all of that part
-
-of the town of Bristol bounded by a line beginning at Michael Dr and Metacom Ave; thence
-
-southerly on Metacom Ave to Chestnut St; thence westerly on Chestnut St to Sherry Ave; thence
-
-southerly on Sherry Ave to Perry St; thence westerly on Perry St to Thompson Ave; thence
-
-southerly on Thompson Ave to Bay View Ave; thence westerly on Bay View Ave to Wood St;
-
-thence southerly on Wood St to State St; thence westerly on State St and its extension to Bristol
-
-Harbor; thence southerly on Bristol Harbor to the Bristol -- Portsmouth boundary line; thence
-
-westerly and northerly on the Bristol -- Portsmouth boundary line to the Barrington -- Bristol
-
-boundary line; thence northeasterly on the Barrington -- Bristol boundary line to the Warren --
-
-Bristol boundary line; thence easterly and southerly on the Warren -- Bristol boundary line to
-
-census block 440010309011011 and the line extending from Smith St; thence northerly and
-
-westerly on the northern boundary line of census block 440010309011011 to Christopher Dr;
-
-thence southerly on Christopher Dr to Michael Dr; thence westerly on Michael Dr to the point of
-
-origin.
-
-The sixty-eighth representative district shall also consist of all of that part of the town of
-
-Warren bounded by a line beginning at the intersection of Child St and the Kickemuit River; thence
-
-southerly on the Kickemuit River to the Warren -- Bristol boundary line; thence westerly on the
-
-Warren -- Bristol boundary line to the Barrington -- Warren -- Bristol boundary line; thence
-
-northerly on the Barrington -- Warren boundary line to Main St; thence southeasterly on Main St
-
-to Water St; thence southerly on Water St to Miller St; thence easterly on Miller St to Main St;
-
-thence southerly on Main St to Child St; thence easterly on Child St to the point of origin.
-
-Sixty-ninth district : The sixty-ninth representative district shall consist of all of that part
-
-of the town of Bristol bounded by a line beginning at Michael Dr and Metacom Ave; thence
-
-southerly on Metacom Ave to Chestnut St; thence westerly on Chestnut St to Sherry Ave; thence
-
-southerly on Sherry Ave to Perry St; thence westerly on Perry St to Thompson Ave; thence
-
-southerly on Thompson Ave to Bay View Ave; thence westerly on Bay View Ave to Wood St;
-
-thence southerly on Wood St to State St; thence westerly on State St and its extension to Bristol
-
-Harbor; thence southerly on Bristol Harbor to the Bristol -- Portsmouth boundary line; thence
-
-easterly on the Bristol -- Portsmouth boundary line to the Bristol -- Tiverton boundary line; thence
-
-northeasterly on the Bristol -- Tiverton boundary line to the Bristol -- Warren boundary line; thence
-
-northwesterly on the Bristol -- Warren boundary line to census block 440010309011000 and the
-
-line extending from Smith St; thence northerly and westerly on the northern boundary line of census
-
-block 440010309011011 to Christopher Dr; thence southerly on Christopher Dr to Michael Dr;
-
-thence westerly on Michael Dr point of origin.
-
-The sixty-ninth representative district shall also consist of all of that part of Portsmouth
-
-known as Prudence Island; Patience Island; Hog Island; Hope Island; Gooseberry Island; Dyer
-
-Island and Despair Island.
-
-Seventieth district : The seventieth representative district shall consist of all of that part of
-
-the town of Tiverton bounded by a line beginning at the Rhode Island -- Massachusetts boundary
-
-line and State Route 24; thence easterly and southerly on the Rhode Island -- Massachusetts
-
-boundary line to Narrow Ave; thence westerly on Narrow Ave to Crandall Rd; thence southerly on
-
-Crandall Rd to census block 440050417022006; thence southwesterly on the northern boundary
-
-lines of census blocks 440050417022006 and 440050417022005 to Lake Rd; thence southerly on
-
-Lake Rd to East Rd; thence westerly on East Rd to Puncatest Neck Rd; thence westerly on Puncatest
-
-Neck Rd to Seapowet Ave; thence northerly on Seapowet Ave to Inlet Dr; thence northerly on Inlet
-
-Dr and its extension to the Sakonnet River and the Portsmouth -- Tiverton boundary line; thence
-
-northerly on the Portsmouth -- Tiverton boundary line to the Warren -- Tiverton boundary line;
-
-thence northerly on the Warren -- Tiverton boundary line to the Rhode Island -- Massachusetts
-
-boundary line; thence southeasterly on the Rhode Island -- Massachusetts boundary line to the point
-
-of origin.
-
-Seventy-first district : The seventy-first representative district shall consist of all of that
-
-part of the town of Portsmouth bounded by a line beginning at E Main Rd and Hedly St; thence
-
-westerly on Hedly St to W Main Rd; thence southerly on W Main Rd to King Charles Dr; thence
-
-northwesterly on King Charles Dr to Thayer Dr; thence northerly on Thayer Dr to census block
-
-440050401053023; thence westerly between census blocks 440050401053023 --
-
-440050401053028 to railroad tracks; thence southerly along railroad tracks to census block
-
-440050401041002; thence westerly between census blocks 440050401041002 --
-
-440050401053022 extending to the shoreline; thence northerly along the shoreline to the Mount
-
-Hope Bridge; thence westerly on the Mount Hope Bridge to the Bristol -- Portsmouth boundary
-
-line; thence northerly on the Bristol -- Portsmouth boundary line to the Portsmouth -- Tiverton
-
-boundary line; thence southeasterly and southerly on the Portsmouth -- Tiverton boundary line to
-
-the line extending from the boundary line between census blocks 440050401023038 --
-
-440050401023039; thence westerly on the southern boundary lines of census blocks
-
-440050401023039, 440050401023045, and 440050401023052 to E Main Rd; thence northerly on
-
-East Main Rd to the point of origin.
-
-The seventy-first representative district shall also consist of all of that part of the town of
-
-Portsmouth known as Gould Island.
-
-The seventy-first representative district shall also consist of all of that part of the town of
-
-Tiverton bounded by a line beginning at the Massachusetts -- Rhode Island boundary line and
-
-Narrow Ave; thence westerly on Narrow Ave to Crandall Rd; thence southerly on Crandall Rd to
-
-census block 440050417022006; thence southwesterly on the northern boundary line of census
-
-blocks 440050417022006 and 440050417022005 to Lake Rd; thence southerly on Lake Rd to East
-
-Rd; thence westerly on  East Rd to Puncatest Neck Rd; thence westerly on Puncatest Neck Rd to
-
-Seapowet Ave; thence northerly on Seapowet Ave to Inlet Dr; thence northerly on Inlet Dr and its
-
-extension to the Sakonnet River and the Portsmouth -- Tiverton boundary line; thence southerly on
-
-the Portsmouth -- Tiverton boundary line to the Tiverton -- Little Compton boundary line; thence
-
-easterly on the Tiverton -- Little Compton boundary line to the Massachusetts -- Rhode Island
-
-boundary line; thence northerly on the Massachusetts -- Rhode Island boundary line to the point of
-
-origin.
-
-The seventy-first representative district shall also consist of all the town of Little Compton.
-
-Seventy-second district : The seventy-second representative district shall consist of all of
-
-that part of the town of Portsmouth bounded by a line beginning at E Main Rd and Hedly St; thence
-
-westerly on Hedly St to W Main Rd; thence southerly on W Main Rd to King Charles Dr; thence
-
-northwesterly on King Charles Dr to Thayer Dr; thence northerly on Thayer Dr to census block
-
-440050401053023; thence westerly on the boundary line between census blocks 440050401053023
-
--- 440050401053028 to the railroad tracks; thence southerly on the railroad tracks to census block
-
-440050401041002; thence westerly on the boundary line between census blocks 440050401041002
-
--- 440050401053022 extending to the shoreline; thence southerly on the shoreline to the
-
-Middletown -- Portsmouth boundary line; thence southeasterly on the Middletown -- Portsmouth
-
-boundary line to the Portsmouth -- Little Compton boundary line; thence northerly on the
-
-Portsmouth -- Little Compton border line to the Portsmouth -- Tiverton boundary line; thence
-
-northerly on the Portsmouth -- Tiverton boundary line to the line extending from the boundary line
-
-between census blocks 440050401023038 -- 440050401023039; thence westerly on the southern
-
-boundary lines of census blocks 440050401023039, 440050401023045, and 440050401023052 to
-
-E Main Rd; thence northerly on E Main Rd to the point of origin.
-
-The seventy-second representative district shall also consist of all of that part of the town
-
-of Middletown bounded by a line beginning at the Portsmouth -- Middletown boundary line and E
-
-Main Rd; thence southwesterly on E Main Rd to Aquidneck Ave; thence southerly on Aquidneck
-
-Ave to Wolcott Ave; thence southerly on Wolcott Ave to Reservoir Rd; thence westerly on
-
-Reservoir Rd and the line extending from the Middletown -- Newport boundary line; thence
-
-southerly on the Middletown -- Newport boundary line to the Atlantic Ocean and the Middletown
-
--- Little Compton boundary line; thence northerly on the Middletown -- Little Compton boundary
-
-line to the Portsmouth -- Middletown boundary line; thence northwesterly on the Portsmouth --
-
-Middletown boundary line to the point of origin.
-
-Seventy-third district : The seventy-third representative district shall consist of all of that
-
-part of the town of Middletown bounded by a line beginning at the Middletown -- Newport
-
-boundary line and the separation between Eastons North Pond and South Pond; thence easterly on
-
-the separation of North and South Pond on the boundary line between census blocks
-
-440050404002039 -- 440050404002038 and 440050404002039 -- 440050404002036 to
-
-Aquidneck Ave; thence northerly on Aquidneck Ave to Reservoir Rd; thence easterly on Reservoir
-
-Rd to Wolcott Ave; thence northerly on Wolcott Ave to Aquidneck Ave; thence northerly on
-
-Aquidneck Ave to census block 440050404002014; thence southwesterly on the unnamed stream
-
-on the boundary line between census blocks 440050404002014 and 440050404002012 to Valley
-
-Rd; thence southerly on Valley Rd to Green End Ave; thence westerly on Green End Ave to Bailey
-
-Brook; thence northerly on Bailey Brook to the point extending from Adelaide Ave; thence
-
-westerly on Adelaide Ave to Boulevard; thence westerly on Boulevard to W Main Rd; thence
-
-northerly on W Main Rd to census block 440050402001013; thence westerly on the boundary line
-
-between census blocks 440050402001012 -- 440050402001013, 440050402001012 --
-
-440050402001001 and 440050402001012 -- 440050402001003 to Lexington St; thence southerly
-
-on Lexington St to Coddington Highway; thence westerly on Coddington Highway to the
-
-Middletown -- Newport boundary line; thence southeasterly on the Middletown -- Newport
-
-boundary line to the point of origin.
-
-The seventy-third representative district shall also consist of all of that part of the city of
-
-Newport bounded by a line beginning at the Newport -- Jamestown boundary line and the Newport
-
-Bridge; thence easterly on the Newport Bridge to State Highway 138; thence easterly on State
-
-Highway 138 to the Conrail RR; thence southerly on the Conrail RR to Van Zandt Ave; thence
-
-easterly on Van Zandt Ave to Tilley Ave; thence southerly on Tilley Ave to Gould St; thence
-
-southerly on Gould St to Broadway; thence northerly on Broadway to Cranston Ave; thence
-
-easterly on Cranston Ave to Kay St; thence northerly on Kay St to Prairie Ave; thence southerly on
-
-Prairie Ave to Ellery Rd; thence easterly on Ellery Rd to Eastons South Pond; thence southerly and
-
-easterly around the shoreline to the Middletown -- Newport boundary line; thence northeasterly on
-
-the Middletown -- Newport boundary line to the Newport -- Jamestown boundary line; thence
-
-southerly on the Newport -- Jamestown boundary line to the point of origin.
-
-The seventy-third representative district shall also consist of all of that part of the city of
-
-Newport known as Coasters Harbor Island (U.S. Naval Station).
-
-Seventy-fourth district : The seventy-fourth representative district shall consist of all of
-
-the town of Jamestown.
-
-The seventy-fourth representative district shall also consist of all of that part of the town
-
-of Middletown bounded by a line beginning at the Portsmouth -- Middletown boundary line and E
-
-Main Rd; thence southerly on E Main Rd to Aquidneck Ave; thence southerly on Aquidneck Ave
-
-to census block 440050404002014; thence southwesterly on the unnamed stream on the western
-
-boundary line of census blocks 440050404002014 and 440050404002012 to Valley Rd; thence
-
-southerly on Valley Rd to Green End Ave; thence westerly on Green End Ave to Bailey Brook;
-
-thence northerly on Bailey Brook to the point extending from Adelaide Ave; thence westerly on
-
-Adelaide Ave to Boulevard; thence westerly on Boulevard to W Main Rd; thence northerly on W
-
-Main Rd to census block 440050402001013; thence westerly on the boundary line between census
-
-blocks 440050402001012 -- 440050402001013, 440050402001012 -- 440050402001001 and
-
-440050402001012 -- 440050402001003 to Lexington St; thence southerly on Lexington St to
-
-Coddington Highway; thence westerly on Coddington Highway to the Middletown -- Newport
-
-boundary line; thence northwesterly on the Middletown -- Newport boundary line to the Jamestown
-
--- Newport boundary line; thence northerly on the Jamestown -- Newport boundary line to the
-
-Portsmouth -- Middletown boundary line; thence southeasterly on the Portsmouth -- Middletown
-
-boundary line to the point of origin.
-
-Seventy-fifth district : The seventy-fifth representative district shall consist of all of that
-
-part of the city of Newport bounded by a line beginning at the Newport -- Jamestown boundary
-
-line and the Newport Bridge; thence easterly on the Newport Bridge to State Highway 138; thence
-
-easterly on State Highway 138 to the Conrail RR; thence southerly on the Conrail RR to Van Zandt
-
-Ave; thence easterly on Van Zandt Ave to Tilley Ave; thence southerly on Tilley Ave to Gould St;
-
-thence southerly on Gould St to Broadway; thence northerly on Broadway to Cranston Ave; thence
-
-easterly on Cranston Ave to Kay St; thence northerly on Kay St to Prairie Ave; thence southerly on
-
-Prairie Ave to Ellery Rd; thence easterly on Ellery Rd to Eastons South Pond; thence southerly and
-
-easterly around the shoreline to the Middletown -- Newport boundary line; thence southerly on the
-
-Middletown -- Newport boundary line to the Atlantic Ocean; thence westerly and southerly on the
-
-Newport boundary line to the Jamestown -- Newport boundary line; thence northerly on the
-
-Jamestown -- Newport boundary line to the point of origin.
-
-22-2-6. Construction of chapter -- Legislative purposes.
-
-This chapter shall be liberally construed to effectuate the purposes of it and to apportion
-
-the state into representative districts in compliance with the requirements of the United States
-
-Constitution. It is intended that the representative districts described in this chapter completely
-
-encompass all the area within the state and contain all the citizens resident in the state. It is further
-
-intended that the apportionment and districting provided for in this chapter results in the creation
-
-of districts containing substantially equal population. It is also intended that no representative
-
-district shall include any of the area included within the description of any other representative
-
-district. If the districts described in this chapter do not carry out the purposes of them because of
-
-patent unintentional omissions, duplications, overlapping areas, erroneous nomenclature, faulty
-
-description of boundary lines, street closings, changes in names of streets or of public places,
-
-alteration of the courses of rivers or streams, the filling in of lands under water, or changes in
-
-shorelines due to accretion, the secretary of state is authorized and empowered to correct the
-
-omissions, overlaps, erroneous nomenclature, or other defects in the description of districts so as
-
-to accomplish the purposes and objectives of this chapter. In making these corrections, the secretary
-
-of state shall be guided by the following standards:
-
-(1) Gaps in the description of any district shall be completed in a manner which results in
-
-a total description of the district in manner consonant with the description of adjacent districts.
-
-(2) Areas included within the descriptions of more than one district shall be allocated to
-
-the district having the lowest population.
-
-(3) Areas not included within the descriptions of any district shall be allocated to the
-
-adjacent district having the lowest population.
-
-SECTION 8. Sections 22-2-3 and 22-2-4 of the General Laws in Chapter 22-2 entitled
-
-"Composition of House of Representatives" are hereby amended to read as follows:
-
-22-2-3. Election duties of local officials.
-
-Wherever in the general laws or in any public law a duty is imposed upon the president of
-
-a city or town council or upon the local board of any city or town or upon a city or town clerk,
-
-sergeant, or constable in connection with the election of a senator or representative, the duty in the
-
-case of a senatorial or representative district comprising parts or the whole of more than one city
-
-or town shall be deemed to be imposed upon the president of the city or town council or local board
-
-or city or town clerk, sergeant, or constable of each or all of the cities or towns in which the
-
-senatorial or representative district shall lie. Wherever in the general laws or in any public law a
-
-duty is imposed upon the city committee, town committee, or ward committee of a political party
-
-in connection with the election of a senator or representative, that duty shall be deemed to be
-
-imposed upon the senatorial or representative district committee of the party as the context shall
-
-require.
-
-22-2-4. Reference to senator or representative from city or town Reference to a
-
-representative from city or town.
-
-Wherever in the general laws or in any public law reference is made to a senator or
-
-representative from any city or town, or to the election of a senator or representative from any city
-
-or town, the reference shall mean and be deemed to refer to a senator or representative from a
-
-senatorial or representative district, or the election of a senator or representative from a senatorial
-
-or representative district, as the context may require.
-
-SECTION 9. The senatorial committees of the senatorial districts and the district
-
-committees of the representative districts in office on the effective date of this act shall not
-
-thereafter exercise any powers of nomination or endorsement of candidates for senator or
-
-representative, except for an election for senator or representative prior to the first Tuesday after
-
-the first Monday in November, 2022, but the chairperson of the state committee of each political
-
-party, forthwith upon passage of this act shall appoint the members of a senatorial district
-
-committee for each senatorial district and the members of a representative district committee for
-
-each representative district. Each of said senatorial district committees shall consist of five (5)
-
-members except that in senatorial districts which include all or parts of two (2) or more cities or
-
-towns, the committee shall consist of seven (7) members. Each of said representative district
-
-committees shall consist of three (3) members, except that in representative districts which include
-
-all or parts of two (2) or more cities and towns, the committee shall consist of five (5) members.
-
-Such district committee members, so appointed, shall hold office until the primary elections in 2022
-
-and thereafter until their successors shall have been duly elected, qualified and organized. Nothing
-
-herein contained shall be construed to vacate the office or terminate the term of office of any state
-
-committee member of any party prior to the party primary election in September, 2022.
-
-SECTION 10. This act shall take effect upon passage; provided, however, that the
-
-provisions hereof shall first be effective in connection with elections to be held on or subsequent
-
-to the first day of September, 2022, and for the purpose of greater clarity, the first election under
-
-the provisions of this act for congress, senator and representative from each of the congressional,
-
-senatorial or representative districts hereby created, shall be held on the Tuesday next after the first
-
-Monday in November, 2022, and the first primary election under the provisions of this act for
-
-nomination of candidates for congress, senate and for representative from each of said
-
-congressional, senatorial and representative district shall be held on the second Tuesday after the
-
-first Monday in September, 2022; provided, however, that if any provision of this act or the
-
-application of such provision to any person or under any circumstances shall be held
-
-unconstitutional or otherwise invalid or inoperative by a decision of any court of competent
-
-jurisdiction, or if any action performed or to be performed under any provision of this act is
-
-restrained or enjoined by any court of competent jurisdiction, the remaining provisions of this act
-
-shall not be deemed to be impaired or affected thereby but shall be deemed to remain in full force
-
-and effect. Any primary or special election held prior to the first day of September, 2022, shall be
-
-conducted under the laws as they existed prior to the passage of this act.
-
-========
-
-LC004405/SUB A
-
-========
+through 7 and Sections 9 through 13 shall take effect upon passage.
