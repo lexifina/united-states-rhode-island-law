@@ -1,0 +1,115 @@
+# Chapter 3 Marine Fisheries Council
+
+§ 20-3-1
+
+#### R.I. Gen. Laws § 20-3-1
+
+§ 20-3-1. Council created — Membership — Compensation.
+
+There is hereby created a marine fisheries council. The council shall be composed of the director of the department of environmental management, or the director’s designee, who shall serve as chairperson, and eight (8) private citizen members. The private citizen members shall be chosen from among those with skill, knowledge, and experience in the commercial fishing industry, the recreational and for-hire fishing industry, and in the conservation and management of fisheries resources and shall be appointed by the governor with the advice and consent of the senate. Three (3) of the private citizen members shall be representatives of the commercial fishing industry; three (3) shall be representatives of the recreational and for-hire fishing industry; and the remaining two (2) shall have skill, knowledge, and experience in the conservation and management of fisheries resources and/or marine biology. The chairperson of the coastal resources management council and the chiefs of the divisions of enforcement and marine fisheries in the department of environmental management shall serve in an advisory capacity to the council. Members of the council shall serve for a term of four (4) years, not to exceed two (2) four-year (4) terms, notwithstanding a partial mid-term appointment. All members of the council shall serve without compensation and shall be reimbursed for their necessary expenses incurred in travel and in the performance of their duties. No person may serve on the council if assessed a criminal or administrative penalty in the past three (3) years for a violation of a marine fisheries law or regulation, including any suspension or revocation of a commercial or recreational fishing license or permit or dealers license, or any fine, donations, probation, imprisonment, or other filing, imposed administratively or by a court of law.
+
+History of Section. P.L. 1981, ch. 197, § 3; P.L. 1985, ch. 190, § 1; P.L. 2001, ch. 304, § 2; P.L. 2002, ch. 47, § 5; P.L. 2017, ch. 191, § 4; P.L. 2017, ch. 242, § 4; P.L. 2023, ch. 281, § 3, effective June 22, 2023; P.L. 2023, ch. 282, § 3, effective June 22, 2023.
+
+---
+
+§ 20-3-2
+
+#### R.I. Gen. Laws § 20-3-2
+
+§ 20-3-2. Powers and duties.
+
+(a) The marine fisheries council shall serve in an advisory capacity only to the state and agencies of the state regarding marine fisheries issues and shall have the power and duty to advise the director of the department of environmental management in the exercise of the director’s authority under this title for the planning, management, and regulation of marine fisheries on matters (except emergency rules adopted pursuant to § 42-35-2.10), including, but not limited to, the following activities:
+
+(1) The manner of taking marine species from the waters of the state;
+
+(2) The legal size limits of marine species to be taken or possessed;
+
+(3) The seasons and hours during which marine species may be taken or possessed;
+
+(4) The numbers or quantities of marine species which may be taken or possessed;
+
+(5) The opening and closing of areas within the coastal waters to the taking of any and all types of marine species; and
+
+(6) Marine fisheries licensing, including commercial, recreational and for-hire, necessary to implement the provisions of chapters 2, 2.1, and 2.2 of this title.
+
+(b) The marine fisheries council shall advise the director in the development of the rulemaking agenda for marine fisheries pursuant to § 42-35-5.1, and shall have the power to initiate rulemaking by petition as provided for by § 42-35-6.
+
+(c) The marine fisheries council shall advise the department regarding development of annual plans for the allocation and use of the funds made available to the department from commercial fishing license fees, tags, permits, and vessel fees as provided in § 20-2-28.2.
+
+(d) The marine fisheries council shall review applications to CRMC for permits to conduct aquaculture, and provide recommendations to CRMC on all such applications, in accordance with § 20-10-5.
+
+(e) The council shall report annually by April 1 of each year to the governor, the speaker of the house, the president of the senate, the chairperson of the house committee on environment and natural resources, the chairperson of the senate committee on environment and agriculture, and to the house oversight committee and the senate committee on government oversight, for the preceding calendar year with regard to:
+
+(1) The advice it has given to state agencies, including specifically the department of environmental management, on marine fisheries issues;
+
+(2) The response it received to the advice it gave;
+
+(3) Any findings or position it may have with regard to the status and/or condition of marine fisheries; and
+
+(4) Any recommendations it may have for maintaining, improving, or changing laws, regulations, or management programs for marine fisheries.
+
+History of Section. P.L. 1981, ch. 197, § 3; P.L. 2001, ch. 304, § 2; P.L. 2004, ch. 359, § 2; P.L. 2023, ch. 281, § 3, effective June 22, 2023; P.L. 2023, ch. 282, § 3, effective June 22, 2023.
+
+---
+
+§ 20-3-3
+
+#### R.I. Gen. Laws § 20-3-3
+
+§ 20-3-3. [Repealed.]
+
+History of Section. P.L. 1981, ch. 197, § 3; repealed by P.L. 2023, ch. 281, § 11, effective June 22, 2023; repealed by P.L. 2023, ch. 282, § 11, effective June 22, 2023.
+
+---
+
+§ 20-3-4
+
+#### R.I. Gen. Laws § 20-3-4
+
+§ 20-3-4. [Repealed.]
+
+History of Section. P.L. 1981, ch. 197, § 3; P.L. 1987, ch. 254, § 2; P.L. 2004, ch. 359, § 2; repealed by P.L. 2023, ch. 281, § 11, effective June 22, 2023; repealed by P.L. 2023, ch. 282, § 11, effective June 22, 2023.
+
+---
+
+§ 20-3-5
+
+#### R.I. Gen. Laws § 20-3-5
+
+§ 20-3-5. Emergencies.
+
+The marine fisheries council may, without requirement of notice of hearing, recommend closure of any or all of the coastal waters of the state to the taking of any or all types of fish, lobsters, and shellfish where it determines that a biological emergency exists that imminently threatens the marine resources of the state subject to the provisions of § 42-35-3(b).
+
+History of Section. P.L. 1981, ch. 197, § 3; P.L. 2004, ch. 359, § 2.
+
+---
+
+§ 20-3-6
+
+#### R.I. Gen. Laws § 20-3-6
+
+§ 20-3-6. [Repealed.]
+
+History of Section. P.L. 1981, ch. 197, § 3; repealed by P.L. 2023, ch. 281, § 11, effective June 22, 2023; repealed by P.L. 2023, ch. 282, § 11, effective June 22, 2023.
+
+---
+
+§ 20-3-7
+
+#### R.I. Gen. Laws § 20-3-7
+
+§ 20-3-7. [Repealed.]
+
+History of Section. P.L. 1982, ch. 30, § 3; P.L. 1983, ch. 86, § 1; P.L. 1998, ch. 435, § 1; repealed by P.L. 2023, ch. 281, § 11, effective June 22, 2023; repealed by P.L. 2023, ch. 282, § 11, effective June 22, 2023.
+
+---
+
+§ 20-3-8
+
+#### R.I. Gen. Laws § 20-3-8
+
+§ 20-3-8. Establishment of advisory committees.
+
+The marine fisheries council may establish any advisory committees or panels that it may deem appropriate to fulfill its responsibilities.
+
+History of Section. P.L. 2023, ch. 281, § 9, effective June 22, 2023; P.L. 2023, ch. 282, § 9, effective June 22, 2023.
