@@ -1,0 +1,221 @@
+# Chapter 10.1 Motor Vehicle Damage Appraisers
+
+§ 27-10.1-1
+
+#### R.I. Gen. Laws § 27-10.1-1
+
+§ 27-10.1-1. Purpose of chapter — Issuance of license — Penalties — Renewal — Revocation or suspension.
+
+(a) The purpose of this chapter is to subject certain individuals to the jurisdiction of the insurance commissioner. The legislature declares that it is concerned with the business of appraising damaged automobiles and to this end authorizes the insurance commissioner to regulate that business. No person shall act as an appraiser for motor vehicle physical damage claims on behalf of any insurance company or firm or corporation engaged in the adjustment or appraisal of motor vehicle claims unless that person has first secured a license from the insurance commissioner and has paid a license fee of one hundred fifty dollars ($150) for each biennial license term or fraction thereof. The license shall be issued only upon the successful passage of the examination that shall be administered at the discretion of the insurance commissioner, but in no event less than quarterly. The commissioner may prescribe reasonable regulations concerning standards for qualifications, suspension, or revocation, and the methods with which licensees conduct their business, in addition to the requirements specifically delineated within this chapter.
+
+(b) Any person who violates any provision of this chapter shall be subject to administrative penalties pursuant to § 42-14-16.
+
+(c) A license shall be renewed upon the payment of the appropriate renewal fee unless a finding is made pursuant to subsection (d) of this section. The fee for the total term of the licensure or renewal shall be paid at the time of initial application or renewal.
+
+(d) Nothing in this section shall be construed to limit the authority of the insurance commissioner to sooner suspend or revoke any license issued pursuant to this chapter. Any action for suspension or revocation of any license shall be in accordance with Administrative Procedures Act, chapter 35 of title 42, upon proof that the license was obtained by fraud or misrepresentation, or that the interests of the insurer or the interests of the public are not properly served under the license, or for cause.
+
+History of Section. P.L. 1973, ch. 241, § 1; P.L. 1979, ch. 174, art. 7, § 4; P.L. 1979, ch. 349, § 6; P.L. 1980, ch. 36, § 1; P.L. 1980, ch. 406, § 7; P.L. 1985, ch. 181, art. 14, § 2; 1987, ch. 166, § 15; P.L. 1988, ch. 350, § 2; P.L. 2004, ch. 595, art. 30, § 10; P.L. 2009, ch. 68, art. 12, § 7; P.L. 2015, ch. 82, § 11; P.L. 2015, ch. 105, § 11.
+
+---
+
+§ 27-10.1-1.1
+
+#### R.I. Gen. Laws § 27-10.1-1.1
+
+§ 27-10.1-1.1. Emergency licenses.
+
+(a) Notwithstanding any of the provisions of this chapter, the commissioner may permit an experienced motor vehicle appraiser to act as a motor vehicle physical damage appraiser in this state without a Rhode Island license if:
+
+(1) The appraiser is either a licensed appraiser in another state that requires a license or regularly appraises motor vehicle damage in another state where such licensing is not required and works for an insurance company authorized to do business in Rhode Island; and
+
+(2) The appraiser is engaged in emergency insurance appraisal work during the period of emergency only, as determined by the commissioner.
+
+(b) The experienced appraiser may work in this state either for an employer who is an appraiser licensed by this state, or for a regular employer of one or more appraisers licensed by this state, or for an insurance company authorized to do business in this state; provided, that the employer or insurer shall furnish to the commissioner a notice, in writing or electronically, promptly after the beginning of any emergency insurance appraisal work. The appraiser may appraise claims within or outside the state. Emergency licenses permitted under this section shall not exceed one hundred twenty (120) days, unless extended by the commissioner.
+
+(c) As used in this section, “emergency insurance appraisal work” means and includes, but is not limited to, appraisal of motor vehicle damage during the term of an emergency license following an event or catastrophe, as determined by the commissioner, based on consumer need or demand, or a state of disaster declared by the governor of the state of Rhode Island or by the president of the United States under applicable federal law.
+
+History of Section. P.L. 2012, ch. 298, § 3; P.L. 2012, ch. 329, § 3.
+
+---
+
+§ 27-10.1-2
+
+#### R.I. Gen. Laws § 27-10.1-2
+
+§ 27-10.1-2. “Motor vehicle physical damage appraiser” defined.
+
+(a) “Motor vehicle physical damage appraiser” means any person that practices as a business the appraising of damages to motor vehicles insured under automobile physical damage policies on or on behalf of third-party claimants.
+
+(b) A Rhode Island resident business entity acting as a motor vehicle physical damage appraiser may elect to obtain a motor vehicle physical damage appraiser license. Application shall be made using the uniform business entity application. Prior to approving the application, the commissioner shall find both of the following:
+
+(1) The business entity has paid the appropriate fees.
+
+(2) The business entity has designated a licensed motor vehicle physical damage appraiser responsible for the business entity’s compliance with the insurance laws and rules of this state.
+
+History of Section. P.L. 1973, ch. 241, § 1; P.L. 2008, ch. 144, § 4; P.L. 2008, ch. 198, § 4; P.L. 2012, ch. 66, § 3; P.L. 2012, ch. 84, § 3.
+
+---
+
+§ 27-10.1-3
+
+#### R.I. Gen. Laws § 27-10.1-3
+
+§ 27-10.1-3. Independent status required.
+
+All persons, partnerships, corporations, or individuals engaged in the motor vehicle physical damage appraisal business shall operate separate and apart from any body repair shop, or motor vehicle repair shop, of any new or used automobile dealership. Those engaged in this business shall retain a permanent established address affording themselves to the general public during normal business hours.
+
+History of Section. P.L. 1973, ch. 241, § 1.
+
+---
+
+§ 27-10.1-4
+
+#### R.I. Gen. Laws § 27-10.1-4
+
+§ 27-10.1-4. [Repealed.]
+
+---
+
+§ 27-10.1-5
+
+#### R.I. Gen. Laws § 27-10.1-5
+
+§ 27-10.1-5. [Repealed.]
+
+---
+
+§ 27-10.1-6
+
+#### R.I. Gen. Laws § 27-10.1-6
+
+§ 27-10.1-6. Conduct of motor vehicle damage appraisers.
+
+(a) Each appraiser, while engaged in appraisal duties, shall carry the license issued to that appraiser by the department of business regulation and shall display it, upon request, to an owner whose vehicle is being inspected, to the auto body shop representative involved, or to any authorized representative of the department of business regulation.
+
+(b) An insurer’s assigned appraiser, or representative, shall promptly schedule an appointment for appraisal of a damaged vehicle with the auto body repair shop, at an agreed upon date and time, between normal business hours.
+
+(c) The appraiser shall leave a legible copy of the appraiser’s appraisal with the auto body shop selected to make the repairs, which appraisal shall contain the name of the insurance company ordering it, if any, the insurance file number, the number of the appraiser’s license, and the proper identification number of the vehicle being inspected, and notice in boldface type, reading as follows:
+
+“PURSUANT TO RHODE ISLAND LAW, THE CONSUMER HAS THE RIGHT TO CHOOSE THE REPAIR FACILITY TO COMPLETE REPAIRS TO A MOTOR VEHICLE; AND AN INSURANCE COMPANY MAY NOT INTERFERE WITH THE CONSUMER’S CHOICE OF REPAIRER.”
+
+All damage unrelated to the incident or accident that occasioned the appraisal of the vehicle, or old damage, shall be clearly indicated in the appraisal.
+
+(d) The appraiser shall not obtain a competitive estimate from another auto body shop unless the owner of that other shop, or the owner’s authorized agent, has inspected the vehicle. No competitive estimate shall be obtained by the use of photographs, telephone calls, or in any manner other than a personal inspection.
+
+(e) No appraiser shall request that repairs be made in a specified auto body shop.
+
+(f) Every appraiser shall re-inspect damaged vehicles when supplementary allowances are requested by the auto body shops.
+
+(g) No appraiser shall receive directly or indirectly any gratuity or other consideration in connection with the appraiser’s appraisal services from any person except the appraiser’s employer, or, if self-employed, the appraiser’s customers.
+
+(h) No appraiser shall traffic in automobile salvage if it is obtained in any way as a result of appraisal services rendered by the appraiser.
+
+(i) No appraiser shall obtain an estimate from an unlicensed automobile body repair shop nor shall any appraiser agree on a price for repairing a damaged motor vehicle with an unlicensed automobile body repair shop. Nothing contained in this section shall be construed to preclude an appraiser from dealing with any entity not subject to the licensing provisions of § 5-38-4.
+
+History of Section. P.L. 1973, ch. 241, § 1; P.L. 1979, ch. 137, § 1; P.L. 1982, ch. 277, § 1; P.L. 2006, ch. 42, § 1; P.L. 2023, ch. 342, § 2, effective June 26, 2023; P.L. 2023, ch. 343, § 2, effective June 26, 2023.
+
+---
+
+§ 27-10.1-7
+
+#### R.I. Gen. Laws § 27-10.1-7
+
+§ 27-10.1-7. Violations — Penalties.
+
+Any person licensed under this chapter who violates the provisions of § 27-10.1-6, 27-10.1-8, or 27-10.1-8.1 or any rules and regulations promulgated by the department of business regulation shall be subject to administrative penalties pursuant to § 42-14-16.
+
+History of Section. P.L. 1979, ch. 349, § 7; P.L. 1987, ch. 491, § 2; P.L. 2006, ch. 42, § 1; P.L. 2015, ch. 82, § 11; P.L. 2015, ch. 105, § 11.
+
+---
+
+§ 27-10.1-8
+
+#### R.I. Gen. Laws § 27-10.1-8
+
+§ 27-10.1-8. Drive-in claim centers.
+
+(a) No insurance company employee or property damage appraiser shall request or advise any motor vehicle owner or operator to operate their vehicle on any public thoroughfare for the purpose of obtaining a written estimate of damage at a drive-in claims center, unless it is ascertained that the vehicle meets safety requirements as determined by the department of transportation.
+
+(b) A vehicle shall be deemed unsafe for driving pursuant to the provisions of this section if the vehicle has:
+
+(1) Damage to its unitized body construction;
+
+(2) Damage to its hood catch that would probably result in an unexpected opening;
+
+(3) Damage to the front suspension;
+
+(4) Metal in contact with any tire;
+
+(5) Any door that cannot be easily opened or that opens unexpectedly;
+
+(6) Inoperable tail lights;
+
+(7) Broken glass affixed to the vehicle or a cracked windshield; or
+
+(8) Any other condition deemed to be unsafe by the department of transportation pursuant to rules and regulations.
+
+History of Section. P.L. 1987, ch. 491, § 1.
+
+---
+
+§ 27-10.1-8.1
+
+#### R.I. Gen. Laws § 27-10.1-8.1
+
+§ 27-10.1-8.1. Notices required to be displayed.
+
+A sign in boldfaced type letters at least two inches (2″) high must be displayed in a conspicuous location in every drive-in claim center as defined in § 27-10.1-8, reading as follows:
+
+“PURSUANT TO RHODE ISLAND LAW, THE CONSUMER HAS THE RIGHT TO CHOOSE THE REPAIR FACILITY TO COMPLETE REPAIRS TO A MOTOR VEHICLE; AND AN INSURANCE COMPANY MAY NOT INTERFERE WITH THE CONSUMER’S CHOICE OF REPAIRER.”
+
+History of Section. P.L. 2006, ch. 42, § 2.
+
+---
+
+§ 27-10.1-9
+
+#### R.I. Gen. Laws § 27-10.1-9
+
+§ 27-10.1-9. Re-inspection of collision damage.
+
+(a) The director of the department of business regulation is authorized and empowered to promulgate rules and regulations that allow re-inspection of ten percent (10%) of all automobile insurance carrier claims after collision damage is repaired. The required percentage shall be reviewed by the department of business regulation on an annual basis.
+
+(b) All automobile repair facilities shall, upon reasonable request by the insurer or consumer, present proof of authenticity through invoices and/or receipts for all new and used collision repair parts excluding price of the part or parts. Insurance carriers shall obtain from auto body repair facilities proof of purchase of the new or used collision repair parts, either by authenticated invoices and/or receipts excluding price.
+
+(c) Each insurance carrier or its agents assigned to or conducting a re-inspection shall be a licensed motor vehicle physical damage appraiser, and shall conduct the inspection in a professional manner consistent with training required to obtain DBR certification or licensing. If body shop testing equipment is required, a fee to be set by the director of the department of business regulation will be paid by the insurance carrier to the body shop.
+
+History of Section. P.L. 1993, ch. 256, § 1; P.L. 1994, ch. 86, § 4; P.L. 2012, ch. 298, § 2; P.L. 2012, ch. 329, § 2.
+
+---
+
+§ 27-10.1-10
+
+#### R.I. Gen. Laws § 27-10.1-10
+
+§ 27-10.1-10. Inspection at policy inception required.
+
+No motor vehicle liability policy or endorsement insuring a private passenger motor vehicle weighing less than ten thousand pounds (10,000 lbs.) for physical damage coverage, shall be issued in the state of Rhode Island unless the insurer has inspected and photographed the motor vehicle in accordance with rules and regulations set forth by the insurance division of the department of business regulation. This section does not apply to motor vehicles rated or insured under a commercial motor vehicle insurance policy. An insurer may elect to waive inspections and photographs for all motor vehicles upon written notice to the department of business regulation.
+
+History of Section. P.L. 1993, ch. 256, § 1; P.L. 1994, ch. 408, § 1; P.L. 2004, ch. 65, § 1; P.L. 2004, ch. 114, § 1.
+
+---
+
+§ 27-10.1-11
+
+#### R.I. Gen. Laws § 27-10.1-11
+
+§ 27-10.1-11. Emergency licenses.
+
+(a) Notwithstanding any of the provisions of this chapter, the commissioner may grant emergency licenses to permit an experienced motor vehicle appraiser to act as a motor vehicle physical damage appraiser in this state without a Rhode Island license if:
+
+(1) The appraiser is either a licensed appraiser in another state that requires a license or regularly appraises motor vehicle damage in another state where such licensing is not required and works for an insurance company authorized to do business in Rhode Island;
+
+(2) The appraiser is engaged in emergency insurance appraisal work during the period of emergency only, as determined by the commissioner.
+
+(b) The experienced appraiser may work in this state either for an employer who is an appraiser licensed by this state, or for a regular employer of one or more appraisers licensed by this state, or for an insurance company authorized to do business in this state; provided, that the employer or insurer shall furnish to the commissioner a notice in writing or electronically promptly after the beginning of any emergency insurance appraisal work. The appraiser may appraise claims within or outside the state.
+
+Emergency licenses permitted under this section shall not exceed one hundred twenty (120) days, unless extended by the commissioner.
+
+(c) As used in this section, “emergency insurance appraisal work” means and includes, but is not limited to, appraisal of motor vehicle damage during the term of an emergency license following an event or catastrophe as determined by the commissioner, or a state of disaster declared by the governor of the state of Rhode Island or by the president of the United States under applicable federal law.
+
+History of Section. P.L. 2012, ch. 321, § 1; P.L. 2012, ch. 330, § 1.
