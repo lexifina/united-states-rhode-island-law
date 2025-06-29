@@ -1,0 +1,153 @@
+# Chapter 7 Executive Department
+
+§ 42-7-1
+
+#### R.I. Gen. Laws § 42-7-1
+
+§ 42-7-1. Establishment — Powers of governor.
+
+There shall be an executive department. The head of the executive department shall be the governor. The governor shall have all powers and duties provided by R.I. Const., Art. IX, and by chapter 1 of title 43, and as further prescribed in all general laws and public laws relating to powers and duties of the governor.
+
+History of Section. P.L. 1939, ch. 660, § 10; G.L. 1956, § 42-7-1; P.L. 1988, ch. 84, § 80.
+
+---
+
+§ 42-7-2
+
+#### R.I. Gen. Laws § 42-7-2
+
+§ 42-7-2. Secretary and employees.
+
+There shall be in the executive department an executive secretary and a chief clerk. The governor may appoint such clerical assistants and other employees as the governor may deem necessary.
+
+History of Section. P.L. 1939, ch. 660, § 11; G.L. 1956, § 42-7-2.
+
+---
+
+§ 42-7-3
+
+#### R.I. Gen. Laws § 42-7-3
+
+§ 42-7-3. Duties of chief clerk.
+
+It shall be the duty of the chief clerk to file and keep a record of all official communications, books and documents of a public nature transmitted to the executive department and transfer those communications, books and documents to the chief clerk’s successor in office in accordance with the provisions of §§ 38-1-1 and 38-1-2.
+
+History of Section. G.L. 1923, ch. 20, § 8; P.L. 1926, ch. 773, § 1; G.L. 1938, ch. 6, § 8; G.L. 1956, § 42-7-3.
+
+---
+
+§ 42-7-4
+
+#### R.I. Gen. Laws § 42-7-4
+
+§ 42-7-4. Flag and pennant of governor.
+
+The flag and pennant of the governor shall be white, bearing on each side the following: A gold anchor on a shield with a blue field and gold border; above the shield, a gold scroll bearing the words in blue letters “State of Rhode Island”; below the shield, a gold scroll bearing in blue letters the word “Hope”; the shield and scrolls to be surrounded by four (4) blue stars; both the flag and pennant to be edged with yellow fringe.
+
+History of Section. G.L. 1923, ch. 5, § 4; P.L. 1931, ch. 1699, § 1; G.L. 1938, ch. 19, § 4; G.L. 1956, § 42-7-4.
+
+---
+
+§ 42-7-5
+
+#### R.I. Gen. Laws § 42-7-5
+
+§ 42-7-5. Transfer of functions from the department of community affairs to the governor’s office of energy assistance.
+
+(a) There is hereby transferred to the governor’s office of energy assistance, or its successor, those functions formerly administered by the department of community affairs relating to:
+
+(1) Home energy assistance program; and
+
+(2) Weatherization program.
+
+(b) In addition to any of its other powers and responsibilities, the department is authorized and empowered to accept any grants made available by the United States government or any agency thereof, and the department, with the approval of the governor, is authorized and empowered to perform those acts and enter into all necessary contracts and agreements with the United States of America or any agency thereof that may be necessary in the manner and degree that shall be deemed to be in the best interests of the state. The proceeds of any grants so received shall be paid to the general treasurer of the state and deposited by the general treasurer in a separate fund and shall be utilized for the purposes of that grant or those grants.
+
+History of Section. P.L. 1985, ch. 181, art. 61, § 5.
+
+---
+
+§ 42-7-6
+
+#### R.I. Gen. Laws § 42-7-6
+
+§ 42-7-6. Transfer of functions from the department of community affairs to the governor’s office of intergovernmental relations.
+
+(a) There is hereby transferred to the governor’s office of intergovernmental relations, or its successor, those functions formerly administered by the department of community affairs relating to:
+
+(1) Administration support to federal grants;
+
+(2) Community development block grants; and
+
+(3) Federal housing assistance programs.
+
+(b) In addition to any of its other powers and responsibilities, the department is authorized and empowered to accept any grants made available by the United States government or any agency thereof, and the department, with the approval of the governor, is authorized and empowered to perform those acts and enter into all necessary contracts and agreements with the United States of America or any agency thereof that may be necessary in the manner and degree that shall be deemed to be in the best interest of the state. The proceeds of any grants so received shall be paid to the general treasurer of the state and deposited by the general treasurer in a separate fund and shall be utilized for the purposes of those grants.
+
+History of Section. P.L. 1985, ch. 181, art. 61, § 5.
+
+---
+
+§ 42-7-6.1
+
+#### R.I. Gen. Laws § 42-7-6.1
+
+§ 42-7-6.1. Drug program established — Use of the fund.
+
+There is hereby established the drug program account which shall be administered by the general treasurer in accordance with the same laws and fiscal procedures as the general funds of the state. The fund shall consist of such sums collected as a result of the taxpayer check-off as provided for in § 44-30-2.4. The governor is authorized to accept any grant, devise, bequest, donation, gift, or assignment of money, bonds, or other valuable securities for deposit as general revenues.
+
+History of Section. P.L. 1990, ch. 322, § 1; P.L. 1992, ch. 418, § 9; P.L. 1993, ch. 216, § 2; P.L. 1995, ch. 370, art. 40, § 127.
+
+---
+
+§ 42-7-7
+
+#### R.I. Gen. Laws § 42-7-7
+
+§ 42-7-7. Transfer of functions from the E-911 uniform emergency telephone system authority to the executive department of public safety.
+
+(a) There is hereby transferred to the department of public safety all of the powers, authority, and duties necessary to operate the E-911 uniform emergency telephone system contained in chapter 21 of title 39.
+
+(b) The corporate existence of the E-911 uniform emergency telephone system authority is hereby terminated and all its rights and properties are hereby vested in the E-911 uniform emergency telephone system division in the department of public safety of the state of Rhode Island.
+
+(c) In addition to any of its other powers and responsibilities, the department of public safety is authorized and empowered to accept any grants made available by the United States government or any agency thereof, and the division, with the approval of the governor, is authorized and empowered to perform such acts and enter into all necessary contracts and agreements with the United States of America or any agency thereof as may be necessary in such manner and degree as shall be deemed to be in the best interest of the state. The proceeds of grants so received shall be paid to the general treasurer of the state and by the general treasurer deposited in a separate fund and shall be utilized for the purposes of the grants.
+
+(d) E-911 uniform emergency telephone system benefits are extremely valuable and this service would be an enhancement to the quality of life throughout our state.
+
+History of Section. P.L. 1989, ch. 126, art. 36, § 2; P.L. 2008, ch. 100, art. 9, § 10.
+
+---
+
+§ 42-7-8
+
+#### R.I. Gen. Laws § 42-7-8
+
+§ 42-7-8. [Repealed.]
+
+History of Section. P.L. 2010, ch. 23, art. 8, § 6; repealed by P.L. 2025, ch. 278, art. 3, § 16, effective June 29, 2025.
+
+---
+
+§ 42-7-9
+
+#### R.I. Gen. Laws § 42-7-9
+
+§ 42-7-9. Cybersecurity incident response group.
+
+(a) The governor shall establish a cybersecurity incident response group, which shall include the superintendent of the Rhode Island state police, or designee; the adjutant general of the Rhode Island national guard, or designee; the director of the Rhode Island division of information technology, or designee; the director of the Rhode Island emergency management agency, or designee; the executive director of the Rhode Island League of Cities and Towns, or designee; and the secretary of state, or designee.
+
+(b) The cybersecurity incident response group shall:
+
+(1) Establish communication protocols in the event of a breach of cybersecurity in any agency or public body. The protocols shall include, but not be limited to:
+
+(i) A list of potential cybersecurity breaches that would require reporting;
+
+(ii) State and local entities covered within the communication plan;
+
+(iii) Mechanisms to communicate a cybersecurity breach in a timely manner to members of the public and other relevant parties who may be affected by the breach; and
+
+(iv) Primary contact at each agency or public body.
+
+(c) The cybersecurity incident response group shall also establish long-term policy planning and goals for the state and municipalities regarding evolving cybersecurity threats and how to address them in a coordinated manner.
+
+(d) The cybersecurity incident response group shall be subject to chapter 46 of this title (open meetings) and chapter 2 of title 38 (access to public records).
+
+History of Section. P.L. 2022, ch. 59, § 3, effective June 15, 2022; P.L. 2022, ch. 60, § 3, effective June 15, 2022.
