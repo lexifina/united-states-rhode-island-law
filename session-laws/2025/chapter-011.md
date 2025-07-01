@@ -1,879 +1,1807 @@
-# Chapter 11: Taxation -- Property Subject To Taxation
+# Chapter 11: Motor Vehicles And Transportation
 
-Chapter 011
+=======
 
-2025 -- H 5270 Enacted 05/30/2025
+art.011/6/011/5/011/4
 
-A N   A C T
+=======
 
-RELATING TO TAXATION -- PROPERTY SUBJECT TO TAXATION
+ARTICLE 11 AS AMENDED
 
-Introduced By: Representative Michelle E. McGaw
+RELATING TO MOTOR VEHICLES AND TRANSPORTATION
 
-Introduced By: Representative Michelle E. McGaw
+SECTION 1. Sections 31-2-1 and 31-2-27 of the General Laws in Chapter 31-2 entitled
 
-Date Introduced: January 31, 2025
+"Division of Motor Vehicles" are hereby amended to read as follows:
 
-It is enacted by the General Assembly as follows:
+31-2-1. Establishment — Duties — Chief of division.
 
-SECTION 1. Section 44-3-3 of the General Laws in Chapter 44-3 entitled "Property
+Within the department of revenue there shall be a division of motor vehicles. The division
 
-Subject to Taxation" is hereby amended to read as follows:
+will be responsible for activities assigned to it by law, including, but not limited to, motor vehicle
 
-44-3-3. Property exempt.
+registration, testing and licensing of motor vehicle operators, inspection of motor vehicles, and
 
-(a) The following property is exempt from taxation:
+enforcement of laws relating to the issuance, suspension , and revocation of motor vehicle
 
-(1) Property belonging to the state, except as provided in § 44-4-4.1;
+registrations and drivers’ licenses. The division shall administer the financial responsibility law.
 
-(2) Lands ceded or belonging to the United States;
+The chief of the division shall use the title and designation “registrar” or “administrator” on all
 
-(3) Bonds and other securities issued and exempted from taxation by the government of
+licenses, registrations, orders of suspensions, financial responsibility notices or orders, or any other
 
-the United States or of this state;
+official documents issued or promulgated by the division. He or she The chief shall exercise all
 
-(4) Real estate, used exclusively for military purposes, owned by chartered or incorporated
+powers and duties prescribed by chapters 1 — 27 of this title and shall supervise and direct the
 
-organizations approved by the adjutant general and composed of members of the national guard,
+promotion of highway traffic safety.
 
-the naval militia, or the independent, chartered-military organizations;
+On or before January l, 2027, the administrator in consultation with the department of
 
-(5) Buildings for free public schools, buildings for religious worship, and the land upon
+transportation is hereby directed to submit a report of its findings and recommendations to the
 
-which they stand and immediately surrounding them, to an extent not exceeding five (5) acres so
+general assembly regarding options to index or update fees charged in § 31-6-1 (27)(i) and any
 
-far as the buildings and land are occupied and used exclusively for religious or educational
+other related changes for battery electric vehicles, plug-in hybrid electric vehicles, and hybrid
 
-purposes;
+electric vehicles. The report at a minimum shall include information and practices in other states.
 
-(6) Dwellings houses and the land on which they stand, not exceeding one acre in size, or
+31-2-27. Technology surcharge fee.
 
-the minimum lot size for zone in which the dwelling house is located, whichever is the greater,
+(a) The division of motor vehicles shall collect a technology surcharge fee of two dollars
 
-owned by, or held in trust for, any religious organization and actually used by its officiating clergy;
+and fifty cents ($2.50) three dollars and fifty cents ($3.50) per transaction for every division of
 
-provided, further, that in the town of Charlestown, where the property previously described in this
+motor vehicles’ fee transaction, except as otherwise provided by law and provided no surcharge
 
-paragraph is exempt in total, along with dwelling houses and the land on which they stand in
+fee is assessed on motor vehicle inspection transactions conducted pursuant to § 31-38-4. One
 
-Charlestown, not exceeding one acre in size, or the minimum lot size for zone in which the dwelling
+dollar and fifty cents ($1.50) of each two dollars and fifty cents ($2.50) collected pursuant to this
 
-house is located, whichever is the greater, owned by, or held in trust for, any religious organization
+section shall be deposited into the information technology investment fund established pursuant to
 
-and actually used by its officiating clergy, or used as a convent, nunnery, or retreat center by its
+§ 42-11-2.5 and shall be used for project-related payments and/or ongoing maintenance of and
 
-religious order;
+enhancements to the division of motor vehicles’ computer system and to reimburse the information
 
-(7) Intangible personal property owned by, or held in trust for, any religious or charitable
+technology investment fund for advances made to cover project-related payments. The remaining
 
-organization, if the principal or income is used or appropriated for religious or charitable purposes;
+one dollar ($1.00) All technology surcharge fees collected pursuant to this section shall be
 
-(8) Buildings and personal estate owned by any corporation used for a school, academy, or
+deposited into a restricted-receipt account managed by the division of motor vehicles and restricted
 
-seminary of learning, and of any incorporated public charitable institution, and the land upon which
+to the project-related payments and/or ongoing maintenance of and enhancements to the division
 
-the buildings stand and immediately surrounding them to an extent not exceeding one acre, so far
+of motor vehicles’ computer system.
 
-as they are used exclusively for educational purposes, but no property or estate whatever is hereafter
+(b) [Deleted by P.L. 2019, ch. 88, art. 7, § 1].
 
-exempt from taxation in any case where any part of its income or profits, or of the business carried
+(c) Beginning July 1, 2022, the full two dollars and fifty cents ($2.50) shall be deposited
 
-on there, is divided among its owners or stockholders; provided, however, that unless any private
+into the division of motor vehicles restricted account and restricted to the project-related payments
 
-nonprofit corporation organized as a college or university located in the town of Smithfield reaches
+and/or ongoing maintenance of and enhancements to the division of motor vehicles’ computer
 
-a memorandum of agreement with the town of Smithfield, the town of Smithfield shall bill the
+system.
 
-actual costs for police, fire, and rescue services supplied, unless otherwise reimbursed, to said
+SECTION 2. Section 31-6-1 of the General Laws in Chapter 31-6 entitled "Registration
 
-corporation commencing March 1, 2014;
+Fees" is hereby amended to read as follows:
 
-(9) Estates, persons, and families of the president and professors for the time being of
+31-6-1. Amount of registration and miscellaneous fees.
 
-Brown University for not more than ten thousand dollars ($10,000) for each officer, the officer’s
+The following registration fees shall be paid to the division of motor vehicles for the
 
-estate, person, and family included, but only to the extent that any person had claimed and utilized
+registration of motor vehicles, trailers, semi-trailers, and school buses subject to registration for
 
-the exemption prior to, and for a period ending, either on or after December 31, 1996;
+each year of registration:
 
-(10) Property especially exempt by charter unless the exemption has been waived in whole
+(1) For the registration of every automobile, when equipped with pneumatic tires, the gross
 
-or in part; provided that, notwithstanding any provision of a charter or act of incorporation or other
+weight of which is not more than four thousand pounds (4,000 lbs.): thirty dollars ($30.00).
 
-law to the contrary, any real and personal property (or portion thereof) of a healthcare facility,
+(2) For the registration of every motor truck or tractor when equipped with pneumatic tires,
 
-and/or any parent corporation, operator, manager, or subsidiary thereof, or of an institution of
+the gross weight of which is not more than four thousand pounds (4,000 lbs.): thirty-four dollars
 
-higher education, that would otherwise be exempted from property taxation that is leased to,
+($34.00).
 
-subleased to, occupied or used by an entity, organization, or individual that is not itself exempted
+(3) For the registration of every automobile, motor truck or tractor, when equipped with
 
-from property taxation shall be taxed to the tenant, who, for the purposes of taxation is deemed the
+pneumatic tires, the gross weight of which is:
 
-owner;
+(i) More than four thousand pounds (4,000 lbs.), but not more than five thousand pounds
 
-(11) Lots of land exclusively for burial grounds;
+(5,000 lbs.): forty dollars ($40.00);
 
-(12) Property, real and personal, held for, or by, an incorporated library, society, or any
+(ii) More than five thousand pounds (5,000 lbs.), but not more than six thousand pounds
 
-free public library, or any free public library society, so far as the property is held exclusively for
+(6,000 lbs.): forty-eight dollars ($48.00);
 
-library purposes, or for the aid or support of the aged poor, or poor friendless children, or the poor
+(iii) More than six thousand pounds (6,000 lbs.), but not more than seven thousand pounds
 
-generally, or for a nonprofit hospital for the sick or disabled;
+(7,000 lbs.): fifty-six dollars ($56.00);
 
-(13) Real or personal estate belonging to, or held in trust for, the benefit of incorporated
+(iv) More than seven thousand pounds (7,000 lbs.), but not more than eight thousand
 
-organizations of veterans of any war in which the United States has been engaged, the parent body
+pounds (8,000 lbs.): sixty-four dollars ($64.00);
 
-of which has been incorporated by act of Congress, to the extent of four hundred thousand dollars
+(v) More than eight thousand pounds (8,000 lbs.), but not more than nine thousand pounds
 
-($400,000) if actually used and occupied by the association; provided, that the city council of the
+(9,000 lbs.): seventy dollars ($70.00);
 
-city of Cranston may by ordinance exempt the real or personal estate as previously described in
+(vi) More than nine thousand pounds (9,000 lbs.), but not more than ten thousand pounds
 
-this subdivision located within the city of Cranston to the extent of five hundred thousand dollars
+(10,000 lbs.): seventy-eight dollars ($78.00);
 
-($500,000);
+(vii) More than ten thousand pounds (10,000 lbs.), but not more than twelve thousand
 
-(14) Property, real and personal, held for, or by, the fraternal corporation, association, or
+pounds (12,000 lbs.): one hundred six dollars ($106);
 
-body created to build and maintain a building or buildings for its meetings or the meetings of the
+(viii) More than twelve thousand pounds (12,000 lbs.), but not more than fourteen thousand
 
-general assembly of its members, or subordinate bodies of the fraternity, and for the
+pounds (14,000 lbs.): one hundred twenty-four dollars ($124);
 
-accommodation of other fraternal bodies or associations, the entire net income of which real and
+(ix) More than fourteen thousand pounds (14,000 lbs.), but not more than sixteen thousand
 
-personal property is exclusively applied or to be used to build, furnish, and maintain an asylum or
+pounds (16,000 lbs.): one hundred forty dollars ($140);
 
-asylums, a home or homes, a school or schools, for the free education or relief of the members of
+(x) More than sixteen thousand pounds (16,000 lbs.), but not more than eighteen thousand
 
-the fraternity, or the relief, support, and care of worthy and indigent members of the fraternity, their
+pounds (18,000 lbs.): one hundred fifty-eight dollars ($158);
 
-wives, widows, or orphans, and any fund given or held for the purpose of public education,
+(xi) More than eighteen thousand pounds (18,000 lbs.), but not more than twenty thousand
 
-almshouses, and the land and buildings used in connection therewith;
+pounds (20,000 lbs.): one hundred seventy-six dollars ($176);
 
-(15) Real estate and personal property of any incorporated volunteer fire engine company
+(xii) More than twenty thousand pounds (20,000 lbs.), but not more than twenty-two
 
-or incorporated volunteer ambulance or rescue corps in active service;
+thousand pounds (22,000 lbs.): one hundred ninety-four dollars ($194);
 
-(16) The estate of any person who, in the judgment of the assessors, is unable from infirmity
+(xiii) More than twenty-two thousand pounds (22,000 lbs.), but not more than twenty-four
 
-or poverty to pay the tax; provided, that in the towns of Burrillville and West Greenwich, the tax
+thousand pounds (24,000 lbs.): two hundred ten dollars ($210);
 
-shall constitute a lien for five (5) years on the property where the owner is entitled to the exemption.
+(xiv) More than twenty-four thousand pounds (24,000 lbs.), but not more than twenty-six
 
-At the expiration of five (5) years, the lien shall be abated in full. Provided, if the property is sold
+thousand pounds (26,000 lbs.): two hundred thirty dollars ($230);
 
-or conveyed, or if debt secured by the property is refinanced during the five-year (5) period, the
+(xv) More than twenty-six thousand pounds (26,000 lbs.), but not more than twenty-eight
 
-lien immediately becomes due and payable; any person claiming the exemption aggrieved by an
+thousand pounds (28,000 lbs.): two hundred ninety-six dollars ($296);
 
-adverse decision of an assessor shall appeal the decision to the local board of tax review and
+(xvi) More than twenty-eight thousand pounds (28,000 lbs.), but not more than thirty
 
-thereafter according to the provisions of § 44-5-26;
+thousand pounds (30,000 lbs.): three hundred sixteen dollars ($316);
 
-(17) Household furniture and family stores of a housekeeper in the whole, including
+(xvii) More than thirty thousand pounds (30,000 lbs.), but not more than thirty-two
 
-clothing, bedding, and other white goods, books, and all other tangible personal property items that
+thousand pounds (32,000 lbs.): four hundred and twenty-two dollars ($422);
 
-are common to the normal household;
+(xviii) More than thirty-two thousand pounds (32,000 lbs.), but not more than thirty-four
 
-(18) Improvements made to any real property to provide a shelter and fallout protection
+thousand pounds (34,000 lbs.): four hundred and forty-eight dollars ($448);
 
-from nuclear radiation, to the amount of one thousand five hundred dollars ($1,500); provided, that
+(xix) More than thirty-four thousand pounds (34,000 lbs.), but not more than thirty-six
 
-the improvements meet applicable standards for shelter construction established, from time to time,
+thousand pounds (36,000 lbs.): four hundred and seventy-six dollars ($476);
 
-by the Rhode Island emergency management agency. The improvements are deemed to comply
+(xx) More than thirty-six thousand pounds (36,000 lbs.), but not more than thirty-eight
 
-with the provisions of any building code or ordinance with respect to the materials or the methods
+thousand pounds (38,000 lbs.): five hundred and two dollars ($502);
 
-of construction used and any shelter or its establishment is deemed to comply with the provisions
+(xxi) More than thirty-eight thousand pounds (38,000 lbs.), but not more than forty
 
-of any zoning code or ordinance;
+thousand pounds (40,000 lbs.): five hundred and twenty-eight dollars ($528);
 
-(19) Aircraft for which the fee required by § 1-4-6 has been paid to the tax administrator;
+(xxii) More than forty thousand pounds (40,000 lbs.), but not more than forty-two thousand
 
-(20) Manufacturer’s inventory.
+pounds (42,000 lbs.): five hundred and fifty-four dollars ($554);
 
-(i) For the purposes of §§ 44-4-10, 44-5-3, 44-5-20, and 44-5-38, a person is deemed to be
+(xxiii) More than forty-two thousand pounds (42,000 lbs.), but not more than forty-six
 
-a manufacturer within a city or town within this state if that person uses any premises, room, or
+thousand pounds (46,000 lbs.): six hundred and eight dollars ($608);
 
-place in it primarily for the purpose of transforming raw materials into a finished product for trade
+(xxiv) More than forty-six thousand pounds (46,000 lbs.), but not more than fifty thousand
 
-through any or all of the following operations: adapting, altering, finishing, making, and
+pounds (50,000 lbs.): six hundred and sixty dollars ($660);
 
-ornamenting; provided, that public utilities; non-regulated power producers commencing
+(xxv) More than fifty thousand pounds (50,000 lbs.), but not more than fifty-four thousand
 
-commercial operation by selling electricity at retail or taking title to generating facilities on or after
+pounds (54,000 lbs.): seven hundred and twelve dollars ($712);
 
-July 1, 1997; building and construction contractors; warehousing operations, including distribution
+(xxvi) More than fifty-four thousand pounds (54,000 lbs.), but not more than fifty-eight
 
-bases or outlets of out-of-state manufacturers; and fabricating processes incidental to warehousing
+thousand pounds (58,000 lbs.): seven hundred and sixty-eight dollars ($768);
 
-or distribution of raw materials, such as alteration of stock for the convenience of a customer; are
+(xxvii) More than fifty-eight thousand pounds (58,000 lbs.), but not more than sixty-two
 
-excluded from this definition;
+thousand pounds (62,000 lbs.): eight hundred and sixteen dollars ($816);
 
-(ii) For the purposes of this section and §§ 44-4-10 and 44-5-38, the term “manufacturer’s
+(xxviii) More than sixty-two thousand pounds (62,000 lbs.), but not more than sixty-six
 
-inventory,” or any similar term, means and includes the manufacturer’s raw materials, the
+thousand pounds (66,000 lbs.): eight hundred and seventy-six dollars ($876);
 
-manufacturer’s work in process, and finished products manufactured by the manufacturer in this
+(xxix) More than sixty-six thousand pounds (66,000 lbs.), but not more than seventy
 
-state, and not sold, leased, or traded by the manufacturer or its title or right to possession divested;
+thousand pounds (70,000 lbs.): nine hundred and twenty-four dollars ($924);
 
-provided, that the term does not include any finished products held by the manufacturer in any retail
+(xxx) More than seventy thousand pounds (70,000 lbs.), but not more than seventy-four
 
-store or other similar selling place operated by the manufacturer whether or not the retail
+thousand pounds (74,000 lbs.): nine hundred and seventy-two dollars ($972);
 
-establishment is located in the same building in which the manufacturer operates the manufacturing
+(xxxi) Over seventy-four thousand pounds (74,000 lbs.): nine hundred and seventy-two
 
-plant;
+dollars ($972), plus twenty-four dollars ($24.00) per two thousand pounds (2,000 lbs.) gross
 
-(iii) For the purpose of § 44-11-2, a “manufacturer” is a person whose principal business
+weight.
 
-in this state consists of transforming raw materials into a finished product for trade through any or
+(4) For the registration of every semi-trailer to be used with a truck-tractor, as defined in §
 
-all of the operations described in paragraph (i) of this subdivision. A person will be deemed to be
+31-1-4(f), shall be as follows: an annual fee of twelve dollars ($12.00) for a one-year registration;
 
-principally engaged if the gross receipts that person derived from the manufacturing operations in
+for multi-year registrations the fee of fifty dollars ($50.00) for a five-year (5) registration; and
 
-this state during the calendar year or fiscal year mentioned in § 44-11-1 amounted to more than
+eighty dollars ($80.00) for an eight-year (8) registration. However, when in use, the weight of the
 
-fifty percent (50%) of the total gross receipts that person derived from all the business activities in
+resulting semi-trailer unit and its maximum carrying capacity shall not exceed the gross weight of
 
-which that person engaged in this state during the taxable year. For the purpose of computing the
+the original semi-trailer unit from which the gross weight of the tractor was determined. A
 
-percentage, gross receipts derived by a manufacturer from the sale, lease, or rental of finished
+registration certificate and registration plate shall be issued for each semi-trailer so registered.
 
-products manufactured by the manufacturer in this state, even though the manufacturer’s store or
+There shall be no refund of payment of such fee, except that when a plate is returned prior to ninety
 
-other selling place may be at a different location from the location of the manufacturer’s
+(90) days before the effective date of that year’s registration, the pro rate amount, based on the
 
-manufacturing plant in this state, are deemed to have been derived from manufacturing;
+unused portion of the multi-year registration plate period at time of surrender, shall be refunded. A
 
-(iv) Within the meaning of the preceding paragraphs of this subdivision, the term
+multi-year semi-trailer registration may be transferred to another semi-trailer subject to the
 
-“manufacturer” also includes persons who are principally engaged in any of the general activities
+provisions and fee set forth in § 31-6-11. Thirty percent (30%) of the semi-trailer registration fee
 
-coded and listed as establishments engaged in manufacturing in the Standard Industrial
+shall be retained by the division of motor vehicles to defray the costs of implementation of the
 
-Classification Manual prepared by the Technical Committee on Industrial Classification, Office of
+international registration plan (IRP) and fleet registration section.
 
-Statistical Standards, Executive Office of the President, United States Bureau of the Budget, as
+(5) For the registration of every automobile, motor truck, or tractor, when equipped with
 
-revised from time to time, but eliminating as manufacturers those persons, who, because of their
+other than pneumatic tires, there shall be added to the above gross weight fees a charge of ten cents
 
-limited type of manufacturing activities, are classified in the manual as falling within the trade
+(10¢) for each one hundred pounds (100 lbs.) of gross weight.
 
-rather than an industrial classification of manufacturers. Among those thus eliminated, and
+(6) For the registration of every public bus, the rates provided for motor vehicles for hire
 
-accordingly also excluded as manufacturers within the meaning of this paragraph, are persons
+plus two dollars ($2.00) for each passenger that bus is rated to carry, the rating to be determined by
 
-primarily engaged in selling, to the general public, products produced on the premises from which
+the administrator of the division of motor vehicles.
 
-they are sold, such as neighborhood bakeries, candy stores, ice cream parlors, shade shops, and
+(7) For the registration of every motorcycle, or motor-driven cycle, thirteen dollars
 
-custom tailors, except, that a person who manufactures bakery products for sale primarily for home
+($13.00). Three dollars ($3.00) from that sum shall be turned over to the department of education
 
-delivery, or through one or more non-baking retail outlets, and whether or not retail outlets are
+to assist in the payment of the cost of the motorcycle driver’s education program as enumerated in
 
-operated by the person, is a manufacturer within the meaning of this paragraph;
+§ 31-10.1-1.1.
 
-(v) The term “Person” means and includes, as appropriate, a person, partnership, or
+(8) For the registration of every trailer, not including semi-trailers used with a truck-tractor
 
-corporation; and
+as defined in § 31-1-4(d), with a gross weight of three thousand pounds (3,000 lbs.) or less, five
 
-(vi) The department of revenue shall provide to the local assessors any assistance that is
+dollars ($5.00). Trailers with a gross weight of more than three thousand pounds (3,000 lbs.) shall
 
-necessary in determining the proper application of the definitions in this subdivision;
+be assessed a registration fee of one dollar and fifty cents ($1.50) per thousand pounds (1,000 lbs.).
 
-(21) Real and tangible personal property acquired to provide a treatment facility used
+(9) The annual registration fee for a motor vehicle, commonly described as a boxcar and/or
 
-primarily to control the pollution or contamination of the waters or the air of the state, as defined
+locomotive, and used only by La Societe Des 40 Hommes et 8 Chevaux for civic demonstration,
 
-in chapter 12 of title 46 and chapter 25 of title 23, respectively, the facility having been constructed,
+parades, convention purposes, or social welfare work, shall be two dollars ($2.00).
 
-reconstructed, erected, installed, or acquired in furtherance of federal or state requirements or
+(10) For the registration of every motor vehicle, trailer, or semi-trailer owned by any
 
-standards for the control of water or air pollution or contamination, and certified as approved in an
+department or agency of any city or town or district, provided the name of the city or town or
 
-order entered by the director of environmental management. The property is exempt as long as it is
+district or state department or agency owning the same shall be plainly printed on two (2) sides of
 
-operated properly in compliance with the order of approval of the director of environmental
+the vehicle, two dollars ($2.00).
 
-management; provided, that any grant of the exemption by the director of environmental
+(11) For the registration of motor vehicles used for racing, fifteen dollars ($15.00).
 
-management in excess of ten (10) years is approved by the city or town in which the property is
+(12) For every duplicate registration certificate, seventeen dollars ($17.00).
 
-situated. This provision applies only to water and air pollution control properties and facilities
+(13) For every certified copy of a registration certificate or application, ten dollars ($10.00).
 
-installed for the treatment of waste waters and air contaminants resulting from industrial
+(14) For every certificate assigning a special identification number or mark as provided in
 
-processing; furthermore, it applies only to water or air pollution control properties and facilities
+§ 31-3-37, one dollar ($1.00).
 
-placed in operation for the first time after April 13, 1970;
+(15) For every replacement of number plates or additional pair of number plates, without
 
-(22) Manufacturing machinery and equipment acquired or used by a manufacturer after
+changing the number, thirty dollars ($30.00).
 
-December 31, 1974. Manufacturing machinery and equipment is defined as:
+(16) For the registration of every farm vehicle, used in farming as provided in § 31-3-31:
 
-(i) Machinery and equipment used exclusively in the actual manufacture or conversion of
+ten dollars ($10.00).
 
-raw materials or goods in the process of manufacture by a manufacturer, as defined in subdivision
+(17) For the registration of antique motor vehicles, five dollars ($5.00).
 
-(20), and machinery, fixtures, and equipment used exclusively by a manufacturer for research and
+(18) For the registration of a suburban vehicle, when used as a pleasure vehicle and the
 
-development or for quality assurance of its manufactured products;
+gross weight of which is not more than four thousand pounds (4,000 lbs.), the same rates as charged
 
-(ii) Machinery and equipment that is partially used in the actual manufacture or conversion
+in subsection (1) of this section shall be applicable and when used as a commercial vehicle and the
 
-of raw materials or goods in process of manufacture by a manufacturer, as defined in subdivision
+gross weight of which is not more than four thousand pounds (4,000 lbs.), the same rates as
 
-(20), and machinery, fixtures, and equipment used by a manufacturer for research and development
+provided in subsection (2) of this section shall be applicable. The rates in subsection (3) of this
 
-or for quality assurance of its manufactured products, to the extent to which the machinery and
+section shall be applicable when the suburban vehicle has a gross weight of more than four thousand
 
-equipment is used for the manufacturing processes, research and development, or quality assurance.
+pounds (4,000 lbs.), regardless of the use of the vehicle.
 
-In the instances where machinery and equipment is used in both manufacturing and/or research and
+(19) For the registration of every motor bus that is used exclusively under contract with a
 
-development and/or quality assurance activities and non-manufacturing activities, the assessment
+political subdivision or school district of the state for the transportation of school children, twenty-
 
-on machinery and equipment is prorated by applying the percentage of usage of the equipment for
+five dollars ($25); provided that the motor bus may also be used for the transportation of persons
 
-the manufacturing, research and development, and quality-assurance activity to the value of the
+to and from church and Sunday school services, and for the transportation of children to and from
 
-machinery and equipment for purposes of taxation, and the portion of the value used for
+educational or recreational projects sponsored by a city or town or by any association or
 
-manufacturing, research and development, and quality assurance is exempt from taxation. The
+organization supported wholly or in part by public or private donations for charitable purposes,
 
-burden of demonstrating this percentage usage of machinery and equipment for manufacturing and
+without the payment of additional registration fee.
 
-for research and development and/or quality assurance of its manufactured products rests with the
+(20) For the registration of every motorized bicycle, ten dollars ($10.00).
 
-manufacturer; and
+(21) For the registration of every motorized tricycle, ten dollars ($10.00).
 
-(iii) Machinery and equipment described in §§ 44-18-30(7) and 44-18-30(22) that was
+(22) For the replacement of number plates with a number change, twenty dollars ($20.00).
 
-purchased after July 1, 1997; provided that the city or town council of the city or town in which the
+(23) For the initial issuance and each reissuance of fully reflective plates, as required by §§
 
-machinery and equipment is located adopts an ordinance exempting the machinery and equipment
+31-3-10, 31-3-32, and 31-3-33, an additional eight dollars ($8.00); provided, however, for the initial
 
-from taxation. For purposes of this subsection, city councils and town councils of any municipality
+issuance of new license plates as required by § 31-3-33(c) that feature the 2022 approved design,
 
-may, by ordinance, wholly or partially exempt from taxation the machinery and equipment
+the fee shall be waived when the plate is issued for a vehicle with an existing registration.
 
-discussed in this subsection for the period of time established in the ordinance and may, by
+(24) For the issuance of a trip permit under the International Registration Plan, twenty-five
 
-ordinance, establish the procedures for taxpayers to avail themselves of the benefit of any
+dollars ($25.00) per vehicle. The division of motor vehicles is authorized to issue seventy-two-hour
 
-exemption permitted under this section; provided, that the ordinance does not apply to any
+(72) trip permits for vehicles required to be registered in the International Registration Plan that
 
-machinery or equipment of a business, subsidiary, or any affiliated business that locates or relocates
+have not been apportioned with the state of Rhode Island.
 
-from a city or town in this state to another city or town in the state;
+(25) For the issuance of a hunter’s permit under the International Registration Plan, twenty-
 
-(23) Precious metal bullion, meaning any elementary metal that has been put through a
+five dollars ($25.00) per vehicle. The division of motor vehicles is authorized to issue hunter’s
 
-process of melting or refining, and that is in a state or condition that its value depends upon its
+permits for motor vehicles based in the state of Rhode Island and otherwise required to be registered
 
-content and not its form. The term does not include fabricated precious metal that has been
+in the International Registration Plan. These permits are valid for thirty (30) days.
 
-processed or manufactured for some one or more specific and customary industrial, professional,
+(26) For the registration of a specially adapted motor vehicle necessary to transport a family
 
-or artistic uses;
+member with a disability for personal, noncommercial use, a fee of thirty dollars ($30.00) assessed.
 
-(24) Hydroelectric power-generation equipment, which includes, but is not limited to,
+(27)(i) For the registration of every automobile, motor truck, or tractor, there shall be added
 
-turbines, generators, switchgear, controls, monitoring equipment, circuit breakers, transformers,
+to the above gross weight fees:
 
-protective relaying, bus bars, cables, connections, trash racks, headgates, and conduits. The
+(A) A fee of two hundred dollars ($200) for each battery electric vehicle;
 
-hydroelectric power-generation equipment must have been purchased after July 1, 1979, and
+(B) A fee of one hundred dollars ($100) for each plug-in hybrid electric vehicle; and
 
-acquired or used by a person or corporation who or that owns or leases a dam and utilizes the
+(C) A fee of fifty dollars ($50.00) for each hybrid electric vehicle.
 
-equipment to generate hydroelectric power;
+(ii) For purposes of this subsection, the following definitions shall apply:
 
-(25) Subject to authorization by formal action of the council of any city or town, any real
+(A) “Battery electric vehicle” means a motor vehicle which operates solely by use of a
 
-or personal property owned by, held in trust for, or leased to an organization incorporated under
+battery or battery pack. The term includes a motor vehicle which is powered mainly through the
 
-chapter 6 of title 7, as amended, or an organization meeting the definition of “charitable trust” set
+use of an electric battery or battery pack but which uses a flywheel that stores energy produced by
 
-out in § 18-9-4, as amended, or an organization incorporated under the not-for-profits statutes of
+the electric motor or through regenerative braking to assist in operation of the motor vehicle.
 
-another state or the District of Columbia, the purpose of which is the conserving of open space, as
+(B) “Plug-in hybrid electric vehicle” means a motor vehicle that can deliver power to the
 
-that term is defined in chapter 36 of title 45, as amended, provided the property is used exclusively
+drive wheels solely by a battery-powered electric motor but which also incorporates the use of
 
-for the purposes of the organization;
+another fuel to power a combustion engine. The battery of the vehicle must be capable of receiving
 
-(26) Tangible personal property, the primary function of which is the recycling, reuse, or
+energy from an external source, such as an outlet or charging station.
 
-recovery of materials (other than precious metals, as defined in § 44-18-30(24)(ii) and (iii)), from,
+(C) "Hybrid electric vehicle" means a motor vehicle which is primarily powered by an
 
-or the treatment of “hazardous wastes,” as defined in § 23-19.1-4, where the “hazardous wastes”
+internal combustion engine, (gasoline, diesel, or alternative fuel) in conjunction with an electric
 
-are generated primarily by the same taxpayer and where the personal property is located at, in, or
+motor.
 
-adjacent to a generating facility of the taxpayer. The taxpayer may, but need not, procure an order
+SECTION 3. Section 31-8-1 of the General Laws in Chapter 31-8 entitled "Offenses
 
-from the director of the department of environmental management certifying that the tangible
+Against Registration and Certificate of Title Laws" is hereby amended to read as follows:
 
-personal property has this function, which order effects a conclusive presumption that the tangible
+31-8-1. Operation of vehicles without evidences of registration.
 
-personal property qualifies for the exemption under this subdivision. If any information relating to
+No person shall operate, nor shall an owner knowingly permit to be operated, upon any
 
-secret processes or methods of manufacture, production, or treatment is disclosed to the department
+highway or bicycle trail or path, any vehicle required to be registered pursuant to this title unless
 
-of environmental management only to procure an order, and is a “trade secret” as defined in § 28-
+there has been issued for it a valid registration card and unless there is attached to it and displayed
 
-21-10(b), it shall not be open to public inspection or publicly disclosed unless disclosure is
+on it, when and as required by chapters 3 — 9 of this title, a valid registration plate or plates issued
 
-otherwise required under chapter 21 of title 28 or chapter 24.4 of title 23;
+for it by the division of motor vehicles for the current registration year except as otherwise expressly
 
-(27) Motorboats as defined in § 46-22-2 for which the annual fee required in § 46-22-4 has
+permitted in those chapters. Any violation of this section shall be punishable by a fine of eighty-
 
-been paid;
+five dollars ($85.00) one hundred dollars ($100) .
 
-(28) Real and personal property of the Providence Performing Arts Center, a non-business
+SECTION 4. Section 31-10-6.4 of the General Laws in Chapter 31-10 entitled "Operators’
 
-corporation as of December 31, 1986;
+and Chauffeurs’ Licenses" is hereby amended to read as follows:
 
-(29) Tangible personal property owned by, and used exclusively for the purposes of, any
+31-10-6.4. Violations.
 
-religious organization located in the city of Cranston;
+It is unlawful for the holder of a limited learner’s permit, a temporary permit or a limited
 
-(30) Real and personal property of the Travelers Aid Society of Rhode Island, a nonprofit
+provisional license to drive a motor vehicle in violation of the restrictions that apply to that permit
 
-corporation, the Union Mall Real Estate Corporation, and any limited partnership or limited liability
+or license. Failure to comply with a restriction concerning time of driving or the presence of a
 
-company that is formed in connection with, or to facilitate the acquisition of, the Providence YMCA
+supervising driver in the vehicle constitutes operating a motor vehicle without a license. Failure to
 
-Building;
+comply with any other restriction, including seating and passenger limitations, is an infraction
 
-(31) Real and personal property of Meeting Street Center or MSC Realty, Inc., both not-
+punishable by a monetary fine of eighty-five dollars ($85.00) one hundred dollars ($100) for the
 
-for-profit Rhode Island corporations, and any other corporation, limited partnership, or limited
+first offense, ninety-five dollars ($95.00) one hundred ten dollars ($110) for the second offense,
 
-liability company that is formed in connection with, or to facilitate the acquisition of, the properties
+and one hundred dollars ($100.00) one hundred forty dollars ($140) for a third or any subsequent
 
-designated as the Meeting Street National Center of Excellence on Eddy Street in Providence,
+offenses.
 
-Rhode Island;
+SECTION 5. Section 31-23-51 of the General Laws in Chapter 31-23 entitled "Equipment
 
-(32) The buildings, personal property, and land upon which the buildings stand, located on
+and Accessories Generally" is hereby amended to read as follows:
 
-Pomham Island, East Providence, currently identified as Assessor’s Map 211, Block 01, Parcel
+31-23-51. Earphones and headsets prohibited.
 
-001.00, that consists of approximately twenty-one thousand three hundred (21,300) square feet and
+(a) No person shall operate a bicycle or motor vehicle upon any highway while wearing
 
-is located approximately eight hundred sixty feet (860′), more or less, from the shore, and limited
+earphones, a headset, headphone, or other listening device. Any person who violates this section
 
-exclusively to these said buildings, personal estate and land, provided that said property is owned
+shall be fined: (1) eighty-five dollars ($85.00) one hundred dollars ($100) for the first offense, (2)
 
-by a qualified 501(c)(3) organization, such as the American Lighthouse Foundation, and is used
+ninety-five dollars ($95.00) one hundred ten dollars ($110) for the second offense, and (3) one
 
-exclusively for a lighthouse;
+hundred forty dollars ($140) for the third and each subsequent offense.
 
-(33) The Stadium Theatre Performing Arts Centre building located in Monument Square,
+(b) This section shall not apply to:
 
-Woonsocket, Rhode Island, so long as said Stadium Theatre Performing Arts Center is owned by
+(1) Any emergency vehicle operator using an integrated intercom system;
 
-the Stadium Theatre Foundation, a Rhode Island nonprofit corporation;
+(2) Any person operating a motorcycle who is using a headset installed in a helmet and
 
-(34) Real and tangible personal property of St. Mary Academy — Bay View, located in
+worn so as to prevent the speakers from making direct contact with the user’s ears so that the user
 
-East Providence, Rhode Island;
+can hear surrounding sounds;
 
-(35) Real and personal property of East Bay Community Action Program and its
+(3) Any person using a headset in conjunction with a cellular telephone that only provides
 
-predecessor, Self Help, Inc; provided, that the organization is qualified as a tax-exempt corporation
+sound through one ear and allows surrounding sounds to be heard with the other ear;
 
-under § 501(c)(3) of the United States Internal Revenue Code;
+(4) Any person using a headset in conjunction with the communicating with the central
 
-(36) Real and personal property located within the city of East Providence of the Columbus
+base operation that only provides sound through one ear and allows surrounding sounds to be heard
 
-Club of East Providence, a Rhode Island charitable nonprofit corporation;
+with the other ear;
 
-(37) Real and personal property located within the city of East Providence of the Columbus
+(5) Any person using a hearing aid(s) or instrument for the improvement of hearing.
 
-Club of Barrington, a Rhode Island charitable nonprofit corporation;
+(c) The department of motor vehicles shall promulgate rules and regulations necessary to
 
-(38) Real and personal property located within the city of East Providence of Lodge 2337
+implement the provisions of this section.
 
-BPO Elks, a Rhode Island nonprofit corporation;
+SECTION 6. Section 31-25-16 of the General Laws in Chapter 31-25 entitled "Size,
 
-(39) Real and personal property located within the city of East Providence of the St.
+Weight, and Load Limits" is hereby amended to read as follows:
 
-Andrews Lodge No. 39, a Rhode Island charitable nonprofit corporation;
+31-25-16. Authorized weight shown in registration — Exceeding limit.
 
-(40) Real and personal property located within the city of East Providence of the Trustees
+(a) The administrator of the division of motor vehicles shall insert in the registration card
 
-of Methodist Health and Welfare service a/k/a United Methodist Elder Care, a Rhode Island
+issued for a vehicle the gross weight for which it is registered. If it is a truck tractor to be used for
 
-nonprofit corporation;
+propelling semi-trailers, he or she the administrator shall separately insert the total permissible
 
-(41) Real and personal property located on the first floor of 90 Leonard Avenue within the
+gross weight of the truck tractor and semi-trailers to be propelled by it. It shall be unlawful for any
 
-city of East Providence of the Zion Gospel Temple, Inc., a religious nonprofit corporation;
+carrier to operate or permit to be operated any vehicle or combination of vehicles of a gross weight
 
-(42) Real and personal property located within the city of East Providence of the Cape
+in excess of that registered by the administrator of the division of motor vehicles, permitted by the
 
-Verdean Museum Exhibit, a Rhode Island nonprofit corporation;
+department of transportation, or in excess of the limitations set forth in this chapter.
 
-(43) The real and personal property owned by a qualified 501(c)(3) organization that is
+(b) For the purposes of this chapter, “carrier” means and includes any company or person
 
-affiliated and in good standing with a national, congressionally chartered organization and thereby
+who furthers their commercial or private enterprise by use of the vehicle.
 
-adheres to that organization’s standards and provides activities designed for recreational,
+(c)(1) Penalties for violations of this section will be calculated on the legal weight in
 
-educational, and character building purposes for children from ages six (6) years to seventeen (17)
+comparison to the actual weight and shall be heard and adjudicated at the traffic tribunal.
 
-years;
+(2) The overweight penalties for vehicles with ten thousand pounds (10,000 lbs.) gross
 
-(44) Real and personal property of the Rhode Island Philharmonic Orchestra and Music
+vehicle weight or less shall be eighty-five dollars ($85.00) one hundred dollars ($100) per thousand
 
-School; provided, that the organization is qualified as a tax-exempt corporation under § 501(c)(3)
+pounds overweight or portion of it.
 
-of the United States Internal Revenue Code;
+(3) The overweight penalties for vehicles exceeding ten thousand pounds (10,000 lbs.)
 
-(45) The real and personal property located within the town of West Warwick at 211
+gross vehicle weight shall be one hundred twenty-five dollars ($125.00) per five hundred pounds
 
-Cowesett Avenue, Plat 29-Lot 25, which consists of approximately twenty-eight thousand seven
+(500 lbs.) overweight or portion of it.
 
-hundred fifty (28,750) square feet and is owned by the Station Fire Memorial Foundation of East
+(4) The overweight penalty for vehicles being operated in excess of one hundred four
 
-Greenwich, a Rhode Island nonprofit corporation;
+thousand, eight hundred pounds (104,800 lbs.) gross vehicle weight shall be one thousand twenty-
 
-(46) Real and personal property of the Comprehensive Community Action Program, a
+five dollars ($1,025) in addition to the penalties enumerated in subsection (c)(3) of this section.
 
-qualified tax-exempt corporation under § 501(c)(3) of the United States Internal Revenue Code;
+(5) The overweight penalty for vehicles being operated in excess of one hundred thirty
 
-(47) Real and personal property located at 52 Plain Street, within the city of Pawtucket of
+thousand pounds (130,000 lbs.) gross vehicle weight shall be two thousand five hundred dollars
 
-the Pawtucket Youth Soccer Association, a Rhode Island nonprofit corporation;
+($2,500) in addition to the penalties enumerated in subsection (c)(3) of this section.
 
-(48) Renewable energy resources, as defined in § 39-26-5, used in residential systems and
+SECTION 7. Section 31-27-6 of the General Laws in Chapter 31-27 entitled "Motor
 
-associated equipment used therewith in service after December 31, 2015;
+Vehicle Offenses" is hereby amended to read as follows:
 
-(49) Renewable energy resources, as defined in § 39-26-5, if employed by a manufacturer,
+31-27-6. Lanes of operation.
 
-as defined in subsection (a) of this section, shall be exempt from taxation in accordance with
+(a) Any bus, commercial vehicle, camper, vehicle registered as a camper, trailer, or vehicle
 
-subsection (a) of this section;
+carrying a camper or trailer traveling on Rhode Island interstate highways shall be allowed to travel
 
-(50) Real and personal property located at 415 Tower Hill Road within the town of North
+only in the first two (2) right hand lanes, except in cases of left hand exits, in which case the vehicle
 
-Kingstown, of South County Community Action, Inc., a qualified tax-exempt corporation under §
+shall be allowed to enter the third and fourth left hand lanes one mile prior to an exit.
 
-501(c)(3) of the United States Internal Revenue Code;
+(b) For the purpose of this section, “commercial vehicle” means any vehicle registered for
 
-(51) As an effort to promote business growth, tangible business or personal property, in
+commercial purposes and designed and used primarily for the transportation of goods, wares, or
 
-whole or in part, within the town of Charlestown’s community limits, subject to authorization by
+merchandise. “Bus” means any vehicle designed for carrying ten (10) or more passengers and used
 
-formal action of the town council of the town of Charlestown;
+primarily for the transportation of persons.
 
-(52) All real and personal property located at 1300 Frenchtown Road, within the town of
+(c) The provisions of this section shall only be effective during the period that official
 
-East Greenwich, identified as assessor’s map 027, plat 019, lot 071, and known as the New England
+traffic signs are in place to notify operators of the provisions of this section. Any persons violating
 
-Wireless and Steam Museum, Inc., a qualified tax-exempt corporation under § 501(c)(3) of the
+the provisions of this section upon conviction shall be fined not more than eighty-five dollars
 
-United States Internal Revenue Code;
+($85.00) one hundred dollars ($100) .
 
-(53) Real and tangible personal property of Mount Saint Charles Academy located within
+SECTION 8. Sections 31-36-7 and 31-36-20 of the General Laws in Chapter 31-36 entitled
 
-the city of Woonsocket, specifically identified as the following assessor’s plats and lots: Logee
+"Motor Fuel Tax" are hereby amended to read as follows:
 
-Street, plat 23, lot 62, Logee Street, plat 24, lots 304 and 305; Welles Street, plat 23, lot 310;
+31-36-7. Monthly report of distributors — Payment of tax.
 
-Monroe Street, plat 23, lot 312; and Roberge Avenue, plat 24, lot 47;
+(a) State requirements. (1) Every distributor shall, on or before the twentieth (20th) day of
 
-(54) Real and tangible personal property of Steere House, a Rhode Island nonprofit
+each month, render a report to the tax administrator, upon forms to be obtained from the tax
 
-corporation, located in Providence, Rhode Island;
+administrator, of the amount (number of gallons) of fuels purchased, sold, or used by the distributor
 
-(55) Real and personal property located within the town of West Warwick of Tides Family
+within this state and the amount of fuels sold by the distributor without this state from fuels within
 
-Services, Inc., a Rhode Island nonprofit corporation;
+this state during the preceding calendar month, and, if required by the tax administrator as to
 
-(56) Real and personal property of Tides Family Services, Inc., a Rhode Island nonprofit
+purchases, the name or names of the person or persons from whom purchased and the date and
 
-corporation, located in the city of Pawtucket at 242 Dexter Street, plat 44, lot 444;
+amount of each purchase, and as to sales, the name or names of the person or persons to whom sold
 
-(57) Real and personal property located within the town of Middletown of Lucy’s Hearth,
+and the amount of each sale, and shall pay at the same time to the administrator tax at the rate of
 
-a Rhode Island nonprofit corporation;
+thirty-two cents ($0.32) per gallon on all taxable gallons of fuel sold or used in this state for periods
 
-(58) Real and tangible personal property of Habitat for Humanity of Rhode Island—
+ending on or before June 30, 2025 .
 
-Greater Providence, Inc., a Rhode Island nonprofit corporation, located in Providence, Rhode
+(2) Every distributor shall, on or before the twentieth day of each month, render a report to
 
-Island;
+the tax administrator, upon forms to be obtained from the tax administrator, of the amount (number
 
-(59) Real and personal property of the Artic Playhouse, a Rhode Island nonprofit
+of gallons) of fuels purchased, sold, or used by the distributor within this state and the amount of
 
-corporation, located in the town of West Warwick at 1249 Main Street;
+fuels sold by the distributor without this state from fuels within this state during the preceding
 
-(60) Real and personal property located at 321 Main Street, within the town of South
+calendar month, and, if required by the tax administrator as to purchases, the name or names of the
 
-Kingstown, of the Contemporary Theatre Company, a qualified, tax-exempt corporation under §
+person or persons from whom purchased and the date and amount of each purchase, and as to sales,
 
-501(c)(3) of the United States Internal Revenue Code;
+the name or names of the person or persons to whom sold and the amount of each sale, and shall
 
-(61) Real and personal property of The Samaritans, Inc., a Rhode Island nonprofit §
+pay at the same time to the administrator, tax at the rate of forty cents ($0.40) per gallon on all
 
-501(c)(3) corporation located at 67 Park Place, Pawtucket, Rhode Island, to the extent the city
+taxable gallons of fuel sold or used in this state for periods beginning on or after July 1, 2025.
 
-council of Pawtucket may from time to time determine;
+(b) Federal requirements. In the event the federal government requires a certain portion of
 
-(62) Real and personal property of North Kingstown, Exeter Animal Protection League,
+the gasoline tax to be dedicated for highway improvements, then the state controller is directed to
 
-Inc., dba “Pet Refuge,” 500 Stony Lane, a Rhode Island nonprofit corporation, located in North
+establish a restricted receipt account and deposit that portion of gasoline tax receipts which brings
 
-Kingstown, Rhode Island;
+the state into federal compliance.
 
-(63) Real and personal property located within the city of East Providence of Foster
+(1) Beginning July 1, 2015, and every other year thereafter, through June 30, 2025, the
 
-Forward (formerly the Rhode Island Foster Parents Association), a Rhode Island charitable
+gasoline tax shall be adjusted by the percentage of increase in the Consumer Price Index for all
 
-nonprofit corporation;
+Urban Consumers (CPI-U) as published by the United States Bureau of Labor Statistics determined
 
-(64) Real and personal property located at 54 Kelly Avenue within the town of East
+as of September 30 of the prior calendar year; said adjustment shall be rounded to the nearest one
 
-Providence, of the Associated Radio Amateurs of Southern New England, a Rhode Island nonprofit
+cent ($.01) increment, provided that the total tax shall not be less than provided for in section (a)
 
-corporation;
+(1) .
 
-(65) Real and tangible personal property of Providence Country Day School, a Rhode
+(2) Beginning July 1, 2027, and every other year thereafter, the gasoline tax shall be
 
-Island nonprofit corporation, located in East Providence, Rhode Island and further identified as plat
+adjusted by the percentage of increase in the Consumer Price Index for all Urban Consumers (CPI-
 
-406, block 6, lot 6, and plat 506, block 1, lot 8;
+U) as published by the United States Bureau of Labor Statistics determined as of September 30 of
 
-(66) As an effort to promote business growth, tangible business or personal property, in
+the two (2) prior calendar years; said adjustment shall be rounded to the nearest one cent ($0.01)
 
-whole or in part, within the town of Bristol’s community limits, subject to authorization by formal
+increment; provided that, the total tax shall not be less than provided for in subsection (a) (2).
 
-action of the town council of the town of Bristol;
+31-36-20. Disposition of proceeds.
 
-(67) Real and tangible personal property of the Heritage Harbor Foundation, a Rhode
+(a) Disposition of proceeds. (1) Notwithstanding any other provision of law to the contrary,
 
-Island nonprofit corporation, located at 1445 Wampanoag Trail, Suites 103 and 201, within the city
+all moneys paid into the general treasury under the provisions of this chapter or chapter 37 of this
 
-of East Providence;
+title, and title 46 shall be applied to and held in a separate fund and be deposited in any depositories
 
-(68) Real property of Ocean State Community Wellness, Inc., a qualified tax-exempt
+that may be selected by the general treasurer to the credit of the fund, which fund shall be known
 
-corporation under § 501(c)(3) of the United States Internal Revenue Code, located in North
+as the Intermodal Surface Transportation Fund; provided, that in fiscal year 2004 for the months of
 
-Kingstown, Rhode Island, with a physical address of 7450 Post Road, and further identified as plat
+July through April six and eighty-five hundredth cents ($0.0685) per gallon of the tax imposed and
 
-108, lot 83;
+accruing for the liability under the provisions of § 31-36-7, less refunds and credits, shall be
 
-(69) Real and tangible personal property of St. John Baptist De La Salle Institute, d/b/a La
+transferred to the Rhode Island public transit authority as provided under § 39-18-21. For the
 
-Salle Academy, a Rhode Island domestic nonprofit corporation, located in Providence, Rhode
+months of May and June in fiscal year 2004, the allocation shall be five and five hundredth cents
 
-Island denominated at the time this subsection was adopted as Plat 83 Lot 276 by the tax assessor
+($0.0505). Thereafter, until fiscal year 2006, the allocation shall be six and twenty-five hundredth
 
-for the city of Providence comprising approximately 26.08 acres of land along with all buildings
+cents ($0.0625). For fiscal years 2006 through FY 2008, the allocation shall be seven and twenty-
 
-and improvements that have been or may be made;
+five hundredth cents ($0.0725); provided, that expenditures shall include the costs of a market
 
-(70) Real and tangible personal property of The Providence Community Health Centers,
+survey of non-transit users and a management study of the agency to include the feasibility of
 
-Inc., a Rhode Island domestic nonprofit corporation, located in Providence, Rhode Island;
+moving the Authority authority into the Department department of Transportation transportation ,
 
-(71) In the city of Central Falls and the city of Pawtucket, real property and tangible
+both to be conducted under the auspices of the state budget officer. The state budget officer shall
 
-personal property located on or in the premise acquired or leased by a railroad entity and for the
+hire necessary consultants to perform the studies, and shall direct payment by the
 
-purpose of providing boarding and disembarking of railroad passengers and the supporting
+Authority authority . Both studies shall be transmitted by the Budget budget Officer officer to the
 
-passenger railroad operations and services. For the purpose of this section, a railroad entity shall be
+2006 session of the General general Assembly assembly , with comments from the
 
-any incorporated entity that has been duly authorized by the Rhode Island public utilities
+Authority authority . For fiscal year 2009, the allocation shall be seven and seventy-five hundredth
 
-commission to provide passenger railroad services;
+cents ($0.0775), of which one-half cent ($0.005) shall be derived from the one cent ($0.01) per
 
-(72) Real and tangible personal property of the American Legion Riverside Post Holding
+gallon environmental protection fee pursuant to § 46-12.9-11. For fiscal years 2010 and thereafter
 
-Company, d/b/a American Legion Post 10, a Rhode Island nonprofit corporation, located at 830
+through FY fiscal year 2025 , the allocation shall be nine and seventy-five hundredth cents
 
-Willet Avenue, within the city of East Providence on Map 513, Block 27, Parcel 001.00 as long as
+($0.0975), of which of one-half cent ($0.005) shall be derived from the one cent ($0.01) per gallon
 
-said property is owned by American Legion Post 10;
+environmental protection fee pursuant to § 46-12.9-11. For fiscal years 2026 and thereafter, the
 
-(73) Real and tangible personal property of the Holy Rosary Band Society, a Rhode Island
+allocation shall be eleven and seventy-five hundredths cents ($0.1175) of which one-half cent
 
-nonprofit corporation, located at 328 Taunton Avenue, within the city of East Providence on Map
+($0.005) shall be derived from the one cent ($0.01) per gallon environmental protection fee
 
-306, Block 01, Parcel 012.00;
+pursuant to § 46-12.9-11. One cent ($0.01) per gallon shall be transferred to the
 
-(74) Real and tangible personal property of Foster Forward, a Rhode Island domestic
+Elderly / Disabled elderly/disabled Transportation transportation Program program of the
 
-nonprofit corporation, located within the city of Pawtucket, at 16 North Bend Street, and further
+department of human services, and the remaining cents per gallon shall be available for general
 
-identified as assessor’s plat 21, lot 312;
+revenue as determined by the following schedule:
 
-(75) Real and tangible personal property of the Old and Ancient Rowers Society of Rhode
+(i) For the fiscal year 2000, three and one-fourth cents ($0.0325) shall be available for
 
-Island, a Rhode Island domestic nonprofit corporation, located at 166 Walmsley Lane, within the
+general revenue.
 
-town of North Kingstown on Plat 004/Lot 019;
+(ii) For the fiscal year 2001, one and three-fourth cents ($0.0175) shall be available for
 
-(76) Real and tangible personal property of the Rhode Island Public Health Foundation, a
+general revenue.
 
-domestic nonprofit corporation or any other entity formed by the Rhode Island Public Health
+(iii) For the fiscal year 2002, one-fourth cent ($0.0025) shall be available for general
 
-Foundation in connection with, or to facilitate the acquisition of, one property to be owned by the
+revenue.
 
-Rhode Island Public Health Foundation or such entity, located in the city of Providence;
+(iv) For the fiscal year 2003, two and one-fourth cent ($0.0225) shall be available for
 
-(77) Real and tangible personal property of the Manissean Tribal Council, a Rhode Island
+general revenue.
 
-nonprofit corporation, located in the town of New Shoreham, Rhode Island;
+(v) For the months of July through April in fiscal year 2004, one and four-tenths cents
 
-(78) Real and tangible personal property of Sophia Academy located at 582 Elmwood
+($0.014) shall be available for general revenue. For the months of May through June in fiscal year
 
-Avenue, the San Miguel Education Center located at 525 Branch Avenue, and the Community
+2004, three and two-tenths cents ($0.032) shall be available for general revenue, and thereafter,
 
-Preparatory School, Inc. located at 135 Prairie Avenue, all of which are domestic nonprofit
+until fiscal year 2006, two cents ($0.02) shall be available for general revenue. For fiscal year 2006
 
-corporations, and all of which are located within the city of Providence;
+through fiscal year 2009 one cent ($0.01) shall be available for general revenue.
 
-(79) Real and tangible personal property of Cape Verdean Museum Exhibit, a Rhode Island
+(2) All deposits and transfers of funds made by the tax administrator under this section,
 
-domestic nonprofit corporation, located at 617 Prospect Street, within the city of Pawtucket on
+including those to the Rhode Island public transit authority, the department of human services, the
 
-Assessors’ Plat 37, Lot 434;
+Rhode Island turnpike and bridge authority, and the general fund, shall be made within twenty-four
 
-(80) Real and tangible personal property of Sojourner House, a Rhode Island nonprofit
+(24) hours of receipt or previous deposit of the funds in question.
 
-corporation, located in the city of Providence, at 386 Smith Street, further identified as Assessor’s
+(3) Commencing in fiscal year 2004, the Director director of the Rhode Island
 
-Plat 67, Lot 46, and 1570 Westminster Street, further identified as Assessor’s Plat 35, Lot 200;
+Department department of Transportation transportation is authorized to remit, on a monthly or
 
-(81) Real and tangible personal property of the Little Flower Home, a Rhode Island
+less frequent basis as shall be determined by the Director director of the Rhode Island
 
-domestic nonprofit corporation, located at 304 Hooper Street, within the Town of Tiverton on Map
+Department department of Transportation transportation , or his or her the director’s designee, or
 
-102, Lot 196; provided that, the organization remains a federal 501(c)(3) tax-exempt corporation
+at the election of the Director director of the Rhode Island Department department of
 
-and a domestic nonprofit charitable corporation;
+Transportation transportation , with the approval of the Director director of the
 
-(82) Real and tangible personal property of the Brain Injury Association of Rhode Island,
+Department department of Administration administration , to an indenture trustee, administrator,
 
-Inc., a nonprofit corporation, located at 1017 Waterman Avenue within the city of East Providence
+or other third party fiduciary, in an amount not to exceed two cents ($0.02) per gallon of the gas
 
-on tax assessor’s map 607, Block 11, Parcel 4;
+tax imposed, in order to satisfy debt service payments on aggregate bonds issued pursuant to a
 
-(83) Real and tangible personal property of the Johnnycake Center Realty Corporation, a
+Joint joint Resolution resolution and Enactment enactment Approving approving the
 
-Rhode Island nonprofit corporation, located in the town of South Kingstown, and further identified
+Financing financing of Various various Department department of Transportation transportation
 
-as 12 Green Street, Assessor’s Map 49-1, Lot 148, 44 Kersey Road, further identified as Assessor’s
+Projects projects adopted during the 2003 session of the General general Assembly assembly , and
 
-Map 49-1, Lot 136, 54 Kersey Road, further identified as Assessor’s Map 49-1, Lot 137, and 1004
+approved by the Governor governor .
 
-Kingstown Road, further identified as Assessor’s Map 49-4, Lot 124;
+(4) Commencing in fiscal year 2015, three and one-half cents ($0.035) shall be transferred
 
-(84) Real and tangible personal property of the Little Compton Game Club, a Rhode Island
+to the Rhode Island Turnpike turnpike and Bridge bridge Authority authority to be used for
 
-domestic nonprofit corporation, located at 83 John Dyer Road and 88 John Dyer Road, within the
+maintenance, operations, capital expenditures and debt service on any of its projects as defined in
 
-town of Little Compton on Assessor’s Plat 44 Lots 4 and 5;
+chapter 12 of title 24 in lieu of a toll on the Sakonnet River Bridge. The Rhode Island turnpike and
 
-(85) Real and tangible personal property of Wildlife Rehabilitators Association of Rhode
+bridge authority is authorized to remit to an indenture trustee, administrator, or other third-party
 
-Island (Wildlife Clinic of Rhode Island), a Rhode Island domestic nonprofit corporation, located at
+fiduciary any or all of the foregoing transfers in order to satisfy and/or secure its revenue bonds and
 
-2865 Tower Hill Road, within the town of North Kingstown on Assessor’s Map Plat 5, Lot 1;
+notes and/or debt service payments thereon, including, but not limited to, the bonds and notes issued
 
-(86)  Non-commercial real and tangible personal property of Southside Community Land
+pursuant to the Joint Resolution set forth in Section 3 of Article 6 of Chapter 23 of the Public Laws
 
-Trust, a Rhode Island domestic nonprofit corporation, located in the city of Providence, at 404
+of 2010. Notwithstanding any other provision of said Joint joint Resolution resolution , the Rhode
 
-Broad Street, further identified as Assessor's Plat 23, Lot 753; and
+Island turnpike and bridge authority is expressly authorized to issue bonds and notes previously
 
-(87) Tangible personal property of Northwest Community Health Care d/b/a WellOne
+authorized under said Joint joint Resolution resolution for the purpose of financing all expenses
 
-Primary Medical and Dental Care, a Rhode Island domestic nonprofit corporation, located in the
+incurred by it for the formerly authorized tolling of the Sakonnet River Bridge and the termination
 
-town of North Scituate at 35 Village Plaza Way, and further identified as Plat 38, Lot 72 ; and
+thereof.
 
-(88) Real and tangible personal property of Friends of Little Compton Wellness Center,
+(b) Notwithstanding any other provision of law to the contrary, all other funds in the fund
 
-Inc., a domestic nonprofit corporation located at 115 East Main Road, within the town of Little
+shall be dedicated to the department of transportation, subject to annual appropriation by the general
 
-Compton, on Assessor’s Plat 28, Lot 45 .
+assembly. The director of transportation shall submit to the general assembly, budget office and
 
-(b) Except as provided below, when a city or town taxes a for-profit hospital facility, the
+office of the governor annually an accounting of all amounts deposited in and credited to the fund
 
-value of its real property shall be the value determined by the most recent full revaluation or
+together with a budget for proposed expenditures for the succeeding fiscal year in compliance with
 
-statistical property update performed by the city or town; provided, however, in the year a nonprofit
+§§ 35-3-1 and 35-3-4. On order of the director of transportation, the state controller is authorized
 
-hospital facility converts to or otherwise becomes a for-profit hospital facility, or a for-profit
+and directed to draw his or her orders upon the general treasurer for the payments of any sum or
 
-hospital facility is initially established, the value of the real property and personal property of the
+portion of the sum that may be required from time to time upon receipt of properly authenticated
 
-for-profit hospital facility shall be determined by a valuation performed by the assessor for the
+vouchers.
 
-purpose of determining an initial assessed value of real and personal property, not previously taxed
+(c) At any time the amount of the fund is insufficient to fund the expenditures of the
 
-by the city or town, as of the most recent date of assessment pursuant to § 44-5-1, subject to a right
+department of transportation, not to exceed the amount authorized by the general assembly, the
 
-of appeal by the for-profit hospital facility which shall be made to the city or town tax assessor with
+general treasurer is authorized, with the approval of the governor and the director of administration,
 
-a direct appeal from an adverse decision to the Rhode Island superior court business calendar.
+in anticipation of the receipts of monies enumerated in this section to advance sums to the fund, for
 
-A “for-profit hospital facility” includes all real and personal property affiliated with any
+the purposes specified in this section, any funds of the state not specifically held for any particular
 
-hospital as identified in an application filed pursuant to chapter 17 or 17.14 of title 23.
+purpose. However, all the advances made to the fund shall be returned to the general fund
 
-Notwithstanding the above, a city or town may enter into a stabilization agreement with a for-profit
+immediately upon the receipt by the fund of proceeds resulting from the receipt of monies to the
 
-hospital facility under § 44-3-9 or other laws specific to the particular city or town relating to
+extent of the advances.
 
-stabilization agreements. In a year in which a nonprofit hospital facility converts to, or otherwise
+SECTION 9. Section 31-36.1-17 of the General Laws in Chapter 31-36.1 entitled "Fuel
 
-becomes, a for-profit hospital facility, or a for-profit hospital facility is otherwise established, in
+Use Reporting Law" is hereby amended to read as follows:
 
-that year only the amount levied by the city or town and/or the amount payable under the
+31-36.1-17. Penalties.
 
-stabilization agreement for that year related to the for-profit hospital facility shall not be counted
+(a) Any motor carrier failing to secure or display upon demand the license or identification
 
-towards determining the maximum tax levy permitted under § 44-5-2.
+device required in § 31-36.1-3, or under the International Fuel Tax Agreement shall be guilty of a
 
-(c) Notwithstanding any other provision of law to the contrary, in an effort to provide relief
+civil violation and subject to a fine not exceeding: (1) eighty-five dollars ($85.00) one hundred
 
-for businesses, including small businesses, and to promote economic development, a city, town, or
+dollars ($100) for the first offense and (2) not exceeding one hundred dollars ($100) one hundred
 
-fire district may establish an exemption for tangible personal property within its geographic limits
+ten dollars ($110) for subsequent offenses. Any motor carrier willfully violating any other
 
-by formal action of the appropriate governing body within the city, town, or fire district, which
+provisions of this chapter shall be deemed guilty of a civil violation and subject to a fine not
 
-exemptions shall be uniformly applied and in compliance with local tax classification requirements.
+exceeding one hundred dollars ($100) for the first offense and not exceeding five hundred dollars
 
-Exemptions established pursuant to this subsection shall conform to the requirements of § 44-5-
+($500) for subsequent offenses.
 
-12.2.
+(b) Filing of a false statement to obtain credit or refund. Any person who willfully and
 
-SECTION 2. This act shall take effect upon passage.
+knowingly makes a false statement orally, in writing, or in the form of a receipt for the sale of motor
 
-========
+fuel, for the purpose of obtaining, attempting to obtain, or to assist any other person, partnership,
 
-LC001023
+or corporation to obtain or attempt to obtain a credit or refund or reduction of liability for taxes
 
-========
+under this chapter, shall be fined not less than five thousand dollars ($5,000) nor more than ten
+
+thousand dollars ($10,000), or be imprisoned not more than one year, or both.
+
+(c) Failure to file return or pay tax. When any motor carrier fails to file a return within the
+
+time prescribed by this chapter for the filing of it or fails to pay the amount of taxes due when they
+
+are payable, a penalty of ten percent (10%) or fifty dollars ($50.00), whichever is greater, shall be
+
+added to the amount of the tax due, and the penalty shall immediately accrue, and the tax shall bear
+
+interest at the annual rate provided by § 44-1-7, as amended, until the tax is paid. The tax
+
+administrator may waive all or part of the penalties provided in this chapter when it is proved to
+
+the tax administrator’s satisfaction that the failure to file the return or pay the taxes on time was
+
+due to reasonable cause.
+
+SECTION 10. Section 31-41.1-4 of the General Laws in Chapter 31-41.1 entitled
+
+"Adjudication of Traffic Offenses" is hereby amended to read as follows:
+
+31-41.1-4. Schedule of violations.
+
+(a) The penalties for violations of the enumerated sections, listed in numerical order,
+
+correspond to the fines described. However, those offenses for which punishments may vary
+
+according to the severity of the offense, or punishment that requires the violator to perform a
+
+service, shall be heard and decided by the traffic tribunal or municipal court. The following
+
+violations may be handled administratively through the method prescribed in this chapter. This list
+
+is not exclusive and jurisdiction may be conferred on the traffic tribunal with regard to other
+
+violations.
+
+VIOLATIONS SCHEDULE
+
+Section of	Total
+
+General Laws		Fine
+
+8-8.2-2	DOT, DEM, or other agency and department violations	$ 85.00 100.00
+
+24-10-17	Soliciting rides in motor vehicles 85.00 100.00
+
+24-10-18	Backing up prohibited 85.00 100.00
+
+24-10-19	Advertising motor vehicle for sale on state highways	100.00
+
+24-10-20	Park and ride lots 85.00 100.00
+
+24-12-37	Nonpayment of toll	100.00
+
+31-3-12	Visibility of plates 85.00 100.00
+
+31-3-18	Display of plates 85.00 100.00
+
+31-3-32	Driving with expired registration 85.00 100.00
+
+31-3-34	Failure to notify division of change of address 85.00 100.00
+
+31-3-35	Notice of change of name 85.00 100.00
+
+31-3-40	Temporary plates – dealer issued 85.00 100.00
+
+31-4-3	Temporary registration – twenty-day (20) bill of sale 85.00 100.00
+
+31-10-10	Rules as to armed forces license 85.00 100.00
+
+31-10-30	Driving on expired license 85.00 100.00
+
+31-10-32	Notice of change of address 85.00 100.00
+
+31-10.1-4	No motorcycle helmet (operator) 85.00 100.00
+
+31-10.1-5	Motorcycle handlebar violation 85.00 100.00
+
+31-10.1-6	No motorcycle helmet (passenger) 85.00 100.00
+
+31-10.1-7	Inspection of motorcycle required 85.00 100.00
+
+31-12-12	Local motor vehicle ordinance 85.00 100.00
+
+31-13-4	Obedience to devices 85.00 100.00
+
+31-13-6(3)(i)	Eluding traffic light 85.00 100.00
+
+31-13-9	Flashing signals 85.00 100.00
+
+31-13-11	Injury to signs or devices 85.00 100.00
+
+31-14-1	Reasonable and prudent speed	95.00
+
+31-14-3	Condition requiring reduced speed	95.00
+
+31-14-9	Below minimum speed	95.00
+
+31-14-12	Speed limit on bridges and structures	95.00
+
+31-15-1	Leaving lane of travel 85.00 100.00
+
+31-15-2	Slow traffic to right 85.00 100.00
+
+31-15-3	Operator left of center 85.00 100.00
+
+31-15-4	Overtaking on left 85.00 100.00
+
+31-15-5(a)	Overtaking on right 85.00 100.00
+
+31-15-6	Clearance for overtaking 85.00 100.00
+
+31-15-7	Places where overtaking prohibited 85.00 100.00
+
+31-15-8	No passing zone 85.00 100.00
+
+31-15-9	One way highways 85.00 100.00
+
+31-15-10	Rotary traffic islands 85.00 100.00
+
+31-15-11	Laned roadway violation 85.00 100.00
+
+31-15-12	Following too closely 85.00 100.00
+
+31-15-12.1	Entering intersection	100.00
+
+31-15-13	Crossing center section of divided highway 85.00 100.00
+
+31-15-14	Entering or leaving limited access roadways 85.00 100.00
+
+31-15-16	Use of emergency break-down lane for travel 85.00 100.00
+
+31-15-17	Crossing bicycle lane 85.00 100.00
+
+31-15-18	Unsafe passing of person operating a bicycle 85.00 100.00
+
+31-16-1	Care in starting from stop 85.00 100.00
+
+31-16-2	Manner of turning at intersection 85.00 100.00
+
+31-16-4	U turn where prohibited 85.00 100.00
+
+31-16-5	Turn signal required 85.00 100.00
+
+31-16-6	Time of signaling turn 85.00 100.00
+
+31-16-7	Failure to give stop signal 85.00 100.00
+
+31-16-8	Method of giving signals 85.00 100.00
+
+31-16.1-3	Diesel vehicle idling rules first offense not to exceed	100.00
+
+second and subsequent offense not to exceed	500.00
+
+31-17-1	Failure to yield right of way 85.00 100.00
+
+31-17-2	Vehicle turning left 85.00 100.00
+
+31-17-3	Yield right of way (intersection) 85.00 100.00
+
+31-17-4	Obedience to stop signs 85.00 100.00
+
+31-17-5	Entering from private road or driveway 85.00 100.00
+
+31-17-8	Vehicle within right of way, rotary 85.00 100.00
+
+31-17-9	Yielding to bicycles on bicycle lane 85.00 100.00
+
+31-18-3	Right of way in crosswalks first violation 85.00 100.00
+
+second violation or any subsequent violation	$100.00
+
+31-18-5	Crossing other than at crosswalks 85.00 100.00
+
+31-18-8	Due care by drivers 85.00 100.00
+
+31-18-12	Hitchhiking 85.00 100.00
+
+31-18-18	Right of way on sidewalks 85.00 100.00
+
+31-19-3	Traffic laws applied to bicycles 85.00 100.00
+
+31-19-20	Sale of new bicycles 85.00 100.00
+
+31-19-21	Sale of used bicycles 85.00 100.00
+
+31-19.1-2	Operating motorized bicycle on an interstate highway 85.00 100.00
+
+31-19.2-2	Operating motorized tricycle on an interstate highway 85.00 100.00
+
+31-20-1	Failure to stop at railroad crossing 85.00 100.00
+
+31-20-2	Driving through railroad gate 85.00 100.00
+
+31-20-9	Obedience to stop sign 85.00 100.00
+
+31-21-4	Places where parking or stopping prohibited 85.00 100.00
+
+31-21-14	Opening of vehicle doors 85.00 100.00
+
+31-21-18	Electric vehicle charging station restriction 85.00 100.00
+
+31-22-2	Improper backing up 85.00 100.00
+
+31-22-4	Overloading vehicle 85.00 100.00
+
+31-22-5	Violation of safety zone 85.00 100.00
+
+31-22-6	Coasting 85.00 100.00
+
+31-22-7	Following fire apparatus 85.00 100.00
+
+31-22-8	Crossing fire hose 85.00 100.00
+
+31-22-9	Throwing debris on highway – snow removal 85.00 100.00
+
+31-22-11.5	Improper use of school bus	 – not to exceed five hundred dollars ($500)
+
+for each day of improper use
+
+31-22-22(a)	No child restraint 85.00 100.00
+
+31-22-22(a)	Child restraint/seat belt but not in any rear seating position 85.00 100.00
+
+31-22-22(b), (f)	No seat belt – passenger	40.00
+
+31-22-22(g)	No seat belt – operator	40.00
+
+31-22-23	Tow trucks – proper identification	275.00
+
+31-22-24	Operation of interior lights 85.00 100.00
+
+31-23-1(b)(2)	U.S. department of transportation motor carrier safety rules
+
+and regulations	Not less than 85.00 100.00
+
+or more than $500.00
+
+31-23-1(e)(6)	Removal of an “out of service vehicle” sticker	125.00
+
+31-23-1(e)(7)	Operation of an “out of service vehicle”	100.00
+
+31-23-2(b)	Installation or adjustment of unsafe or prohibited parts,
+
+equipment, or accessories:
+
+(first offense)	250.00
+
+(second offense)	500.00
+
+(third and subsequent offenses)	1,000.00
+
+31-23-4	Brake equipment required 85.00 100.00
+
+31-23-8	Horn required 85.00 100.00
+
+31-23-10	Sirens prohibited 85.00 100.00
+
+31-23-13	Muffler required 85.00 100.00
+
+31-23-13.1	Altering height or operating a motor vehicle with an
+
+altered height 85.00 100.00
+
+31-23-14	Prevention of excessive fumes or smoke 85.00 100.00
+
+31-23-16	Windshield and window stickers (visibility) 85.00 100.00
+
+31-23-17	Windshield wipers 85.00 100.00
+
+31-23-19	Metal tires prohibited 85.00 100.00
+
+31-23-20	Protuberances on tires 85.00 100.00
+
+31-23-26	Fenders and wheel flaps required 85.00 100.00
+
+31-23-27	Rear wheel flaps on buses, trucks, and trailers 85.00 100.00
+
+31-23-29	Flares or red flag required over four thousand pounds
+
+(4,000 lbs.) 85.00 100.00
+
+31-23-40	Approved types of seat belt requirements 85.00 100.00
+
+31-23-42.1	Special mirror – school bus 85.00 100.00
+
+31-23-43	Chocks required (1 pair) – over four thousand pounds
+
+(4,000 lbs.) 85.00 100.00
+
+31-23-45	Tire treads – defective tires 85.00 100.00
+
+31-23-47	Slow moving emblem required 85.00 100.00
+
+31-23-49	Transportation of gasoline – passenger vehicle 85.00 100.00
+
+31-23-51	Operating bike or motor vehicle wearing ear phones
+
+(first offense) 85.00 100.00
+
+second offense 95.00 110.00
+
+for the third and each subsequent offense	140.00
+
+31-24-1 through
+
+31-24-54	Times when lights required 85.00 100.00
+
+31-25-9	Leaking load 85.00 100.00
+
+31-25-11	Connections between coupled vehicles 85.00 100.00
+
+31-25-12	Towing chain, twelve-inch (12") square flag required 85.00 100.00
+
+31-25-12.1	Tow truck – use of lanes
+
+(first offense) 85.00 100.00
+
+second offense 95.00 110.00
+
+for the third and each subsequent offense 100.00 140.00
+
+31-25-17	Identification of trucks and truck-tractors
+
+(first offense) 85.00 100.00
+
+(second offense) 95.00 110.00
+
+for the third and subsequent offenses 125.00 140.00
+
+31-25-24	Carrying and inspection of excess load limit	350.00
+
+31-27-2.3	Refusal to take preliminary breath test 85.00 100.00
+
+31-28-7(d)	Wrongful use of handicapped parking placard	500.00
+
+31-28-7(f)	Handicapped parking space violation:
+
+First offense	100.00
+
+Second offense	175.00
+
+Third offense and subsequent offenses	325.00
+
+31-28-7.1(e)	Wrongful use of institutional handicapped parking
+
+placard	125.00
+
+31-33-2	Failure to file accident report 85.00 100.00
+
+31-34-2	Proof of insurance – motor vehicle rental 85.00 100.00
+
+31-34-3	Operation by person other than lessee 85.00 100.00
+
+31-36.1-17	No fuel tax stamp (out-of-state) 85.00 100.00
+
+and not exceeding ($100) for
+
+subsequent offense
+
+31-38-3	No inspection sticker 85.00 100.00
+
+31-38-4	Violation of inspection laws 85.00 100.00
+
+31-41.3-15	Automated school zone speed enforcement system	50.00
+
+31-47.2-6	Heavy-duty vehicle emission inspections:
+
+First offense	125.00
+
+Second offense	525.00
+
+Third and subsequent offenses	1,025.00
+
+37-15-7	Littering	not less than 55.00,
+
+not more than five hundred dollars ($500)
+
+39-12-26	Public carriers violation 	300.00
+
+SPEEDING	Fine
+
+(A) One to ten miles per hour (1-10 m.p.h.) in excess of posted speed limit 	$ 95.00
+
+(B) Eleven miles per hour (11 m.p.h.) in excess of posted speed limit with	205.00 minimum
+
+a fine of ten dollars ($10.00) per mile in excess of speed limit shall be
+
+assessed.
+
+(b) In addition to any other penalties provided by law, a judge may impose the following
+
+penalties for speeding:
+
+(1) For speeds up to and including ten miles per hour (10 m.p.h.) over the posted speed
+
+limit on public highways, a fine as provided for in subsection (a) of this section for the first offense;
+
+ten dollars ($10.00) per mile for each mile in excess of the speed limit for the second offense if
+
+within twelve (12) months of the first offense; and fifteen dollars ($15.00) per mile for each mile
+
+in excess of the speed limit for the third and any subsequent offense if within twelve (12) months
+
+of the first offense. In addition, the license may be suspended up to thirty (30) days.
+
+(2) For speeds in excess of ten miles per hour (10 m.p.h.) over the posted speed limit on
+
+public highways, a mandatory fine of ten dollars ($10.00) for each mile over the speed limit for the
+
+first offense; fifteen dollars ($15.00) per mile for each mile in excess of the speed limit for the
+
+second offense if within twelve (12) months of the first offense; and twenty dollars ($20.00) per
+
+mile for each mile in excess of the speed limit for the third and subsequent offense if within twelve
+
+(12) months of the first offense. In addition, the license may be suspended up to sixty (60) days.
+
+(c) Except for a technology surcharge assessed in accordance with § 8-15-11, any person
+
+charged with a violation who pays the fine administratively pursuant to this chapter shall not be
+
+subject to any additional costs or assessments, including, but not limited to, the hearing fee
+
+established in § 8-18-4.
+
+SECTION 11. Section 37-15-7 of the General Laws in Chapter 37-15 entitled "Litter
+
+Control and Recycling" is hereby amended to read as follows:
+
+37-15-7. Penalties.
+
+(a) Any person convicted of a first violation of this chapter shall, except where a penalty is
+
+specifically set forth, be subject to a fine of not less than eighty-five dollars ($85.00) one hundred
+
+dollars ($100) , nor more than one thousand dollars ($1,000). In addition to, or in lieu of, the fine
+
+imposed hereunder, the person so convicted may be ordered to pick up litter for not less than two
+
+(2), nor more than twenty-five (25), hours.
+
+(b) Any person convicted of a second or subsequent violation of this chapter shall, except
+
+where a penalty is specifically set forth, be subject to a fine of not less than three hundred dollars
+
+($300), nor more than five thousand dollars ($5,000). In addition to, or in lieu of, the fine imposed
+
+upon a second or subsequent violation of this chapter, the person so convicted may be ordered to
+
+pick up litter for not less than four (4), nor more than fifty (50), hours.
+
+(c) Jurisdiction to punish violators of the provisions of this chapter is conferred on the
+
+traffic tribunal.
+
+(d) Any person convicted of a violation of this chapter shall, in addition to all other
+
+penalties, be liable for the removal of all litter or ordered to pay restitution for the cost of removal
+
+of all litter illegally disposed of by that person. The traffic tribunal may hold the registration of any
+
+vehicle owned by the violator and used in the act of littering until the aforementioned liability is
+
+satisfied.
+
+(e) The funds received by a state law enforcement agency shall be deposited as general
+
+revenues; provided, however, that thirty percent (30%) of any fine collected pursuant to a complaint
+
+filed by a local law enforcement agency shall inure to the benefit of that agency, with remittances
+
+to be made not less often than once every three (3) months.
+
+(f) Penalties of eighty-five dollars ($85.00) one hundred dollars ($100) for violations of
+
+this section may be disposed of without the necessity of personally appearing before the traffic
+
+tribunal. Said penalty may be handled administratively by mailing a check or money order, together
+
+with the properly executed form provided, to the appropriate address as set forth in the summons
+
+issued by the enforcing agent.
+
+SECTION 12. Sections 39-18.1-4 and 39-18.1-5 of the General Laws in Chapter 39-18.1
+
+entitled "Transportation Investment and Debt Reduction Act of 2011" are hereby amended to read
+
+as follows:
+
+39-18.1-4. Rhode Island highway maintenance account created.
+
+(a) There is hereby created a special account in the intermodal surface transportation fund
+
+as established in § 31-36-20 that is to be known as the Rhode Island highway maintenance account.
+
+(b) The fund shall consist of all those moneys that the state may, from time to time, direct
+
+to the fund, including, but not necessarily limited to, moneys derived from the following sources:
+
+(1) There is imposed a surcharge of thirty dollars ($30.00) forty dollars ($40.00) per vehicle
+
+or truck, other than those with specific registrations set forth below in subsection (b)(1)(i). Such
+
+surcharge shall be paid by each vehicle or truck owner in order to register that owner’s vehicle or
+
+truck and upon each subsequent biennial registration. This surcharge shall be phased in at the rate
+
+of ten dollars ($10.00) each year through June 30, 2016 . The total surcharge will be ten dollars
+
+($10.00) from July 1, 2013, through June 30, 2014, twenty dollars ($20.00) from July 1, 2014,
+
+through June 30, 2015, and thirty dollars ($30.00) from July 1, 2015, through June 30, 2016,
+
+December 31, 2025 , and forty dollars ($40.00) from January 1, 2026, and each year thereafter.
+
+(i) For owners of vehicles or trucks with the following plate types, the surcharge shall be
+
+as set forth below and shall be paid in full in order to register the vehicle or truck and upon each
+
+subsequent renewal:
+
+Plate Type	Surcharge
+
+Antique	$ 5.00 10.00
+
+Farm	$ 10.00 15.00
+
+Motorcycle	$ 13.00 18.00
+
+(ii) For owners of trailers, the surcharge shall be one-half (½) of the biennial registration
+
+amount and shall be paid in full in order to register the trailer and upon each subsequent renewal;
+
+(2) There is imposed a surcharge of fifteen dollars ($15.00) twenty dollars ($20.00) per
+
+vehicle or truck, other than those with specific registrations set forth in subsection (b)(2)(i) below,
+
+for those vehicles or trucks subject to annual registration, to be paid annually by each vehicle or
+
+truck owner in order to register that owner’s vehicle or truck and upon each subsequent annual
+
+registration. This surcharge will be phased in at the rate of five dollars ($5.00) each year through
+
+June 30, 2016 . The total surcharge will be five dollars ($5.00) from July 1, 2013, through June 30,
+
+2014, ten dollars ($10.00) from July 1, 2014, through June 30, 2015, and fifteen dollars ($15.00)
+
+from July 1, 2015, through June 30, 2016 December 31, 2025 , and twenty dollars ($20.00) from
+
+January 1, 2026, and each year thereafter.
+
+(i) For registrations of the following plate types, the surcharge shall be as set forth below
+
+and shall be paid in full in order to register the plate, and upon each subsequent renewal:
+
+Plate Type	Surcharge
+
+Boat Dealer	$ 6.25 11.25
+
+Cycle Dealer	$ 6.25 11.25
+
+In-transit	$ 5.00 10.00
+
+Manufacturer	$ 5.00 10.00
+
+New Car Dealer	$ 5.00 10.00
+
+Used Car Dealer	$ 5.00 10.00
+
+Racer Tow	$ 5.00 10.00
+
+Transporter	$ 5.00 10.00
+
+Bailee	$ 5.00 10.00
+
+(ii) For owners of trailers, the surcharge shall be one-half (½) of the annual registration
+
+amount and shall be paid in full in order to register the trailer and upon each subsequent renewal . ;
+
+(iii) For owners of school buses, the surcharge will be phased in at the rate of six dollars
+
+and twenty-five cents ($6.25) each year through June 30, 2015 . The total surcharge will be six
+
+dollars and twenty-five cents ($6.25) from July 1, 2013, through June 30, 2014, and twelve dollars
+
+and fifty cents ($12.50) from July 1, 2014, through June 30, 2015 December 31, 2025 , and
+
+seventeen dollars and fifty cents ($17.50) from January 1, 2026, and each year thereafter . .
+
+(3) There is imposed a surcharge of thirty dollars ($30.00) forty dollars ($40.00) per license
+
+to operate a motor vehicle to be paid every five (5) years by each licensed operator of a motor
+
+vehicle. This surcharge will be phased in at the rate of ten dollars ($10.00) each year through June
+
+30, 2016 . The total surcharge will be ten dollars ($10.00) from July 1, 2013, through June 30, 2014,
+
+twenty dollars ($20.00) from July 1, 2014, through June 30, 2015, and thirty dollars ($30.00) from
+
+July 1, 2015, through June 30, 2016 December 31, 2025, and forty dollars ($40.00) from January
+
+1, 2026 , and each year thereafter. In the event that a license is issued or renewed for a period of
+
+less than five (5) years, the surcharge will be prorated according to the period of time the license
+
+will be valid;
+
+(4) All fees assessed pursuant to § 31-47.1-11, and chapters 3, 6, 10, and 10.1 of title 31,
+
+shall be deposited into the Rhode Island highway maintenance account, provided that for fiscal
+
+years 2016, 2017, and 2018 these fees be transferred as follows:
+
+(i) From July 1, 2015, through June 30, 2016, twenty-five percent (25%) will be deposited;
+
+(ii) From July 1, 2016, through June 30, 2017, fifty percent (50%) will be deposited;
+
+(iii) From July 1, 2017, through June 30, 2018, sixty percent (60%) will be deposited; and
+
+(iv) From July 1, 2018, and each year thereafter, one hundred percent (100%) will be
+
+deposited;
+
+(5) All remaining funds from previous general obligation bond issues that have not
+
+otherwise been allocated.
+
+(c) Effective July 1, 2019, ninety-five percent (95%) of all funds collected pursuant to this
+
+section shall be deposited in the Rhode Island highway maintenance account and shall be used only
+
+for the purposes set forth in this chapter. The remaining funds shall be retained as general revenues
+
+to partially offset cost of collections .
+
+(d) Unexpended balances and any earnings thereon shall not revert to the general fund but
+
+shall remain in the Rhode Island highway maintenance account. There shall be no requirement that
+
+monies received into the Rhode Island highway maintenance account during any given calendar
+
+year or fiscal year be expended during the same calendar year or fiscal year.
+
+(e) The Rhode Island highway maintenance account shall be administered by the director,
+
+who shall allocate and spend monies from the fund only in accordance with the purposes and
+
+procedures set forth in this chapter.
+
+39-18.1-5. Allocation of funds.
+
+(a) The monies in the highway maintenance fund to be directed to the department of
+
+transportation pursuant to § 39-18.1-4(b)(1) — (b)(3) shall be allocated through the transportation
+
+improvement program process to provide the state match for federal transportation funds, in place
+
+of borrowing, as approved by the state planning council. The expenditure of moneys in the highway
+
+maintenance fund shall only be authorized for projects that appear in the state’s transportation
+
+improvement program.
+
+(b) Provided, however, that beginning with fiscal year 2015 and annually thereafter, the
+
+department of transportation will allocate necessary funding to programs that are designed to
+
+eliminate structural deficiencies of the state’s bridge, road, and maintenance systems and
+
+infrastructure.
+
+(c) Provided, further, that beginning July 1, 2015, through June 30, 2025, five percent (5%)
+
+of available proceeds in the Rhode Island highway maintenance account shall be allocated annually
+
+to the Rhode Island public transit authority for operating expenditures.
+
+(d) Provided, that beginning July 1, 2025, ten percent (10%) of available proceeds in the
+
+Rhode Island highway maintenance account shall be allocated annually to the Rhode Island public
+
+transit authority for operating expenditures.
+
+(d) (e) Provided, further, that from July 1, 2017, and annually thereafter, in addition to the
+
+amount above, the Rhode Island public transit authority shall receive an amount of not less than
+
+five million dollars ($5,000,000) each fiscal year, except for the period July 1, 2019, through June
+
+30, 2022, during which such amount or a portion thereof may come from federal coronavirus relief
+
+funds.
+
+(e) Provided, further, that the Rhode Island public transit authority shall convene a
+
+coordinating council consisting of those state agencies responsible for meeting the needs of low-
+
+income seniors and persons with disabilities, along with those stakeholders that the authority deems
+
+appropriate and are necessary to inform, develop, and implement the federally required coordinated
+
+public transit human services transportation plan.
+
+The council shall develop, as part of the state’s federally required plan, recommendations
+
+for the appropriate and sustainable funding of the free-fare program for low-income seniors and
+
+persons with disabilities, while maximizing the use of federal funds available to support the
+
+transportation needs of this population.
+
+The council shall report these recommendations to the governor, the speaker of the house
+
+of representatives, and the president of the senate no later than November 1, 2018.
+
+SECTION 13. Section 44-34.1-2 of the General Laws in Chapter 44-34.1 entitled "Motor
+
+Vehicle and Trailer Excise Tax Elimination Act of 1998" is hereby amended to read as follows:
+
+44-34.1-2. City, town, and fire district reimbursement.
+
+(a) In fiscal years 2024 and thereafter, cities, towns, and fire districts shall receive
+
+reimbursements, as set forth in this section, from state general revenues equal to the amount of lost
+
+tax revenue due to the phase out of the excise tax. When the tax is phased out, cities, towns, and
+
+fire districts shall receive a permanent distribution of sales tax revenue pursuant to § 44-18-18 in
+
+an amount equal to any lost revenue resulting from the excise tax elimination.
+
+(b)(1) In fiscal year 2024, cities, towns, and fire districts shall receive the following
+
+reimbursement amounts:
+
+Barrington	$	5,894,822
+
+Bristol	$	2,905,818
+
+Burrillville	$	5,053,933
+
+Central Falls	$	2,077,974
+
+Charlestown	$	1,020,877
+
+Coventry	$	5,872,396
+
+Cranston	$	22,312,247
+
+Cumberland	$	6,073,469
+
+East Greenwich	$	2,417,332
+
+East Providence	$	11,433,479
+
+Exeter	$	2,241,381
+
+Foster	$	1,652,251
+
+Glocester	$	2,381,941
+
+Hopkinton	$	1,629,259
+
+Jamestown	$	622,793
+
+Johnston	$	10,382,785
+
+Lincoln	$	5,683,015
+
+Little Compton	$	366,775
+
+Middletown	$	1,976,448
+
+Narragansett	$	1,831,251
+
+Newport	$	2,223,671
+
+New Shoreham	$	163,298
+
+North Kingstown	$	5,378,818
+
+North Providence	$	9,619,286
+
+North Smithfield	$	4,398,531
+
+Pawtucket	$	16,495,506
+
+Portsmouth	$	2,414,242
+
+Providence	$	34,131,596
+
+Richmond	$	1,448,455
+
+Scituate	$	1,977,127
+
+Smithfield	$	7,098,694
+
+South Kingstown	$	3,930,455
+
+Tiverton	$	1,748,175
+
+Warren	$	2,090,911
+
+Warwick	$	25,246,254
+
+Westerly	$	5,765,523
+
+West Greenwich	$	1,331,725
+
+West Warwick	$	5,673,744
+
+Woonsocket	$	9,324,776
+
+Lime Rock Fire District	$	133,933
+
+Lincoln Fire District	$	208,994
+
+Manville Fire District	$	64,862
+
+Quinnville Fire District	$	13,483
+
+(2) In fiscal year 2024, funds shall be distributed to the cities, towns, and fire districts as
+
+follows:
+
+(i) On August 1, 2023, twenty-five percent (25%) of the funds.
+
+(ii) On November 1, 2023, twenty-five percent (25%) of the funds.
+
+(iii) On February 1, 2024, twenty-five percent (25%) of the funds.
+
+(iv) On May 1, 2024, twenty-five percent (25%) of the funds.
+
+The funds shall be distributed to each city, town, and fire district in the same proportion as
+
+distributed in fiscal year 2023.
+
+(3) For the city of East Providence, the payment schedule is twenty-five percent (25%) on
+
+November 1, 2023, twenty-five percent (25%) on February 1, 2024, twenty-five percent (25%) on
+
+May 1, 2024, and twenty-five percent (25%) on August 1, 2024.
+
+(4) On any of the payment dates specified in subsections (b)(2)(i) through (b)(2)(iv) , or
+
+(b)(3) , or (d) of this section, the director of revenue is authorized to deduct previously made over-
+
+payments or add supplemental payments as may be required to bring the reimbursements into full
+
+compliance with the requirements of this chapter.
+
+(c) When the tax is phased out to August 1, of the following fiscal year the director of
+
+revenue shall calculate to the nearest thousandth of one cent ($0.00001) the number of cents of
+
+sales tax received for the fiscal year ending June 30, of the year following the phase-out equal to
+
+the amount of funds distributed to the cities, towns, and fire districts under this chapter during the
+
+fiscal year following the phase-out and the percent of the total funds distributed in the fiscal year
+
+following the phase-out received by each city, town, and fire district, calculated to the nearest one-
+
+hundredth of one percent (0.01%). The director of the department of revenue shall transmit those
+
+calculations to the governor, the speaker of the house, the president of the senate, the chairperson
+
+of the house finance committee, the chairperson of the senate finance committee, the house fiscal
+
+advisor, and the senate fiscal advisor. The number of cents, applied to the sales taxes received for
+
+the prior fiscal year, shall be the basis for determining the amount of sales tax to be distributed to
+
+the cities, towns, and fire districts under this chapter for the second fiscal year following the phase-
+
+out and each year thereafter. The cities, towns, and fire districts shall receive that amount of sales
+
+tax in the proportions calculated by the director of revenue as that received in the fiscal year
+
+following the phase-out , subject to a maximum two percentage point increase from the previous
+
+fiscal year . For fiscal year 2026 only, the increase shall be based on the amount received pursuant
+
+to subsection (b)(1) or subsection (c) of this section whichever is greater.
+
+(d) In fiscal years 2025 and thereafter, twenty-five percent (25%) of the funds shall be
+
+distributed to the cities, towns, and fire districts on August 1, 2024, and every August 1 thereafter;
+
+twenty-five percent (25%) shall be distributed on November 1, 2024, and every November 1
+
+thereafter; twenty-five percent (25%) shall be distributed on February 1, 2025, and every February
+
+1 thereafter; and twenty-five percent (25%) shall be distributed on May 1, 2025, and every May 1
+
+thereafter.
+
+(e) [Deleted by P.L. 2024, ch. 400, § 1 and P.L. 2024, ch. 401, § 1.]
+
+SECTION 14. Section 8-18-6 of the General Laws in Chapter 8-18 entitled "State and
+
+Municipal Court Compact" is hereby amended to read as follows:
+
+8-18-6. Joint violation fines — Distribution of funds.
+
+Cities or towns with municipal courts shall dedicate four dollars ($4.00) for reimbursement
+
+from each summons to the general fund. Cities or towns without a municipal court shall dedicate
+
+six dollars ($6.00) for reimbursement from each summons to the general fund. State agencies shall
+
+dedicate twenty-two dollars ($22.00) from each summons to the general fund. Provided that cities,
+
+towns , and state agencies shall also dedicate all revenues generated directly as a result of fee
+
+increases effective July 1, 2002 and , July 1, 2008 , and July 1, 2025, to the general fund.
+
+SECTION 15. Sections 1, 13 and 14 shall take effect upon passage. Sections 3 through 7
+
+and sections 9 through 11 shall take effect upon passage and shall apply to offenses committed on
+
+July 1, 2025 , and thereafter. Sections 8 and 12 shall take effect on July 1, 2025. Section 2 shall take
+
+effect upon January 1, 2026.
