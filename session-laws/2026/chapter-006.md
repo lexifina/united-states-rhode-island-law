@@ -1,0 +1,37 @@
+# Chapter 6: General Assembly -- Permanent Joint Committee On Naming All New Buildings, Bridges, Edifices And Other State Constructions
+
+Chapter 006
+
+2026 -- S 2328 Enacted 03/31/2026
+
+A N   A C T
+
+RELATING TO GENERAL ASSEMBLY -- PERMANENT JOINT COMMITTEE ON NAMING ALL NEW BUILDINGS, BRIDGES, EDIFICES AND OTHER STATE CONSTRUCTIONS
+
+Introduced By: Senator Pamela J. Lauria
+
+Introduced By: Senator Pamela J. Lauria
+
+Date Introduced: January 23, 2026
+
+It is enacted by the General Assembly as follows:
+
+SECTION 1. Chapter 22-7.4 of the General Laws entitled "Permanent Joint Committee on
+
+Naming All New Buildings, Bridges, Edifices and Other State Constructions" is hereby amended
+
+by adding thereto the following section:
+
+22-7.4-160. The Christine Conrad Lane Memorial Dog Park.
+
+The new coveside dog park , located at Haines Memorial State Park in the town of
+
+Barrington, shall be named and known as "The Christine Conrad Lane Memorial Dog Park".
+
+SECTION 2. This act shall take effect upon passage.
+
+========
+
+LC004377
+
+========
