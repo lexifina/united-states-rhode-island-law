@@ -1,0 +1,23 @@
+# Chapter 18.7 Bone Marrow Donation
+
+§ 23-18.7-1
+
+#### R.I. Gen. Laws § 23-18.7-1
+
+§ 23-18.7-1. Preamble.
+
+The department of health and the Roger Williams Cancer Center shall facilitate, foster and assist in the education of residents of the state regarding bone marrow donors and shall further assist and promote annual, bone marrow donor drives. The director and the Roger Williams Cancer Center shall also assist in the dissemination of information regarding the need for bone marrow donor drives including special efforts to educate and encourage minority populations to volunteer as potential bone marrow donors. Means of communication may include use of press, radio, and television, and placement of educational materials in appropriate health care facilities, blood banks, and state and local agencies. The director, and the Roger Williams Cancer Center in conjunction with the administrator of the division of motor vehicles, shall make educational materials available at all places where drivers’ licenses are issued or renewed.
+
+History of Section. P.L. 1994, ch. 184, § 1.
+
+---
+
+§ 23-18.7-2
+
+#### R.I. Gen. Laws § 23-18.7-2
+
+§ 23-18.7-2. Bone marrow drives — State employees.
+
+The director of health shall encourage state employees to volunteer to be potential bone marrow donors. The director of health shall declare and designate the last week of April as the “Rhode Island Bone Marrow Awareness Week”.
+
+History of Section. P.L. 1994, ch. 184, § 1.
