@@ -1,0 +1,35 @@
+# Chapter 28.7 Fingerprinting of Minors
+
+§ 42-28.7-1
+
+#### R.I. Gen. Laws § 42-28.7-1
+
+§ 42-28.7-1. Disclosure of records.
+
+Whenever the Rhode Island state police, or any city or town police or public safety department, or any other law enforcement agency in the state of Rhode Island (hereinafter collectively referred to as “law enforcement agency”) engages in the practice of fingerprinting minors pursuant to any voluntary plan or program, or at the voluntary request of any minor’s parents or guardian, the original, duplicate, and photocopy of the fingerprinting record shall be given to the minor’s parents or guardian immediately upon completion of the fingerprinting process. The provisions of this section shall not be waived by any parent or guardian.
+
+History of Section. P.L. 1983, ch. 177, § 1.
+
+---
+
+§ 42-28.7-2
+
+#### R.I. Gen. Laws § 42-28.7-2
+
+§ 42-28.7-2. Disposition of presently maintained records.
+
+In the event any law enforcement agency is in possession as of May 17, 1983, of any original, duplicate, or photocopy of fingerprint records of minors, which records were obtained pursuant to any voluntary plan or program, or the voluntary request of any minor’s parents or guardian, then the original, and any duplicate and photocopy thereof shall be forwarded to the parents or guardian of those minors within thirty (30) days after May 17, 1983. The provisions of this section shall not be waived by any parent or guardian.
+
+History of Section. P.L. 1983, ch. 177, § 1.
+
+---
+
+§ 42-28.7-3
+
+#### R.I. Gen. Laws § 42-28.7-3
+
+§ 42-28.7-3. Penalty.
+
+If, after thirty (30) days after May 17, 1983, the original or any duplicate or photocopy of the fingerprint records of minors obtained during the course of any voluntary plan, program, or request, remain in the possession of any law enforcement agency, that law enforcement agency shall pay a penalty of one hundred dollars ($100) for each violation, with the sum being paid into the general treasury of the state of Rhode Island.
+
+History of Section. P.L. 1983, ch. 177, § 1.
