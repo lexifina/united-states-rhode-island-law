@@ -1,0 +1,47 @@
+# Chapter 26.1 Foreign Trade Zones
+
+§ 42-26.1-1
+
+#### R.I. Gen. Laws § 42-26.1-1
+
+§ 42-26.1-1. “Public corporation” defined.
+
+The term “public corporation”, for the purposes of this chapter, means the state of Rhode Island or any political subdivision thereof, any incorporated municipality therein or any public agency of this state or of any political subdivision thereof, or of any municipality therein, or any corporate municipal instrumentality of the state or of this state and one or more other states.
+
+History of Section. G.L. 1956, § 42-26.1-1; P.L. 1971, ch. 41, § 1; P.L. 1971, ch. 129, § 1.
+
+---
+
+§ 42-26.1-2
+
+#### R.I. Gen. Laws § 42-26.1-2
+
+§ 42-26.1-2. Application by public corporation to establish and operate a foreign trade zone.
+
+Any public corporation of the state, as that term is defined in § 42-26.1-1, is authorized to make application for the privilege of establishing, operating, and maintaining a foreign trade zone in accordance with an act of Congress approved June 18, 1934, entitled “An Act to Provide for the Establishment, Operation and Maintenance of Foreign-trade Zones on Ports of Entry of the United States, to Expedite and Encourage Foreign Commerce, and for Other Purposes”, 19 U.S.C. §§ 81a — 81u.
+
+History of Section. G.L. 1956, § 42-26.1-2; P.L. 1971, ch. 41, § 1; P.L. 1971, ch. 129, § 1.
+
+---
+
+§ 42-26.1-3
+
+#### R.I. Gen. Laws § 42-26.1-3
+
+§ 42-26.1-3. Application by private corporation.
+
+Any private corporation hereafter organized under laws of this state for the purpose of establishing, operating, and maintaining a foreign trade zone in accordance with the act of Congress referred to in § 42-26.1-2, is likewise authorized to make application for the privilege of establishing, operating, and maintaining a foreign trade zone in accordance with the act of Congress.
+
+History of Section. G.L. 1956, § 42-26.1-3; P.L. 1971, ch. 41, § 1; P.L. 1971, ch. 129, § 1.
+
+---
+
+§ 42-26.1-4
+
+#### R.I. Gen. Laws § 42-26.1-4
+
+§ 42-26.1-4. Authority to establish and operate zone — Conditions and restrictions of act of Congress.
+
+Any public or private corporation authorized by this chapter to make application for the privilege of establishing, operating, and maintaining a foreign trade zone, whose application is granted pursuant to the terms of the act of Congress referred to in § 42-26.1-2 is authorized to establish a foreign trade zone and to operate and maintain it, subject to the conditions and restrictions of the act of Congress, and any amendments thereto, and under such rules and regulations and for the period of time that may be prescribed by the board established by the act of Congress to carry out the provisions of the act.
+
+History of Section. G.L. 1956, § 42-26.1-4; P.L. 1971, ch. 41, § 1; P.L. 1971, ch. 129, § 1.
