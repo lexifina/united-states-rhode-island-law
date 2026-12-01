@@ -1,0 +1,43 @@
+# Chapter 70 Osteoporosis
+
+§ 23-70-1
+
+#### R.I. Gen. Laws § 23-70-1
+
+§ 23-70-1. Purpose of chapter.
+
+The legislature finds that:
+
+(1) Osteoporosis, a bone-thinning disease, is a major public health problem that, in many cases remains undiagnosed, resulting in fractures, pain, disability and immobility;
+
+(2) Early detection and prevention are critical health care strategies for those at risk of osteoporosis; and
+
+(3) It is in the public interest of this state to promote public awareness of the benefits and value of the early detection, prevention and appropriate treatment of osteoporosis.
+
+History of Section. P.L. 1997, ch. 265, § 1.
+
+---
+
+§ 23-70-2
+
+#### R.I. Gen. Laws § 23-70-2
+
+§ 23-70-2. Osteoporosis program.
+
+Using existing resources, the department shall educate the public on the causes of osteoporosis and the personal risk factors associated with the development of osteoporosis, publicize the value of early detection and prevention, and identify the most cost-effective options available for treatment.
+
+History of Section. P.L. 1997, ch. 265, § 1.
+
+---
+
+§ 23-70-3
+
+#### R.I. Gen. Laws § 23-70-3
+
+§ 23-70-3. Task force.
+
+(a) In developing the program created by § 23-69-2, the director of the department of health may appoint a task force to make recommendations on strategies for educating the public on the health benefits of early detection and prevention of osteoporosis.
+
+(b) Members of the task force are not entitled to compensation, a per diem, or expense reimbursement for their service on the task force.
+
+History of Section. P.L. 1997, ch. 265, § 1.
