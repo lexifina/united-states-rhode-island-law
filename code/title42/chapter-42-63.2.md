@@ -1,0 +1,55 @@
+# Chapter 63.2 Child Daycare Facilities in Industrial Parks
+
+§ 42-63.2-1
+
+#### R.I. Gen. Laws § 42-63.2-1
+
+§ 42-63.2-1. Definitions.
+
+As used in this chapter, the following words and terms shall have the following meanings:
+
+(1) “Child daycare facility” means a facility that requires a license from the department of children, youth and families under chapter 72.1 of this title.
+
+(2) “Director” means the director of the department of human services.
+
+(3) “Industrial park” means a tract of land that is developed and set aside exclusively for the use of two or more manufacturing, warehousing, or other non-retail commercial or industrial facilities.
+
+(4) “Nonprofit development corporation” means and includes: (i) a corporation organized pursuant to § 7-6-4(3), and (ii) an entity defined in § 42-34-6(5).
+
+History of Section. P.L. 1987, ch. 432, § 1.
+
+---
+
+§ 42-63.2-2
+
+#### R.I. Gen. Laws § 42-63.2-2
+
+§ 42-63.2-2. Grants for child daycare facilities.
+
+The director shall establish and administer a program of grants to nonprofit development corporations for the purpose of planning, site preparation, construction, expansion, or renovation of licensed child daycare facilities in industrial parks. The total of grants under this section to any one nonprofit development corporation shall not exceed one hundred thousand dollars ($100,000). The total of all grants under this section shall not exceed one hundred thousand dollars ($100,000) in any fiscal year.
+
+History of Section. P.L. 1987, ch. 432, § 1.
+
+---
+
+§ 42-63.2-3
+
+#### R.I. Gen. Laws § 42-63.2-3
+
+§ 42-63.2-3. Sliding fee scale required.
+
+Every applicant for a grant under this chapter shall agree to establish an income-based sliding fee scale that will enable low-income families to use the daycare facility for which the grant is requested.
+
+History of Section. P.L. 1987, ch. 432, § 2.
+
+---
+
+§ 42-63.2-4
+
+#### R.I. Gen. Laws § 42-63.2-4
+
+§ 42-63.2-4. Rules and regulations.
+
+The director shall prepare and adopt any rules and regulations that are necessary and appropriate to implement the provisions of this chapter.
+
+History of Section. P.L. 1987, ch. 432, § 2.
