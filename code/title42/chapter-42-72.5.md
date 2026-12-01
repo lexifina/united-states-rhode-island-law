@@ -1,0 +1,47 @@
+# Chapter 72.5 Children’s Cabinet
+
+§ 42-72.5-1
+
+#### R.I. Gen. Laws § 42-72.5-1
+
+§ 42-72.5-1. Establishment.
+
+There is established within the executive branch of state government a children’s cabinet. The cabinet shall include, but not be limited to: the director of the department of administration; the secretary of the executive office of health and human services; the director of the department of children, youth and families; the director of the department of behavioral healthcare, developmental disabilities and hospitals; the director of the department of health; the commissioner of postsecondary education; the commissioner of elementary and secondary education; the director of the department of human services; the director of the department of labor and training; the child advocate; and the governor or the governor's designee. The governor shall designate one of the members of the cabinet to be chairperson.
+
+History of Section. P.L. 1991, ch. 339, § 1; P.L. 1993, ch. 238, § 1; P.L. 1993, ch. 238, § 1; P.L. 1995, ch. 219, § 1; P.L. 1998, ch. 118, § 1; P.L. 1998, ch. 314, § 1; P.L. 1999, ch. 23, § 1; P.L. 1999, ch. 117, § 1; P.L. 2015, ch. 141, art. 5, § 21.
+
+---
+
+§ 42-72.5-2
+
+#### R.I. Gen. Laws § 42-72.5-2
+
+§ 42-72.5-2. Policy and goals.
+
+The children’s cabinet shall:
+
+(1) Meet at least monthly to address all issues, especially those that cross departmental lines, and relate to children’s needs and services;
+
+(2) Review, amend, and propose all interagency agreements necessary to provide coordinated services to children;
+
+(3) Produce an annual comprehensive children’s budget, to be submitted with other budget documents to the general assembly;
+
+(4) Produce, by December 1, 2015, a comprehensive, five-year (5) statewide plan and proposed budget for an integrated state child service system. This plan shall be submitted to the governor, the speaker of the house of representatives, and the president of the senate, and updated annually thereafter;
+
+(5) [Deleted by P.L. 2015, ch. 141, art. 5, § 21.]
+
+(6) Develop a strategic plan to coordinate and share data to foster interagency communication, increase efficiency of service delivery, and simultaneously protect children’s legitimate expectations of privacy and rights to confidentiality. This shall include data-sharing with research partners, pursuant to data-sharing agreements, that maintains data integrity and protects the security and confidentiality of these records. Any such data-sharing agreements shall comply with all privacy and security requirements of federal and state law and regulation governing the use of such data. Any universal student identifier now in use by the state or developed in the future shall not involve a student’s social security number.
+
+History of Section. P.L. 1991, ch. 339, § 1; P.L. 2001, ch. 150, § 1; P.L. 2015, ch. 141, art. 5, § 21.
+
+---
+
+§ 42-72.5-3
+
+#### R.I. Gen. Laws § 42-72.5-3
+
+§ 42-72.5-3. Cooperation required.
+
+The executive office of health and human services shall provide staff support to the children’s cabinet in preparing the integrated state child service system plan as required by this chapter. All departments represented on the children’s cabinet shall cooperate with the executive office of health and human services to facilitate the purposes of this chapter.
+
+History of Section. P.L. 1991, ch. 339, § 1; P.L. 2015, ch. 141, art. 5, § 21.
